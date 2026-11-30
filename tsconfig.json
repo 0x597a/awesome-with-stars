@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "noEmit": true,
+    "strict": true,
+    "module": "nodenext",
+    "target": "esnext",
+    "types": ["node"],
+    "allowImportingTsExtensions": true,
+    // Node only strips types: it cannot run enums or namespaces,
+    // and it keeps type imports written without `import type`
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true
+  },
+  "include": ["*.ts"]
+}

@@ -3,17 +3,23 @@ name: Update Awesome List
 on:
   push:
     branches: [main]
-  pull_request:
-    branches: [main]
   schedule:
-    - cron: '0 * * * *'
+    - cron: "0 * * * *"
   workflow_dispatch:
 
+concurrency:
+  group: update
+  cancel-in-progress: true
+
 jobs:
-  update-awesome-list:
+  update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
 
       - name: Setup Git
         run: |
@@ -28,35 +34,20 @@ jobs:
           git checkout 'gh-pages'
 
       - name: Update Awesome Lists
-        run: node index.js repository
+        run: node index.ts repository
 
-      - name: Git Commit & Push
+      - name: Git Commit & Push Awesome Lists
         run: |
           cd repository
           git add .
-          git commit -m '[bot] Updated Awesome Lists' && git push || true
-
-  update-github-pages:
-    needs: update-awesome-list
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
+          if ! git diff --cached --quiet; then
+            git commit -m '[bot] Updated Awesome Lists'
+            git push
+          fi
 
       - uses: ruby/setup-ruby@v1
         with:
           bundler-cache: true
-
-      - name: Setup Git
-        run: |
-          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          git config --global user.name 'github-actions[bot]'
-
-      - name: Clone the repository and checkout to the branch
-        run: |
-          REPOSITORY_URL="https://${GITHUB_ACTOR}:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
-          git clone "${REPOSITORY_URL}" repository
-          cd repository
-          git checkout 'gh-pages'
 
       - name: Build GitHub Pages
         env:
@@ -71,8 +62,11 @@ jobs:
           bundle exec jekyll build --config _config.yml --source repository --destination repository/docs
           cp docs/CNAME repository/docs/CNAME
 
-      - name: Git Commit & Push
+      - name: Git Commit & Push GitHub Pages
         run: |
           cd repository
           git add docs
-          git commit -m '[bot] Updated GitHub Pages' && git push || true
+          if ! git diff --cached --quiet; then
+            git commit -m '[bot] Updated GitHub Pages'
+            git push
+          fi
