@@ -45,8 +45,6 @@ jobs:
       - name: Git Commit & Push Awesome Lists
         run: |
           cd repository
-          # The Jekyll source this branch used to hold. Its .gitignore hides docs/.nojekyll.
-          git rm -r -q --ignore-unmatch README.md lists .ruby-version .gitignore
           git add .
           if ! git diff --cached --quiet; then
             git commit -m '[bot] Updated Awesome Lists'
