@@ -1,0 +1,547 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome JMeter <a href="https://awesome.re" rel="nofollow"><img src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-jmeter-" class="anchor" aria-label="Permalink: Awesome JMeter " href="#awesome-jmeter-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+<p dir="auto">A curated collection of resources covering <a href="https://jmeter.apache.org/" rel="nofollow">Apache JMeter</a> and related stuff and shiny things: plugins, integrations, testing techniques, DevOps practices, etc.</p>
+
+<p dir="auto"><a href="https://jmeter.apache.org/" rel="nofollow"><img src="assets/images/jmeter-logo.svg" align="right" width="260" alt="Apache JMeter" style="max-width: 100%;"></a></p>
+
+<blockquote>
+<p dir="auto"><a href="https://jmeter.apache.org/" rel="nofollow">Apache JMeter</a> is open source, pure Java application designed to load test functional behavior and measure performance.</p>
+</blockquote>
+
+<p dir="auto">This list grew up from <a href="https://sqa.stackexchange.com/a/2552/1842" rel="nofollow">an occasional answer</a> on Stack Exchange and personal JMeter-related links collection, got further inspiration from <a href="https://github.com/sindresorhus/awesome">awesome</a> project and improved by these <a href="CONTRIBUTORS.md">amazing contributors</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+<ul dir="auto">
+<li><a href="#official-resources">Official Resources</a></li>
+<li><a href="#distributions">Distributions</a></li>
+<li><a href="#getting-started">Getting Started</a></li>
+<li><a href="#tutorials">Tutorials</a></li>
+<li><a href="#best-practices">Best Practices</a></li>
+<li><a href="#scripting">Scripting</a></li>
+<li><a href="#automation">Automation</a>
+<ul dir="auto">
+<li><a href="#dsl">DSL</a></li>
+<li><a href="#packages">Packages</a></li>
+<li><a href="#frameworks">Frameworks</a></li>
+<li><a href="#conversion">Conversion</a></li>
+</ul>
+</li>
+<li><a href="#ci">CI</a>
+<ul dir="auto">
+<li><a href="#tools--plugins">Tools &amp; Plugins</a></li>
+<li><a href="#tutorials--demo">Tutorials &amp; Demo</a></li>
+</ul>
+</li>
+<li><a href="#distributed-testing">Distributed Testing</a></li>
+<li><a href="#cloud-services--saas">Cloud Services / SaaS</a></li>
+<li><a href="#results-processing">Results Processing</a>
+<ul dir="auto">
+<li><a href="#results-analysis">Results Analysis</a></li>
+<li><a href="#reporting--visualization">Reporting &amp; Visualization</a></li>
+</ul>
+</li>
+<li><a href="#performance-testing">Performance Testing</a>
+<ul dir="auto">
+<li><a href="#streaming-protocols">Streaming Protocols</a></li>
+<li><a href="#mobile-apps">Mobile Apps</a></li>
+<li><a href="#mainframe-environments">Mainframe Environments</a></li>
+<li><a href="#rpc-frameworks">RPC Frameworks</a></li>
+<li><a href="#restful-api">RESTful API</a></li>
+</ul>
+</li>
+<li><a href="#tools">Tools</a>
+<ul dir="auto">
+<li><a href="#plugins">Plugins</a></li>
+<li><a href="#correlation">Correlation</a></li>
+<li><a href="#extending-jmeter">Extending JMeter</a></li>
+<li><a href="#ide-integration">IDE Integration</a></li>
+<li><a href="#editors">Editors</a></li>
+<li><a href="#utilities">Utilities</a></li>
+<li><a href="#ai">AI</a></li>
+</ul>
+</li>
+<li><a href="#apm-integration">APM Integration</a></li>
+<li><a href="#jmeter-performance">JMeter Performance</a></li>
+<li><a href="#tips--tricks">Tips &amp; Tricks</a></li>
+<li><a href="#books">Books</a></li>
+<li><a href="#trainings--courses">Trainings &amp; Courses</a></li>
+<li><a href="#videos">Videos</a></li>
+<li><a href="#community">Community</a>
+<ul dir="auto">
+<li><a href="#blogs">Blogs</a></li>
+<li><a href="#forums">Forums</a></li>
+<li><a href="#twitter">Twitter</a></li>
+<li><a href="#qa">Q&amp;A</a></li>
+</ul>
+</li>
+<li><a href="#related">Related</a>
+<ul dir="auto">
+<li><a href="#awesome-lists">Awesome Lists</a></li>
+<li><a href="#other">Other</a></li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Official Resources</h2><a id="user-content-official-resources" class="anchor" aria-label="Permalink: Official Resources" href="#official-resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+<ul dir="auto">
+<li><a href="https://jmeter.apache.org/" rel="nofollow">Apache JMeter Project</a> - Apache JMeter official website.</li>
+<li><a href="https://github.com/apache/jmeter">GitHub Repository</a> - Apache JMeter source code repository.</li>
+<li><a href="https://cwiki.apache.org/confluence/display/jmeter" rel="nofollow">JMeter Wiki</a> - Apache JMeter official documentation.</li>
+<li><a href="https://jmeter.apache.org/issues.html" rel="nofollow">Issue Tracking</a> - Apache JMeter issue tracking system.</li>
+<li><a href="https://jmeter.apache.org/mail2.html" rel="nofollow">Mailing Lists</a> - Apache JMeter mailing lists.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Distributions</h2><a id="user-content-distributions" class="anchor" aria-label="Permalink: Distributions" href="#distributions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://jmeter.apache.org/download_jmeter.cgi" rel="nofollow">Download Apache JMeter</a> - Apache JMeter: Official downloads.</li>
+<li><a href="https://sourceforge.net/projects/jmeterforwindows/" rel="nofollow">JMeter for Windows</a> - Package for installation JMeter with plugins.</li>
+<li><a href="https://github.com/cfpb/jmeter-bootstrap">JMeter Bootstrap</a> - Solution to setup JMeter and JMeter plugins, suitable to be used as a submodule.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Getting Started</h2><a id="user-content-getting-started" class="anchor" aria-label="Permalink: Getting Started" href="#getting-started"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://dzone.com/refcardz/getting-started-with-apache-jmeter" rel="nofollow">Getting Started with Apache JMeter</a></li>
+<li><a href="https://medium.com/better-programming/the-beginners-guide-to-performance-testing-with-apache-jmeter-5cc52c327ff6" rel="nofollow">The Beginner's Guide to Performance Testing with Apache JMeter</a></li>
+<li>JMeter — Performance and Load Testing: Beginner's Guide: <a href="https://ekremkurt1907.medium.com/jmeter-performance-and-load-testing-beginners-guide-part-i-5121604bf97a" rel="nofollow">part 1</a>, <a href="https://ekremkurt1907.medium.com/jmeter-performance-and-load-testing-beginners-guide-part-ii-7edb98b0d2c3" rel="nofollow">part 2</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tutorials</h2><a id="user-content-tutorials" class="anchor" aria-label="Permalink: Tutorials" href="#tutorials"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://artoftesting.com/jmeter-tutorial" rel="nofollow">JMeter Tutorial</a> - By ArtOfTesting.</li>
+<li>Load Testing with JMeter: <a href="https://lincolnloop.com/blog/load-testing-jmeter-part-1-getting-started/" rel="nofollow">part 1</a>, <a href="https://lincolnloop.com/blog/load-testing-jmeter-part-2-headless-testing-and-je/" rel="nofollow">part 2</a>, <a href="https://lincolnloop.com/blog/load-testing-jmeter-part-3-replaying-apache-logs/" rel="nofollow">part 3</a> - By Brandon Konkle.</li>
+<li><a href="https://www.tutorialspoint.com/jmeter/" rel="nofollow">JMeter Tutorial</a> - By Tutorials Point.</li>
+<li><a href="https://www.javacodegeeks.com/2014/11/jmeter-tutorial-load-testing.html" rel="nofollow">JMeter Tutorial for Load Testing: The Ultimate Guide</a> - By Daniel Gutierrez Diez.</li>
+<li><a href="https://datacadamia.com/jmeter/lifecycle" rel="nofollow">JMeter: Load Development Lifecycle</a> - By DataCadamia.</li>
+<li><a href="https://www.digitalocean.com/community/tutorial-series/load-testing-with-apache-jmeter" rel="nofollow">Load Testing with Apache JMeter</a> - By Mitchell Anicas @ DigitalOcean.</li>
+<li><a href="https://www.guru99.com/jmeter-tutorials.html" rel="nofollow">JMeter Tutorial for Beginners</a> - By Guru99.</li>
+<li><a href="https://qaautomation.expert/2023/12/07/jmeter-tutorials/" rel="nofollow">JMeter Tutorials</a> - By QA Automation Expert.</li>
+<li><a href="https://dzone.com/articles/running-load-test-web-app-using-maven-plugins" rel="nofollow">Web App Load Testing Using Maven Plugins for Apache JMeter, and Analyzing the Results</a> - By Vincent DABURON.</li>
+<li><a href="https://qapractices.com/documentation/performance-testing-with-jmeter/" rel="nofollow">Performance Testing with JMeter</a> - A step-by-step guide to designing and running load tests with Apache JMeter.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Best Practices</h2><a id="user-content-best-practices" class="anchor" aria-label="Permalink: Best Practices" href="#best-practices"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://jmeter.apache.org/usermanual/best-practices.html" rel="nofollow">JMeter Official Best Practices</a></li>
+<li><a href="https://blog.octoperf.com/optimize-jmeter-for-large-scale-tests/" rel="nofollow">Optimize JMeter for Large Scale Tests</a></li>
+<li><a href="https://howtojboss.wordpress.com/2012/07/31/concurrent-high-throughput-performance-testing-with-jmeter/" rel="nofollow">Concurrent, High Throughput Performance Testing with JMeter</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Scripting</h2><a id="user-content-scripting" class="anchor" aria-label="Permalink: Scripting" href="#scripting"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.blazemeter.com/blog/beanshell-vs-jsr223-vs-jmeter" rel="nofollow">Beanshell vs JSR223 vs Java JMeter Scripting</a> - Most popular scripting mechanisms performance comparison.</li>
+<li><a href="https://static.packt-cdn.com/downloads/Testingwithgroovy.pdf" rel="nofollow">Testing with Groovy</a> - Using JMeter and Groovy for load testing.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Automation</h2><a id="user-content-automation" class="anchor" aria-label="Permalink: Automation" href="#automation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">DSL</h3><a id="user-content-dsl" class="anchor" aria-label="Permalink: DSL" href="#dsl"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://abstracta.github.io/jmeter-java-dsl/" rel="nofollow">jmeter-java-dsl</a> - Simple Java API to run JMeter performance tests in an VCS and programmers friendly way.</li>
+<li><a href="https://abstracta.github.io/jmeter-dotnet-dsl/" rel="nofollow">jmeter-dotnet-dsl</a> - Simple .Net API to run JMeter performance tests in an VCS and programmers friendly way.</li>
+<li><a href="https://github.com/smicyk/groovy-jmeter">jmeter-groovy-dsl</a> - The Groovy-JMeter project is simple DSL to write JMeter test plans.</li>
+<li><a href="https://github.com/anasoid/jmeter-as-code">jmeter-as-code</a> - Simple wrapper for JMeter to write and execute JMeter tests with Java.</li>
+<li><a href="https://github.com/eldaduzman/pymeter">pymeter</a> - Simple JMeter performance tests API for Python.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Packages</h3><a id="user-content-packages" class="anchor" aria-label="Permalink: Packages" href="#packages"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/tmobile/loadtest">loadtest</a> - An R package for load testing using JMeter.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Frameworks</h3><a id="user-content-frameworks" class="anchor" aria-label="Permalink: Frameworks" href="#frameworks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://gettaurus.org/" rel="nofollow">Taurus</a> - Automation-friendly framework for Continuous Testing.</li>
+<li><a href="https://github.com/serputko/performance-testing-framework">Performance testing framework</a> - Framework both for backend load testing with Apache JMeter and frontend load testing with sitespeed.io + webpagetest private instance.</li>
+<li><a href="https://github.com/innogames/ltc">JMeter Load Testing Center</a> - Online web-application/dashboard to run, monitor and analyze results of load tests using JMeter.</li>
+<li><a href="https://github.com/metersphere/metersphere">MeterSphere</a> - One-stop open-source enterprise-class continuous testing platform, compatible with open-source standards such as JMeter 🇨🇳.</li>
+<li><a href="https://github.com/carrier-io">Carrier</a> - Continuous test execution platform with ability to perform load testing using customized JMeter and Gatling containers.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Conversion</h3><a id="user-content-conversion" class="anchor" aria-label="Permalink: Conversion" href="#conversion"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Pactortester/swaggerjmx">swaggerjmx</a> - Tool to convert Swagger UI specification into JMeter test plans.</li>
+<li><a href="https://github.com/Loadium/postman2jmx">postman2jmx</a> - Postman collection to JMeter jmx file converter.</li>
+<li><a href="https://github.com/sercheo87/convert-postman-jmeter">convert-postman-jmeter</a> - Convert Postman projects to JMeter.</li>
+<li><a href="https://github.com/dperfly/fiddler2jmeter">fiddler2jmeter</a> - Fiddler or Charles to JMeter script convertor.</li>
+<li><a href="https://github.com/vdaburon/har-convertor-jmeter-plugin">har-convertor-jmeter-tool</a> - Apache JMeter Plugin to convert a HAR file to a JMeter script and Record XML file.</li>
+<li><a href="https://github.com/Qytera-Gmbh/JMeterHARImporterPlugin">JMeter HAR Importer Plugin</a> - JMeter plugin to import HTTP Archive (HAR) files into Apache JMeter.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">CI</h2><a id="user-content-ci" class="anchor" aria-label="Permalink: CI" href="#ci"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Tools &amp; Plugins</h3><a id="user-content-tools--plugins" class="anchor" aria-label="Permalink: Tools &amp; Plugins" href="#tools--plugins"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/jfifield/ant-jmeter">JMeter Ant Task</a> - Ant task to automate running JMeter test plans.</li>
+<li><a href="https://github.com/jmeter-maven-plugin/jmeter-maven-plugin">JMeter Maven Plugin</a> - Maven plugin that provides the ability to run JMeter tests as part of the build.</li>
+<li><a href="https://github.com/jmeter-gradle-plugin/jmeter-gradle-plugin">JMeter Gradle Plugin</a> - Gradle plugin to execute JMeter tests.</li>
+<li><a href="https://plugins.jenkins.io/performance/" rel="nofollow">Jenkins Performance Plugin</a> - Jenkins plugin to capture reports from JMeter and generate graphic charts with the trend report of performance and robustness.</li>
+<li><a href="https://github.com/jtorgan/jmeter_plugin">TeamCity Performance Tests Analysis Plugin</a> - TeamCity plugin to organize simplest performance testing in CI 💀.</li>
+<li><a href="https://marketplace.atlassian.com/apps/5902/jmeter-aggregator-for-bamboo" rel="nofollow">Bamboo JMeter Aggregator Plugin</a> - Bamboo plugin to collect, assert and graph JMeter test results.</li>
+<li><a href="https://github.com/SonarQubeCommunity/sonar-jmeter">Sonar JMeter Plugin</a> - Plugin to collect JMeter performance tests results and display in Sonar dashboard 💀.</li>
+<li><a href="https://deliverymind.github.io/lightning/" rel="nofollow">Lightning</a> - Framework to integrate JMeter non-functional tests with CI/CD server.</li>
+<li><a href="https://gettaurus.org/docs/JMeter/" rel="nofollow">Taurus JMeter Executor</a> - JMeter Executor in Taurus automation framework.</li>
+<li><a href="https://github.com/marketplace/actions/perfaction-for-jmeter">PerfAction for JMeter</a> - GitHub Action to run performance tests using Apache JMeter and its plugins.</li>
+<li><a href="https://github.com/marketplace/actions/apache-jmeter">Apache JMeter GitHub Action</a> - A GitHub Action for carrying out Apache JMeter performance tests.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Tutorials &amp; Demo</h3><a id="user-content-tutorials--demo" class="anchor" aria-label="Permalink: Tutorials &amp; Demo" href="#tutorials--demo"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>Jenkins
+<ul dir="auto">
+<li><a href="https://medium.com/the-server-labs/performance-tests-with-jmeter-maven-and-hudson-d1cbdb3ffad8" rel="nofollow">Performance Tests with JMeter, Maven and Hudson</a></li>
+<li><a href="https://github.com/dzuluagaapigee/apigee-ci-jenkins-git-maven-jmeter">CI with Jenkins, Git, Maven, Grunt, and JMeter</a></li>
+<li><a href="https://www.linkedin.com/pulse/continuous-automated-web-tests-using-jenkins-jmeter-mahanta" rel="nofollow">Continuous automated web tests using Jenkins and JMeter</a></li>
+<li><a href="https://www.codecentric.de/en/knowledge-hub/blog/automating-jmeter-tests-maven-jenkins" rel="nofollow">Automating JMeter tests with Maven and Jenkins</a></li>
+<li>How to automate JMeter tests with Maven and Jenkins: <a href="https://ribblescode.wordpress.com/2012/04/16/how-to-run-jmeter-tests-with-maven/" rel="nofollow">part 1</a>, <a href="https://ribblescode.wordpress.com/2012/04/16/how-to-automate-jmeter-tests-with-maven-and-jenkins-hudson-8/" rel="nofollow">part 2</a></li>
+<li>JMeter Continuous Performance Testing (JMeter + Ant + Jenkins): <a href="https://www.testautomationguru.com/jmeter-continuous-performance-testing-part1/" rel="nofollow">part 1</a>, <a href="https://www.testautomationguru.com/jmeter-continuous-performance-testing-part2/" rel="nofollow">part 2</a></li>
+<li><a href="https://dzone.com/articles/continuous-integration-101-how-to-run-jmeter-with" rel="nofollow">Continuous Integration 101: How to Run JMeter with Jenkins</a></li>
+</ul>
+</li>
+<li>Bamboo
+<ul dir="auto">
+<li><a href="https://dzone.com/articles/how-to-run-jmeter-in-a-continuous-integration-envi" rel="nofollow">How to Run JMeter in a Continuous Integration Environment with Bamboo</a></li>
+</ul>
+</li>
+<li>TeamCity
+<ul dir="auto">
+<li><a href="https://web.archive.org/web/20211204112944/https://www.blazemeter.com/blog/how-run-jmeter-tests-teamcity-continuous-integration/" rel="nofollow">How to Run JMeter Tests with TeamCity for Continuous Integration</a></li>
+</ul>
+</li>
+<li>CircleCI
+<ul dir="auto">
+<li><a href="https://www.blazemeter.com/blog/circleci-jmeter" rel="nofollow">How to integrate JMeter into CircleCI</a></li>
+</ul>
+</li>
+<li>SonarQube
+<ul dir="auto">
+<li><a href="https://testersinaction.blogspot.com/2013/05/v-behaviorurldefaultvmlo_24.html" rel="nofollow">JMeter with Sonar</a></li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Distributed Testing</h2><a id="user-content-distributed-testing" class="anchor" aria-label="Permalink: Distributed Testing" href="#distributed-testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://jmeter.apache.org/usermanual/jmeter_distributed_testing_step_by_step.pdf" rel="nofollow">JMeter Distributed Testing Step-by-step</a></li>
+<li><a href="https://jmeter.apache.org/usermanual/remote-test.html" rel="nofollow">JMeter Remote Testing</a></li>
+<li><a href="https://www.howtoforge.com/setting-up-jmeter-cluster-for-load-testing/" rel="nofollow">Setting up a JMeter Cluster for web server load testing</a></li>
+<li>Dockerized
+<ul dir="auto">
+<li><a href="https://gist.github.com/hhcordero/abd1dcaf6654cfe51d0b">Dockerized JMeter</a> - Distributed load testing workflow with Docker and JMeter.</li>
+<li><a href="https://hub.docker.com/search/?isAutomated=0&amp;isOfficial=0&amp;page=1&amp;pullCount=0&amp;q=jmeter&amp;starCount=0" rel="nofollow">JMeter Docker Images</a></li>
+<li><a href="https://srivaths.blogspot.com/2014/08/distrubuted-jmeter-testing-using-docker.html" rel="nofollow">Distributed JMeter testing using Docker</a></li>
+<li><a href="https://medium.com/@ellenhuang523/a-docker-solution-to-jmeter-influxdb-grafana-performance-testing-568848de7a0f" rel="nofollow">A Docker solution to JMeter + InfluxDB + Grafana performance testing</a></li>
+<li><a href="https://github.com/intuit/autometer">AutoMeter</a> - An automation tool for scaling load tests using distributed slaves, based on JMeter master-slave architecture.</li>
+<li><a href="https://hub.docker.com/extensions/qainsights/jmeter-docker-extension" rel="nofollow">JMeter Docker Extension</a> - Docker extension to run JMeter tests from Docker Desktop.</li>
+</ul>
+</li>
+<li>Testing in Cloud
+<ul dir="auto">
+<li>Kubernetes
+<ul dir="auto">
+<li><a href="https://github.com/kubernauts/jmeter-kubernetes">jmeter-kubernetes</a> - JMeter cluster support for Kubernetes and OpenShift.</li>
+<li><a href="https://github.com/Rbillon59/jmeter-k8s-starterkit">jmeter-k8s-starterkit</a> - JMeter Kubernetes starter kit, with live test reporting, JMeter monitoring, Kubernetes monitoring and mock as a service.</li>
+<li><a href="https://github.com/hellofresh/kangal">kangal</a> - Kubernetes and Go Automatic Loader solution to run performance tests in Kubernetes cluster using multiple load generators.</li>
+<li><a href="https://github.com/petegrimsdale/aks_testing_fwk">aks_testing_fwk</a> - AKS-based scalable JMeter test framework with Grafana reporting.</li>
+</ul>
+</li>
+<li>Amazon Web Services
+<ul dir="auto">
+<li><a href="https://github.com/oliverlloyd/jmeter-ec2/">jmeter-ec2</a> - Automates running Apache JMeter on Amazon EC2.</li>
+<li><a href="https://github.com/kowalcj0/gee">gee</a> - A modified version of JMeter-EC2 project.</li>
+<li><a href="https://github.com/Aptimyze/os-jmeter-aws">os-jmeter-aws</a> - Run JMeter on multiple Amazon EC2 instances, view results in ELK.</li>
+<li><a href="https://medium.com/@alttaf/load-testing-with-jmeter-and-amazon-ec2-e143a7350596" rel="nofollow">Load Testing with JMeter and Amazon EC2</a></li>
+<li><a href="https://web.archive.org/web/20190526033436/http://www.artofsoftwaredevelopment.com/performance/performance-testing-in-the-cloud-with-jmeter-aws" rel="nofollow">Performance Testing in the Cloud with JMeter &amp; AWS</a></li>
+<li><a href="https://vedovini.net/2009/08/17/jmeter-distributed-testing-with-amazon-ec2/" rel="nofollow">JMeter distributed testing with Amazon EC2</a></li>
+<li><a href="https://github.com/smithmicro/jmeter-ecs">jmeter-ecs</a> - JMeter Docker image for distributed testing on EC2 Container Service (ECS).</li>
+</ul>
+</li>
+<li>DigitalOcean
+<ul dir="auto">
+<li><a href="https://docs.google.com/presentation/d/1Yi5C27C3Q0AnT-uw9SRnMeEqXSKLQ8h9O9Jqo1gQiyI/" rel="nofollow">Lightweight JMeter Cloud</a> - Building your own JMeter Cloud using DigitalOcean, JMeter and Docker.</li>
+</ul>
+</li>
+<li>Microsoft Azure
+<ul dir="auto">
+<li><a href="https://github.com/Azure-Samples/jmeter-aci-terraform">Load Testing Pipeline with JMeter, ACI and Terraform</a> - Scalable cloud load/stress testing pipeline solution with Apache JMeter and Terraform to dynamically provision and destroy the required infrastructure on Azure.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Cloud Services / SaaS</h2><a id="user-content-cloud-services--saas" class="anchor" aria-label="Permalink: Cloud Services / SaaS" href="#cloud-services--saas"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><em>List of cloud-based load testing services with support of JMeter test plans execution.</em></p>
+<ul dir="auto">
+<li><a href="https://www.blazemeter.com/" rel="nofollow">Perforce BlazeMeter</a> - Performance engineering platform with JMeter and Selenium support.</li>
+<li><a href="https://octoperf.com/" rel="nofollow">OctoPerf</a> - SaaS and On-Premise Load Testing Tool with JMeter and Selenium support.</li>
+<li><a href="https://redline13.com/" rel="nofollow">RedLine13</a> - AWS-based load testing service with JMeter, Gatling and Selenium scenarios support.</li>
+<li><a href="https://www.opentext.com/products/saas/core-performance-engineering" rel="nofollow">OpenText Core Performance Engineering</a> - OpenText cloud-based solution for web and mobile performance testing with JMeter and Gatling support (formerly Micro Focus LoadRunner Cloud, formerly HP StormRunner Load).</li>
+<li><a href="https://loadium.com/" rel="nofollow">Loadium</a> - AWS-based load testing service with JMeter and Selenium support.</li>
+<li><a href="https://azure.microsoft.com/en-us/products/app-testing/" rel="nofollow">Azure Microsoft</a> - Azure Load Testing Service use Apache JMeter.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Results Processing</h2><a id="user-content-results-processing" class="anchor" aria-label="Permalink: Results Processing" href="#results-processing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://jmeter.apache.org/usermanual/generating-dashboard.html" rel="nofollow">JMeter Report Dashboard</a> - JMeter supports dashboard report generation to get graphs and statistics from a test plan.</li>
+<li><a href="https://latencylingo.com" rel="nofollow">Latency Lingo</a> - Publish test results to generate hosted, interactive dashboards containing insights.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Results Analysis</h3><a id="user-content-results-analysis" class="anchor" aria-label="Permalink: Results Analysis" href="#results-analysis"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+<ul dir="auto">
+<li><a href="https://cwiki.apache.org/confluence/display/jmeter/LogAnalysis" rel="nofollow">JMeter Log Analysis</a> - Suggestions and recipes for JMeter log analysis.</li>
+<li><a href="https://www.datazoo.de/articles/158/performance-testing-analyzing-jmeter-results" rel="nofollow">Analyzing JMeter Results</a></li>
+<li><a href="https://blog.octoperf.com/jmeter-result-analysis-the-ultimate-guide/" rel="nofollow">JMeter Result Analysis: The Ultimate Guide</a></li>
+<li><a href="https://github.com/ludeknovy/jtl-reporter">JtlReporter</a> - Online reporting application to generate reports by uploading JTL file.</li>
+<li><a href="https://github.com/afranken/jmeter-analysis-maven-plugin">JMeter Result Analysis Plugin</a> - Maven plugin that parses JMeter test results and generates detailed reports with charts.</li>
+<li><a href="https://sourceforge.net/projects/jmstats/" rel="nofollow">JMeter Results Analyser</a> - Web-based application for collating, analysing and reporting JMeter test results.</li>
+<li><a href="https://github.com/vdaburon/jmeter-graph-tool-maven-plugin">JMeter Graph Tool Maven Plugin</a> - Maven plugin to create graphs and filter results using CMDRunner and Filter Results Tools from <a href="#plugins">JMeter Plugins</a>; usually used along with the <a href="#tools--plugins">JMeter Maven Plugin</a> and  set of <a href="https://github.com/vdaburon/jmeter-graph-tool-maven-plugin#compagnion-tools">companion plugins</a>.</li>
+<li><a href="https://www.jmeterhub.com" rel="nofollow">JMeterHub</a> - Browser-based JMeter <code>.jtl</code> analyzer with interactive throughput charts, slowest transactions breakdown, error grouping, and client-ready PDF reports.</li>
+<li>DB Results Collectors
+<ul dir="auto">
+<li><a href="https://sourceforge.net/projects/jmeterdbcollect/" rel="nofollow">JMeter DBCollector Plugin</a> - Plugin to enable results logging into a database for more effective reporting.</li>
+<li><a href="https://cwiki.apache.org/confluence/display/jmeter/MysqlCollectorPlugin" rel="nofollow">JMeter MySQLCollector Plugin</a> - Patch to configure listener to log into MySQL database.</li>
+</ul>
+</li>
+<li>SLA and KPIs
+<ul dir="auto">
+<li><a href="https://github.com/sgoeschl/jmeter-sla-report">JMeter SLA Report</a> - JMeter HTML report generator based on JAMon.</li>
+<li><a href="https://github.com/tilln/jmeter-junit-reporter">JMeter JUnit Reporter</a> - Apache JMeter plugin for generating JUnit Reports in XML format, based on custom KPIs (Key Performance Indicators).</li>
+<li>Tools to validate results from KPIs:
+<ul dir="auto">
+<li><a href="https://github.com/vdaburon/JUnitReportKpiJMeterReportCsv">JUnit KPI Reporter from JMeter CSV Report</a> - Tool to generate JUnit Report based on custom KPIs applied to the JMeter Report CSV file.</li>
+<li><a href="https://github.com/vdaburon/JUnitReportKpiJMeterDashboardStats">JUnit KPI Reporter from JMeter Dashboard Statistics JSON File</a> - Tool to generate JUnit Report based on custom KPIs applied to the JMeter Dashboard Statistics JSON file.</li>
+<li><a href="https://github.com/vdaburon/JUnitReportKpiCompareJMeterReportCsv">JUnit Report Compare 2 JMeter Report CSV Files</a> - Tool to compare 2 load tests using JMeter Report CSV files and create a JUnit Report based on custom KPIs.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Reporting &amp; Visualization</h3><a id="user-content-reporting--visualization" class="anchor" aria-label="Permalink: Reporting &amp; Visualization" href="#reporting--visualization"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+<ul dir="auto">
+<li>InfluxDB &amp; Grafana
+<ul dir="auto">
+<li><a href="https://blog.vinsguru.com/category/influxdb/" rel="nofollow">Using JMeter with InfluxDB &amp; Grafana</a> - Collection of guides to collect and visualize real-time test results and server monitoring stats using InfluxDB &amp; Grafana.</li>
+<li><a href="https://dzone.com/articles/how-to-use-grafana-to-monitor-jmeter-non-gui-resul" rel="nofollow">How to Use Grafana to Monitor JMeter Non-GUI Results</a></li>
+<li><a href="https://github.com/kirillyu/jmeterReports">jmeterReports</a> - Autogenerated JMeter test-run results reported into Confluence, using Grafana custom dashboards 🇷🇺.</li>
+<li><a href="https://github.com/influxdata/community-templates/tree/master/apache_jmeter">InfluxDB Community Template for JMeter</a> - Prepackaged InfluxDB configurations that contain everything from dashboards and Telegraf configurations to notifications and alerts in a single manifest file.</li>
+<li>Grafana Dashboards
+<ul dir="auto">
+<li><a href="https://grafana.com/grafana/dashboards/1152-jmeter-load-test/" rel="nofollow">JMeter Load Test Dashboard</a> - Grafana dashboard shows live load test metrics provided by JMeter (by NovaTec-APM).</li>
+<li><a href="https://grafana.com/grafana/dashboards/5496-apache-jmeter-dashboard-by-ubikloadpack/" rel="nofollow">JMeter Dashboard using Core InfluxdbBackendListenerClient</a> - Monitor your Apache JMeter load test in real time with InfluxDB and Grafana (by Philippe M).</li>
+<li><a href="https://grafana.com/grafana/dashboards/3351-jmeter-3-3/" rel="nofollow">JMeter Dashboard (3.2 and up)</a> - Monitor JMeter load test in real time with InfluxDB and Grafana (by adrianbanu).</li>
+<li><a href="https://grafana.com/grafana/dashboards/2492-jmeter/" rel="nofollow">JMeter (via prometheus exporter)</a> - A Grafana dashboard to inspect JMeter metrics via Prometheus exporter (by chiabre).</li>
+</ul>
+</li>
+<li><a href="https://github.com/NovatecConsulting/JMeter-InfluxDB-Writer">JMeter-InfluxBD-Writer Plugin</a> - JMeter plugin to write load test data on-the-fly into InfluxDB.</li>
+<li><a href="https://github.com/soprasteria/jmeter2influxdb">JMeter Results to InfluxDB</a> - Read JMeter results from csv file and put into InfluxDB database.</li>
+</ul>
+</li>
+<li>ELK Stack
+<ul dir="auto">
+<li><a href="https://ecmarchitect.com/archives/2014/09/09/3932" rel="nofollow">Using ELK</a> - Using Elasticsearch, Logstash, and Kibana to visualize JMeter test results.</li>
+<li><a href="https://medium.com/@anthony.gauthier325/jmeter-elasticsearch-live-monitoring-c895c843c51e" rel="nofollow">JMeter + Elasticsearch Live Monitoring</a> - Using the Elasticsearch Backend listener and Grafana/Kibana to monitor results in real time.</li>
+<li><a href="https://github.com/anasoid/jmeter-logstash">jmeter-logstash</a> - Parse JTL result with Docker and Logstash in real time or after test end, and send data to Elasticsearch or InfluxDB, to have a nice dashboard and compare different tests.</li>
+</ul>
+</li>
+<li>Prometheus
+<ul dir="auto">
+<li><a href="https://github.com/johrstrom/jmeter-prometheus-plugin">jmeter-prometheus-plugin</a> - A Prometheus Listener for Apache JMeter that exposes results in HTTP API.</li>
+<li><a href="https://github.com/kolesnikovm/jmeter-prometheus-listener">jmeter-prometheus-listener</a> - Apache JMeter Backend Listener implementation for Prometheus metrics exporting.</li>
+<li><a href="https://github.com/ubikingenierie/ulp-observability-plugin">ulp-observability-plugin</a> - Allows you to monitor your JMeter CLI performance test from your favorite browser without having to start JMeter in GUI mode.</li>
+</ul>
+</li>
+<li>ClickHouse
+<ul dir="auto">
+<li><a href="https://grafana.com/grafana/dashboards/9561-jmeter-results-from-clickhouse-eng/" rel="nofollow">JMeter Results from ClickHouse</a> - Using the <a href="https://gitlab.com/testload/jmeter-listener/-/wikis/3.3-ClickHouse-usage" rel="nofollow">JMeter Listener pack</a>, ClickHouse and Grafana to collect and monitor test results.</li>
+<li><a href="https://gitlab.com/testload-group/jmeter-clickhouse-listener" rel="nofollow">jmeter-clickhouse-listener</a> - JMeter plugin allows to write load test data on-the-fly to ClickHouse.</li>
+</ul>
+</li>
+<li>Backend Listener Implementations
+<ul dir="auto">
+<li><a href="https://github.com/anthonygauthier/jmeter-elasticsearch-backend-listener">jmeter-elasticsearch-backend-listener</a> - JMeter plugin to send test results to an Elasticsearch engine.</li>
+<li><a href="https://github.com/adrianmo/jmeter-backend-azure">jmeter-backend-azure</a> - JMeter plugin to send test results to Azure Application Insights.</li>
+<li><a href="https://github.com/veeranalyticsltd/jmeter-backend-listener-kafka">jmeter-backend-listener-kafka</a> - JMeter plugin to send test results to a Kafka server.</li>
+<li><a href="https://gitlab.com/testload/jmeter-listener" rel="nofollow">jmeter-listener</a> - JMeter plugin to write load test data on-the-fly to ClickHouse, InfluxDB, Elasticsearch.</li>
+<li><a href="https://github.com/mderevyankoaqa/jmeter-influxdb2-listener-plugin">jmeter-influxdb2-listener-plugin</a> - InfluxDB v2.0 listener plugin for Apache JMeter.</li>
+<li><a href="https://github.com/DataDog/jmeter-datadog-backend-listener">jmeter-datadog-backend-listener</a> - Send JMeter test results to Datadog.</li>
+<li><a href="https://github.com/dynatrace-oss/jmeter-dynatrace-plugin">jmeter-dynatrace-plugin</a> - A JMeter Backend listener implementation to send the recorded load test metrics via the Dynatrace MINT metric ingest to the configured Dynatrace monitoring environment.</li>
+<li><a href="https://github.com/darrensmithwtc/jmeter-backend-newrelic">jmeter-backend-newrelic</a> - A JMeter plugin to send test results to New Relic Metrics API.</li>
+<li><a href="https://github.com/perfana/perfana-jmeter-timescaledb">perfana-jmeter-timescaledb</a> - JMeter backend listener plugin that writes test results directly to TimescaleDB for real-time performance analysis.</li>
+</ul>
+</li>
+<li>AWS CloudWatch
+<ul dir="auto">
+<li><a href="https://github.com/concurrencylabs/jmeter-cw-logs">jmeter-cw-logs</a> - CloudFormation template for publishing JMeter test results to AWS CloudWatch Logs.</li>
+</ul>
+</li>
+<li>Custom &amp; Deprecated
+<ul dir="auto">
+<li><a href="https://www.metaltoad.com/blog/plotting-your-load-test-jmeter" rel="nofollow">Using Matplotlib &amp; Python</a> - Plotting JMeter load test results with Matplotlib plotting tool and Python.</li>
+<li><a href="https://rubenlaguna.com/post/2007-01-02-better-jmeter-graphs/" rel="nofollow">Statistical Aggregate Report</a> - Custom Statistical Aggregate Report listener for enhanced results visualization.</li>
+<li><a href="https://github.com/d6y/jchav">JChav</a> - JMeter Chart History and Visualization library.</li>
+<li>JMeter Dashboard: <a href="https://seangkuan.blogspot.com/2015/06/jmeter-dashboard-realtime-monitoring-of.html" rel="nofollow">howto</a>, <a href="https://github.com/vincentskooi/JMeterDashboard">sources</a> - Real-time monitoring of JMeter load test.</li>
+<li><a href="https://performancewebautoamtionother.blogspot.com/2015/12/jmeter-create-graphs-with-cmdrunner.html" rel="nofollow">Using CMDRunner &amp; Powershell</a> - Create JMeter graphs with CMDRunner with powershell parallel execution.</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Performance Testing</h2><a id="user-content-performance-testing" class="anchor" aria-label="Permalink: Performance Testing" href="#performance-testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Streaming Protocols</h3><a id="user-content-streaming-protocols" class="anchor" aria-label="Permalink: Streaming Protocols" href="#streaming-protocols"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://ubik-ingenierie.com/blog/easy-and-realistic-load-testing-of-http-live-streaming-hls-with-apache-jmeter/" rel="nofollow">Easy and realistic Load Testing of HTTP Live Streaming (HLS) with Apache JMeter</a></li>
+<li><a href="https://web.archive.org/web/20210918113142/https://www.realeyes.com/blog/wowza-streaming/" rel="nofollow">Using JMeter to Load Test Live HLS Concurrency of Wowza Streaming Engine</a></li>
+<li><a href="https://www.blazemeter.com/blog/video-streaming-testing" rel="nofollow">How to Test Video Streaming with JMeter</a></li>
+<li><a href="https://github.com/Blazemeter/HLSPlugin">HLS JMeter Plugin</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Mobile Apps</h3><a id="user-content-mobile-apps" class="anchor" aria-label="Permalink: Mobile Apps" href="#mobile-apps"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.testautomationguru.com/jmeter-record-ios-application-http-requests/" rel="nofollow">Record iOS application HTTP requests</a></li>
+<li><a href="https://www.blazemeter.com/blog/mobile-app-load-testing" rel="nofollow">Load Testing Mobile Apps Made Easy</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Mainframe Environments</h3><a id="user-content-mainframe-environments" class="anchor" aria-label="Permalink: Mainframe Environments" href="#mainframe-environments"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Blazemeter/RTEPlugin">JMeter RTE Plugin</a> - JMeter RTE (Remote Terminal Emulator protocol) plugin for testing Mainframe applications.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">RPC Frameworks</h3><a id="user-content-rpc-frameworks" class="anchor" aria-label="Permalink: RPC Frameworks" href="#rpc-frameworks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/zalopay-oss/jmeter-grpc-plugin">JMeter gRPC Plugin</a> - JMeter plugin supports load test gRPC.</li>
+<li><a href="https://github.com/zalopay-oss/jmeter-grpc-request">JMeter gRPC Request</a> - JMeter sampler to send an gRPC request to a server.</li>
+<li><a href="https://github.com/thubbo/jmeter-plugins-for-apache-dubbo">JMeter Dubbo Plugin</a> - JMeter plugin for Apache Dubbo.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">RESTful API</h3><a id="user-content-restful-api" class="anchor" aria-label="Permalink: RESTful API" href="#restful-api"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://blog.octoperf.com/rest-api-testing-with-jmeter-step-by-step-guide/" rel="nofollow">REST API Testing with JMeter. Step by Step Guide</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tools</h2><a id="user-content-tools" class="anchor" aria-label="Permalink: Tools" href="#tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Plugins</h3><a id="user-content-plugins" class="anchor" aria-label="Permalink: Plugins" href="#plugins"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://jmeter-plugins.org/" rel="nofollow">JMeter Plugins</a> - Independent set of plugins for Apache JMeter, with plugin manager references many plugins and simplifies installation.</li>
+<li><a href="https://ubikloadpack.com/" rel="nofollow">Ubik Load Pack</a> - Productivity extensions for Apache JMeter.</li>
+<li>GitHub Topics: <a href="https://github.com/topics/jmeter-plugin">jmeter-plugin</a>, <a href="https://github.com/topics/jmeter-plugins">jmeter-plugins</a> - Explore JMeter plugins tagged with the <code>jmeter-plugin</code> or <code>jmeter-plugins</code> labels.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Correlation</h3><a id="user-content-correlation" class="anchor" aria-label="Permalink: Correlation" href="#correlation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+<ul dir="auto">
+<li><a href="https://github.com/Blazemeter/CorrelationRecorder">Correlation Recorder Plugin</a> - JMeter plugin that simplifies the process of recording for applications with Dynamic Variables by providing automatic correlations of variables at recording time.</li>
+<li><a href="https://github.com/Blazemeter/SiebelPlugin">Siebel CRM Plugin</a> - JMeter plugin to simplify the scripting of Siebel CRM applications by providing automatic correlations of variables at recording time ❄️.</li>
+<li><a href="https://ubik-ingenierie.com/blog/ubikloadpack-autocorrelator-plugin-help/" rel="nofollow">ULP Auto-correlator Plugin</a> - Commercial plugin for Oracle and Vaadin-based applications from <a href="#plugins">Ubik Load Pack</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Extending JMeter</h3><a id="user-content-extending-jmeter" class="anchor" aria-label="Permalink: Extending JMeter" href="#extending-jmeter"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://cwiki.apache.org/confluence/display/jmeter/DeveloperManual" rel="nofollow">JMeter Developer Manual</a></li>
+<li><a href="https://jmeter.apache.org/usermanual/jmeter_tutorial.html" rel="nofollow">How to write a plugin for JMeter</a></li>
+<li><a href="https://web.archive.org/web/20180225144718/http://artur.ejsmont.org/blog/content/how-to-build-a-jmeter-plugin-utilising-groovy" rel="nofollow">How to build a JMeter plugin utilizing Groovy</a></li>
+<li><a href="https://stackoverflow.com/questions/20422640/how-to-create-a-plugin-in-jmeter" rel="nofollow">How to create a plugin in JMeter</a></li>
+<li><a href="https://codyaray.com/2014/07/custom-jmeter-samplers-and-config-elements" rel="nofollow">Custom JMeter Samplers and Config Elements</a></li>
+<li><a href="https://dzone.com/articles/implement-custom-jmeter-samplers" rel="nofollow">Implement Custom JMeter Samplers</a></li>
+<li><a href="https://github.com/Bugazelle/hello-jmeter-plugin">Hello JMeter plugin</a> - A brief, clear &amp; fast guide to create your first JMeter plugin.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">IDE Integration</h3><a id="user-content-ide-integration" class="anchor" aria-label="Permalink: IDE Integration" href="#ide-integration"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://plugins.jetbrains.com/plugin/7013-jmeter-plugin" rel="nofollow">IntelliJ IDEA IDE Plugin</a> - Create run configurations and run JMeter tests from IntelliJ IDEA.</li>
+<li><a href="https://github.com/anboralabs/intellij-jmeter">JMeter Viewer</a> - Open JMeter test plans inside IntelliJ IDE.</li>
+<li><a href="https://cwiki.apache.org/confluence/display/jmeter/JMeterAndEclipseHowTo" rel="nofollow">JMeter + Eclipse HOWTO</a> - Develop the JMeter project with Eclipse IDE.</li>
+<li><a href="https://netbeans.apache.org/tutorial/main/kb/docs/java/profile-loadgenerator/" rel="nofollow">Using a Load Generator in NetBeans IDE</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Editors</h3><a id="user-content-editors" class="anchor" aria-label="Permalink: Editors" href="#editors"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><em>Alternative editors for JMX files, in addition to standard JMeter GUI and XML editors.</em></p>
+
+<ul dir="auto">
+<li><a href="https://jmeter-plugins.org/editor/" rel="nofollow">BlocklyJMX Editor</a> - A web-based viewer and editor for JMeter test plan files (part of <a href="#plugins">JMeter Plugins</a> project).</li>
+<li><a href="https://github.com/QAInsights/JEval">JEval</a> - A Python-based utility which evaluates JMeter test plan and provides recommendations and best practices by analyzing each element.</li>
+<li><a href="https://www.jmxenhancer.com/" rel="nofollow">JMX Enhancer</a> - A solution to expedite preparation of JMeter test plans.</li>
+<li><a href="https://www.vinodkd.org/jmx.js/" rel="nofollow">jmx.js</a> - Web-based editor for JMeter JMX files 💀.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Utilities</h3><a id="user-content-utilities" class="anchor" aria-label="Permalink: Utilities" href="#utilities"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/QAInsights/hamster">Hamster</a> - Swiftly launch your JMeter test plans from Mac menubar.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">AI</h3><a id="user-content-ai" class="anchor" aria-label="Permalink: AI" href="#ai"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://jmeter.ai" rel="nofollow">Feather Wand</a> - An AI agent in JMeter with Claude Code, Codex, OpenCode, and Gemini integration.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">APM Integration</h2><a id="user-content-apm-integration" class="anchor" aria-label="Permalink: APM Integration" href="#apm-integration"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><em>Integration with Application Performance Monitoring (APM) tools to analyze the performance of application servers, database servers, and web services.</em></p>
+
+<ul dir="auto">
+<li><a href="https://jmeter-plugins.org/wiki/PerfMon/" rel="nofollow">Servers Performance Monitoring Plugin</a> - Server monitoring plugin from <a href="#plugins">JMeter Plugins</a> project.</li>
+<li><a href="https://techdocs.broadcom.com/us/en/ca-enterprise-software/it-operations-management/app-synthetic-monitor/SaaS/using/use-jmeter-scripts-to-test-web-servers.html" rel="nofollow">DX App Synthetic Monitor</a> - Transaction monitoring &amp; testing solution with JMeter support.</li>
+<li>Performance Remediation using New Relic and JMeter: <a href="https://web.archive.org/web/20250811141928/https://moduscreate.com/blog/performance-remediation-using-new-relic-jmeter-part-1-3/" rel="nofollow">part 1</a>, <a href="https://web.archive.org/web/20250809025316/https://moduscreate.com/blog/performance-remediation-using-new-relic-jmeter-part-2-3/" rel="nofollow">part 2</a>, <a href="https://web.archive.org/web/20250719013947/https://moduscreate.com/blog/performance-remediation-using-new-relic-jmeter-part-3-of-3/" rel="nofollow">part 3</a></li>
+<li><a href="https://github.com/vdaburon/jmeter-elastic-apm">Elastic APM integration</a> - Manages the integration of Elastic Application Performance Monitoring API in Apache JMeter script.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">JMeter Performance</h2><a id="user-content-jmeter-performance" class="anchor" aria-label="Permalink: JMeter Performance" href="#jmeter-performance"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://cwiki.apache.org/confluence/display/jmeter/JMeterPerformance" rel="nofollow">JMeter Performance</a> - Evolution of JMeter performance across versions.</li>
+<li><a href="https://ubik-ingenierie.com/blog/jmeter_performance_tuning_tips/" rel="nofollow">JMeter Performance and Tuning Tips</a> - By Ubik Ingenierie.</li>
+<li>How to speed up JMeter: <a href="https://pflb.us/blog/how-to-speed-up-jmeter-part-1/" rel="nofollow">part 1</a>, <a href="https://pflb.us/blog/how-to-speed-up-jmeter-part-2/" rel="nofollow">part 2</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tips &amp; Tricks</h2><a id="user-content-tips--tricks" class="anchor" aria-label="Permalink: Tips &amp; Tricks" href="#tips--tricks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://web.archive.org/web/20221126233834/https://www.webwob.com/html/jmeter_tips.html" rel="nofollow">JMeter tips</a> - Scratchpad for JMeter tips and tricks.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Books</h2><a id="user-content-books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+<ul dir="auto">
+<li><a href="https://books.google.com/books?id=nX8oKIEvUcYC" rel="nofollow">Apache JMeter: A Practical Beginner's Guide to Automated Testing and Performance Measurement for Your Websites</a> - By Emily H. Halili (Packt Publishing).</li>
+<li><a href="https://books.google.com/books?id=fpWmv3wPT64C" rel="nofollow">Performance Testing with JMeter 2.9</a> - By Bayo Erinle (<a href="https://www.packtpub.com/product/performance-testing-with-jmeter-29/9781782165842" rel="nofollow">Packt Publishing</a>); guide to test web applications using Apache JMeter with practical, hands-on examples.</li>
+<li><a href="https://books.google.com/books?id=6ditCAAAQBAJ" rel="nofollow">Performance Testing with JMeter, 2nd Edition</a> - By Bayo Erinle (<a href="https://www.packtpub.com/product/performance-testing-with-jmeter/9781784394813" rel="nofollow">Packt Publishing</a>).</li>
+<li><a href="https://books.google.com/books?id=BedDDwAAQBAJ" rel="nofollow">Performance Testing with JMeter 3, 3rd Edition</a> - By Bayo Erinle (<a href="https://www.packtpub.com/product/performance-testing-with-jmeter-3-third-edition/9781787285774" rel="nofollow">Packt Publishing</a>).</li>
+<li><a href="https://books.google.com/books?id=gJUeBQAAQBAJ" rel="nofollow">JMeter Cookbook</a> - By Bayo Erinle (<a href="https://www.packtpub.com/product/jmeter-cookbook/9781783988280" rel="nofollow">Packt Publishing</a>); 70 insightful and practical recipes to help successfully use Apache JMeter.</li>
+<li><a href="https://books.google.com/books?id=iWeJDAEACAAJ" rel="nofollow">JMeter by Example</a> - By Sai Matam and Jagdeep Jain (<a href="https://leanpub.com/jmeterbyexample" rel="nofollow">Leanpub</a>); a simple, practical, step-by-step tutorial to measure the performance of websites.</li>
+<li><a href="https://books.google.com/books?id=YJ4xDwAAQBAJ" rel="nofollow">Pro Apache JMeter: Web Application Performance Testing</a> - By Sai Matam and Jagdeep Jain (<a href="https://link.springer.com/book/10.1007/978-1-4842-2961-3" rel="nofollow">Apress</a>).</li>
+<li><a href="https://books.google.com/books?id=D_amDwAAQBAJ" rel="nofollow">Master Apache JMeter: From load testing to DevOps</a> - By Antonio Gomes Rodrigues, Bruno Demion (Milamber) and Philippe Mouawad (<a href="https://leanpub.com/master-jmeter-from-load-test-to-devops" rel="nofollow">Leanpub</a>, <a href="https://www.packtpub.com/product/master-apache-jmeter-from-load-testing-to-devops/9781839217647" rel="nofollow">Packt Publishing</a>).</li>
+<li><a href="https://leanpub.com/advanced_jmeter_testing" rel="nofollow">Advanced JMeter Testing</a> - By Penny Curich (<a href="https://leanpub.com/advanced_jmeter_testing" rel="nofollow">Leanpub</a>), guide to write custom components for Apache JMeter 5.0.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Trainings &amp; Courses</h2><a id="user-content-trainings--courses" class="anchor" aria-label="Permalink: Trainings &amp; Courses" href="#trainings--courses"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.linkedin.com/learning/jmeter-performance-and-load-testing" rel="nofollow">JMeter: Performance and Load Testing (Feb 2019)</a> - By LinkedIn Learning.</li>
+<li><a href="https://www.linkedin.com/learning/advanced-jmeter" rel="nofollow">Advanced JMeter (Jul 2020)</a> - By LinkedIn Learning.</li>
+<li><a href="https://www.nobleprog.co.uk/cc/apachejmetertesting" rel="nofollow">JMeter Training Courses</a> - By NobleProg.</li>
+<li><a href="https://www.blazemeter.com/university" rel="nofollow">BlazeMeter University</a> - By BlazeMeter.</li>
+<li><a href="https://www.udemy.com/topic/jmeter/" rel="nofollow">JMeter Courses collection</a> - By Udemy.</li>
+<li><a href="http://pragmatictestlabs.com/web-applications-mobile-apps-performance-testing-jmeter/" rel="nofollow">Web Applications (and Mobile Apps) Performance Testing with JMeter</a> - By Pragmatic Test Labs.</li>
+<li><a href="https://ubik-ingenierie.com/blog/jmeter-trainings-by-contributors-and-committers/" rel="nofollow">Training courses on Load Testing with Apache JMeter</a> - By Ubik Ingenierie.</li>
+<li><a href="https://qainsights.com/apache-jmeter-training/" rel="nofollow">Apache JMeter Training</a> - By QAInsights.</li>
+<li><a href="https://www.pluralsight.com/courses/jmeter-getting-started" rel="nofollow">JMeter Getting Started Course (Apr 2019)</a> - By Pluralsight.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Videos</h2><a id="user-content-videos" class="anchor" aria-label="Permalink: Videos" href="#videos"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/c/AutomationStepByStep/search?query=jmeter" rel="nofollow">JMeter Tutorials</a> - By Automation Step by Step.</li>
+<li><a href="https://www.youtube.com/playlist?list=PLJ9A48W0kpRIjLkZ32Do9yDZXnnm7_uj_" rel="nofollow">Learn Apache JMeter Series</a> - By QAInsights.</li>
+<li><a href="https://www.youtube.com/c/xavki-linux/search?query=jmeter" rel="nofollow">JMeter / Devops/ CI-CD / Cloud</a> - By xavki 🇫🇷.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Community</h2><a id="user-content-community" class="anchor" aria-label="Permalink: Community" href="#community"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Blogs</h3><a id="user-content-blogs" class="anchor" aria-label="Permalink: Blogs" href="#blogs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.blazemeter.com/blog" rel="nofollow">BlazeMeter Blog</a> - BlazeMeter's blog about JMeter and performance testing.</li>
+<li><a href="https://ubik-ingenierie.com/blog/category/jmeter/" rel="nofollow">Ubik Load Pack Blog</a> - Ubik Ingenierie blog.</li>
+<li><a href="https://www.testautomationguru.com/category/jmeter/" rel="nofollow">TestAutomationGuru Blog</a> - Technical blog on test automation.</li>
+<li><a href="https://www.redline13.com/blog/tag/jmeter/" rel="nofollow">RedLine13 Blog</a> - JMeter articles in RedLine13 blog.</li>
+<li><a href="https://shantonusarker.blogspot.com/p/jmeter.html" rel="nofollow">JMeter Blog</a> - Another blog for performance &amp; automation testing using JMeter.</li>
+<li><a href="https://blog.octoperf.com/categories/jmeter/" rel="nofollow">OctoPerf Blog</a> - OctoPerf's blog about JMeter and load testing.</li>
+<li><a href="https://abstracta.us/blog/tag/jmeter/" rel="nofollow">Abstracta JMeter Archives</a> - Abstracta blog about JMeter.</li>
+<li><a href="https://thatsabug.com/tags/jmeter-series/" rel="nofollow">JMeter Basics</a> - By João Farias.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Forums</h3><a id="user-content-forums" class="anchor" aria-label="Permalink: Forums" href="#forums"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+<ul dir="auto">
+<li><a href="https://groups.google.com/g/jmeter-plugins" rel="nofollow">JMeterPlugins Google Group</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Twitter</h3><a id="user-content-twitter" class="anchor" aria-label="Permalink: Twitter" href="#twitter"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+<ul dir="auto">
+<li><a href="https://x.com/apachejmeter" rel="nofollow">@ApacheJMeter</a> - Official Twitter account of the Apache JMeter load testing tool.</li>
+<li><a href="https://x.com/jmeter_plugins" rel="nofollow">@jmeter_plugins</a> - Twitter account of custom plugins project for JMeter load testing tool.</li>
+<li><a href="https://x.com/BlazeMeter" rel="nofollow">@BlazeMeter</a> - Official Twitter account of Blazemeter, performance engineering platform for DevOps, based on JMeter.</li>
+<li><a href="https://x.com/masterjmeter" rel="nofollow">@masterjmeter</a> - Official account of the <a href="#books">Master Apache JMeter from Load Testing to DevOps</a> book.</li>
+<li><a href="https://x.com/ubikloadpack" rel="nofollow">@ubikloadpack</a> - Twitter account of <a href="#plugins">Ubik Load Pack</a>, custom JMeter plugins for Video Streaming &amp; complex protocols load testing.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Q&amp;A</h3><a id="user-content-qa" class="anchor" aria-label="Permalink: Q&amp;A" href="#qa"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://stackoverflow.com/questions/tagged/jmeter" rel="nofollow"><code>jmeter</code> on Stack Overflow</a></li>
+<li><a href="https://app.gitter.im/#/room/#aliesbelik_jmeter-chat:gitter.im" rel="nofollow"><code>jmeter</code> on Gitter</a></li>
+<li><a href="https://jmeterusers.slack.com/" rel="nofollow"><code>#jmeter</code> on Slack</a></li>
+<li><a href="https://www.reddit.com/r/jmeter/" rel="nofollow"><code>r/jmeter</code> on Reddit</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Related</h2><a id="user-content-related" class="anchor" aria-label="Permalink: Related" href="#related"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Awesome Lists</h3><a id="user-content-awesome-lists" class="anchor" aria-label="Permalink: Awesome Lists" href="#awesome-lists"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ligurio/sqa-wiki">Awesome Software Quality</a> - A list of free software testing and verification resources.</li>
+<li><a href="https://github.com/TheJambo/awesome-testing">Awesome Testing</a> - A curated list of testing resources.</li>
+<li><a href="https://github.com/aliesbelik/awesome-tsung">Awesome Tsung</a> - Open-source multi-protocol distributed load testing tool, developed in Erlang.</li>
+<li><a href="https://github.com/aliesbelik/awesome-gatling">Awesome Gatling</a> - Open-source load and performance testing framework based on Scala, Akka and Netty.</li>
+<li><a href="https://github.com/grafana/awesome-k6">Awesome k6</a> - Open-source, developer-centric performance monitoring and load testing solution.</li>
+<li><a href="https://github.com/aliesbelik/awesome-locust">Awesome Locust</a> - Open-source scalable load testing framework written in Python.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Other</h3><a id="user-content-other" class="anchor" aria-label="Permalink: Other" href="#other"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/aliesbelik/how-they-load">How They Load Test</a> - A curated collection of publicly available resources on how companies around the world perform load testing.</li>
+<li><a href="https://github.com/aliesbelik/load-testing-toolkit">Load Testing Toolkit</a> - Collection of open-source tools for debugging, benchmarking, load and stress testing your code or services.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contributing</h2><a id="user-content-contributing" class="anchor" aria-label="Permalink: Contributing" href="#contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Please take a look at the <a href="CONTRIBUTING.md">CONTRIBUTING</a> guidelines first.</p>
+</article></div>

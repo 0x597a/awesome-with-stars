@@ -1,0 +1,649 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Terraform <a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/2fd7fd677d603549f49cc56c1f9cf251ffcb921576c7396a5d2e738aa5384e26/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f73696e647265736f726875732f617765736f6d6540643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a> </h1><a id="user-content-awesome-terraform--" class="anchor" aria-label="Permalink: Awesome Terraform " href="#awesome-terraform--"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://github.com/shuaibiyy/awesome-tf/actions/workflows/link-checker.yml"><img src="https://github.com/shuaibiyy/awesome-tf/actions/workflows/link-checker.yml/badge.svg" alt="Link Checker" style="max-width: 100%;"></a>
+<a href="https://github.com/shuaibiyy/awesome-tf/actions/workflows/misspell.yml"><img src="https://github.com/shuaibiyy/awesome-tf/actions/workflows/misspell.yml/badge.svg" alt="Misspell Check" style="max-width: 100%;"></a></p>
+<blockquote>
+<p dir="auto">A curated list of resources on <a href="https://www.terraform.io/" rel="nofollow">HashiCorp's Terraform</a>.
+<a href="https://terraform.io" rel="nofollow"><img src="https://raw.githubusercontent.com/shuaibiyy/awesome-terraform/master/terraform.svg" align="right" width="100" style="max-width: 100%;"></a>
+Your <a href="https://github.com/shuaibiyy/awesome-tf/blob/master/contributing.md">contributions</a> are welcome!</p>
+</blockquote>
+<p dir="auto">Terraform enables you to safely and predictably create, change, and improve production infrastructure. It is an open source tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents </h2><a id="user-content-contents-" class="anchor" aria-label="Permalink: Contents " href="#contents-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#legend">Legend</a></li>
+<li><a href="#official-resources">Official Resources</a></li>
+<li><a href="#community">Community</a></li>
+<li><a href="#books">Books</a></li>
+<li><a href="#learning-and-studying">Learning and Studying</a></li>
+<li><a href="#apps">Apps</a></li>
+<li><a href="#tutorials-and-blog-posts">Tutorials and Blog Posts</a>
+<ul dir="auto">
+<li><a href="#beginner-guides">Beginner Guides</a></li>
+<li><a href="#writing-custom-providers">Writing Custom Providers</a></li>
+<li><a href="#how-to">How-To</a></li>
+<li><a href="#multi-environment-configuration">Multi-Environment Configuration</a></li>
+<li><a href="#azure">Azure</a></li>
+<li><a href="#aws">AWS</a></li>
+<li><a href="#google-cloud">Google Cloud</a></li>
+<li><a href="#miscellaneous">Miscellaneous</a></li>
+</ul>
+</li>
+<li><a href="#community-modules">Community Modules</a></li>
+<li><a href="#self-hosted-registries">Self-Hosted Registries</a></li>
+<li><a href="#managed-registries">Managed Registries</a></li>
+<li><a href="#providers">Providers</a>
+<ul dir="auto">
+<li><a href="#hashicorp-supported-providers">Hashicorp supported providers</a></li>
+<li><a href="#vendor-supported-providers">Vendor supported providers</a></li>
+<li><a href="#community-providers">Community providers</a></li>
+</ul>
+</li>
+<li><a href="#testing">Testing</a></li>
+<li><a href="#tools">Tools</a>
+<ul dir="auto">
+<li><a href="#ci">CI</a></li>
+<li><a href="#vs-code-extensions">VS Code Extensions</a></li>
+</ul>
+</li>
+<li><a href="#libraries">Libraries</a></li>
+<li><a href="#boilerplates">Boilerplates</a></li>
+<li><a href="#self-hosted-terraform-platforms">Self-hosted Terraform Platforms</a></li>
+<li><a href="#managed-terraform-platforms-heavy_dollar_sign">Managed Terraform Platforms 💲</a></li>
+<li><a href="#terraform-enterprise-tooling">Terraform Enterprise Tooling</a></li>
+<li><a href="#videos">Videos</a></li>
+<li><a href="#editor-plugins">Editor Plugins</a></li>
+<li><a href="#license">License</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Legend</h2><a id="user-content-legend" class="anchor" aria-label="Permalink: Legend" href="#legend"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>Not compatible with <em>terraform &gt;= 0.12</em> 👻</li>
+<li>Abandoned 💀</li>
+<li>Monetized 💲</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Official Resources</h2><a id="user-content-official-resources" class="anchor" aria-label="Permalink: Official Resources" href="#official-resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.hashicorp.com/en/blog/products/terraform" rel="nofollow">Hashicorp Terraform Blog</a></li>
+<li><a href="https://developer.hashicorp.com/terraform/intro" rel="nofollow">Introduction to Terraform</a></li>
+<li><a href="https://developer.hashicorp.com/terraform/docs" rel="nofollow">Terraform Documentation</a></li>
+<li><a href="https://developer.hashicorp.com/terraform/tutorials" rel="nofollow">Terraform learn</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Community</h2><a id="user-content-community" class="anchor" aria-label="Permalink: Community" href="#community"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.weekly.tf/" rel="nofollow">weekly.tf - Terraform Weekly Newsletter</a> - Weekly newsletter covering Terraform news, open-source projects, announcements, and discussions.</li>
+<li><a href="https://github.com/antonbabenko/terraform-docs-as-pdf">Complete Terraform documentation as PDF files (Updated nightly)</a> 💀</li>
+<li><a href="https://github.com/terraform-aws-modules">Terraform AWS Modules</a> + <a href="https://github.com/terraform-aws-modules/meta">meta-configurations repository</a></li>
+<li><a href="https://github.com/hashicorp/terraform/issues">Terraform Bug Tracker</a></li>
+<li><a href="https://vivid-badger-c30.notion.site/Terraform-Cheatsheet-352d7b505fb980618d5de73aa086d1d4" rel="nofollow">Terraform Cheatsheet</a></li>
+<li><a href="https://github.com/terraform-community-modules">Terraform Community Modules</a></li>
+<li><a href="https://twitter.com/i/communities/1501688565884928007" rel="nofollow">Terraform Twitter Community</a> </li>
+<li><a href="https://discuss.hashicorp.com/c/terraform-core/27" rel="nofollow">Terraform Discuss</a></li>
+<li><a href="https://registry.terraform.io/" rel="nofollow">Terraform Provider/Module Registry</a></li>
+<li><a href="https://github.com/dohsimpson/terraform-doc-pdf">Terraform PDF Doc</a> 💀</li>
+<li><a href="https://roadmap.sh/terraform" rel="nofollow">Terraform Roadmap</a></li>
+<li><a href="https://atulcodes.hashnode.dev/ultimate-terraform-cheatsheet-devops" rel="nofollow">The Ultimate Terraform Cheatsheet for DevOps Engineers</a></li>
+<li><a href="https://github.com/antonbabenko/terragrunt-reference-architecture">Terragrunt Reference Architecture</a> 💀</li>
+<li><a href="https://github.com/antonbabenko/terraform-skill">Terraform and OpenTofu Skill for AI Agents</a> - Agent skill with Terraform and OpenTofu best practices for testing, module design, CI/CD workflows and production patterns. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode, Kiro and other Agent Skills-compatible tools.</li>
+<li><a href="https://github.com/antonbabenko/awesome-terraform-compliance">awesome-terraform-compliance</a> - Curated list of tools, frameworks, and resources for Terraform compliance and security.</li>
+<li>Language-specific communities:
+<ul dir="auto">
+<li><a href="https://t.me/terraform_ukraine" rel="nofollow">Telegram (Ukrainian speak community)</a></li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Books</h2><a id="user-content-books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.amazon.com/Big-Little-Book-Terraform-Omos-ebook/dp/B07PWYPNX8/" rel="nofollow">Big Little Book On Terraform</a></li>
+<li><a href="https://www.manning.com/books/bootstrapping-microservices-second-edition" rel="nofollow">Bootstrapping Microservices with Docker, Kubernetes, and Terraform, Second Edition</a></li>
+<li><a href="https://link.springer.com/book/10.1007/978-1-4842-7328-9" rel="nofollow">Deep-Dive Terraform on Azure</a></li>
+<li><a href="https://www.amazon.com/Getting-Started-Terraform-production-infrastructure/dp/1788623533/" rel="nofollow">Getting Started with Terraform, 2nd ed.</a></li>
+<li><a href="https://www.amazon.com/HashiCorp-Infrastructure-Automation-Certification-Guide-ebook/dp/B092KM7LXC/" rel="nofollow">HashiCorp Infrastructure Automation Certification Guide</a></li>
+<li><a href="https://product.kyobobook.co.kr/detail/S000202478097" rel="nofollow">IaC starting with Terraform (Korean)</a></li>
+<li><a href="https://www.oreilly.com/library/view/infrastructure-as-code/9781491924334/" rel="nofollow">Infrastructure as Code</a></li>
+<li><a href="https://www.manning.com/books/infrastructure-as-code-patterns-and-practices" rel="nofollow">Patterns and Practices for Infrastructure as Code: With examples in Python and Terraform</a></li>
+<li><a href="https://www.terraform-best-practices.com/" rel="nofollow">Terraform Best Practices</a> - <a href="https://github.com/antonbabenko/terraform-best-practices">open-source ebook</a></li>
+<li><a href="https://www.amazon.com/Terraform-Cookbook-Efficiently-Infrastructure-platforms/dp/1800207557" rel="nofollow">Terraform Cookbook</a></li>
+<li><a href="https://www.terraformforops.com" rel="nofollow">Terraform for Ops e-book</a></li>
+<li><a href="https://www.manning.com/books/terraform-in-action" rel="nofollow">Terraform in Action</a></li>
+<li><a href="https://www.manning.com/books/terraform-in-depth" rel="nofollow">Terraform in Depth</a></li>
+<li><a href="https://www.terraformupandrunning.com/" rel="nofollow">Terraform: Up &amp; Running, 3rd ed.</a></li>
+<li><a href="https://terraformbook.com/" rel="nofollow">The Terraform Book</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Learning and Studying</h2><a id="user-content-learning-and-studying" class="anchor" aria-label="Permalink: Learning and Studying" href="#learning-and-studying"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.terraformacademy.app" rel="nofollow">Terraform Academy</a> - Interactive Terraform / IaC learning platform with hands-on labs, certification prep (HashiCorp, AWS, GCP, Azure, Docker, Kubernetes, GitOps), AI coaching, and progress tracking. See also the <a href="https://www.terraformacademy.app/protips/?cat=sre-pro-tips" rel="nofollow">SRE Pro Tips blog</a> and the mobile/PWA apps below.</li>
+<li><a href="https://devops-daily.com/games/terraform-terminal-simulator" rel="nofollow">Terraform Terminal Simulator</a> - Practice init, plan, and apply in a simulated terminal in the browser. Free and open source, no signup.</li>
+<li><a href="https://compliance.tf/docs/" rel="nofollow">compliance.tf docs</a> - Free reference that maps SOC 2, PCI DSS, HIPAA, NIST 800-53, CIS AWS and other framework controls to Terraform resource settings. Includes a <a href="https://compliance.tf/docs/cookbook/" rel="nofollow">cookbook</a> of recipes for terraform-aws-modules users.</li>
+<li><a href="https://devopslesson.com/playground/terraform" rel="nofollow">DevOpsLesson Terraform Playground</a> - Free browser-based Terraform simulator with guided HCL exercises and practice commands.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Apps</h2><a id="user-content-apps" class="anchor" aria-label="Permalink: Apps" href="#apps"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Mobile, desktop, and PWA apps for learning and working with Terraform on the go.</p>
+<ul dir="auto">
+<li><a href="https://apps.apple.com/us/app/terraform-academy/id6745738634" rel="nofollow">Terraform Academy — iOS</a> - Native iOS app for the Terraform Academy interactive learning platform. Hands-on labs, certification prep (HashiCorp, AWS, GCP, Azure, Docker, Kubernetes, GitOps), AI coaching, and progress sync across devices.</li>
+<li><a href="https://play.google.com/store/apps/details?id=com.terraformacade1.app" rel="nofollow">Terraform Academy — Android</a> - Native Android app for the Terraform Academy learning platform with the same labs, cert prep, and AI coaching as the iOS and web versions.</li>
+<li><a href="https://www.terraformacademy.app/" rel="nofollow">Terraform Academy — PWA / Web App</a> - Installable Progressive Web App version of Terraform Academy. Works offline, installs to home screen on any platform, and syncs progress with the mobile apps.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tutorials and Blog Posts</h2><a id="user-content-tutorials-and-blog-posts" class="anchor" aria-label="Permalink: Tutorials and Blog Posts" href="#tutorials-and-blog-posts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Beginner Guides</h3><a id="user-content-beginner-guides" class="anchor" aria-label="Permalink: Beginner Guides" href="#beginner-guides"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.gruntwork.io/blog/a-comprehensive-guide-to-terraform" rel="nofollow">A Comprehensive Guide to Terraform</a> - Series of blog posts from the author of "Terraform: Up &amp; Running" that guide the reader from beginning with Terraform to using it in the real world.</li>
+<li><a href="https://dev.to/koenighotze/using-terraform-for-cloud-deployments---part-1" rel="nofollow">Using Terraform for Cloud Deployments - Part 1</a> - Provisioning an EC2 instance.</li>
+<li><a href="https://section411.com/2019/07/hello-world/" rel="nofollow">Hello, world: The Fargate/Terraform tutorial I wish I had</a> - Blog post describing setting up an ECS Fargate cluster from scratch</li>
+<li><a href="https://sysdig.com/blog/terraform-security-best-practices/" rel="nofollow">Terraform Security Guide</a> - Blog post describing security best practices when working with Terraform</li>
+<li><a href="https://www.speakeasy.com/blog/build-terraform-providers" rel="nofollow">Building a SaaS API? Don't Forget Your Terraform Provider</a> - Why you should write a terraform provider</li>
+<li><a href="https://blog.stephane-robert.info/docs/infra-as-code/provisionnement/terraform/" rel="nofollow">Complete Terraform Course in French (Free)</a> – A comprehensive and free course in French to master Terraform, from beginner to advanced usage, with hands-on examples and best practices.</li>
+<li><a href="https://devopslesson.com/tutorials/terraform/introduction-to-terraform" rel="nofollow">Introduction to Terraform</a> - Beginner-friendly guide to Terraform fundamentals — providers, resources, state, and your first apply with hands-on examples.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Writing Custom Providers</h3><a id="user-content-writing-custom-providers" class="anchor" aria-label="Permalink: Writing Custom Providers" href="#writing-custom-providers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://blog.pelo.tech/creating-custom-terraform-providers-341311823fa2" rel="nofollow">Creating custom terraform providers</a> - Guide for creating custom providers.</li>
+<li><a href="https://web.archive.org/web/20220516140659/http://blog.jfabre.net/2017/01/22/writing-terraform-provider/" rel="nofollow">Writing a Terraform provider</a> - Guide for creating custom providers.</li>
+<li><a href="https://developer.hashicorp.com/terraform/plugin/sdkv2" rel="nofollow">Writing Custom Providers</a> - Official documentation for creating custom providers.</li>
+<li><a href="https://www.speakeasy.com/docs/terraform/create-terraform" rel="nofollow">Terraform Provider Code generation</a> - Guide to generating a terraform provider from an OpenAPI specification (Vendor Supported)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">How-To</h3><a id="user-content-how-to" class="anchor" aria-label="Permalink: How-To" href="#how-to"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://scalr.com/learning-center/opa-series-part-1-open-policy-agent-and-terraform" rel="nofollow">How To Write OPA for Terraform</a> - How to use Open Policy Agent to evaluate and enforce policy on your Terraform plans</li>
+<li><a href="https://www.hashicorp.com/en/blog/deploying-discourse-with-terraform" rel="nofollow">Deploying Discourse with Terraform</a> - Shows how Terraform can create a running instance of Discourse on DigitalOcean in one command.</li>
+<li><a href="https://testdriven.io/blog/deploying-django-to-ecs-with-terraform/" rel="nofollow">Deploying Django to AWS ECS with Terraform</a> - Looks at how to use Terraform to spin up the required AWS infrastructure for running a Django app on ECS.</li>
+<li><a href="https://chiefy.github.io/easily-deploy-a-seneca-microservice-to-ecs-with-wercker-and-terraform-part-i/" rel="nofollow">Easily Deploy A Seneca Microservice to ECS with Wercker and Terraform: Part I</a>, <a href="https://chiefy.github.io/easily-deploy-a-seneca-microservice-to-ecs-with-wercker-and-terraform-part-ii/" rel="nofollow">II</a> &amp; <a href="https://chiefy.github.io/easily-deploy-a-seneca-microservice-to-ecs-with-wercker-and-terraform-part-iii/" rel="nofollow">III</a> - Illustrates how Terraform can be incorporated into a microservice deployment pipeline.</li>
+<li><a href="https://web.archive.org/web/20210616132857/https://deployeveryday.com/2020/04/13/vpn-aws-azure-terraform.html" rel="nofollow">Terraform for a Highly Available VPN between AWS and Azure</a> - Terraform code to deploy a highly available VPN between AWS and Azure.</li>
+<li><a href="https://1password.com/blog/terraforming-1password" rel="nofollow">Terraforming 1Password</a> - How 1Password migrated from CloudFormation to Terraform.</li>
+<li><a href="https://web.archive.org/web/20170611135511/http://www.stratoscale.com/blog/openstack/tutorial-how-to-use-terraform-to-deploy-openstack-workloads/" rel="nofollow">Tutorial: How to Use Terraform to Deploy OpenStack Workloads</a> - Illustrates how easy it is to use the OpenStack Terraform provider to deploy a web server.</li>
+<li><a href="https://www.hashicorp.com/en/blog/zero-downtime-updates-with-terraform" rel="nofollow">Zero Downtime Updates with HashiCorp Terraform</a> - Ensuring zero downtime of your infrastructure.</li>
+<li><a href="https://github.com/nufailtd/terraform-budget-gcp">Google Cloud Platform for 10$ a month using terraform</a> - Shows how to use terraform to create a secure Google Kubernetes Cluster, Google Cloud Run Services and other infrastructure elements for less than <a href="https://nufailtd.github.io/budget-gcp/" rel="nofollow">10$</a> a month.</li>
+<li><a href="https://medium.com/better-programming/infracost-terraform-github-actions-automate-cloud-cost-management-a62b329f2834" rel="nofollow">Infracost + Terraform + GitHub Actions = Automate Cloud Cost Management</a> - How to use Infracost as the guardrail to manage cloud cost during Terraform development.</li>
+<li><a href="https://www.speakeasy.com/blog/pulumi-terraform-provider" rel="nofollow">How To Wrap Your Terraform Provider for Pulumi</a> - Making your terraform provider pulumi-ready</li>
+<li><a href="https://medium.com/@StackGuardian/how-to-build-an-aws-account-vending-machine-by-stackguardian-f2895e35a27b" rel="nofollow">How to Build an AWS Account Vending Machine</a> - Automated, self-service AWS account lifecycle management using Terraform stacks orchestrated by StackGuardian, with SSM-based allocation, EventBridge cleanup triggers, and Tirith policy enforcement.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Multi-Environment Configuration</h3><a id="user-content-multi-environment-configuration" class="anchor" aria-label="Permalink: Multi-Environment Configuration" href="#multi-environment-configuration"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://web.archive.org/web/20260213070554/https://bensnape.com/2016/01/14/terraform-design-patterns-the-terrafile/" rel="nofollow">Terraform Design Patterns: the Terrafile</a> - Managing Terraform modules and their versions within Terraform projects with Terrafile.</li>
+<li><a href="https://charity.wtf/2016/03/30/terraform-vpc-and-why-you-want-a-tfstate-file-per-env/" rel="nofollow">Terraform, VPC, and why you want a tfstate file per env</a> - Some gotchas surrounding using Terraform in large projects with multiple environments and how to avoid them.</li>
+<li><a href="https://medium.com/@kief/https-medium-com-kief-using-pipelines-to-manage-environments-with-infrastructure-as-code-b37285a1cbf5" rel="nofollow">Using Pipelines to Manage Environments with Infrastructure as Code</a> - Explains different approaches for building a pipeline to handle infrastructure changes moving from one environment to the next.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Azure</h3><a id="user-content-azure" class="anchor" aria-label="Permalink: Azure" href="#azure"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://web.archive.org/web/20201108000713/https://www.g10s.io/hashicorp-terraform/" rel="nofollow">Learning HashiCorp Terraform</a> - Guide for Azure.</li>
+<li><a href="https://bgelens.nl/terraform-automation-resources/" rel="nofollow">New Terraform Azure Automation Resources</a> - Azure Automation.</li>
+<li><a href="https://devkimchi.com/2019/01/21/terraforming-azure-paas/" rel="nofollow">Terraforming Azure PaaS</a> - Deploy PaaS Resources on Azure.</li>
+<li><a href="https://github.com/victorlane/azure-az104">azure-az104</a> - AZ-104 Azure Administrator study notes and hands-on Terraform examples, including a landing-zone reference architecture.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">AWS</h3><a id="user-content-aws" class="anchor" aria-label="Permalink: AWS" href="#aws"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/nsriram/lambda-the-terraform-way">AWS Lambda the Terraform Way</a> - Understand AWS Lambda in-depth, beyond executing functions, using Terraform. Also includes guides for integration with S3, API Gateway, DynamoDB, Kinesis, SQS.</li>
+<li><a href="https://spacelift.io/blog/terraform-aws-lambda" rel="nofollow">Managing AWS Lambda Functions with Terraform</a> - What is AWS Lambda used for and how to use Terraform to manage AWS Lambda functions?</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Google Cloud</h3><a id="user-content-google-cloud" class="anchor" aria-label="Permalink: Google Cloud" href="#google-cloud"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://docs.cloud.google.com/docs/terraform/resource-management/managing-infrastructure-as-code" rel="nofollow">Managing infrastructure as code with Terraform, Cloud Build, and GitOps</a> - Setup and manage infrastructure as code with Terraform, Cloud Build, and GitOps.</li>
+<li><a href="https://docs.cloud.google.com/docs/terraform/create-vm-instance" rel="nofollow">Getting started with Terraform on Google Cloud</a> - Using Terraform to create a VM in Google Cloud and Starting a basic Python Flask server.</li>
+<li><a href="https://www.skills.google/course_templates/746" rel="nofollow">Managing Cloud Infrastructure with Terraform</a> - Deploy Kubernetes Load Balancer Service with Terraform, HTTPS Content-Based Load Balancer with Terraform, Modular Load Balancing with Terraform - Regional Load Balancer, Custom Providers with Terraform, Cloud SQL with Terraform, Building a VPN Between Google Cloud and AWS with Terraform.</li>
+<li><a href="https://developer.hashicorp.com/terraform/tutorials/gcp-get-started" rel="nofollow">Hashicorp Terraform Tutorials for Google Cloud</a> - Get started with Terraform on Google Cloud.</li>
+<li><a href="https://www.academeez.com/courses/terraform" rel="nofollow">IAC - Terraform and Terragrunt on Google Cloud</a> - Open source MIT Licensed course about creating infrastructure on Google Cloud using Terraform/OpenTofu and Terragrunt</li>
+<li><a href="https://github.com/datawranglerai/self-host-n8n-on-gcr">Self-host n8n on Google Cloud Run</a> - Terraform configuration and guide for deploying n8n workflow automation on Cloud Run with Cloud SQL, Secret Manager, and optional Queue Mode via Redis.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Miscellaneous</h3><a id="user-content-miscellaneous" class="anchor" aria-label="Permalink: Miscellaneous" href="#miscellaneous"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://web.archive.org/web/20230927082422/https://jamesmckay.net/2016/09/sharing-data-between-terraform-configurations/" rel="nofollow">Sharing data between Terraform configurations</a> - Illustrates how to use remote state to share data between Terraform configurations.</li>
+<li><a href="https://web.archive.org/web/20250322120753/https://segment.com/blog/the-segment-aws-stack/" rel="nofollow">The Segment AWS Stack</a> - Shows the behind the scenes of the infrastructure powered by Terraform that solved <a href="https://segment.com/blog/the-million-dollar-eng-problem/" rel="nofollow">The Million Dollar Engineering Problem</a> at <a href="https://segment.com/" rel="nofollow">Segment</a>.</li>
+<li><a href="https://www.contino.io/insights/top-3-terraform-testing-strategies-for-ultra-reliable-infrastructure-as-code" rel="nofollow">Top 3 Terraform Testing Strategies for Ultra-Reliable Infrastructure-as-Code</a></li>
+<li><a href="https://charity.wtf/2016/02/23/two-weeks-with-terraform/" rel="nofollow">Two Weeks with Terraform</a> - Some hard-earned experience from using Terraform in the wild, and some operational wisdom.</li>
+<li><a href="https://aws.amazon.com/blogs/apn/terraform-beyond-the-basics-with-aws/" rel="nofollow">Terraform: Beyond the Basics with AWS</a> - Explanation of a demo using Terraform to provision a sample AWS architecture.</li>
+<li><a href="https://github.com/antonbabenko/terraform-cost-estimation">Terraform cost estimation</a> - Anonymized, free cost estimation from a Terraform plan (0.12+) or state file. Also available in the browser at <a href="https://terraform-cost-estimation.com" rel="nofollow">terraform-cost-estimation.com</a>.</li>
+<li><a href="https://spacelift.io/blog/terraform-debug" rel="nofollow">How to Debug Terraform Projects: Tutorial</a></li>
+<li><a href="https://devtoolhub.com/terraform-docs-github-action/" rel="nofollow">The terraform-docs GitHub Action: A Complete CI Setup Guide</a> - Generating and auto-committing module docs on every PR with terraform-docs, including the OIDC/permissions gotchas that break it in CI.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Community Modules</h2><a id="user-content-community-modules" class="anchor" aria-label="Permalink: Community Modules" href="#community-modules"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">For more Community Modules not listed here please see the <a href="https://registry.terraform.io/" rel="nofollow">Terraform Module Registry</a>.</p>
+<ul dir="auto">
+<li><a href="https://github.com/nis2shield/infrastructure">nis2shield/infrastructure</a> - Terraform modules for automated NIS2 compliance and secure infrastructure deployment.</li>
+<li><a href="https://github.com/lunagt/rancher-terraform-digitalocean">rancher-terraform-digitalocean</a> - Rancher server on digitalocean.</li>
+<li><a href="https://github.com/segmentio/stack">segmentio/stack</a> - Configures production infrastructure with AWS, Docker, and ECS. 💀</li>
+<li><a href="https://github.com/be-bold/terraform-aws-account-lookup">terraform-aws-account-lookup</a> - This Terraform module allows querying AWS accounts and outputs the accounts in various mappings or as a complete list, with the ability to apply a search filter to the account list and group the accounts by existing tags using a submodule.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-alb">terraform-aws-alb</a> - Creates Application load-balancer on AWS (verified module).</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-appconfig">terraform-aws-appconfig</a> - Creates AWS AppConfig resources on AWS.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-atlantis">terraform-aws-atlantis</a> - Creates Terraform configurations for running <a href="https://runatlantis.io" rel="nofollow">Atlantis</a> on AWS Fargate. Github, Gitlab, and BitBucket are supported.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-autoscaling">terraform-aws-autoscaling</a> - Creates Auto-Scaling Groups and Launch Configurations (verified module).</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-customer-gateway">terraform-aws-customer-gateway</a> - Creates Customer Gateway on AWS.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-datadog-forwarders">terraform-aws-datadog-forwarders</a> - Creates resources on AWS to forward logs/metrics to Datadog.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-dms">terraform-aws-dms</a> - Creates AWS DMS (Database Migration Service) resources on AWS.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-dynamodb-table">terraform-aws-dynamodb-table</a> - Creates DynamoDB table on AWS.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-ec2-instance">terraform-aws-ec2-instance</a> - Creates EC2 instances on AWS.</li>
+<li><a href="https://github.com/cloudposse/terraform-aws-ecr">terraform-aws-ecr</a> - Manages Docker container registries on AWS ECR.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-ecs">terraform-aws-ecs</a> - Creates AWS ECS resources on AWS.</li>
+<li><a href="https://github.com/cloudposse/terraform-aws-efs">terraform-aws-efs</a> - Defines an EFS Filesystem.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-eks">terraform-aws-eks</a> - Creates Elastic Kubernetes Service on AWS (very popular module).</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-elb">terraform-aws-elb</a> - Creates Elastic load-balancer on AWS (verified module).</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-eventbridge">terraform-aws-eventbridge</a> - Creates EventBridge resources on AWS.</li>
+<li><a href="https://github.com/neiman-marcus/terraform-aws-jenkins-ha-agents">terraform-aws-jenkins-ha-agents</a> - EC2 Based Jenkins deployment with HA (spot) agents. Runs on EFS for immutability. Fully customizable, with sensible defaults.</li>
+<li><a href="https://github.com/cloudposse-archives/terraform-aws-jenkins">terraform-aws-jenkins</a> - Build a Docker image with Jenkins, saves it to an ECR repo, and deploys it to Elastic Beanstalk running a Docker stack. 💀</li>
+<li><a href="https://github.com/cloudposse/terraform-aws-key-pair">terraform-aws-key-pair</a> - Automatically Generate SSH Key Pairs (Public/Private Keys).</li>
+<li><a href="https://github.com/nozaq/terraform-aws-lambda-auto-package">terraform-aws-lambda-auto-package</a> - A terraform module to define a lambda function which source files are automatically built and packaged for lambda deployment.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-lambda">terraform-aws-lambda</a> - Terraform module, which builds dependencies and packages, and also creates AWS Lambda resources in countless combinations.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-managed-service-prometheus">terraform-aws-managed-service-prometheus</a> - Creates AWS Managed Service for Prometheus (AMP) resources on AWS.</li>
+<li><a href="https://github.com/terraform-aws-modules">terraform-aws-modules</a> - Collection of Terraform AWS modules supported by the community (includes official AWS modules).</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-msk-kafka-cluster">terraform-aws-msk-kafka-cluster</a> - Creates AWS MSK (Managed Streaming for Kafka) resources on AWS.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-notify-slack">terraform-aws-notify-slack</a> - Creates SNS topic and Lambda function, which sends notifications to Slack.</li>
+<li><a href="https://github.com/azavea/terraform-aws-postgresql-rds">terraform-aws-postgresql-rds</a> - Creates PostgreSQL on RDS.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-rds-aurora">terraform-aws-rds-aurora</a> - Creates RDS Aurora cluster resources on AWS (verified module).</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-rds-proxy">terraform-aws-rds-proxy</a> - Creates AWS RDS Proxy resources on AWS.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-rds">terraform-aws-rds</a> - Creates RDS resources on AWS (verified module).</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-redshift">terraform-aws-redshift</a> - Creates Redshift resources on AWS.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-route53">terraform-aws-route53</a> - Creates Route53 resources on AWS.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-s3-bucket">terraform-aws-s3-bucket</a> - Creates S3 bucket resources on AWS.</li>
+<li><a href="https://github.com/nozaq/terraform-aws-secure-baseline">terraform-aws-secure-baseline</a> - Set up your AWS account with the secure baseline configuration based on CIS Amazon Web Services Foundations.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-security-group">terraform-aws-security-group</a> - Creates EC2-VPC security groups on AWS (verified module).</li>
+<li><a href="https://github.com/joshuamkite/terraform-aws-ssh-bastion-service">terraform-aws-ssh-bastion-service</a> - Terraform plan to deploy ssh bastion as a stateless service on AWS.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-transit-gateway">terraform-aws-transit-gateway</a> - Creates Transit Gateway resources on AWS.</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-vpc">terraform-aws-vpc</a> - Creates VPC resources on AWS (verified and very popular module).</li>
+<li><a href="https://github.com/terraform-aws-modules/terraform-aws-vpn-gateway">terraform-aws-vpn-gateway</a> - Creates VPN gateway resources on AWS.</li>
+<li><a href="https://azure.github.io/Azure-Verified-Modules/" rel="nofollow">Azure Verified Modules</a> - Official Microsoft-owned collection of verified Terraform modules for Azure, codifying WAF best practices for consistent infrastructure deployment.</li>
+<li><a href="https://github.com/ghostinthewires/terraform-azurerm-iis-install">terraform-azurerm-iis</a> - Install IIS Server on Azure VM instance.</li>
+<li><a href="https://github.com/foreverXZC/terraform-azurerm-mysql">terraform-azurerm-mysql</a> - Create MySql Database on Azure.</li>
+<li><a href="https://github.com/rahulkhengare/terraform-azurerm-redis">terraform-azurerm-redis</a> - Create Redis on Azure.</li>
+<li><a href="https://github.com/metadevpro/terraform-azurerm-sqlserver-seed">terraform-azurerm-sqlserver</a> - Create SQl Server Database on Azure.</li>
+<li><a href="https://github.com/adinhodovic/terraform-cloudflare-maintenance">terraform-cloudflare-maintenance</a> - Module to create a Maintenance Page using Cloudflare Workers.</li>
+<li><a href="https://registry.terraform.io/modules/terraform-digitalocean-modules/droplet/digitalocean/latest" rel="nofollow">terraform-digitalocean-droplet</a> - Terraform module for managing DigitalOcean Droplets and related resources.</li>
+<li><a href="https://github.com/shuaibiyy/terraform-ecs-jenkins">terraform-ecs-jenkins</a> - Provisions Jenkins on AWS ECS using Terraform.</li>
+<li><a href="https://github.com/runatlantis/terraform-gce-atlantis">terraform-gce-atlantis</a> - Creates Terraform configurations for running <a href="https://runatlantis.io" rel="nofollow">Atlantis</a> on Google Compute Engine.</li>
+<li><a href="https://github.com/terraform-google-modules/terraform-google-project-factory">terraform-google-project-factory</a> - Opinionated Google Cloud Platform project creation and configuration with Shared VPC, IAM, APIs, etc.</li>
+<li><a href="https://github.com/fabiocicerchia/terraform-helm-carbon-intensity-exporter">terraform-helm-carbon-intensity-exporter</a> - Terraform/Helm module to deploy the Kubernetes Carbon Intensity Exporter.</li>
+<li><a href="https://github.com/fabiocicerchia/terraform-helm-cloud-carbon-footprint">terraform-helm-cloud-carbon-footprint</a> - Terraform/Helm module to deploy Cloud Carbon Footprint on Kubernetes.</li>
+<li><a href="https://github.com/fabiocicerchia/terraform-helm-kepler">terraform-helm-kepler</a> - Terraform module to deploy Kepler (Kubernetes power profiling) via Helm.</li>
+<li><a href="https://github.com/kbst/terraform-kubestack">terraform-kubestack</a> - Kubestack is a framework for Kubernetes platform engineering teams to define the entire cloud native stack in one Terraform code base and continuously evolve the platform safely through GitOps.</li>
+<li><a href="https://registry.terraform.io/modules/linode/k8s/linode/latest" rel="nofollow">terraform-linode-k8s</a> - Installs Kubernetes on Linode Instances.</li>
+<li><a href="https://github.com/nix-community/terraform-nixos">terraform-nixos</a> - A set of Terraform modules that are designed to deploy NixOS.</li>
+<li><a href="https://github.com/sergej-brazdeikis/terraform-static-website-s3-cloudfront">terraform-static-website-s3-cloudfront</a> - Creates static websites on AWS S3 &amp; Cloudfront based on variables.</li>
+<li><a href="https://github.com/terraform-community-modules/tf_aws_bastion_s3_keys">tf_aws_bastion_s3_keys</a> - Creates bastion hosts on AWS EC2.</li>
+<li><a href="https://github.com/poseidon/typhoon">typhoon</a> - Minimal and free Kubernetes distribution with Terraform.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Self-Hosted Registries</h2><a id="user-content-self-hosted-registries" class="anchor" aria-label="Permalink: Self-Hosted Registries" href="#self-hosted-registries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/erikvanbrakel/anthology">anthology</a> - Private Terraform registry implementation as an alternative to the official registry.</li>
+<li><a href="https://github.com/boring-registry/boring-registry">boring-registry</a> - Private Terraform Module/Provider Registry with API key authentication and blob storage support</li>
+<li><a href="https://github.com/outsideris/citizen">citizen</a> - Private Terraform Module/Provider Registry</li>
+<li><a href="https://github.com/nrkno/terraform-registry">nrkno/terraform-registry</a> - A private Terraform registry with modular store backends.</li>
+<li><a href="https://github.com/devoteamgcloud/petra">petra</a> - Private Terraform Registry Manager</li>
+<li><a href="https://github.com/philips-labs/terraform-registry">philips-labs/terraform-registry</a> - Terraform registry to serve arbitrary Terraform provider releases hosted on Github</li>
+<li><a href="https://github.com/PacoVK/tapir">tapir</a> - Private Terraform Registry.</li>
+<li><a href="https://github.com/apparentlymart/terraform-simple-registry">terraform-simple-registry</a> - Simple implementation of the Terraform registry protocols.</li>
+<li><a href="https://terramantle.dev" rel="nofollow">terramantle.dev</a> - A registry that focuses on module &amp; state insights, tackling dependency management</li>
+<li><a href="https://github.com/matthewjohn/terrareg">Terrareg</a> - Terraform module registry.</li>
+<li><a href="https://github.com/veepee-oss/terustry">terustry</a> - Open Source terraform provider registry acting as a proxy for gitlab or github releases.</li>
+<li><a href="https://github.com/terralist/terralist">terralist</a> - Terraform Private Registry for modules and providers manageable from a REST API.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Managed Registries</h2><a id="user-content-managed-registries" class="anchor" aria-label="Permalink: Managed Registries" href="#managed-registries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://azure.github.io/Azure-Verified-Modules/" rel="nofollow">Azure Verified Modules</a> - Official Microsoft initiative providing verified, standards-compliant Terraform (and Bicep) modules for Azure resources and architectural patterns, aligned with the Well-Architected Framework.</li>
+<li><a href="https://docs.cloudsmith.com/formats/terraform-modules-repository" rel="nofollow">cloudsmith</a> - Managed package hoster for internal and external clients. 💲</li>
+<li><a href="https://terramantle.dev" rel="nofollow">Terramantle</a> - A private Terraform/OpenTofu registry with deep module insights, dependency mapping, and state visibility.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Providers</h2><a id="user-content-providers" class="anchor" aria-label="Permalink: Providers" href="#providers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Hashicorp supported providers</h3><a id="user-content-hashicorp-supported-providers" class="anchor" aria-label="Permalink: Hashicorp supported providers" href="#hashicorp-supported-providers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/hashicorp/terraform-provider-aws">terraform-provider-aws</a> - Provider for Amazon Web Services.</li>
+<li><a href="https://github.com/hashicorp/terraform-provider-azurerm">terraform-provider-azurerm</a> - Provider for Azure.</li>
+<li><a href="https://github.com/hashicorp/terraform-provider-docker">terraform-provider-docker</a> - Provider for Docker. 💀</li>
+<li><a href="https://github.com/hashicorp/terraform-provider-google">terraform-provider-google</a> - Provider for Google Cloud Platform.</li>
+<li><a href="https://github.com/hashicorp/terraform-provider-helm">terraform-provider-helm</a> - Provider for Helm.</li>
+<li><a href="https://github.com/hashicorp/terraform-provider-kubernetes">terraform-provider-kubernetes</a> - Provider for Kubernetes.</li>
+<li><a href="https://github.com/vmware/terraform-provider-vsphere">terraform-provider-vsphere</a> - Provider for VMware vSphere.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Vendor supported providers</h3><a id="user-content-vendor-supported-providers" class="anchor" aria-label="Permalink: Vendor supported providers" href="#vendor-supported-providers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/aliyun/terraform-provider-alicloud">terraform-provider-alicloud</a> - Provider for Alibaba Cloud.</li>
+<li><a href="https://github.com/jfrog/terraform-provider-artifactory">terraform-provider-artifactory</a> - Provider for <a href="https://jfrog.com/artifactory/" rel="nofollow">JFrog Artifactory</a>.</li>
+<li><a href="https://github.com/ariga/terraform-provider-atlas">terraform-provider-atlas</a> - Provider for <a href="https://atlasgo.io/" rel="nofollow">Atlas</a>.</li>
+<li><a href="https://github.com/compliancetf/terraform-provider-aws">terraform-provider-aws (compliance.tf)</a> - AWS provider for Terraform and OpenTofu by compliance.tf. Runs the unmodified <code>hashicorp/aws</code> provider and checks <code>aws_*</code> resources against compliance controls before apply. Warns by default; can fail the run in CI.</li>
+<li><a href="https://github.com/Azure/terraform-provider-azapi">terraform-provider-azapi</a> - Provider for Azure Resource Manager Rest API</li>
+<li><a href="https://github.com/microsoft/terraform-provider-azuredevops">terraform-provider-azuredevops</a> - Provider for Azure DevOps (VSTS).</li>
+<li><a href="https://github.com/buildkite/terraform-provider-buildkite">terraform-provider-buildkite</a> - Provider for Buildkite.</li>
+<li><a href="https://github.com/checkly/terraform-provider-checkly">terraform-provider-checkly</a> - Manage <a href="https://www.checklyhq.com" rel="nofollow">Checkly</a> resources for API &amp; E2E monitoring.</li>
+<li><a href="https://github.com/coder/terraform-provider-coder">terraform-provider-coder</a> - Provider for <a href="https://coder.com" rel="nofollow">Coder</a></li>
+<li><a href="https://github.com/confluentinc/terraform-provider-confluent">terraform-provider-confluent</a> - Provider for Confluent.</li>
+<li><a href="https://github.com/DataDog/terraform-provider-datadog">terraform-provider-datadog</a> - Provider for Datadog.</li>
+<li><a href="https://github.com/devhelmhq/terraform-provider-devhelm">terraform-provider-devhelm</a> - Provider for <a href="https://devhelm.io" rel="nofollow">DevHelm</a> uptime monitoring — manage monitors, alert channels, and status pages as code.</li>
+<li><a href="https://github.com/digitalocean/terraform-provider-digitalocean">terraform-provider-digitalocean</a> - Provider for DigitalOcean.</li>
+<li><a href="https://github.com/nat-henderson/terraform-provider-dominos">terraform-provider-dominos</a> - Provider for Dominos Pizza.</li>
+<li><a href="https://github.com/elastic/terraform-provider-elasticstack">terraform-provider-elasticstack</a> - Provider for Elasticsearch and Kibana.</li>
+<li><a href="https://github.com/env0/terraform-provider-env0">terraform-provider-env0</a> - Provider for <a href="https://www.env0.com/" rel="nofollow">env0</a></li>
+<li><a href="https://github.com/canopy-labs/terraform-provider-featureflip">terraform-provider-featureflip</a> - Provider for <a href="https://featureflip.io/" rel="nofollow">Featureflip</a> feature flags: projects, environments, flags, targeting rules, segments and SDK keys.</li>
+<li><a href="https://github.com/integrations/terraform-provider-github">terraform-provider-github</a> - Provider for GitHub.</li>
+<li><a href="https://github.com/gitlabhq/terraform-provider-gitlab">terraform-provider-gitlab</a> - Provider for GitLab.</li>
+<li><a href="https://github.com/sullivtr/terraform-provider-graphql">terraform-provider-graphql</a> - Provider for GraphQL queries and mutations.</li>
+<li><a href="https://github.com/hetznercloud/terraform-provider-hcloud">terraform-provider-hcloud</a> - Provider for Hetzner Cloud.</li>
+<li><a href="https://github.com/kristofferahl/terraform-provider-healthchecksio">terraform-provider-healthchecksio</a> - Provider to manage healthchecks.io resources.</li>
+<li><a href="https://github.com/heroku/terraform-provider-heroku">terraform-provider-heroku</a> - Provider for Heroku.</li>
+<li><a href="https://github.com/IBM-Cloud/terraform-provider-ibm">terraform-provider-ibm</a> - Provider for IBM Cloud.</li>
+<li><a href="https://github.com/iterative/terraform-provider-iterative">terraform-provider-iterative</a> - Terraform plugin built with machine learning in mind.</li>
+<li><a href="https://github.com/banzaicloud/terraform-provider-k8s">terraform-provider-k8s</a> - Simple Kubernetes Provider, works with any manifest.</li>
+<li><a href="https://github.com/keycloak/terraform-provider-keycloak">terraform-provider-keycloak</a> - Provider to manage the settings of your <a href="https://www.keycloak.org/" rel="nofollow">Keycloak</a> identity provider server.</li>
+<li><a href="https://github.com/btobolaski/terraform-provider-linode">terraform-provider-linode</a> - Provider for Linode.</li>
+<li><a href="https://github.com/uk-sw/terraform-provider-nxip">terraform-provider-nxip</a> - Provider for <a href="https://nx-ip.com" rel="nofollow">nxip</a>, IPAM with pool-based CIDR allocation across cloud and on-premise. 💲</li>
+<li><a href="https://github.com/terraform-provider-openstack/terraform-provider-openstack">terraform-provider-openstack</a> - Plugin for OpenStack.</li>
+<li><a href="https://github.com/PaloAltoNetworks/terraform-provider-panos">terraform-provider-panos</a> - Provider for <a href="https://www.paloaltonetworks.com/network-security" rel="nofollow">Palo Alto Networks next-generation firewalls</a>.</li>
+<li><a href="https://github.com/phare/terraform-provider-phare">terraform-provider-phare</a> -  Terraform provider for <a href="https://phare.io" rel="nofollow">Phare</a>.</li>
+<li><a href="https://github.com/planetscale/terraform-provider-planetscale">terraform-provider-planetscale</a> -  Terraform provider for <a href="https://planetscale.com" rel="nofollow">PlanetScale</a> (Vitess &amp; Postgres).</li>
+<li><a href="https://github.com/russellcardullo/terraform-provider-pingdom">terraform-provider-pingdom</a> - Provider to manage Pingdom resources. 💀</li>
+<li><a href="https://github.com/Qovery/terraform-provider-qovery">terraform-provider-qovery</a> - Provider for <a href="https://www.qovery.com/" rel="nofollow">Qovery</a>: manage Kubernetes clusters, environments, applications, databases, Helm charts and Terraform services on AWS, GCP, Azure and Scaleway. Also published in the <a href="https://search.opentofu.org/provider/qovery/qovery" rel="nofollow">OpenTofu registry</a>.</li>
+<li><a href="https://github.com/rancher/terraform-provider-rancher2">terraform-provider-rancher2</a> - Provider for Rancher v2.</li>
+<li><a href="https://github.com/Scalr/terraform-provider-scalr">terraform-provider-scalr</a> - Provider for <a href="https://www.scalr.com/" rel="nofollow">Scalr</a></li>
+<li><a href="https://github.com/secrethub/terraform-provider-secrethub">terraform-provider-secrethub</a> - Provider for SecretHub. 💀</li>
+<li><a href="https://github.com/signalsciences/terraform-provider-sigsci">terraform-provider-sigsci</a> - Provider for Signal Sciences.</li>
+<li><a href="https://github.com/snowflakedb/terraform-provider-snowflake">terraform-provider-snowflake</a> - Provider for Snowflake data warehouse.</li>
+<li><a href="https://github.com/armory-io/terraform-provider-spinnaker">terraform-provider-spinnaker</a> - Provider for <a href="https://spinnaker.io/" rel="nofollow">Spinnaker</a>.</li>
+<li><a href="https://github.com/spotinst/terraform-provider-spotinst">terraform-provider-spotinst</a> - Provider for spotinst.</li>
+<li><a href="https://github.com/franckverrot/terraform-provider-stripe">terraform-provider-stripe</a> - Provider for Stripe.</li>
+<li><a href="https://github.com/ucloud/terraform-provider-ucloud">terraform-provider-ucloud</a> - Provider to manage UCloud resources.</li>
+<li><a href="https://github.com/louy/terraform-provider-uptimerobot">terraform-provider-uptimerobot</a> - Provider to manage uptimerobot resources. 💀</li>
+<li><a href="https://github.com/sumup-oss/terraform-provider-vaulted">terraform-provider-vaulted</a> - Encrypted HashiCorp Vault secrets via Terraform that can be stored in SCM such as Git.</li>
+<li><a href="https://github.com/splunk/terraform-provider-scp">terraform-provider-scp</a> - Provider for Splunk Cloud Platform.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Community providers</h3><a id="user-content-community-providers" class="anchor" aria-label="Permalink: Community providers" href="#community-providers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/coolify-terraform/terraform-provider-coolify">terraform-provider-coolify</a> - Terraform provider for Coolify.</li>
+<li><a href="https://github.com/kreuzwerker/terraform-provider-docker">terraform-provider-docker</a> - Terraform Docker provider.</li>
+<li><a href="https://github.com/aminueza/terraform-provider-minio">terraform-provider-minio</a> - Terraform provider for managing MinIO S3 buckets and IAM Users.</li>
+<li><a href="https://github.com/todoroff/terraform-provider-multipass">terraform-provider-multipass</a> - Terraform provider for Multipass.</li>
+<li><a href="https://github.com/cloudopsworks/terraform-provider-openrouter">terraform-provider-openrouter</a> - Manage OpenRouter as code: workspaces, guardrails, spend-limited API keys, and org members. Terraform + OpenTofu.</li>
+<li><a href="https://github.com/plancost/terraform-provider-plancost">terraform-provider-plancost</a> - Terraform provider for Azure cost estimation and cost guardrails.</li>
+<li><a href="https://github.com/Telmate/terraform-provider-proxmox">terraform-provider-proxmox</a> - Terraform Proxmox provider.</li>
+<li><a href="https://github.com/Josh-Archer/terraform-provider-seerr">terraform-provider-seerr</a> - Terraform provider for Seerr (Overseerr/Jellyseerr).</li>
+<li><a href="https://github.com/devops-rob/terraform-provider-terracurl">terraform-provider-terracurl</a> - Provider to make managed and unmanaged API calls to your target endpoint.</li>
+<li><a href="https://github.com/julienlevasseur/terraform-provider-uname">terraform-provider-uname</a> - Uname Provider for Terraform.</li>
+<li><a href="https://github.com/pseudo-dynamic/terraform-provider-value">terraform-provider-value</a> - Value Provider for Terraform.</li>
+<li><a href="https://github.com/todoroff/terraform-provider-multipass">terraform-provider-multipass</a> - Terraform provider for Multipass.</li>
+<li><a href="https://github.com/cloudopsworks/terraform-provider-openrouter">terraform-provider-openrouter</a> - Manage OpenRouter as code: workspaces, guardrails, spend-limited API keys, and org members. Terraform + OpenTofu.</li>
+<li><a href="https://github.com/plancost/terraform-provider-plancost">terraform-provider-plancost</a> - Terraform provider for Azure cost estimation and cost guardrails.</li>
+<li><a href="https://github.com/coolify-terraform/terraform-provider-coolify">terraform-provider-coolify</a> - Terraform provider for Coolify.</li>
+<li><a href="https://github.com/elevenode/terraform-provider-appstore">terraform-provider-appstore</a> - Terraform provider for Apple App Store Connect.</li>
+<li><a href="https://github.com/elevenode/terraform-provider-expo">terraform-provider-expo</a> - Terraform provider for Expo Application Services (EAS).</li>
+<li><a href="https://github.com/vivantel/terraform-provider-paddle">terraform-provider-paddle</a> - Terraform provider for Paddle Billing catalog resources, lifecycle actions, and lookup data sources.</li>
+<li><a href="https://github.com/seekritdev/terraform-provider-seekrit">terraform-provider-seekrit</a> - Manage seekrit apps, environments, groups, service tokens, key grants and secrets. Write-only arguments and ephemeral resources keep secret values out of state.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Testing</h2><a id="user-content-testing" class="anchor" aria-label="Permalink: Testing" href="#testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/xchapter7x/clarity">clarity</a> - A declarative test framework for Terraform for unit testing. 💀</li>
+<li><a href="https://github.com/newcontext-oss/kitchen-terraform">kitchen-terraform</a> - Provides a set of Test Kitchen plugins which enable a system to use Test Kitchen to converge a Terraform configuration and verify the resulting Terraform state with InSpec controls. 💀</li>
+<li><a href="https://github.com/bsnape/rspec-terraform">rspec-terraform</a> - RSpec tests for your Terraform modules. 💀</li>
+<li><a href="https://github.com/elmundio87/terraform_validate">terraform_validate</a> - Assists in the enforcement of user-defined standards in Terraform. 💀</li>
+<li><a href="https://github.com/terraform-compliance/cli">terraform-compliance</a> - BDD Testing for Terraform Files.</li>
+<li><a href="https://github.com/gruntwork-io/terratest">terratest</a> - Terratest is a Go library that makes it easier to write automated tests for your infrastructure code.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tools</h2><a id="user-content-tools" class="anchor" aria-label="Permalink: Tools" href="#tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/gofireflyio/aiac">AIaC</a> - Artificial Intelligence Infrastructure-as-Code Generator</li>
+<li><a href="https://github.com/bridgecrewio/AirIAM">AirIAM</a> - AirIAM is a tool for AWS IAM to least privilege Terraform execution framework.</li>
+<li><a href="https://github.com/asdf-community/asdf-hashicorp">asdf</a> - HashiCorp plugin for the <a href="https://github.com/asdf-vm/asdf">asdf</a> version manager</li>
+<li><a href="https://github.com/uber/astro/">astro</a> - Astro is a tool for managing multiple Terraform executions as a single command. 👻</li>
+<li><a href="https://github.com/runatlantis/atlantis">atlantis</a> - Unified workflow for collaborating on Terraform through GitHub.</li>
+<li><a href="https://github.com/cloudposse/atmos">atmos</a> - A universal tool that converts deep merged YAML to module inputs.</li>
+<li><a href="https://github.com/aws-samples/aws2tf">aws2tf</a> - automates the importing of existing AWS resources into Terraform and outputs the Terraform HCL code.</li>
+<li><a href="https://github.com/Azure/aztfexport">aztfexport</a> - A tool to bring existing Azure resources under Terraform's management.</li>
+<li><a href="https://azurenamingconventions.com/" rel="nofollow">AzureNamer</a> - Generates CAF compliant names for 200+ Azure resource types and exports them as Terraform locals, with live length and character validation.</li>
+<li><a href="https://oguzhan-yilmaz.github.io/balcony/" rel="nofollow">balcony</a> - CLI tool for easy AWS API reads. Also generates Terraform import-blocks, and actual Terraform Resource code.</li>
+<li><a href="https://github.com/bare-devcontainer/templates/tree/main/src/terraform">bare-devcontainer/templates</a> - Security-focused Terraform dev container with terraform-ls and rebuild-friendly caching. The base image is available at <a href="https://github.com/bare-devcontainer/images/tree/main/src/terraform">bare-devcontainer/images</a>.</li>
+<li><a href="https://github.com/28mm/blast-radius">blast radius</a> - Interactive visualizations of Terraform dependency graphs. 💀</li>
+<li><a href="https://github.com/cloudflare/cf-terraforming">cf-terraforming</a> - A command line utility to facilitate terraforming your existing Cloudflare resources.</li>
+<li><a href="https://github.com/rogerwelin/cfnctl">cfnctl</a> - Cfnctl brings the Terraform cli experience to AWS Cloudformation.</li>
+<li><a href="https://github.com/bridgecrewio/checkov/">Checkov</a> - Terraform static analysis tool for terraform&gt;=0.12</li>
+<li><a href="https://github.com/gebalamariusz/cloud-audit">cloud-audit</a> - AWS security auditing CLI with remediation engine that generates Terraform code for fixing misconfigurations.</li>
+<li><a href="https://github.com/towardsthecloud/cloudburn">CloudBurn</a> - AWS cost policy checks for Terraform and CloudFormation in CI and live AWS accounts.</li>
+<li><a href="https://coder.com/" rel="nofollow">Coder</a> - Coder provisions software development environments on your infrastructure via Terraform.</li>
+<li><a href="https://github.com/coretech/terrafile">coretech/terrafile</a> - Systematically manage external modules from Github for use in Terraform (written in Go). 💀</li>
+<li><a href="https://github.com/compliancetf/ctfkit">ctfkit</a> - Offline analyzer for Terraform and OpenTofu configuration, plans and module manifests. Writes SARIF findings. Needs no cloud credentials. Also available as a <a href="https://github.com/compliancetf/ctfkit-action">GitHub Action</a>.</li>
+<li><a href="https://github.com/cynative/cynative">Cynative</a> - Open-source security agent framework for reviewing Terraform configurations and investigating live infrastructure through read-only cloud APIs.</li>
+<li><a href="https://datadef.io/repo-to-diagram" rel="nofollow">Datadef</a> - Generates architecture diagrams and docs from a Terraform repo: parses <code>.tf</code> files without running <code>terraform init</code> or reading state, draws modules as zones with per-environment counts, re-syncs daily. 💲</li>
+<li><a href="https://github.com/schrieksoft/demonolith">demonolith</a> - Splits up monolithic Terraform projects with <code>demonolith refactor</code> (to move the code) and <code>demonolith migrate</code> (to migrate into smaller .tfstate files).</li>
+<li><a href="https://github.com/snyk/driftctl">driftctl</a> - Detect, track, and alert on infrastructure drift 💀</li>
+<li><a href="https://github.com/drifthoundhq/drifthound">drifthound</a> - Continuous infrastructure drift detection with historical tracking and notifications.</li>
+<li><a href="https://github.com/dxw/terrafile">dxw/terrafile</a> - Systematically manage external modules from Github for use in Terraform (written in Ruby).</li>
+<li><a href="https://github.com/ketchoop/flora">flora</a> - Terraform version manager.</li>
+<li><a href="https://github.com/chanzuckerberg/fogg">fogg</a> - A tool for eliminating toil in managing terraform repositories.</li>
+<li><a href="https://github.com/iann0036/former2">former2</a> - Generate terraform configuration from your existing resources within your AWS account.</li>
+<li><a href="https://github.com/paololazzari/fuzzy-terraform-rm">fuzzy-terraform-rm</a> - A fuzzy-finder command-line tool for removing resources from terraform state.</li>
+<li><a href="https://github.com/gaia-app/gaia">gaia</a> - Gaia is a Terraform 🌍 UI for your modules, and self-service infrastructure 👨‍💻. 💀</li>
+<li><a href="https://github.com/tmccombs/hcl2json">hcl2json</a> - Convert hcl2 to json.</li>
+<li><a href="https://github.com/magodo/hcldump">hcldump</a> - Dump the HCL (v2) abstract syntax tree.</li>
+<li><a href="https://github.com/mercari/hcledit">hcledit (mercari)</a> - Go package to edit HCL configuration</li>
+<li><a href="https://github.com/minamijoyo/hcledit">hcledit (minamijoyo)</a> - A command line editor for HCL.</li>
+<li><a href="https://github.com/magodo/hclgrep">hclgrep</a> - Syntax based grep for HCL(v2).</li>
+<li><a href="https://github.com/miller-time/hq">hq</a> - command-line HCL processor</li>
+<li><a href="https://github.com/flosell/iam-policy-json-to-terraform">iam-policy-json-to-terraform</a> - Small tool to convert an IAM Policy in JSON format into a Terraform aws_iam_policy_document</li>
+<li><a href="https://github.com/infracost/infracost">Infracost</a> - Cloud cost estimates for Terraform in your CLI and pull requests.</li>
+<li><a href="https://github.com/cycloidio/inframap">inframap</a> - Read your tfstate or HCL to generate a graph specific for each provider, showing only the resources that are most important/relevant.</li>
+<li><a href="https://infrascan.soldevelo.com" rel="nofollow">InfraScan</a> - Advanced Infrastructure Auditor for cost and security analysis of Terraform, AWS, and Kubernetes.</li>
+<li><a href="https://infrasketch.cloud" rel="nofollow">InfraSketch</a> - Free browser-based tool to visualize Terraform HCL and Docker Compose as architecture diagrams. Supports AWS &amp; Azure. No signup, no credentials needed.</li>
+<li><a href="https://github.com/kvz/json2hcl">json2hcl</a> - Convert JSON to HCL and vice versa. 👻</li>
+<li><a href="https://github.com/sl1pm4t/k2tf">k2tf</a> - Kubernetes YAML to Terraform HCL converter.</li>
+<li><a href="https://github.com/kapicorp/kapitan">Kapitan</a> - Generates Terraform/OpenTofu JSON and other infrastructure configuration from inventory-driven templates.</li>
+<li><a href="https://github.com/Checkmarx/kics">KICS</a> - Scans IaC projects for security vulnerabilities, compliance issues, and infrastructure misconfiguration. Currently working with Terraform projects, Kubernetes manifests, Dockerfiles, AWS CloudFormation Templates, and Ansible playbooks.</li>
+<li><a href="https://github.com/briefercloud/layerform">layerform</a> - Layerform helps engineers create reusable environment stacks using plain .tf files. Ideal for multiple "staging" environments. 💀</li>
+<li><a href="https://library.tf" rel="nofollow">library.tf</a> - Library.tf is built and designed to not just provide you with all of the registry information for Terraform and OpenTofu but to provide all of the insights you need to make decisions. Quickly find modules or providers that are supported and maintained and not full of bugs.</li>
+<li><a href="https://github.com/modulestf/modulestf">modulestf</a> - Agent skills for Claude Code and Codex that review, fix and maintain reusable Terraform modules by the rules of terraform-aws-modules. Rules: <a href="https://modules.tf/rules/" rel="nofollow">modules.tf/rules</a>.</li>
+<li><a href="https://github.com/modulestf/facts">mtf-facts</a> - Offline Go CLI that parses Terraform module trees and reports rule results, findings with evidence, and interface and provider schema diffs. Works as a standalone module linter.</li>
+<li><a href="https://github.com/paraterraform/para">para</a> - The missing 3rd-party plugin manager and a "Swiss army knife" for Terraform/Terragrunt - just 1 tool to facilitate all workflows. 💀</li>
+<li><a href="https://github.com/jamesWoolfenden/pike">pike</a> - Pike calculates the permissions or IAM policy required to build your Terraform.</li>
+<li><a href="https://github.com/magodo/pipeform">pipeform</a> - Terraform runtime TUI</li>
+<li><a href="https://github.com/nitinjain999/platform-skills">platform-skills</a> - AI-assisted field handbook for Terraform: IAM least privilege review, blast radius analysis, state impact, provider constraints, and rollback planning. Works as a Claude, Codex, Cursor, and Copilot plugin.</li>
+<li><a href="https://www.pluralith.com/" rel="nofollow">pluralith</a> - Terraform state visualization and automated generation of infrastructure documentation. 💲</li>
+<li><a href="https://github.com/antonbabenko/pre-commit-terraform">pre-commit-terraform</a> - pre-commit git hooks for Terraform and Terragrunt: auto-format, validate, update docs, run security checks, estimate costs, and more.</li>
+<li><a href="https://github.com/raymondbutcher/pretf">pretf</a> - drop-in Terraform wrapper that generates Terraform configuration with Python. See <a href="https://pretf.readthedocs.io/en/latest/" rel="nofollow">pretf documentation</a> 💀</li>
+<li><a href="https://github.com/cloudandthings/terraform-pretty-plan">prettyplan for TF 0.12+</a> - Prettyplan for TF 0.12+ (<a href="https://cloudandthings.github.io/terraform-pretty-plan/" rel="nofollow">available online here</a>) is a small tool to help you view large Terraform plans with ease.</li>
+<li><a href="https://github.com/chrislewisdev/prettyplan">prettyplan</a> - Prettyplan (<a href="https://chrislewisdev.github.io/prettyplan/" rel="nofollow">available online here</a>) is a small tool to help you view large Terraform plans with ease. 👻</li>
+<li><a href="https://github.com/leg100/pug">pug</a> - The terminal user interface for terraform power users.</li>
+<li><a href="https://github.com/cloud-custodian/pytest-terraform">pytest-terraform</a> - pytest terraform plugin with fixtures and offline replay support.</li>
+<li><a href="https://github.com/claranet/python-terrafile">python-terrafile</a> - Systematically manage external modules from Github for use in Terraform.</li>
+<li><a href="https://github.com/fugue/regula">regula</a> - Evaluates Terraform infrastructure-as-code for potential AWS, Azure, and Google Cloud security misconfigurations and compliance violations prior to deployment.</li>
+<li><a href="https://github.com/wgpsec/redc">redc</a> - Next-generation red team infrastructure automation tool built on Terraform, supporting multi-cloud deployment (Alibaba Cloud, Tencent Cloud, AWS, etc.) with one-command deployment for creating, configuring, and destroying red team environments.</li>
+<li><a href="https://github.com/SpotOnInc/renovate-config">renovate-config</a> - Sharable Config Presets for Renovatebot, especially useful for DevOps folks.</li>
+<li><a href="https://github.com/antonbabenko/repro-lambda">repro-lambda</a> - Builds byte-identical AWS Lambda packages on macOS and Linux, uploads them to S3 by content hash, and passes them to terraform-aws-lambda as <code>s3_existing_package</code>, so <code>terraform plan</code> builds nothing.</li>
+<li><a href="https://riftmap.dev" rel="nofollow">Riftmap</a> - Cross-repo dependency and change impact engine that scans multi-repo infrastructure across Terraform, Docker, Helm, and more to visualize what depends on what and what breaks when something changes.</li>
+<li><a href="https://github.com/im2nguyen/rover">rover</a> - Interactive Terraform state and configuration explorer.</li>
+<li><a href="https://github.com/infrablocks/ruby_terraform">ruby-terraform</a> - Simple Ruby wrapper for invoking terraform commands.</li>
+<li><a href="https://github.com/JamesWoolfenden/sato">sato</a> - Sato helps you convert your legacy Cloudformation into Terraform.</li>
+<li><a href="https://github.com/dmlittle/scenery">scenery</a> - Another Terraform plan output prettifier. 👻 💀</li>
+<li><a href="https://github.com/YakDriver/scratchrelaxtv">scratchrelaxtv</a> - Simple Python tool to help with module development - extract vars from <code>main.tf</code> to generate <code>variables.tf</code> and make module usage stub from <code>variables.tf</code>.</li>
+<li><a href="https://serverless.tf/" rel="nofollow">serverless.tf - Doing serverless with Terraform</a> - serverless.tf is an opinionated open-source framework for developing, building, deploying, and securing serverless applications and infrastructures on AWS using Terraform. <a href="https://github.com/antonbabenko/serverless.tf">Read more</a>.</li>
+<li><a href="https://github.com/shieldly-io/cli">Shieldly</a> - AI-powered security analysis for Terraform-generated IAM policies and CloudFormation, explaining why a permission is risky and how to fix it. Free tier, CLI and GitHub Action.</li>
+<li><a href="https://github.com/flatt-security/shisho">Shisho</a> - Lightweight static analyzer for Terraform.</li>
+<li><a href="https://www.speakeasy.com/" rel="nofollow">Speakeasy</a> - Generate a terraform provider from an OpenAPI specification.</li>
+<li><a href="https://github.com/cisco-open/stacks">stacks</a> - Stacks, the Terraform code pre-processor</li>
+<li><a href="https://github.com/MR-TABATA/SyncVey">SyncVey</a> - Self-hosted AWS asset ledger with attribute-level drift detection between tfstate and live AWS state, scheduled scans, and middleware EOL alerts.</li>
+<li><a href="https://github.com/Thomvaill/tads-boilerplate">tads-boilerplate</a> - The power of Ansible and Terraform + the simplicity of Docker Swarm = Infrastructure as Code and DevOps best practices.</li>
+<li><a href="https://github.com/avinor/tau">tau</a> - Tau is a thin wrapper on top of terraform to manage multiple deployments, dependencies, and secrets. 💀</li>
+<li><a href="https://github.com/tofuutils/tenv">tenv</a> - OpenTofu/Terraform/Terragrunt version manager.</li>
+<li><a href="https://github.com/camptocamp/terraboard">terraboard</a> - Web dashboard to inspect Terraform States.</li>
+<li><a href="https://github.com/MastodonC/terraboot">terraboot</a> - DSL to generate a terraform configuration and run it.</li>
+<li><a href="https://github.com/cycloidio/terracognita">terracognita</a> - Reads from existing Cloud Providers (reverse Terraform) and generates your infrastructure as code on Terraform configuration.</li>
+<li><a href="https://github.com/cycloidio/terracost">terracost</a> - Cloud cost estimation for Terraform in your CLI.</li>
+<li><a href="https://elementtech.github.io/terracove/" rel="nofollow">terracove</a> - Recursively test a directory tree for Terraform diffs and coverage.</li>
+<li><a href="https://github.com/derBroBro/TerraDepot">TerraDepot</a> - Terraform state repository, based on the default http remote backend. Allows the central administration of tfstates on AWS S3.</li>
+<li><a href="https://github.com/niravraychura/terradrift">TerraDrift</a> - Self-hosted Terraform/OpenTofu drift CLI for CI and cron (plan-based; not unmanaged-resource inventory).</li>
+<li><a href="https://github.com/chenrui333/terradozer">terradozer</a> - Terraform destroy without configuration files.</li>
+<li><a href="https://github.com/jaceq/terraeasy">terraeasy</a> - Easy Terraform wrapper</li>
+<li><a href="https://github.com/anmolnagpal/terraform-ai-skills">terraform-ai-skills</a> - AI-powered skill for GitHub Copilot, Claude, and ChatGPT that automates bulk Terraform module management — provider upgrades, workflow standardization, and releases across 10–200+ repositories on AWS, GCP, Azure, and DigitalOcean.</li>
+<li><a href="https://github.com/cloudandthings/terraform-aws-clickops-notifier">terraform-aws-clickops-notifier</a> - Get notified when actions are taken in the AWS Console.</li>
+<li><a href="https://github.com/hashicorp/terraform/tree/main/tools/terraform-bundle">terraform-bundle</a> - Easily builds bundles containing a Terraform binary as well as provider binaries. Useful for CI and air-gapped Terraform Enterprise.</li>
+<li><a href="https://github.com/hashicorp/terraform-cdk">terraform-cdk</a> - CDK (Cloud Development Kit) for Terraform allows developers to use familiar programming languages to define cloud infrastructure and provision it through HashiCorp Terraform.</li>
+<li><a href="https://github.com/sylwit/terraform-cleaner">terraform-cleaner</a> - Tiny utility which detects unused variables in your terraform modules.</li>
+<li><a href="https://github.com/oulman/terraform-credentials-vault">terraform-credentials-vault</a> - A Terraform "credentials helper" plugin that allows providing credentials for Terraform-native services (private module registries, Terraform Cloud, etc) via environment variables.</li>
+<li><a href="https://github.com/contentful-labs/terraform-diff">terraform-diff</a> - Always know where you need to run Terraform plan &amp; apply!</li>
+<li><a href="https://github.com/terraform-docs/terraform-docs">terraform-docs</a> - Quick utility to generate docs from terraform modules.</li>
+<li><a href="https://github.com/pcasteran/terraform-graph-beautifier">terraform-graph-beautifier</a> - Command line tool allowing to convert the barely usable output of the terraform graph command to something more meaningful and explanatory.</li>
+<li><a href="https://github.com/awslabs/terraform-iam-policy-validator">terraform-iam-policy-validator</a> - CLI validates AWS IAM Policies in a Terraform template against AWS IAM best practices.</li>
+<li><a href="https://github.com/coinbase/terraform-landscape">terraform-landscape</a> - <em>(only 0.11 and earlier)</em> Improve Terraform's plan output to be easier to read and understand.</li>
+<li><a href="https://github.com/GalleyBytes/terraform-operator">terraform-operator</a> - A Kubernetes CRD to handle Terraform operations.</li>
+<li><a href="https://github.com/lifeomic/terraform-plan-parser">terraform-plan-parser</a> - Command line utility and JavaScript API for parsing stdout from <code>terraform plan</code> and converting it to JSON. 👻</li>
+<li><a href="https://github.com/shuaibiyy/terraform-provisioner">terraform-provisioner</a> - Tool for managing multiple provisions of the same Terraform scripts.</li>
+<li><a href="https://github.com/gina-alaska/terraform-rake-tasks">terraform-rake-tasks</a> - Shared Rake tasks for managing terraform plans.</li>
+<li><a href="https://github.com/paololazzari/terraform-repl">terraform-repl</a> - A terraform console wrapper for a better interactive console experience.</li>
+<li><a href="https://github.com/hieven/terraform-visual">Terraform-Visual</a> - A simple but powerful tool to visualize Terraform plan.</li>
+<li><a href="https://github.com/patrickchugh/terravision">terravision</a> - Generates professional cloud architecture diagrams from Terraform code using official AWS/Azure/GCP icons and design standards. Runs 100% client-side with CI/CD integration.</li>
+<li><a href="https://github.com/mantl/terraform.py">terraform.py</a> - Ansible dynamic inventory script for parsing Terraform state files. 💀</li>
+<li><a href="https://github.com/chenrui333/terraformer">terraformer</a> - CLI tool to generate terraform files from existing infrastructure. Infrastructure to Code. Supported many providers.</li>
+<li><a href="https://github.com/dtan4/terraforming">terraforming</a> - Export existing AWS resources to Terraform style (tf, tfstate). Similar to <code>terraformer</code>. 💀</li>
+<li><a href="https://github.com/naorlivne/terraformize">terraformize</a> - Apply\Destroy Terraform modules via a simple REST API endpoint. 💀</li>
+<li><a href="https://github.com/pwillis-els/terraformsh">terraformsh</a> - A wrapper in Bash for easier CLI UX and DRY hierarchical configs</li>
+<li><a href="https://github.com/transcend-io/terragrunt-atlantis-config">terragrunt-atlantis-config</a> - Generate Atlantis config for Terragrunt projects.</li>
+<li><a href="https://github.com/gruntwork-io/terragrunt">terragrunt</a> - Terragrunt is a thin wrapper for Terraform that provides extra tools for keeping your Terraform configurations DRY, working with multiple Terraform modules, and managing remote state.</li>
+<li><a href="https://github.com/opencredo/terrahelp">terrahelp</a> - Command line utility aimed at providing supplementary functionality which can sometimes prove useful when working with Terraform.</li>
+<li><a href="https://github.com/tfxor/terrahub">terrahub</a> - TerraHub is terraform automation and orchestration tool. Seamlessly integrated into console.terrahub.io, enterprise friendly GUI to show realtime terraform executions, as well as auditing and reporting capabilities for historical terraform runs. 💲</li>
+<li><a href="https://github.com/miltlima/terramagic">terramagic</a> - Wizard tool for create folders and terraform files automated, written in Python !</li>
+<li><a href="https://github.com/terramate-io/terramate">terramate</a> - Tool for managing multiple Terraform stacks that comes with support for change detection and code generation</li>
+<li><a href="https://github.com/sirrend/terrap-cli">terrap-cli</a> - Terrap - a powerful CLI tool that scans your infrastructure and identifies any required changes.</li>
+<li><a href="https://github.com/andrewbaxter/terrars">terrars</a> - Terrars is a tool for building Terraform stacks in Rust. This is an alternative to the CDK.</li>
+<li><a href="https://github.com/tenable/terrascan">terrascan</a> - Collection of security and best practice test for static code analysis of terraform templates</li>
+<li><a href="https://github.com/spilliams/terrascope">terrascope</a> - Build orchestrator for terraform monorepos.</li>
+<li><a href="https://isawan.github.io/terrashine/" rel="nofollow">terrashine</a> - Terrashine is a terraform provider mirror1 implementation that works by automatically caching dependencies as providers are requested.</li>
+<li><a href="https://terraspace.cloud" rel="nofollow">terraspace</a> - The Terraform Framework</li>
+<li><a href="https://github.com/rohinivsenthil/terrastate">terrastate</a> - Visual Studio Code extension to monitor/deploy/destroy Terraform resources in your workspace</li>
+<li><a href="https://github.com/env0/terratag">terratag</a> - Terratag is a CLI tool that enables users of Terraform to automatically create and maintain tags across their entire set of AWS, Azure, and GCP resources.</li>
+<li><a href="https://github.com/eurafaeldecarvalho/tf-exclude">tf-exclude</a> - Runs <code>terraform plan</code>/<code>apply</code>/<code>destroy</code> on every resource except the ones you name, plus their dependents, by computing the <code>-target</code> list from the plan and dependency graph.</li>
+<li><a href="https://github.com/hayorov/terraform-init-booster">tf-init-booster</a> - A Pre-terraform routine that speedups terraform modules download for bulky blueprints.</li>
+<li><a href="https://github.com/datarootsio/tf-profile/">tf-profile</a> - Profiler for Terraform runs. Generate global stats, resource-level stats or visualizations.</li>
+<li><a href="https://github.com/dineshba/tf-summarize">tf-summarize</a> - A command-line utility to print the summary of the terraform plan</li>
+<li><a href="https://github.com/Raj-glitch-max/tf.why">tf-why</a> - CLI tool that attributes Terraform drift to the AWS actor who caused it, via CloudTrail lookup.</li>
+<li><a href="https://github.com/suzuki-shunsuke/tfaction">tfaction</a> - GitHub Actions collection for Opinionated Terraform Workflow</li>
+<li><a href="https://github.com/busser/tfautomv">tfautomv</a> - Generate Terraform <code>moved</code> blocks automatically for painless refactoring</li>
+<li><a href="https://github.com/suzuki-shunsuke/tfcmt">tfcmt</a> - CLI to notify the result of plan and apply as Pull Request comment.</li>
+<li><a href="https://github.com/minamijoyo/tfedit">tfedit</a> - A refactoring tool for Terraform.</li>
+<li><a href="https://github.com/tfutils/tfenv">tfenv</a> - Terraform version manager inspired by rbenv.</li>
+<li><a href="https://github.com/0xDones/tfgen">tfgen</a> - Terraform code generator for consistent codebase and DRY.</li>
+<li><a href="https://github.com/flavius-dinu/tfgpt">tfgpt</a> - A CLI tool that integrates Terraform with OpenAI's GPT-3.5 Turbo to provide explanations for Terraform commands and concepts.</li>
+<li><a href="https://github.com/coolapso/tfimport">tfimport</a> - CLI tool to automate importing existing infrastructure innto tfstate.</li>
+<li><a href="https://github.com/palantir/tfjson">tfjson</a> - Utility to read in a Terraform plan file and dump it out in JSON. 💀</li>
+<li><a href="https://github.com/jrhouston/tfk8s">tfk8s</a> - A tool for converting Kubernetes YAML manifests to Terraform HCL</li>
+<li><a href="https://github.com/terraform-linters/tflint">tflint</a> - Terraform linter for detecting errors that can not be detected by <code>terraform plan</code></li>
+<li><a href="https://github.com/tfmake/tfmake">tfmake</a> - Automating Terraform with the power of make.</li>
+<li><a href="https://github.com/cloudposse-archives/tfmask">tfmask</a> - Terraform utility to mask select output from <code>terraform plan</code> and <code>terraform apply</code> 💀</li>
+<li><a href="https://github.com/minamijoyo/tfmigrate">tfmigrate</a> - A Terraform state migration tool for GitOps.</li>
+<li><a href="https://github.com/tfmigrator/cli">tfmigrator</a> - Go library and CLI to migrate Terraform Configuration and State</li>
+<li><a href="https://github.com/Rezarys/tfmodcache">tfmodcache</a> - Local, shared module cache for Terraform and OpenTofu; <code>terraform init</code> stops re-downloading modules it already has. I am the author.</li>
+<li><a href="https://github.com/suzuki-shunsuke/tfmv">tfmv</a> - Rename Terraform resources and generate moved blocks</li>
+<li><a href="https://github.com/nwiizo/tfocus">tfocus</a> - tfocus is a super interactive tool for selecting and executing Terraform plan/apply on specific resources. Think of it as an "emergency tool" - not for everyday use.</li>
+<li><a href="https://github.com/suzuki-shunsuke/tfprovidercheck">tfprovidercheck</a> - CLI to prevent malicious Terraform Providers from being executed</li>
+<li><a href="https://github.com/bflad/tfproviderlint">tfproviderlint</a> - Terraform Provider Lint Tool.</li>
+<li><a href="https://github.com/ysoftwareab/tfrepl">tfrepl</a> - A Terraform REPL, giving you a full shell experience. Readline based. No dependencies. Save config changes. History.</li>
+<li><a href="https://github.com/breml/tfreveal">tfreveal</a> - A Terraform utility to show Terraform plans with all the secret (sensitive) values revealed.</li>
+<li><a href="https://github.com/tfutils/tfscaffold">tfscaffold</a> - Framework for controlling multi-environment multi-component terraform-managed AWS infrastructure.</li>
+<li><a href="https://github.com/minamijoyo/tfschema">tfschema</a> - Schema inspector for Terraform providers.</li>
+<li><a href="https://github.com/aquasecurity/tfsec">tfsec</a> - Terraform static analysis tool that supports terraform &lt;0.12 &amp; &gt;=0.12 &amp; directly integrates with HCL parser for better results.</li>
+<li><a href="https://github.com/AlexNabokikh/tfsort">tfsort</a> - CLI utility to sort Terraform variables and outputs.</li>
+<li><a href="https://github.com/future-architect/tftarget">tftarget</a> - CLI Tool to do <code>terraform xxx -target={...}</code> interactively.</li>
+<li><a href="https://github.com/busser/tftree">tftree</a> - Display your Terraform module call stack in your terminal.</li>
+<li><a href="https://github.com/idoavrah/terraform-tui">tftui</a> - A textual user interface for Terraform state.</li>
+<li><a href="https://github.com/minamijoyo/tfupdate">tfupdate</a> - Update version constraints in your Terraform configurations.</li>
+<li><a href="https://github.com/shihanng/tfvar">tfvar</a> - tfvar scans your Terraform configurations or modules and extracts the variables into formats of your choice (tfvar, environment variables, etc.) for editing.</li>
+<li><a href="https://github.com/tedilabs/tfvault">tfvault</a> - Universal Terraform credentials helper with pluggable secret backends (OS keyring, pass/gopass, environment variables) and per-profile account isolation.</li>
+<li><a href="https://github.com/oulman/tfvaultenv">tfvaultenv</a> - tfvaultenv reads secrets from HashiCorp Vault and outputs environment variables for various Terraform providers with those secrets.</li>
+<li><a href="https://github.com/manheim/tfwrapper">tfwrapper</a> - Rubygem providing rake tasks for running Hashicorp Terraform sanely.</li>
+<li><a href="https://github.com/nwiizo/tfmcp">tfmcp</a> - A CLI tool that helps you interact with Terraform via the Model Context Protocol (MCP), allowing AI assistants like Claude to manage and operate Terraform environments.</li>
+<li><a href="https://github.com/coveooss/tgf">tgf</a> - Terragrunt frontend for executing Terragrunt/Terraform through Docker.</li>
+<li><a href="https://github.com/threatcl/threatcl">threatcl</a> - Documenting your Threat Models with HCL</li>
+<li><a href="https://github.com/tofuutils/tofuenv">tofuenv</a> - OpenTofu version manager inspired by tfenv</li>
+<li><a href="https://github.com/Madh93/tpm">tpm</a> - A package manager for Terraform providers.</li>
+<li><a href="https://github.com/ivanilves/travelgrunt">travelgrunt</a> - cd inside [mono]repos without fatigue!</li>
+<li><a href="https://github.com/trupositive-ai/trupositive">trupositive</a> - Zero-config wrapper that automatically injects Git metadata (commit SHA, branch, repo) into all Terraform-managed resources.</li>
+<li><a href="https://github.com/gofireflyio/validiac">validIaC</a> - ValidIaC combines the best open-source tools to help ensure Terraform best practices, hygiene &amp; security.</li>
+<li><a href="https://github.com/devopsmakers/xterrafile">xterrafile</a> - Systematically manage external modules from the module registry, git, or local directories for use in Terraform (written in Go). 💀</li>
+<li><a href="https://github.com/sclevine/yj">yj</a> - CLI - Convert between YAML, TOML, JSON, and HCL. Preserves map order.</li>
+<li><a href="https://github.com/bridgecrewio/yor">yor</a> - Automatically tag and trace infrastructure as code frameworks (Terraform, Cloudformation, and Serverless).</li>
+<li><a href="https://github.com/henrybravo/zephy">zephy</a> - Compare Azure resources deployed in a subscription against resources managed by Terraform Enterprise (HCP &amp; Selfhosted) workspaces <em>when your cloud's resource tagging strategy is insufficient</em>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">CI</h3><a id="user-content-ci" class="anchor" aria-label="Permalink: CI" href="#ci"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/drumandbytes/opentofu-updater-action">opentofu-updater-action</a> - GitHub Action that keeps OpenTofu/Terraform providers, modules, Helm charts and container images up to date by opening pull requests.</li>
+<li><a href="https://github.com/hashicorp/setup-terraform">setup-terraform</a> - Sets up Terraform CLI in your GitHub Actions workflow.</li>
+<li><a href="https://github.com/cds-snc/terraform-plan">terraform-plan</a> - GitHub Action to run Terraform plan and add a comment with the changes.</li>
+<li><a href="https://github.com/Liam-Johnston/terraform-risk-assessor">terraform-risk-assessor</a> - GitHub Action that analyses Terraform plan changes with AI and comments a risk assessment on pull requests.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">VS Code Extensions</h3><a id="user-content-vs-code-extensions" class="anchor" aria-label="Permalink: VS Code Extensions" href="#vs-code-extensions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://marketplace.visualstudio.com/items?itemName=hashicorp.terraform" rel="nofollow">HashiCorp Terraform</a></li>
+<li><a href="https://github.com/adamiBs/vscode-terraform-live-graph">vscode-terraform-live-graph</a> - Terraform Live Graph Extension for Visual Studio Code is a plugin that allows you to generate a live Terraform graph as you code.</li>
+<li><a href="https://marketplace.visualstudio.com/items?itemName=owenrumney.tf-nav" rel="nofollow">tf-nav</a> - Terraform Navigation Extension to created an index of resources by type of file with an easy to navigate treeview.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Libraries</h2><a id="user-content-libraries" class="anchor" aria-label="Permalink: Libraries" href="#libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/martinohmann/hcl-rs">hcl-rs</a> - HCL parsing and encoding libraries for rust with serde support</li>
+<li><a href="https://github.com/wondrify/hcl4j">hcl4j</a> - HCL parser in Java</li>
+<li><a href="https://github.com/Yethal/nu_plugin_hcl">nu_plugin_hcl</a> - HCL parser plugin for <a href="https://github.com/nushell/nushell">Nushell</a></li>
+<li><a href="https://github.com/virtuald/pyhcl">pyhcl</a> - HCL parser in Python</li>
+<li><a href="https://github.com/amplify-education/python-hcl2/">python-hcl2</a> - HCL2 parser in Python</li>
+<li><a href="https://github.com/winebarrel/rhcl">rhcl</a> - Pure Ruby HCL parser 💀</li>
+<li><a href="https://github.com/tree-sitter-grammars/tree-sitter-hcl">tree-sitter-hcl</a> - HCL grammar for tree-sitter</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Boilerplates</h2><a id="user-content-boilerplates" class="anchor" aria-label="Permalink: Boilerplates" href="#boilerplates"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/sarmakska/terraform-stack">Solo-Engineer Stack</a> - Single Terraform repo wiring up Vercel + Supabase + Cloudflare + DigitalOcean as the indie-SaaS platform. One <code>terraform apply</code> provisions a Next.js project, a Supabase project with env vars piped to Vercel, a Cloudflare zone with R2 and Workers KV, and a DigitalOcean droplet with monitoring.</li>
+<li><a href="https://github.com/sudokar/generator-tf-module">Terraform Generator</a> - Scaffolding for a new terraform module or project with support of test frameworks (terratest and kitchen-terraform)</li>
+<li><a href="https://www.kubestack.com" rel="nofollow">Terraform GitOps Framework</a> - Everything you need to build reliable automation for AKS, EKS, and GKE Kubernetes clusters in one free and open-source framework.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Self-hosted Terraform Platforms</h2><a id="user-content-self-hosted-terraform-platforms" class="anchor" aria-label="Permalink: Self-hosted Terraform Platforms" href="#self-hosted-terraform-platforms"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/schrieksoft/snapcd">Snap CD</a> - Fully-featured continuous deployment platform that facilitates modular deployments with isolated runners, dependency-aware automation, and fine-grained access control.</li>
+<li><a href="https://github.com/clivern/lynx">Lynx</a> - Fast, Secure and Reliable Terraform Backend. It has a user-friendly dashboard, project and environment management, state versioning, locking and snapshots support.</li>
+<li><a href="https://github.com/leg100/otf">OTF</a> - Open Terraforming Framework, an open source alternative to Terraform Enterprise with full Terraform CLI integration.</li>
+<li><a href="https://docs.terrakube.io" rel="nofollow">Terrakube</a> - Open Source alternative to Terraform Enterprise with private registry, remote state, custom flows, scheduled workspaces, and visual states.</li>
+<li><a href="https://digger.dev" rel="nofollow">Digger</a> - Open Source Alternative to Terraform Cloud - Run Terraform plan &amp; apply jobs in your CI.</li>
+<li><a href="https://github.com/dragondrop-cloud/cloud-concierge">cloud-concierge</a> - Open Source, codify unmanaged resources as Terraform, detect drift, and cloud cost and security analysis, delivered as a Pull Request.</li>
+<li><a href="https://github.com/D10S0VSkY-OSS/Stack-Lifecycle-Deployment">Stack-Lifecycle-Deployment</a> - OpenSource solution that defines and manages the complete lifecycle of resources used and provisioned into a cloud.</li>
+<li><a href="https://github.com/padok-team/burrito">Burrito</a> - TACoS Kubernetes Operator - "ArgoCD for Terraform"</li>
+<li><a href="https://terrateam.io" rel="nofollow">Terrateam</a> - Open-source alternative to Terraform Cloud/Enterprise, GitOps-first with native GitHub integration and designed for scale, security, and reliability.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Managed Terraform Platforms 💲</h2><a id="user-content-managed-terraform-platforms-heavy_dollar_sign" class="anchor" aria-label="Permalink: Managed Terraform Platforms :heavy_dollar_sign:" href="#managed-terraform-platforms-heavy_dollar_sign"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://compliance.tf" rel="nofollow">compliance.tf</a> - Terraform module registry that serves terraform-aws-modules with framework controls built in (SOC 2, PCI DSS, HIPAA, NIST 800-53, CIS AWS and more). Non-compliant configurations fail at <code>terraform plan</code>. CIS AWS is free. 💲</li>
+<li><a href="https://www.controlmonkey.io/" rel="nofollow">ControlMonkey</a> - Alternative to Terraform Cloud with Terraform/OpenTofu code generation, cloud inventory and IaC coverage. Includes out-of-the-box policies, drift remediation, and a ClickOps activity scanner. 💲</li>
+<li><a href="https://www.firefly.ai/" rel="nofollow">Firefly</a> - Alternative to Terraform Cloud by leveraging your CI tool. Firefly platform also scans your cloud to asses the IaC coverage &amp; drift detection. 💲</li>
+<li><a href="https://www.scalr.com/" rel="nofollow">Scalr</a> - Alternative to Terraform Enterprise with OPA integration, organizational structure, custom hooks, native integrations with other DevOps platforms, and centralized reporting. 💲</li>
+<li><a href="https://stategraph.com" rel="nofollow">Stategraph</a> - Terraform and OpenTofu without the state file bottleneck. Replace the flat state file with a real database. Teams plan in parallel, state is queryable via SQL, and plans run in seconds instead of minutes. 💲</li>
+<li><a href="https://www.env0.com/" rel="nofollow">env0</a> - Alternative to Terraform Cloud/Enterprise with OPA integration, custom flows and Terragrunt support 💲</li>
+<li><a href="https://www.brainboard.co" rel="nofollow">Brainboard</a> - Visually Design, Deploy &amp; Manage modern cloud infrastructures starting from any Cloud Provider - AWS, GCP, Azure 💲</li>
+<li><a href="https://spacelift.io/" rel="nofollow">Spacelift</a> - Alternative to Terraform Cloud/Enterprise. Collaborative Infrastructure Delivery Platform for Terraform 💲</li>
+<li><a href="https://stackguardian.io/" rel="nofollow">StackGuardian</a> - Infrastructure codification and orchestration platform that converts existing cloud resources into IaC, featuring policy-driven workflows with Tirith, OPA, and Checkov, with support for private runtimes and no-code templates. 💲</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Terraform Enterprise Tooling</h2><a id="user-content-terraform-enterprise-tooling" class="anchor" aria-label="Permalink: Terraform Enterprise Tooling" href="#terraform-enterprise-tooling"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/skierkowski/terraform-enterprise-cli">terraform-enterprise-cli</a> - Terraform Enterprise Command Line Interface.</li>
+<li><a href="https://github.com/skierkowski/terraform-enterprise-client">terraform-enterprise-client</a> - Terraform Enterprise API Ruby Client and Command Line tool.</li>
+<li><a href="https://github.com/sil-org/tfc-ops">terraform-enterprise-migrator</a> - Script for migrating Terraform Enterprise environments from Legacy to new version of Terraform Enterprise.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Videos</h2><a id="user-content-videos" class="anchor" aria-label="Permalink: Videos" href="#videos"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/channel/UCGH0yYPvlCN1VjSFMGVmFgQ" rel="nofollow">Your Weekly Dose of Terraform</a> - YouTube channel with weekly live streams covering Terraform news, reviews, interviews, Q&amp;A, live coding, and some hacking with Terraform.</li>
+<li><a href="https://www.youtube.com/watch?v=l5k1ai_GBDE" rel="nofollow">Terraform explained in 15 mins</a> - Terraform explained in 15 mins.</li>
+<li><a href="https://www.youtube.com/watch?v=SLB_c_ayRMo" rel="nofollow">Terraform Course</a> - Automate your AWS cloud infrastructure.</li>
+<li><a href="https://www.youtube.com/watch?v=LVgP63BkhKQ" rel="nofollow">How to Build Reusable, Composable, Battle tested Terraform Modules</a> - Yevgeniy Brikman talks about how to write Terraform code so that it is reusable, composable and testable. The presentation focuses on Terraform modules but also provides a brief and clear explanation of what problem Terraform was created to solve and a short demo of Terraform basics (~39 min, October 2017).</li>
+<li><a href="https://www.youtube.com/watch?v=cG7pcksTAnY" rel="nofollow">Building Scalable, Repeatable Infrastructure in the Cloud with Terraform</a> - Demonstrates how Terraform enables the practice of Infrastructure as Code by deploying TeamCity in AWS using a hosted PostgreSQL.</li>
+<li><a href="https://www.youtube.com/watch?v=fo3VX33Zx0c" rel="nofollow">Creating a Google Compute Instance with Terraform</a> - Example of creating a Google Compute Instance with Terraform code.</li>
+<li><a href="https://www.hashicorp.com/resources/creating-terraform-provider-for-anything" rel="nofollow">Creating a Terraform Provider for Just About Anything</a> - Learn how to contribute to a Terraform provider or create your own from this walkthrough.</li>
+<li><a href="https://www.youtube.com/watch?v=wgzgVm7Sqlk" rel="nofollow">Evolving Your Infrastructure with Terraform</a> - CTO of OpenCredo provides an extensive look at using Terraform in the real-world with the help of some interesting use-cases.</li>
+<li><a href="https://www.youtube.com/watch?v=e42A4aBZUkQ" rel="nofollow">Going Multi-Cloud with Terraform and Nomad</a>.</li>
+<li><a href="https://www.youtube.com/watch?v=2BvpqmFpchI" rel="nofollow">How to Extend the Terraform Provider List</a> - In this talk, Paul will walk through the creation of a terraform provider.</li>
+<li><a href="https://www.infoq.com/presentations/terraform-consul/" rel="nofollow">Orchestrating Containers with Terraform and Consul</a> - Mitchell Hashimoto shows how Terraform can be used to deploy and scale containerized workloads.</li>
+<li><a href="https://www.youtube.com/watch?v=CPI6W3LK0-g" rel="nofollow">Production ChaosMonkey with Terraform</a> - How DigitalOcean uses Terraform to run production integration tests.</li>
+<li><a href="https://www.youtube.com/watch?v=3JVGSq7QIS0" rel="nofollow">Running a Terraform Environment at Scale</a> - Running Terraform at scale with hundreds of AWS accounts.</li>
+<li><a href="https://www.youtube.com/watch?v=vuJ6bjYKUcA" rel="nofollow">Setup Continuous Integration for a Terraform module</a> - Example of using CI with Kitchen-Terraform to test, tag and publish our Terraform module, which creates a Google Compute Instance.</li>
+<li><a href="https://www.youtube.com/watch?v=ar1PF5iDtbg" rel="nofollow">State of Terraform Providerland</a> - How Terraform providers work and how to write one.</li>
+<li><a href="https://www.youtube.com/watch?v=RldRDryLiXs" rel="nofollow">Terraform At Scale</a> - How Segment uses Terraform.</li>
+<li><a href="https://www.youtube.com/watch?v=p2ESyuqPw1A" rel="nofollow">Terraform w/ Lee Trout</a> - Focuses on development patterns and how to effectively structure Terraform code.</li>
+<li><a href="https://www.youtube.com/watch?v=cHrOXPatFeg" rel="nofollow">Terraforming the Composable World</a> - Integrating Terraform with an on-premise bare metal provisioning.</li>
+<li><a href="https://www.youtube.com/watch?v=kiH3-LEveek" rel="nofollow">Test and verify a Google Compute Instance with Kitchen-Terraform</a> - Example of using Kitchen-Terraform to test our Terraform code that creates a Google Compute.</li>
+<li><a href="https://www.youtube.com/watch?v=OH6iDKaXpZs" rel="nofollow">Untangling Terraform Through Refactoring</a> - How to refactor your Terraform code in a careful way with minimum risk.</li>
+<li><a href="https://www.youtube.com/watch?v=7xngnjfIlK4" rel="nofollow">Complete Terraform Course - From BEGINNER to PRO! (Learn Infrastructure as Code)</a> - Complete course from beginner to pro, with no cloud provider focus, with a general approach</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Editor Plugins</h2><a id="user-content-editor-plugins" class="anchor" aria-label="Permalink: Editor Plugins" href="#editor-plugins"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/hcl-emacs/terraform-mode">Emacs terraform-mode</a></li>
+<li><a href="https://plugins.jetbrains.com/plugin/7808-terraform-and-hcl" rel="nofollow">Intellij</a></li>
+<li><a href="https://github.com/hashicorp/terraform-ls">Terraform-ls</a> (Terraform Language Server)</li>
+<li><a href="https://github.com/juliosueiras/terraform-lsp">Terraform-lsp</a> (Language Server Protocol for Terraform)</li>
+<li><a href="https://github.com/jvirtanen/vim-hcl">vim-hcl</a> - Syntax highlighting for HCL</li>
+<li><a href="https://github.com/juliosueiras/vim-terraform-completion">Vim-Terraform-Completion</a></li>
+<li><a href="https://github.com/hashivim/vim-terraform">Vim-Terraform</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow"><img src="https://camo.githubusercontent.com/8f1722b2fdfcaf6a785bfba4b5703901b7dd07360c8e240ef738ab5dc2bdf630/68747470733a2f2f6d6972726f72732e6372656174697665636f6d6d6f6e732e6f72672f70726573736b69742f627574746f6e732f38387833312f7376672f63632d7a65726f2e737667" alt="CC0" data-canonical-src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg" style="max-width: 100%;"></a></p>
+<p dir="auto">To the extent possible under law, Shuaib Yunus has waived all copyright and related or neighboring rights to this work.</p>
+</article></div>

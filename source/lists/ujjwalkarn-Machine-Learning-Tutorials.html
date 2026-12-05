@@ -1,0 +1,1845 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Machine Learning &amp; Deep Learning Tutorials <a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-machine-learning--deep-learning-tutorials-" class="anchor" aria-label="Permalink: Machine Learning &amp; Deep Learning Tutorials " href="#machine-learning--deep-learning-tutorials-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto">This repository contains a topic-wise curated list of Machine Learning and Deep Learning tutorials, articles and other resources. Other awesome lists can be found in this <a href="https://github.com/sindresorhus/awesome">list</a>.</p>
+</li>
+<li>
+<p dir="auto">If you want to contribute to this list, please read <a href="https://github.com/ujjwalkarn/Machine-Learning-Tutorials/blob/master/contributing.md">Contributing Guidelines</a>.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/ujjwalkarn/DataScienceR">Curated list of R tutorials for Data Science, NLP and Machine Learning</a>.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/ujjwalkarn/DataSciencePython">Curated list of Python tutorials for Data Science, NLP and Machine Learning</a>.</p>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#general">Introduction</a></li>
+<li><a href="#interview">Interview Resources</a></li>
+<li><a href="#ai">Artificial Intelligence</a></li>
+<li><a href="#ga">Genetic Algorithms</a></li>
+<li><a href="#stat">Statistics</a></li>
+<li><a href="#blogs">Useful Blogs</a></li>
+<li><a href="#quora">Resources on Quora</a></li>
+<li><a href="#kaggle">Resources on Kaggle</a></li>
+<li><a href="#cs">Cheat Sheets</a></li>
+<li><a href="#classification">Classification</a></li>
+<li><a href="#linear">Linear Regression</a></li>
+<li><a href="#logistic">Logistic Regression</a></li>
+<li><a href="#validation">Model Validation using Resampling</a>
+<ul dir="auto">
+<li><a href="#cross">Cross Validation</a></li>
+<li><a href="#boot">Bootstraping</a></li>
+</ul>
+</li>
+<li><a href="#deep">Deep Learning</a>
+<ul dir="auto">
+<li><a href="#frame">Frameworks</a></li>
+<li><a href="#feed">Feed Forward Networks</a></li>
+<li><a href="#rnn">Recurrent Neural Nets, LSTM, GRU</a></li>
+<li><a href="#rbm">Restricted Boltzmann Machine, DBNs</a></li>
+<li><a href="#auto">Autoencoders</a></li>
+<li><a href="#cnn">Convolutional Neural Nets</a></li>
+<li><a href="#nrl">Graph Representation Learning</a></li>
+</ul>
+</li>
+<li><a href="#nlp">Natural Language Processing</a>
+<ul dir="auto">
+<li><a href="#topic">Topic Modeling, LDA</a></li>
+<li><a href="#word2vec">Word2Vec</a></li>
+</ul>
+</li>
+<li><a href="#vision">Computer Vision</a></li>
+<li><a href="#svm">Support Vector Machine</a></li>
+<li><a href="#rl">Reinforcement Learning</a></li>
+<li><a href="#dt">Decision Trees</a></li>
+<li><a href="#rf">Random Forest / Bagging</a></li>
+<li><a href="#gbm">Boosting</a></li>
+<li><a href="#ensem">Ensembles</a></li>
+<li><a href="#stack">Stacking Models</a></li>
+<li><a href="#vc">VC Dimension</a></li>
+<li><a href="#bayes">Bayesian Machine Learning</a></li>
+<li><a href="#semi">Semi Supervised Learning</a></li>
+<li><a href="#opt">Optimizations</a></li>
+<li><a href="#other">Other Useful Tutorials</a></li>
+</ul>
+<a name="user-content-general">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Introduction</h2></a><a id="user-content-introduction" class="anchor" aria-label="Permalink: Introduction" href="#introduction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://www.coursera.org/learn/machine-learning" rel="nofollow">Machine Learning Course by Andrew Ng (Stanford University)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/dair-ai/ML-YouTube-Courses">AI/ML YouTube Courses</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://hackr.io/tutorials/learn-machine-learning-ml" rel="nofollow">Curated List of Machine Learning Resources</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.dataschool.io/15-hours-of-expert-machine-learning-videos/" rel="nofollow">In-depth introduction to machine learning in 15 hours of expert videos</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www-bcf.usc.edu/~gareth/ISL/" rel="nofollow">An Introduction to Statistical Learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/prakhar1989/awesome-courses#machine-learning">List of Machine Learning University Courses</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/ZuzooVn/machine-learning-for-software-engineers">Machine Learning for Software Engineers</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/hangtwenty/dive-into-machine-learning">Dive into Machine Learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/josephmisiti/awesome-machine-learning">A curated list of awesome Machine Learning frameworks, libraries and software</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/fasouto/awesome-dataviz">A curated list of awesome data visualization libraries and resources.</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/okulbilisim/awesome-datascience">An awesome Data Science repository to learn and apply for real world problems</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://datasciencemasters.org/" rel="nofollow">The Open Source Data Science Masters</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/tagged/machine-learning" rel="nofollow">Machine Learning FAQs on Cross Validated</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/What-are-some-Machine-Learning-algorithms-that-you-should-always-have-a-strong-understanding-of-and-why" rel="nofollow">Machine Learning algorithms that you should always have a strong understanding of</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://terpconnect.umd.edu/~bmomen/BIOM621/LineardepCorrOrthogonal.pdf" rel="nofollow">Difference between Linearly Independent, Orthogonal, and Uncorrelated Variables</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/List_of_machine_learning_concepts" rel="nofollow">List of Machine Learning Concepts</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.slideshare.net/pierluca.lanzi/presentations" rel="nofollow">Slides on Several Machine Learning Topics</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.ai.mit.edu/courses/6.867-f04/lectures.html" rel="nofollow">MIT Machine Learning Lecture Slides</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.dataschool.io/comparing-supervised-learning-algorithms/" rel="nofollow">Comparison Supervised Learning Algorithms</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.dataschool.io/learning-data-science-fundamentals/" rel="nofollow">Learning Data Science Fundamentals</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://medium.com/@nomadic_mind/new-to-machine-learning-avoid-these-three-mistakes-73258b3848a4#.lih061l3l" rel="nofollow">Machine Learning mistakes to avoid</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.stat.cmu.edu/~larry/=sml/" rel="nofollow">Statistical Machine Learning Course</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/pedrosan/TheAnalyticsEdge">TheAnalyticsEdge edX Notes and Codes</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/humphd/have-fun-with-machine-learning">Have Fun With Machine Learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://theherdlocker.com/tweet/popularity/machinelearning" rel="nofollow">Twitter's Most Shared #machineLearning Content From The Past 7 Days</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.manning.com/books/grokking-machine-learning" rel="nofollow">Grokking Machine Learning</a></p>
+</li>
+</ul>
+<a name="user-content-interview">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Interview Resources</h2></a><a id="user-content-interview-resources" class="anchor" aria-label="Permalink: Interview Resources" href="#interview-resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://www.springboard.com/blog/machine-learning-interview-questions/" rel="nofollow">41 Essential Machine Learning Interview Questions (with answers)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/How-can-a-computer-science-graduate-student-prepare-himself-for-data-scientist-machine-learning-intern-interviews" rel="nofollow">How can a computer science graduate student prepare himself for data scientist interviews?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/How-do-I-learn-machine-learning-1" rel="nofollow">How do I learn Machine Learning?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/topic/Data-Science-Interviews/faq" rel="nofollow">FAQs about Data Science Interviews</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/What-are-the-key-skills-of-a-data-scientist" rel="nofollow">What are the key skills of a data scientist?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://towardsdatascience.com/the-big-list-of-ds-ml-interview-resources-2db4f651bd63" rel="nofollow">The Big List of DS/ML Interview Resources</a></p>
+</li>
+</ul>
+<a name="user-content-ai">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Artificial Intelligence</h2></a><a id="user-content-artificial-intelligence" class="anchor" aria-label="Permalink: Artificial Intelligence" href="#artificial-intelligence"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://github.com/owainlewis/awesome-artificial-intelligence">Awesome Artificial Intelligence (GitHub Repo)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://ai.berkeley.edu/home.html" rel="nofollow">UC Berkeley CS188 Intro to AI</a>, <a href="http://ai.berkeley.edu/lecture_videos.html" rel="nofollow">Lecture Videos</a>, <a href="https://www.youtube.com/watch?v=W1S-HSakPTM" rel="nofollow">2</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://hackr.io/tutorials/learn-artificial-intelligence-ai" rel="nofollow">Programming Community Curated Resources for learning Artificial Intelligence</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.youtube.com/playlist?list=PLUl4u3cNGP63gFHB6xb-kVBiQHYe_4hSi" rel="nofollow">MIT 6.034 Artificial Intelligence Lecture Videos</a>, <a href="https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/" rel="nofollow">Complete Course</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://courses.edx.org/courses/BerkeleyX/CS188x_1/1T2013/info" rel="nofollow">edX course | Klein &amp; Abbeel</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.udacity.com/course/intro-to-artificial-intelligence--cs271" rel="nofollow">Udacity Course | Norvig &amp; Thrun</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.ted.com/playlists/310/talks_on_artificial_intelligen" rel="nofollow">TED talks on AI</a></p>
+</li>
+</ul>
+<a name="user-content-ga">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Genetic Algorithms</h2></a><a id="user-content-genetic-algorithms" class="anchor" aria-label="Permalink: Genetic Algorithms" href="#genetic-algorithms"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Genetic_algorithm" rel="nofollow">Genetic Algorithms Wikipedia Page</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://outlace.com/miniga.html" rel="nofollow">Simple Implementation of Genetic Algorithms in Python (Part 1)</a>, <a href="http://outlace.com/miniga_addendum.html" rel="nofollow">Part 2</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/1402370/when-to-use-genetic-algorithms-vs-when-to-use-neural-networks" rel="nofollow">Genetic Algorithms vs Artificial Neural Networks</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.ai-junkie.com/ga/intro/gat1.html" rel="nofollow">Genetic Algorithms Explained in Plain English</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Genetic_programming" rel="nofollow">Genetic Programming</a></p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://github.com/trevorstephens/gplearn">Genetic Programming in Python (GitHub)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/Whats-the-difference-between-Genetic-Algorithms-and-Genetic-Programming" rel="nofollow">Genetic Alogorithms vs Genetic Programming (Quora)</a>, <a href="http://stackoverflow.com/questions/3819977/what-are-the-differences-between-genetic-algorithms-and-genetic-programming" rel="nofollow">StackOverflow</a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-stat">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Statistics</h2></a><a id="user-content-statistics" class="anchor" aria-label="Permalink: Statistics" href="#statistics"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://stattrek.com/" rel="nofollow">Stat Trek Website</a> - A dedicated website to teach yourselves Statistics</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/rouseguy/intro2stats">Learn Statistics Using Python</a> - Learn Statistics using an application-centric programming approach</p>
+</li>
+<li>
+<p dir="auto"><a href="https://speakerdeck.com/jakevdp/statistics-for-hackers" rel="nofollow">Statistics for Hackers | Slides | @jakevdp</a> - Slides by Jake VanderPlas</p>
+</li>
+<li>
+<p dir="auto"><a href="http://onlinestatbook.com/2/index.html" rel="nofollow">Online Statistics Book</a> - An Interactive Multimedia Course for Studying Statistics</p>
+</li>
+<li>
+<p dir="auto"><a href="http://stattrek.com/sampling/sampling-distribution.aspx" rel="nofollow">What is a Sampling Distribution?</a></p>
+</li>
+<li>
+<p dir="auto">Tutorials</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://stattrek.com/tutorials/ap-statistics-tutorial.aspx" rel="nofollow">AP Statistics Tutorial</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stattrek.com/tutorials/statistics-tutorial.aspx" rel="nofollow">Statistics and Probability Tutorial</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stattrek.com/tutorials/matrix-algebra-tutorial.aspx" rel="nofollow">Matrix Algebra Tutorial</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto"><a href="https://www.physicsforums.com/threads/what-is-an-unbiased-estimator.547728/" rel="nofollow">What is an Unbiased Estimator?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Goodness_of_fit" rel="nofollow">Goodness of Fit Explained</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://onlinestatbook.com/2/advanced_graphs/q-q_plots.html" rel="nofollow">What are QQ Plots?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.openintro.org/stat/textbook.php?stat_book=os" rel="nofollow">OpenIntro Statistics</a> - Free PDF textbook</p>
+</li>
+</ul>
+<a name="user-content-blogs">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Useful Blogs</h2></a><a id="user-content-useful-blogs" class="anchor" aria-label="Permalink: Useful Blogs" href="#useful-blogs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://blog.echen.me/" rel="nofollow">Edwin Chen's Blog</a> - A blog about Math, stats, ML, crowdsourcing, data science</p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.dataschool.io/" rel="nofollow">The Data School Blog</a> - Data science for beginners!</p>
+</li>
+<li>
+<p dir="auto"><a href="http://mlwave.com/" rel="nofollow">ML Wave</a> - A blog for Learning Machine Learning</p>
+</li>
+<li>
+<p dir="auto"><a href="http://karpathy.github.io/" rel="nofollow">Andrej Karpathy</a> - A blog about Deep Learning and Data Science in general</p>
+</li>
+<li>
+<p dir="auto"><a href="http://colah.github.io/" rel="nofollow">Colah's Blog</a> - Awesome Neural Networks Blog</p>
+</li>
+<li>
+<p dir="auto"><a href="http://alexminnaar.com/" rel="nofollow">Alex Minnaar's Blog</a> - A blog about Machine Learning and Software Engineering</p>
+</li>
+<li>
+<p dir="auto"><a href="http://andland.github.io/" rel="nofollow">Statistically Significant</a> - Andrew Landgraf's Data Science Blog</p>
+</li>
+<li>
+<p dir="auto"><a href="http://simplystatistics.org/" rel="nofollow">Simply Statistics</a> - A blog by three biostatistics professors</p>
+</li>
+<li>
+<p dir="auto"><a href="https://yanirseroussi.com/" rel="nofollow">Yanir Seroussi's Blog</a> - A blog about Data Science and beyond</p>
+</li>
+<li>
+<p dir="auto"><a href="http://fastml.com/" rel="nofollow">fastML</a> - Machine learning made easy</p>
+</li>
+<li>
+<p dir="auto"><a href="http://trevorstephens.com/" rel="nofollow">Trevor Stephens Blog</a> - Trevor Stephens Personal Page</p>
+</li>
+<li>
+<p dir="auto"><a href="http://blog.kaggle.com/" rel="nofollow">no free hunch | kaggle</a> - The Kaggle Blog about all things Data Science</p>
+</li>
+<li>
+<p dir="auto"><a href="http://outlace.com/" rel="nofollow">A Quantitative Journey | outlace</a> -  learning quantitative applications</p>
+</li>
+<li>
+<p dir="auto"><a href="http://r4stats.com/" rel="nofollow">r4stats</a> - analyze the world of data science, and to help people learn to use R</p>
+</li>
+<li>
+<p dir="auto"><a href="http://varianceexplained.org/" rel="nofollow">Variance Explained</a> - David Robinson's Blog</p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.ai-junkie.com/" rel="nofollow">AI Junkie</a> - a blog about Artificial Intellingence</p>
+</li>
+<li>
+<p dir="auto"><a href="http://timdettmers.com/" rel="nofollow">Deep Learning Blog by Tim Dettmers</a> - Making deep learning accessible</p>
+</li>
+<li>
+<p dir="auto"><a href="http://jalammar.github.io/" rel="nofollow">J Alammar's Blog</a>- Blog posts about Machine Learning and Neural Nets</p>
+</li>
+<li>
+<p dir="auto"><a href="https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471#.f7vwrtfne" rel="nofollow">Adam Geitgey</a> - Easiest Introduction to machine learning</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/ethen8181/machine-learning">Ethen's Notebook Collection</a> - Continuously updated machine learning documentations (mainly in Python3). Contents include educational implementation of machine learning algorithms from scratch and open-source library usage</p>
+</li>
+</ul>
+<a name="user-content-quora">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Resources on Quora</h2></a><a id="user-content-resources-on-quora" class="anchor" aria-label="Permalink: Resources on Quora" href="#resources-on-quora"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://www.quora.com/topic/Machine-Learning/writers" rel="nofollow">Most Viewed Machine Learning writers</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/Data-Science" rel="nofollow">Data Science Topic on Quora</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/William-Chen-6/answers" rel="nofollow">William Chen's Answers</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/Michael-Hochster/answers" rel="nofollow">Michael Hochster's Answers</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/Ricardo-Vladimiro-1/answers" rel="nofollow">Ricardo Vladimiro's Answers</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://datastories.quora.com/" rel="nofollow">Storytelling with Statistics</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/topic/Data-Science/faq" rel="nofollow">Data Science FAQs on Quora</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/topic/Machine-Learning/faq" rel="nofollow">Machine Learning FAQs on Quora</a></p>
+</li>
+</ul>
+<a name="user-content-kaggle">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Kaggle Competitions WriteUp</h2></a><a id="user-content-kaggle-competitions-writeup" class="anchor" aria-label="Permalink: Kaggle Competitions WriteUp" href="#kaggle-competitions-writeup"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://yanirseroussi.com/2014/08/24/how-to-almost-win-kaggle-competitions/" rel="nofollow">How to almost win Kaggle Competitions</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://blog.kaggle.com/2015/10/05/grasp-and-lift-eeg-detection-winners-interview-3rd-place-team-hedj/" rel="nofollow">Convolution Neural Networks for EEG detection</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://alexminnaar.com/tag/kaggle-competitions.html" rel="nofollow">Facebook Recruiting III Explained</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://mlwave.com/predicting-click-through-rates-with-online-machine-learning/" rel="nofollow">Predicting CTR with Online ML</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://dnc1994.com/2016/05/rank-10-percent-in-first-kaggle-competition-en/" rel="nofollow">How to Rank 10% in Your First Kaggle Competition</a></p>
+</li>
+</ul>
+<a name="user-content-cs">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Cheat Sheets</h2></a><a id="user-content-cheat-sheets" class="anchor" aria-label="Permalink: Cheat Sheets" href="#cheat-sheets"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://static1.squarespace.com/static/54bf3241e4b0f0d81bf7ff36/t/55e9494fe4b011aed10e48e5/1441352015658/probability_cheatsheet.pdf" rel="nofollow">Probability Cheat Sheet</a>,
+<a href="http://www.wzchen.com/probability-cheatsheet/" rel="nofollow">Source</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/soulmachine/machine-learning-cheat-sheet">Machine Learning Cheat Sheet</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://ml-compiled.readthedocs.io/en/latest/" rel="nofollow">ML Compiled</a></p>
+</li>
+</ul>
+<a name="user-content-classification">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Classification</h2></a><a id="user-content-classification" class="anchor" aria-label="Permalink: Classification" href="#classification"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://www.win-vector.com/blog/2015/02/does-balancing-classes-improve-classifier-performance/" rel="nofollow">Does Balancing Classes Improve Classifier Performance?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/6581/what-is-deviance-specifically-in-cart-rpart" rel="nofollow">What is Deviance?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/2595176/when-to-choose-which-machine-learning-classifier" rel="nofollow">When to choose which machine learning classifier?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/What-are-the-advantages-of-different-classification-algorithms" rel="nofollow">What are the advantages of different classification algorithms?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.dataschool.io/roc-curves-and-auc-explained/" rel="nofollow">ROC and AUC Explained</a> (<a href="https://youtu.be/OAl6eAyP-yo" rel="nofollow">related video</a>)</p>
+</li>
+<li>
+<p dir="auto"><a href="https://ccrma.stanford.edu/workshops/mir2009/references/ROCintro.pdf" rel="nofollow">An introduction to ROC analysis</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/" rel="nofollow">Simple guide to confusion matrix terminology</a></p>
+</li>
+</ul>
+<a name="user-content-linear">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Linear Regression</h2></a><a id="user-content-linear-regression" class="anchor" aria-label="Permalink: Linear Regression" href="#linear-regression"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="#general-">General</a></p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://pareonline.net/getvn.asp?n=2&amp;v=8" rel="nofollow">Assumptions of Linear Regression</a>, <a href="http://stats.stackexchange.com/questions/16381/what-is-a-complete-list-of-the-usual-assumptions-for-linear-regression" rel="nofollow">Stack Exchange</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://people.duke.edu/~rnau/regintro.htm" rel="nofollow">Linear Regression Comprehensive Resource</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.dataschool.io/applying-and-interpreting-linear-regression/" rel="nofollow">Applying and Interpreting Linear Regression</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/52089/what-does-having-constant-variance-in-a-linear-regression-model-mean/52107?stw=2#52107" rel="nofollow">What does having constant variance in a linear regression model mean?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/22718/what-is-the-difference-between-linear-regression-on-y-with-x-and-x-with-y?lq=1" rel="nofollow">Difference between linear regression on y with x and x with y</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.researchgate.net/post/Is_linear_regression_valid_when_the_outcome_dependant_variable_not_normally_distributed" rel="nofollow">Is linear regression valid when the dependant variable is not normally distributed?</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">Multicollinearity and VIF</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Multicollinearity" rel="nofollow">Dummy Variable Trap | Multicollinearity</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://jonlefcheck.net/2012/12/28/dealing-with-multicollinearity-using-variance-inflation-factors/" rel="nofollow">Dealing with multicollinearity using VIFs</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto"><a href="#residuals-">Residual Analysis</a></p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/58141/interpreting-plot-lm" rel="nofollow">Interpreting plot.lm() in R</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/101274/how-to-interpret-a-qq-plot?lq=1" rel="nofollow">How to interpret a QQ plot?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/76226/interpreting-the-residuals-vs-fitted-values-plot-for-verifying-the-assumptions" rel="nofollow">Interpreting Residuals vs Fitted Plot</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto"><a href="#outliers-">Outliers</a></p>
+<ul dir="auto">
+<li><a href="http://stats.stackexchange.com/questions/175/how-should-outliers-be-dealt-with-in-linear-regression-analysis" rel="nofollow">How should outliers be dealt with?</a></li>
+</ul>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Elastic_net_regularization" rel="nofollow">Elastic Net</a></p>
+<ul dir="auto">
+<li><a href="https://web.stanford.edu/~hastie/Papers/elasticnet.pdf" rel="nofollow">Regularization and Variable Selection via the
+Elastic Net</a></li>
+</ul>
+</li>
+</ul>
+<a name="user-content-logistic">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Logistic Regression</h2></a><a id="user-content-logistic-regression" class="anchor" aria-label="Permalink: Logistic Regression" href="#logistic-regression"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Logistic_regression" rel="nofollow">Logistic Regression Wiki</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://florianhartl.com/logistic-regression-geometric-intuition.html" rel="nofollow">Geometric Intuition of Logistic Regression</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/25389/obtaining-predicted-values-y-1-or-0-from-a-logistic-regression-model-fit" rel="nofollow">Obtaining predicted categories (choosing threshold)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/1432/what-do-the-residuals-in-a-logistic-regression-mean" rel="nofollow">Residuals in logistic regression</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/20523/difference-between-logit-and-probit-models#30909" rel="nofollow">Difference between logit and probit models</a>, <a href="https://en.wikipedia.org/wiki/Logistic_regression" rel="nofollow">Logistic Regression Wiki</a>, <a href="https://en.wikipedia.org/wiki/Probit_model" rel="nofollow">Probit Model Wiki</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/3559/which-pseudo-r2-measure-is-the-one-to-report-for-logistic-regression-cox-s" rel="nofollow">Pseudo R2 for Logistic Regression</a>, <a href="http://stats.stackexchange.com/questions/8511/how-to-calculate-pseudo-r2-from-rs-logistic-regression" rel="nofollow">How to calculate</a>, <a href="http://www.ats.ucla.edu/stat/mult_pkg/faq/general/Psuedo_RSquareds.htm" rel="nofollow">Other Details</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.dataschool.io/guide-to-logistic-regression/" rel="nofollow">Guide to an in-depth understanding of logistic regression</a></p>
+</li>
+</ul>
+<a name="user-content-validation">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Model Validation using Resampling</h2></a><a id="user-content-model-validation-using-resampling" class="anchor" aria-label="Permalink: Model Validation using Resampling" href="#model-validation-using-resampling"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Resampling_(statistics)" rel="nofollow">Resampling Explained</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/13536537/partitioning-data-set-in-r-based-on-multiple-classes-of-observations" rel="nofollow">Partioning data set in R</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/22972854/how-to-implement-a-hold-out-validation-in-r" rel="nofollow">Implementing hold-out Validaion in R</a>, <a href="http://www.gettinggeneticsdone.com/2011/02/split-data-frame-into-testing-and.html" rel="nofollow">2</a></p>
+</li>
+</ul>
+<a name="user-content-cross">
+</a><ul dir="auto">
+<li><a href="https://en.wikipedia.org/wiki/Cross-validation_(statistics)" rel="nofollow">Cross Validation</a>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://stuartlacy.co.uk/2016/02/04/how-to-correctly-use-cross-validation-in-predictive-modelling/" rel="nofollow">How to use cross-validation in predictive modeling</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/11602/training-with-the-full-dataset-after-cross-validation" rel="nofollow">Training with Full dataset after CV?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/103459/how-do-i-know-which-method-of-cross-validation-is-best" rel="nofollow">Which CV method is best?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/31190/variance-estimates-in-k-fold-cross-validation" rel="nofollow">Variance Estimates in k-fold CV</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/18856/is-cross-validation-a-proper-substitute-for-validation-set" rel="nofollow">Is CV a subsitute for Validation Set?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/27730/choice-of-k-in-k-fold-cross-validation" rel="nofollow">Choice of k in k-fold CV</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/102631/k-fold-cross-validation-of-ensemble-learning" rel="nofollow">CV for ensemble learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/22909197/creating-folds-for-k-fold-cv-in-r-using-caret" rel="nofollow">k-fold CV in R</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.chioka.in/tag/cross-validation/" rel="nofollow">Good Resources</a></p>
+</li>
+<li>
+<p dir="auto">Overfitting and Cross Validation</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://ai.stanford.edu/~ang/papers/cv-final.pdf" rel="nofollow">Preventing Overfitting the Cross Validation Data | Andrew Ng</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.jmlr.org/papers/volume11/cawley10a/cawley10a.pdf" rel="nofollow">Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.autonlab.org/tutorials/overfit10.pdf" rel="nofollow">CV for detecting and preventing Overfitting</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/9053/how-does-cross-validation-overcome-the-overfitting-problem" rel="nofollow">How does CV overcome the Overfitting Problem</a></p>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-boot">
+</a><ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Bootstrapping_(statistics)" rel="nofollow">Bootstrapping</a></p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/26088/explaining-to-laypeople-why-bootstrapping-works" rel="nofollow">Why Bootstrapping Works?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.stat.auckland.ac.nz/~wild/BootAnim/" rel="nofollow">Good Animation</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://statistics.about.com/od/Applications/a/Example-Of-Bootstrapping.htm" rel="nofollow">Example of Bootstapping</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/14516/understanding-bootstrapping-for-validation-and-model-selection?rq=1" rel="nofollow">Understanding Bootstapping for Validation and Model Selection</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/18348/differences-between-cross-validation-and-bootstrapping-to-estimate-the-predictio" rel="nofollow">Cross Validation vs Bootstrap to estimate prediction error</a>, <a href="http://stats.stackexchange.com/questions/71184/cross-validation-or-bootstrapping-to-evaluate-classification-performance" rel="nofollow">Cross-validation vs .632 bootstrapping to evaluate classification performance</a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-deep">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Deep Learning</h2></a><a id="user-content-deep-learning" class="anchor" aria-label="Permalink: Deep Learning" href="#deep-learning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://course.fast.ai/" rel="nofollow">fast.ai - Practical Deep Learning For Coders</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://course.fast.ai/part2.html" rel="nofollow">fast.ai - Cutting Edge Deep Learning For Coders</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/ChristosChristofidis/awesome-deep-learning">A curated list of awesome Deep Learning tutorials, projects and communities</a></p>
+</li>
+<li>
+<p dir="auto"><strong><a href="https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap/blob/master/README.md">Deep Learning Papers Reading Roadmap</a></strong></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/documentation.html" rel="nofollow">Lots of Deep Learning Resources</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://cs224d.stanford.edu/reports.html" rel="nofollow">Interesting Deep Learning and NLP Projects (Stanford)</a>, <a href="http://cs224d.stanford.edu/" rel="nofollow">Website</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/" rel="nofollow">Core Concepts of Deep Learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://devblogs.nvidia.com/parallelforall/understanding-natural-language-deep-neural-networks-using-torch/" rel="nofollow">Understanding Natural Language with Deep Neural Networks Using Torch</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://ufldl.stanford.edu/tutorial/" rel="nofollow">Stanford Deep Learning Tutorial</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/topic/Deep-Learning/faq" rel="nofollow">Deep Learning FAQs on Quora</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://plus.google.com/communities/112866381580457264725" rel="nofollow">Google+ Deep Learning Page</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/2014/11/22/recent-reddit-amas-about-deep-learning/" rel="nofollow">Recent Reddit AMAs related to Deep Learning</a>, <a href="https://www.reddit.com/r/IAmA/comments/3mdk9v/we_are_google_researchers_working_on_deep/" rel="nofollow">Another AMA</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.kdnuggets.com/2014/05/learn-deep-learning-courses-tutorials-overviews.html" rel="nofollow">Where to Learn Deep Learning?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/" rel="nofollow">Deep Learning nvidia concepts</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/rouseguy/intro2deeplearning">Introduction to Deep Learning Using Python (GitHub)</a>, <a href="https://speakerdeck.com/bargava/introduction-to-deep-learning" rel="nofollow">Good Introduction Slides</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.youtube.com/playlist?list=PLE6Wd9FR--EfW8dtjAuPoTuPcqmOV53Fu" rel="nofollow">Video Lectures Oxford 2015</a>, <a href="http://videolectures.net/deeplearning2015_montreal/" rel="nofollow">Video Lectures Summer School Montreal</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/software_links/" rel="nofollow">Deep Learning Software List</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://karpathy.github.io/neuralnets/" rel="nofollow">Hacker's guide to Neural Nets</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.kdnuggets.com/2015/10/top-arxiv-deep-learning-papers-explained.html" rel="nofollow">Top arxiv Deep Learning Papers explained</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.youtube.com/watch?v=IcOMKXAw5VA" rel="nofollow">Geoff Hinton Youtube Vidoes on Deep Learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/reading-list/" rel="nofollow">Awesome Deep Learning Reading List</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/" rel="nofollow">Deep Learning Comprehensive Website</a>, <a href="http://deeplearning.net/software_links/" rel="nofollow">Software</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/" rel="nofollow">deeplearning Tutorials</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.toptal.com/machine-learning/an-introduction-to-deep-learning-from-perceptrons-to-deep-networks" rel="nofollow">AWESOME! Deep Learning Tutorial</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://alexminnaar.com/deep-learning-basics-neural-networks-backpropagation-and-stochastic-gradient-descent.html" rel="nofollow">Deep Learning Basics</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://medium.com/spidernitt/breaking-down-neural-networks-an-intuitive-approach-to-backpropagation-3b2ff958794c" rel="nofollow">Intuition Behind Backpropagation</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://ufldl.stanford.edu/tutorial/supervised/MultiLayerNeuralNetworks/" rel="nofollow">Stanford Tutorials</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/2976452/whats-is-the-difference-between-train-validation-and-test-set-in-neural-networ" rel="nofollow">Train, Validation &amp; Test in Artificial Neural Networks</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/478947/what-are-some-good-resources-for-learning-about-artificial-neural-networks" rel="nofollow">Artificial Neural Networks Tutorials</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/tagged/neural-network?sort=votes&amp;pageSize=50" rel="nofollow">Neural Networks FAQs on Stack Overflow</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/index.html" rel="nofollow">Deep Learning Tutorials on deeplearning.net</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://neuralnetworksanddeeplearning.com/" rel="nofollow">Neural Networks and Deep Learning Online Book</a></p>
+</li>
+<li>
+<p dir="auto">Neural Machine Translation</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><strong><a href="https://github.com/THUNLP-MT/MT-Reading-List#machine-translation-reading-list">Machine Translation Reading List</a></strong></p>
+</li>
+<li>
+<p dir="auto"><a href="https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-with-gpus/" rel="nofollow">Introduction to Neural Machine Translation with GPUs (part 1)</a>, <a href="https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-2/" rel="nofollow">Part 2</a>, <a href="https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-3/" rel="nofollow">Part 3</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://devblogs.nvidia.com/parallelforall/deep-speech-accurate-speech-recognition-gpu-accelerated-deep-learning/" rel="nofollow">Deep Speech: Accurate Speech Recognition with GPU-Accelerated Deep Learning</a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-frame">
+</a><ul dir="auto">
+<li>
+<p dir="auto">Deep Learning Frameworks</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://fastml.com/torch-vs-theano/" rel="nofollow">Torch vs. Theano</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/compare-dl4j-torch7-pylearn.html" rel="nofollow">dl4j vs. torch7 vs. theano</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.teglor.com/b/deep-learning-libraries-language-cm569/" rel="nofollow">Deep Learning Libraries by Language</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Theano_(software)" rel="nofollow">Theano</a></p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://deeplearning.net/software/theano/" rel="nofollow">Website</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.wildml.com/2015/09/speeding-up-your-neural-network-with-theano-and-the-gpu/" rel="nofollow">Theano Introduction</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://outlace.com/Beginner-Tutorial-Theano/" rel="nofollow">Theano Tutorial</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/software/theano/tutorial/" rel="nofollow">Good Theano Tutorial</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/logreg.html#logreg" rel="nofollow">Logistic Regression using Theano for classifying digits</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/mlp.html#mlp" rel="nofollow">MLP using Theano</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/lenet.html#lenet" rel="nofollow">CNN using Theano</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/rnnslu.html#rnnslu" rel="nofollow">RNNs using Theano</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/lstm.html#lstm" rel="nofollow">LSTM for Sentiment Analysis in Theano</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/rbm.html#rbm" rel="nofollow">RBM using Theano</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/DBN.html#dbn" rel="nofollow">DBNs using Theano</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/lisa-lab/DeepLearningTutorials">All Codes</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/vict0rsch/deep_learning/">Deep Learning Implementation Tutorials - Keras and Lasagne</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto"><a href="http://torch.ch/" rel="nofollow">Torch</a></p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://code.madbits.com/wiki/doku.php" rel="nofollow">Torch ML Tutorial</a>, <a href="https://github.com/torch/tutorials">Code</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://ml.informatik.uni-freiburg.de/_media/teaching/ws1415/presentation_dl_lect3.pdf" rel="nofollow">Intro to Torch</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/chetannaik/learning_torch">Learning Torch GitHub Repo</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/carpedm20/awesome-torch">Awesome-Torch (Repository on GitHub)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/" rel="nofollow">Machine Learning using Torch Oxford Univ</a>, <a href="https://github.com/oxford-cs-ml-2015">Code</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://apaszke.github.io/torch-internals.html" rel="nofollow">Torch Internals Overview</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/torch/torch7/wiki/Cheatsheet">Torch Cheatsheet</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://devblogs.nvidia.com/parallelforall/understanding-natural-language-deep-neural-networks-using-torch/" rel="nofollow">Understanding Natural Language with Deep Neural Networks Using Torch</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">Caffe</p>
+<ul dir="auto">
+<li><a href="https://devblogs.nvidia.com/parallelforall/deep-learning-computer-vision-caffe-cudnn/" rel="nofollow">Deep Learning for Computer Vision with Caffe and cuDNN</a></li>
+</ul>
+</li>
+<li>
+<p dir="auto">TensorFlow</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://tensorflow.org/" rel="nofollow">Website</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/aymericdamien/TensorFlow-Examples">TensorFlow Examples for Beginners</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://web.stanford.edu/class/cs20si/syllabus.html" rel="nofollow">Stanford Tensorflow for Deep Learning Research Course</a></p>
+<ul dir="auto">
+<li><a href="https://github.com/chiphuyen/tf-stanford-tutorials">GitHub Repo</a></li>
+</ul>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/tensorflow/skflow">Simplified Scikit-learn Style Interface to TensorFlow</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/chetannaik/learning_tensorflow">Learning TensorFlow GitHub Repo</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/soumith/convnet-benchmarks/issues/66" data-hovercard-type="issue" data-hovercard-url="/soumith/convnet-benchmarks/issues/66/hovercard">Benchmark TensorFlow GitHub</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/jtoy/awesome-tensorflow">Awesome TensorFlow List</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/BinRoot/TensorFlow-Book">TensorFlow Book</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://blog.mindorks.com/android-tensorflow-machine-learning-example-ff0e9b2654cc" rel="nofollow">Android TensorFlow Machine Learning Example</a></p>
+<ul dir="auto">
+<li><a href="https://github.com/MindorksOpenSource/AndroidTensorFlowMachineLearningExample">GitHub Repo</a></li>
+</ul>
+</li>
+<li>
+<p dir="auto"><a href="https://blog.mindorks.com/creating-custom-model-for-android-using-tensorflow-3f963d270bfb" rel="nofollow">Creating Custom Model For Android Using TensorFlow</a></p>
+<ul dir="auto">
+<li><a href="https://github.com/MindorksOpenSource/AndroidTensorFlowMNISTExample">GitHub Repo</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-feed">
+</a><ul dir="auto">
+<li>
+<p dir="auto">Feed Forward Networks</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://ujjwalkarn.me/2016/08/09/quick-intro-neural-networks/" rel="nofollow">A Quick Introduction to Neural Networks</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.wildml.com/2015/09/implementing-a-neural-network-from-scratch/" rel="nofollow">Implementing a Neural Network from scratch</a>, <a href="https://github.com/dennybritz/nn-from-scratch">Code</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.wildml.com/2015/09/speeding-up-your-neural-network-with-theano-and-the-gpu/" rel="nofollow">Speeding up your Neural Network with Theano and the gpu</a>, <a href="https://github.com/dennybritz/nn-theano">Code</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://takinginitiative.wordpress.com/2008/04/03/basic-neural-network-tutorial-theory/" rel="nofollow">Basic ANN Theory</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/2480650/role-of-bias-in-neural-networks" rel="nofollow">Role of Bias in Neural Networks</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/3345079/estimating-the-number-of-neurons-and-number-of-layers-of-an-artificial-neural-ne" rel="nofollow">Choosing number of hidden layers and nodes</a>,<a href="http://stackoverflow.com/questions/10565868/multi-layer-perceptron-mlp-architecture-criteria-for-choosing-number-of-hidde?lq=1" rel="nofollow">2</a>,<a href="http://stackoverflow.com/questions/9436209/how-to-choose-number-of-hidden-layers-and-nodes-in-neural-network/2#" rel="nofollow">3</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://sudeepraja.github.io/Neural/" rel="nofollow">Backpropagation in Matrix Form</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.ai-junkie.com/ann/evolved/nnt6.html" rel="nofollow">ANN implemented in C++ | AI Junkie</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/15395835/simple-multi-layer-neural-network-implementation" rel="nofollow">Simple Implementation</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.codeproject.com/Articles/16419/AI-Neural-Network-for-beginners-Part-of" rel="nofollow">NN for Beginners</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.autonlab.org/tutorials/neural13.pdf" rel="nofollow">Regression and Classification with NNs (Slides)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.doc.ic.ac.uk/~nd/surprise_96/journal/vol4/cs11/report.html" rel="nofollow">Another Intro</a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-rnn">
+</a><ul dir="auto">
+<li>Recurrent and LSTM Networks
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://github.com/kjw0612/awesome-rnn">awesome-rnn: list of resources (GitHub Repo)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/" rel="nofollow">Recurrent Neural Net Tutorial Part 1</a>, <a href="http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-2-implementing-a-language-model-rnn-with-python-numpy-and-theano/" rel="nofollow">Part 2</a>, <a href="http://www.wildml.com/2015/10/recurrent-neural-networks-tutorial-part-3-backpropagation-through-time-and-vanishing-gradients/" rel="nofollow">Part 3</a>, <a href="https://github.com/dennybritz/rnn-tutorial-rnnlm/">Code</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/" rel="nofollow">NLP RNN Representations</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://karpathy.github.io/2015/05/21/rnn-effectiveness/" rel="nofollow">The Unreasonable effectiveness of RNNs</a>, <a href="https://github.com/karpathy/char-rnn">Torch Code</a>, <a href="https://gist.github.com/karpathy/d4dee566867f8291f086">Python Code</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/recurrentnetwork.html" rel="nofollow">Intro to RNN</a>, <a href="http://deeplearning4j.org/lstm.html" rel="nofollow">LSTM</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://hackaday.com/2015/10/15/73-computer-scientists-created-a-neural-net-and-you-wont-believe-what-happened-next/" rel="nofollow">An application of RNN</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://svail.github.io/" rel="nofollow">Optimizing RNN Performance</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://outlace.com/Simple-Recurrent-Neural-Network/" rel="nofollow">Simple RNN</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://larseidnes.com/2015/10/13/auto-generating-clickbait-with-recurrent-neural-networks/" rel="nofollow">Auto-Generating Clickbait with RNN</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.slideshare.net/indicods/general-sequence-learning-with-recurrent-neural-networks-for-next-ml" rel="nofollow">Sequence Learning using RNN (Slides)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://emnlp2014.org/papers/pdf/EMNLP2014179.pdf" rel="nofollow">Machine Translation using RNN (Paper)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/MattVitelli/GRUV">Music generation using RNNs (Keras)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://neuralniche.com/post/tutorial/" rel="nofollow">Using RNN to create on-the-fly dialogue (Keras)</a></p>
+</li>
+<li>
+<p dir="auto">Long Short Term Memory (LSTM)</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://colah.github.io/posts/2015-08-Understanding-LSTMs/" rel="nofollow">Understanding LSTM Networks</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://apaszke.github.io/lstm-explained.html" rel="nofollow">LSTM explained</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/lstm.html" rel="nofollow">Beginner’s Guide to LSTM</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.wildml.com/2015/10/recurrent-neural-network-tutorial-part-4-implementing-a-grulstm-rnn-with-python-and-theano/" rel="nofollow">Implementing LSTM from scratch</a>, <a href="https://github.com/dennybritz/rnn-tutorial-gru-lstm">Python/Theano code</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/karpathy/char-rnn">Torch Code for character-level language models using LSTM</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/apaszke/kaggle-grasp-and-lift">LSTM for Kaggle EEG Detection competition (Torch Code)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/lstm.html#lstm" rel="nofollow">LSTM for Sentiment Analysis in Theano</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://avisingh599.github.io/deeplearning/visual-qa/" rel="nofollow">Deep Learning for Visual Q&amp;A | LSTM | CNN</a>, <a href="https://github.com/avisingh599/visual-qa">Code</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://googleresearch.blogspot.in/2015/11/computer-respond-to-this-email.html" rel="nofollow">Computer Responds to email using LSTM | Google</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://googleresearch.blogspot.ch/2015/09/google-voice-search-faster-and-more.html" rel="nofollow">LSTM dramatically improves Google Voice Search</a>, <a href="http://deeplearning.net/2015/09/30/long-short-term-memory-dramatically-improves-google-voice-etc-now-available-to-a-billion-users/" rel="nofollow">Another Article</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://devblogs.nvidia.com/parallelforall/understanding-natural-language-deep-neural-networks-using-torch/" rel="nofollow">Understanding Natural Language with LSTM Using Torch</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/abhshkdz/neural-vqa">Torch code for Visual Question Answering using a CNN+LSTM model</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition/">LSTM for Human Activity Recognition</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">Gated Recurrent Units (GRU)</p>
+<ul dir="auto">
+<li><a href="http://www.wildml.com/2015/10/recurrent-neural-network-tutorial-part-4-implementing-a-grulstm-rnn-with-python-and-theano/" rel="nofollow">LSTM vs GRU</a></li>
+</ul>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/guillaume-chevalier/seq2seq-signal-prediction">Time series forecasting with Sequence-to-Sequence (seq2seq) rnn models</a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-rnn2">
+</a><ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Recursive_neural_network" rel="nofollow">Recursive Neural Network (not Recurrent)</a></p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/recursiveneuraltensornetwork.html" rel="nofollow">Recursive Neural Tensor Network (RNTN)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/zh-sentiment_analysis_word2vec.html" rel="nofollow">word2vec, DBN, RNTN for Sentiment Analysis </a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-rbm">
+</a><ul dir="auto">
+<li>
+<p dir="auto">Restricted Boltzmann Machine</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/restrictedboltzmannmachine.html" rel="nofollow">Beginner's Guide about RBMs</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/rbm.html" rel="nofollow">Another Good Tutorial</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://blog.echen.me/2011/07/18/introduction-to-restricted-boltzmann-machines/" rel="nofollow">Introduction to RBMs</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.cs.toronto.edu/~hinton/absps/guideTR.pdf" rel="nofollow">Hinton's Guide to Training RBMs</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/zachmayer/rbm">RBMs in R</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/deepbeliefnetwork.html" rel="nofollow">Deep Belief Networks Tutorial</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/zh-sentiment_analysis_word2vec.html" rel="nofollow">word2vec, DBN, RNTN for Sentiment Analysis </a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-auto">
+</a><ul dir="auto">
+<li>
+<p dir="auto">Autoencoders: Unsupervised (applies BackProp after setting target = input)</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://web.stanford.edu/class/cs294a/sparseAutoencoder.pdf" rel="nofollow">Andrew Ng Sparse Autoencoders pdf</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/deepautoencoder.html" rel="nofollow">Deep Autoencoders Tutorial</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/dA.html" rel="nofollow">Denoising Autoencoders</a>, <a href="http://deeplearning.net/tutorial/code/dA.py" rel="nofollow">Theano Code</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning.net/tutorial/SdA.html#sda" rel="nofollow">Stacked Denoising Autoencoders</a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-cnn">
+</a><ul dir="auto">
+<li>
+<p dir="auto">Convolutional Neural Networks</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/" rel="nofollow">An Intuitive Explanation of Convolutional Neural Networks</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/kjw0612/awesome-deep-vision">Awesome Deep Vision: List of Resources (GitHub)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/convolutionalnets.html" rel="nofollow">Intro to CNNs</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/" rel="nofollow">Understanding CNN for NLP</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://vision.stanford.edu/teaching/cs231n/" rel="nofollow">Stanford Notes</a>, <a href="http://cs231n.github.io/" rel="nofollow">Codes</a>, <a href="https://github.com/cs231n/cs231n.github.io">GitHub</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://cs.stanford.edu/people/karpathy/convnetjs/" rel="nofollow">JavaScript Library (Browser Based) for CNNs</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://danielnouri.org/notes/2014/12/17/using-convolutional-neural-nets-to-detect-facial-keypoints-tutorial/" rel="nofollow">Using CNNs to detect facial keypoints</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://engineeringblog.yelp.com/2015/10/how-we-use-deep-learning-to-classify-business-photos-at-yelp.html" rel="nofollow">Deep learning to classify business photos at Yelp</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://blog.kaggle.com/2014/12/22/convolutional-nets-and-cifar-10-an-interview-with-yan-lecun/" rel="nofollow">Interview with Yann LeCun | Kaggle</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.cs.nyu.edu/~fergus/papers/zeilerECCV2014.pdf" rel="nofollow">Visualising and Understanding CNNs</a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-nrl">
+</a><ul dir="auto">
+<li>
+<p dir="auto">Network Representation Learning</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://github.com/benedekrozemberczki/awesome-graph-embedding">Awesome Graph Embedding</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/chihming/awesome-network-embedding">Awesome Network Embedding</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/thunlp">Network Representation Learning Papers</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/thunlp/KRLPapers">Knowledge Representation Learning Papers</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/naganandy/graph-based-deep-learning-literature">Graph Based Deep Learning Literature</a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-nlp">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Natural Language Processing</h2></a><a id="user-content-natural-language-processing" class="anchor" aria-label="Permalink: Natural Language Processing" href="#natural-language-processing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://github.com/edobashira/speech-language-processing">A curated list of speech and natural language processing resources</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://devblogs.nvidia.com/parallelforall/understanding-natural-language-deep-neural-networks-using-torch/" rel="nofollow">Understanding Natural Language with Deep Neural Networks Using Torch</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://michaelerasm.us/post/tf-idf-in-10-minutes/" rel="nofollow">tf-idf explained</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://cs224d.stanford.edu/reports.html" rel="nofollow">Interesting Deep Learning NLP Projects Stanford</a>, <a href="http://cs224d.stanford.edu/" rel="nofollow">Website</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://nlp.stanford.edu/" rel="nofollow">The Stanford NLP Group</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://static.googleusercontent.com/media/research.google.com/en/us/pubs/archive/35671.pdf" rel="nofollow">NLP from Scratch | Google Paper</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://graph-ssl.wdfiles.com/local--files/blog%3A_start/graph_ssl_acl12_tutorial_slides_final.pdf" rel="nofollow">Graph Based Semi Supervised Learning for NLP</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Bag-of-words_model" rel="nofollow">Bag of Words</a></p>
+<ul dir="auto">
+<li><a href="http://fastml.com/classifying-text-with-bag-of-words-a-tutorial/" rel="nofollow">Classification text with Bag of Words</a></li>
+</ul>
+</li>
+</ul>
+<a name="user-content-topic">
+</a><ul dir="auto">
+<li>Topic Modeling
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Topic_model" rel="nofollow">Topic Modeling Wikipedia</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.cs.columbia.edu/~blei/papers/Blei2012.pdf" rel="nofollow"><strong>Probabilistic Topic Models Princeton PDF</strong></a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation" rel="nofollow">LDA Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Latent_semantic_analysis" rel="nofollow">LSA Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Probabilistic_latent_semantic_analysis" rel="nofollow">Probabilistic LSA Wikipedia</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/What-is-a-good-explanation-of-Latent-Dirichlet-Allocation" rel="nofollow">What is a good explanation of Latent Dirichlet Allocation (LDA)?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://blog.echen.me/2011/08/22/introduction-to-latent-dirichlet-allocation/" rel="nofollow"><strong>Introduction to LDA</strong></a>, <a href="http://confusedlanguagetech.blogspot.in/2012/07/jordan-boyd-graber-and-philip-resnik.html" rel="nofollow">Another good explanation</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.matthewjockers.net/2011/09/29/the-lda-buffet-is-now-open-or-latent-dirichlet-allocation-for-english-majors/" rel="nofollow">The LDA Buffet - Intuitive Explanation</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://medium.com/@lettier/how-does-lda-work-ill-explain-using-emoji-108abf40fa7d" rel="nofollow">Your Guide to Latent Dirichlet Allocation (LDA)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/Whats-the-difference-between-Latent-Semantic-Indexing-LSI-and-Latent-Dirichlet-Allocation-LDA" rel="nofollow">Difference between LSI and LDA</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.cs.princeton.edu/~blei/papers/BleiNgJordan2003.pdf" rel="nofollow">Original LDA Paper</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://datascience.stackexchange.com/questions/199/what-does-the-alpha-and-beta-hyperparameters-contribute-to-in-latent-dirichlet-a" rel="nofollow">alpha and beta in LDA</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/What-is-an-intuitive-explanation-of-the-Dirichlet-distribution" rel="nofollow">Intuitive explanation of the Dirichlet distribution</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://cran.r-project.org/web/packages/topicmodels/vignettes/topicmodels.pdf" rel="nofollow">topicmodels: An R Package for Fitting Topic Models</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://tedunderwood.com/2012/04/07/topic-modeling-made-just-simple-enough/" rel="nofollow">Topic modeling made just simple enough</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://alexminnaar.com/online-latent-dirichlet-allocation-the-best-option-for-topic-modeling-with-large-data-sets.html" rel="nofollow">Online LDA</a>, <a href="http://alexminnaar.com/distributed-online-latent-dirichlet-allocation-with-apache-spark.html" rel="nofollow">Online LDA with Spark</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://alexminnaar.com/latent-dirichlet-allocation-in-scala-part-i-the-theory.html" rel="nofollow">LDA in Scala</a>, <a href="http://alexminnaar.com/latent-dirichlet-allocation-in-scala-part-ii-the-code.html" rel="nofollow">Part 2</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://alexisperrier.com/nlp/2015/09/16/segmentation_twitter_timelines_lda_vs_lsa.html" rel="nofollow">Segmentation of Twitter Timelines via Topic Modeling</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://alexperrier.github.io/jekyll/update/2015/09/04/topic-modeling-of-twitter-followers.html" rel="nofollow">Topic Modeling of Twitter Followers</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/ArtificiAI/Multilingual-Latent-Dirichlet-Allocation-LDA">Multilingual Latent Dirichlet Allocation (LDA)</a>. (<a href="https://github.com/ArtificiAI/Multilingual-Latent-Dirichlet-Allocation-LDA/blob/master/Multilingual-LDA-Pipeline-Tutorial.ipynb">Tutorial here</a>)</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/larsmaaloee/deep-belief-nets-for-topic-modeling">Deep Belief Nets for Topic Modeling</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.cs.cmu.edu/~rajarshd/papers/acl2015.pdf" rel="nofollow">Gaussian LDA for Topic Models with Word Embeddings</a></p>
+</li>
+<li>
+<p dir="auto">Python</p>
+<ul dir="auto">
+<li><a href="https://github.com/arongdari/topic-model-lecture-note">Series of lecture notes for probabilistic topic models written in ipython notebook</a></li>
+<li><a href="https://github.com/arongdari/python-topic-model">Implementation of various topic models in Python</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-word2vec">
+</a><ul dir="auto">
+<li>
+<p dir="auto">word2vec</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://code.google.com/archive/p/word2vec" rel="nofollow">Google word2vec</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Bag-of-words_model" rel="nofollow">Bag of Words Model Wiki</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://rare-technologies.com/word2vec-tutorial/" rel="nofollow">word2vec Tutorial</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://homepages.inf.ed.ac.uk/ballison/pdf/lrec_skipgrams.pdf" rel="nofollow">A closer look at Skip Gram Modeling</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://alexminnaar.com/word2vec-tutorial-part-i-the-skip-gram-model.html" rel="nofollow">Skip Gram Model Tutorial</a>, <a href="http://alexminnaar.com/word2vec-tutorial-part-ii-the-continuous-bag-of-words-model.html" rel="nofollow">CBoW Model</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.kaggle.com/c/word2vec-nlp-tutorial/details/part-2-word-vectors" rel="nofollow">Word Vectors Kaggle Tutorial Python</a>, <a href="https://www.kaggle.com/c/word2vec-nlp-tutorial/details/part-3-more-fun-with-word-vectors" rel="nofollow">Part 2</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://rare-technologies.com/making-sense-of-word2vec/" rel="nofollow">Making sense of word2vec</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/word2vec.html" rel="nofollow">word2vec explained on deeplearning4j</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/How-does-word2vec-work" rel="nofollow">Quora word2vec</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/What-are-the-continuous-bag-of-words-and-skip-gram-architectures-in-laymans-terms" rel="nofollow">Other Quora Resources</a>, <a href="https://www.quora.com/What-is-the-difference-between-the-Bag-of-Words-model-and-the-Continuous-Bag-of-Words-model" rel="nofollow">2</a>, <a href="https://www.quora.com/Is-skip-gram-negative-sampling-better-than-CBOW-NS-for-word2vec-If-so-why" rel="nofollow">3</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://deeplearning4j.org/zh-sentiment_analysis_word2vec.html" rel="nofollow">word2vec, DBN, RNTN for Sentiment Analysis </a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">Text Clustering</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/8196371/how-clustering-works-especially-string-clustering" rel="nofollow">How string clustering works</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Levenshtein_distance" rel="nofollow">Levenshtein distance for measuring the difference between two sequences</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/21511801/text-clustering-with-levenshtein-distances" rel="nofollow">Text clustering with Levenshtein distances</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">Text Classification</p>
+<ul dir="auto">
+<li><a href="http://fastml.com/classifying-text-with-bag-of-words-a-tutorial/" rel="nofollow">Classification Text with Bag of Words</a></li>
+</ul>
+</li>
+<li>
+<p dir="auto">Named Entity Recognitation</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://nlp.stanford.edu/software/CRF-NER.shtml" rel="nofollow">Stanford Named Entity Recognizer (NER)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://towardsdatascience.com/named-entity-recognition-applications-and-use-cases-acdbf57d595e" rel="nofollow">Named Entity Recognition: Applications and Use Cases- Towards Data Science</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto"><a href="http://blog.dennybritz.com/2015/09/11/reimagining-language-learning-with-nlp-and-reinforcement-learning/" rel="nofollow">Language learning with NLP and reinforcement learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.kaggle.com/c/word2vec-nlp-tutorial/details/part-1-for-beginners-bag-of-words" rel="nofollow">Kaggle Tutorial Bag of Words and Word vectors</a>, <a href="https://www.kaggle.com/c/word2vec-nlp-tutorial/details/part-2-word-vectors" rel="nofollow">Part 2</a>, <a href="https://www.kaggle.com/c/word2vec-nlp-tutorial/details/part-3-more-fun-with-word-vectors" rel="nofollow">Part 3</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://gigadom.wordpress.com/2015/10/02/natural-language-processing-what-would-shakespeare-say/" rel="nofollow">What would Shakespeare say (NLP Tutorial)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://homepages.inf.ed.ac.uk/ballison/pdf/lrec_skipgrams.pdf" rel="nofollow">A closer look at Skip Gram Modeling</a></p>
+</li>
+</ul>
+<a name="user-content-vision">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Computer Vision</h2></a><a id="user-content-computer-vision" class="anchor" aria-label="Permalink: Computer Vision" href="#computer-vision"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://github.com/jbhuang0604/awesome-computer-vision">Awesome computer vision (github)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/kjw0612/awesome-deep-vision">Awesome deep vision (github)</a></p>
+</li>
+</ul>
+<a name="user-content-svm">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Support Vector Machine</h2></a><a id="user-content-support-vector-machine" class="anchor" aria-label="Permalink: Support Vector Machine" href="#support-vector-machine"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/tagged/svm" rel="nofollow">Highest Voted Questions about SVMs on Cross Validated</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/3947/help-me-understand-support-vector-machines" rel="nofollow">Help me Understand SVMs!</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/What-does-support-vector-machine-SVM-mean-in-laymans-terms" rel="nofollow">SVM in Layman's terms</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/23391/how-does-a-support-vector-machine-svm-work" rel="nofollow">How does SVM Work | Comparisons</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://alex.smola.org/papers/2003/SmoSch03b.pdf" rel="nofollow">A tutorial on SVMs</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.csie.ntu.edu.tw/~cjlin/papers/guide/guide.pdf" rel="nofollow">Practical Guide to SVC</a>, <a href="http://www.csie.ntu.edu.tw/~cjlin/talks/freiburg.pdf" rel="nofollow">Slides</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.statsoft.com/Textbook/Support-Vector-Machines" rel="nofollow">Introductory Overview of SVMs</a></p>
+</li>
+<li>
+<p dir="auto">Comparisons</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/6699222/support-vector-machines-better-than-artificial-neural-networks-in-which-learn?rq=1" rel="nofollow">SVMs &gt; ANNs</a>, <a href="http://stackoverflow.com/questions/11632516/what-are-advantages-of-artificial-neural-networks-over-support-vector-machines" rel="nofollow">ANNs &gt; SVMs</a>, <a href="http://www.svms.org/anns.html" rel="nofollow">Another Comparison</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/57438/why-is-svm-not-so-good-as-decision-tree-on-the-same-data" rel="nofollow">Trees &gt; SVMs</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/43996/kernel-logistic-regression-vs-svm" rel="nofollow">Kernel Logistic Regression vs SVM</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/58684/regularized-logistic-regression-and-support-vector-machine" rel="nofollow">Logistic Regression vs SVM</a>, <a href="http://stats.stackexchange.com/questions/95340/svm-v-s-logistic-regression" rel="nofollow">2</a>, <a href="https://www.quora.com/Support-Vector-Machines/What-is-the-difference-between-Linear-SVMs-and-Logistic-Regression" rel="nofollow">3</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto"><a href="http://pages.cs.wisc.edu/~swright/talks/sjw-complearning.pdf" rel="nofollow">Optimization Algorithms in Support Vector Machines</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/2179/variable-importance-from-svm" rel="nofollow">Variable Importance from SVM</a></p>
+</li>
+<li>
+<p dir="auto">Software</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://www.csie.ntu.edu.tw/~cjlin/libsvm/" rel="nofollow">LIBSVM</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://cbio.ensmp.fr/~jvert/svn/tutorials/practical/svmbasic/svmbasic_notes.pdf" rel="nofollow">Intro to SVM in R</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">Kernels</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://www.quora.com/What-are-Kernels-in-Machine-Learning-and-SVM" rel="nofollow">What are Kernels in ML and SVM?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/Support-Vector-Machines/What-is-the-intuition-behind-Gaussian-kernel-in-SVM" rel="nofollow">Intuition Behind Gaussian Kernel in SVMs?</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">Probabilities post SVM</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://www.csie.ntu.edu.tw/~htlin/paper/doc/plattprob.pdf" rel="nofollow">Platt's Probabilistic Outputs for SVM</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Platt_scaling" rel="nofollow">Platt Calibration Wiki</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/5196/why-use-platts-scaling" rel="nofollow">Why use Platts Scaling</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://fastml.com/classifier-calibration-with-platts-scaling-and-isotonic-regression/" rel="nofollow">Classifier Classification with Platt's Scaling</a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-rl">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Reinforcement Learning</h2></a><a id="user-content-reinforcement-learning" class="anchor" aria-label="Permalink: Reinforcement Learning" href="#reinforcement-learning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://github.com/aikorea/awesome-rl">Awesome Reinforcement Learning (GitHub)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://outlace.com/Reinforcement-Learning-Part-1/" rel="nofollow">RL Tutorial Part 1</a>, <a href="http://outlace.com/Reinforcement-Learning-Part-2/" rel="nofollow">Part 2</a></p>
+</li>
+</ul>
+<a name="user-content-dt">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Decision Trees</h2></a><a id="user-content-decision-trees" class="anchor" aria-label="Permalink: Decision Trees" href="#decision-trees"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Decision_tree_learning" rel="nofollow">Wikipedia Page - Lots of Good Info</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/tagged/cart" rel="nofollow">FAQs about Decision Trees</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://statistical-research.com/index.php/2013/04/29/a-brief-tour-of-the-trees-and-forests/" rel="nofollow">Brief Tour of Trees and Forests</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.statmethods.net/advstats/cart.html" rel="nofollow">Tree Based Models in R</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.aihorizon.com/essays/generalai/decision_trees.htm" rel="nofollow">How Decision Trees work?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/1292/what-is-the-weak-side-of-decision-trees" rel="nofollow">Weak side of Decision Trees</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.ise.bgu.ac.il/faculty/liorr/hbchap9.pdf" rel="nofollow">Thorough Explanation and different algorithms</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/1859554/what-is-entropy-and-information-gain" rel="nofollow">What is entropy and information gain in the context of building decision trees?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.slideshare.net/pierluca.lanzi/machine-learning-and-data-mining-11-decision-trees" rel="nofollow">Slides Related to Decision Trees</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/96025/how-do-decision-tree-learning-algorithms-deal-with-missing-values-under-the-hoo" rel="nofollow">How do decision tree learning algorithms deal with missing values?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.salford-systems.com/videos/tutorials/tips-and-tricks/using-surrogates-to-improve-datasets-with-missing-values" rel="nofollow">Using Surrogates to Improve Datasets with Missing Values</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.mindtools.com/dectree.html" rel="nofollow">Good Article</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/12187/are-decision-trees-almost-always-binary-trees" rel="nofollow">Are decision trees almost always binary trees?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Pruning_(decision_trees)" rel="nofollow">Pruning Decision Trees</a>, <a href="https://en.wikipedia.org/wiki/Grafting_(decision_trees)" rel="nofollow">Grafting of Decision Trees</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/6581/what-is-deviance-specifically-in-cart-rpart" rel="nofollow">What is Deviance in context of Decision Trees?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://vooban.com/en/tips-articles-geek-stuff/discover-structure-behind-data-with-decision-trees/" rel="nofollow">Discover structure behind data with decision trees</a> - Grow and plot a decision tree to automatically figure out hidden rules in your data</p>
+</li>
+<li>
+<p dir="auto">Comparison of Different Algorithms</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/12140/conditional-inference-trees-vs-traditional-decision-trees" rel="nofollow">CART vs CTREE</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://stackoverflow.com/questions/9979461/different-decision-tree-algorithms-with-comparison-of-complexity-or-performance" rel="nofollow">Comparison of complexity or performance</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/61230/chaid-vs-crt-or-cart" rel="nofollow">CHAID vs CART</a> , <a href="http://www.bzst.com/2006/10/classification-trees-cart-vs-chaid.html" rel="nofollow">CART vs CHAID</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.ftpress.com/articles/article.aspx?p=2248639&amp;seqNum=11" rel="nofollow">Good Article on comparison</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">CART</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Recursive_partitioning" rel="nofollow">Recursive Partitioning Wikipedia</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://documents.software.dell.com/Statistics/Textbook/Classification-and-Regression-Trees" rel="nofollow">CART Explained</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/6478/how-to-measure-rank-variable-importance-when-using-cart-specifically-using" rel="nofollow">How to measure/rank “variable importance” when using CART?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/15318409/how-to-prune-a-tree-in-r" rel="nofollow">Pruning a Tree in R</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/4356/does-rpart-use-multivariate-splits-by-default" rel="nofollow">Does rpart use multivariate splits by default?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/tagged/rpart" rel="nofollow">FAQs about Recursive Partitioning</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">CTREE</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://cran.r-project.org/web/packages/party/party.pdf" rel="nofollow">party package in R</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/13772715/show-volume-in-each-node-using-ctree-plot-in-r" rel="nofollow">Show volumne in each node using ctree in R</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/8675664/how-to-extract-tree-structure-from-ctree-function" rel="nofollow">How to extract tree structure from ctree function?</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">CHAID</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/CHAID" rel="nofollow">Wikipedia Artice on CHAID</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://smartdrill.com/Introduction-to-CHAID.html" rel="nofollow">Basic Introduction to CHAID</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.statsoft.com/Textbook/CHAID-Analysis" rel="nofollow">Good Tutorial on CHAID</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">MARS</p>
+<ul dir="auto">
+<li><a href="https://en.wikipedia.org/wiki/Multivariate_adaptive_regression_splines" rel="nofollow">Wikipedia Article on MARS</a></li>
+</ul>
+</li>
+<li>
+<p dir="auto">Probabilistic Decision Trees</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://www.stats.org.uk/bayesian/Jordan.pdf" rel="nofollow">Bayesian Learning in Probabilistic Decision Trees</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://people.stern.nyu.edu/adamodar/pdfiles/papers/probabilistic.pdf" rel="nofollow">Probabilistic Trees Research Paper</a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-rf">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Random Forest / Bagging</h2></a><a id="user-content-random-forest--bagging" class="anchor" aria-label="Permalink: Random Forest / Bagging" href="#random-forest--bagging"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://github.com/kjw0612/awesome-random-forest">Awesome Random Forest (GitHub)**</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.kaggle.com/forums/f/15/kaggle-forum/t/4092/how-to-tune-rf-parameters-in-practice" rel="nofollow">How to tune RF parameters in practice?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/12605/measures-of-variable-importance-in-random-forests" rel="nofollow">Measures of variable importance in random forests</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/13869/compare-r-squared-from-two-different-random-forest-models" rel="nofollow">Compare R-squared from two different Random Forest models</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://stat.ethz.ch/education/semesters/ss2012/ams/slides/v10.2.pdf" rel="nofollow">OOB Estimate Explained | RF vs LDA</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.jstatsoft.org/index.php/jss/article/view/v050i11" rel="nofollow">Evaluating Random Forests for Survival Analysis Using Prediction Error Curve</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/98953/why-doesnt-random-forest-handle-missing-values-in-predictors" rel="nofollow">Why doesn't Random Forest handle missing values in predictors?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/8370455/how-to-build-random-forests-in-r-with-missing-na-values" rel="nofollow">How to build random forests in R with missing (NA) values?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/tagged/random-forest" rel="nofollow">FAQs about Random Forest</a>, <a href="http://stackoverflow.com/questions/tagged/random-forest" rel="nofollow">More FAQs</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/21152/obtaining-knowledge-from-a-random-forest" rel="nofollow">Obtaining knowledge from a random forest</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stackoverflow.com/questions/20537186/getting-predictions-after-rfimpute" rel="nofollow">Some Questions for R implementation</a>, <a href="http://stats.stackexchange.com/questions/81609/whether-preprocessing-is-needed-before-prediction-using-finalmodel-of-randomfore" rel="nofollow">2</a>, <a href="http://stackoverflow.com/questions/17059432/random-forest-package-in-r-shows-error-during-prediction-if-there-are-new-fact" rel="nofollow">3</a></p>
+</li>
+</ul>
+<a name="user-content-gbm">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Boosting</h2></a><a id="user-content-boosting" class="anchor" aria-label="Permalink: Boosting" href="#boosting"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://www.datasciencecentral.com/profiles/blogs/boosting-algorithms-for-better-predictions" rel="nofollow">Boosting for Better Predictions</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Boosting_(machine_learning)" rel="nofollow">Boosting Wikipedia Page</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://homes.cs.washington.edu/~tqchen/pdf/BoostedTree.pdf" rel="nofollow">Introduction to Boosted Trees | Tianqi Chen</a></p>
+</li>
+<li>
+<p dir="auto">Gradient Boosting Machine</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Gradient_boosting" rel="nofollow">Gradiet Boosting Wiki</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/25748/what-are-some-useful-guidelines-for-gbm-parameters" rel="nofollow">Guidelines for GBM parameters in R</a>, <a href="http://stats.stackexchange.com/questions/35984/strategy-to-set-the-gbm-parameters" rel="nofollow">Strategy to set parameters</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/16501/what-does-interaction-depth-mean-in-gbm" rel="nofollow">Meaning of Interaction Depth</a>, <a href="http://stats.stackexchange.com/questions/16501/what-does-interaction-depth-mean-in-gbm" rel="nofollow">2</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/30645/role-of-n-minobsinnode-parameter-of-gbm-in-r" rel="nofollow">Role of n.minobsinnode parameter of GBM in R</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.slideshare.net/mark_landry/gbm-package-in-r" rel="nofollow">GBM in R</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/tags/gbm/hot" rel="nofollow">FAQs about GBM</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.kaggle.com/c/higgs-boson/forums/t/9497/r-s-gbm-vs-python-s-xgboost" rel="nofollow">GBM vs xgboost</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">xgboost</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://www.kaggle.com/khozzy/rossmann-store-sales/xgboost-parameter-tuning-template/log" rel="nofollow">xgboost tuning kaggle</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.kaggle.com/c/otto-group-product-classification-challenge/forums/t/13012/question-to-experienced-kagglers-and-anyone-who-wants-to-take-a-shot/68296#post68296" rel="nofollow">xgboost vs gbm</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.kaggle.com/c/higgs-boson/forums/t/10335/xgboost-post-competition-survey" rel="nofollow">xgboost survey</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://education.parrotprediction.teachable.com/courses/practical-xgboost-in-python" rel="nofollow">Practical XGBoost in Python online course (free)</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">AdaBoost</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/AdaBoost" rel="nofollow">AdaBoost Wiki</a>, <a href="https://gist.github.com/tristanwietsma/5486024">Python Code</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://hamzehal.blogspot.com/2014/06/adaboost-sparse-input-support.html" rel="nofollow">AdaBoost Sparse Input Support</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://cran.r-project.org/web/packages/adabag/adabag.pdf" rel="nofollow">adaBag R package</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://math.mit.edu/~rothvoss/18.304.3PM/Presentations/1-Eric-Boosting304FinalRpdf.pdf" rel="nofollow">Tutorial</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p dir="auto">CatBoost</p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://catboost.ai/docs/" rel="nofollow">CatBoost Documentation</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://catboost.ai/#benchmark" rel="nofollow">Benchmarks</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/catboost/tutorials">Tutorial</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/catboost">GitHub Project</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://towardsdatascience.com/catboost-vs-light-gbm-vs-xgboost-5f93620723db" rel="nofollow">CatBoost vs. Light GBM vs. XGBoost</a></p>
+</li>
+</ul>
+</li>
+</ul>
+<a name="user-content-ensem">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Ensembles</h2></a><a id="user-content-ensembles" class="anchor" aria-label="Permalink: Ensembles" href="#ensembles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Ensemble_learning" rel="nofollow">Wikipedia Article on Ensemble Learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://mlwave.com/kaggle-ensembling-guide/" rel="nofollow">Kaggle Ensembling Guide</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.overkillanalytics.net/more-is-always-better-the-power-of-simple-ensembles/" rel="nofollow">The Power of Simple Ensembles</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://machine-learning.martinsewell.com/ensembles/" rel="nofollow">Ensemble Learning Intro</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/springerEBR09.pdf" rel="nofollow">Ensemble Learning Paper</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://amunategui.github.io/blending-models/" rel="nofollow">Ensembling models with R</a>, <a href="http://stats.stackexchange.com/questions/26790/ensembling-regression-models" rel="nofollow">Ensembling Regression Models in R</a>, <a href="http://www.vikparuchuri.com/blog/intro-to-ensemble-learning-in-r/" rel="nofollow">Intro to Ensembles in R</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/27361/stacking-ensembling-models-with-caret" rel="nofollow">Ensembling Models with caret</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/18891/bagging-boosting-and-stacking-in-machine-learning" rel="nofollow">Bagging vs Boosting vs Stacking</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.kaggle.com/c/afsis-soil-properties/forums/t/10391/best-ensemble-references" rel="nofollow">Good Resources | Kaggle Africa Soil Property Prediction</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.chioka.in/which-is-better-boosting-or-bagging/" rel="nofollow">Boosting vs Bagging</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/32703/resources-for-learning-how-to-implement-ensemble-methods" rel="nofollow">Resources for learning how to implement ensemble methods</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/21502/how-are-classifications-merged-in-an-ensemble-classifier" rel="nofollow">How are classifications merged in an ensemble classifier?</a></p>
+</li>
+</ul>
+<a name="user-content-stack">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Stacking Models</h2></a><a id="user-content-stacking-models" class="anchor" aria-label="Permalink: Stacking Models" href="#stacking-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://www.chioka.in/stacking-blending-and-stacked-generalization/" rel="nofollow">Stacking, Blending and Stacked Generalization</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://machine-learning.martinsewell.com/ensembles/stacking/" rel="nofollow">Stacked Generalization (Stacking)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.ijcai.org/Proceedings/97-2/011.pdf" rel="nofollow">Stacked Generalization: when does it work?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.56.1533&amp;rep=rep1&amp;type=pdf" rel="nofollow">Stacked Generalization Paper</a></p>
+</li>
+</ul>
+<a name="user-content-vc">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Vapnik–Chervonenkis Dimension</h2></a><a id="user-content-vapnikchervonenkis-dimension" class="anchor" aria-label="Permalink: Vapnik–Chervonenkis Dimension" href="#vapnikchervonenkis-dimension"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/VC_dimension" rel="nofollow">Wikipedia article on VC Dimension</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.quora.com/Explain-VC-dimension-and-shattering-in-lucid-Way" rel="nofollow">Intuitive Explanantion of VC Dimension</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.youtube.com/watch?v=puDzy2XmR5c" rel="nofollow">Video explaining VC Dimension</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.svms.org/vc-dimension/" rel="nofollow">Introduction to VC Dimension</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/tagged/vc-dimension" rel="nofollow">FAQs about VC Dimension</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/78076/do-ensemble-techniques-increase-vc-dimension" rel="nofollow">Do ensemble techniques increase VC-dimension?</a></p>
+</li>
+</ul>
+<a name="user-content-bayes">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Bayesian Machine Learning</h2></a><a id="user-content-bayesian-machine-learning" class="anchor" aria-label="Permalink: Bayesian Machine Learning" href="#bayesian-machine-learning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers">Bayesian Methods for Hackers (using pyMC)</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://videolectures.net/bark08_ghahramani_samlbb/" rel="nofollow">Should all Machine Learning be Bayesian?</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.iro.umontreal.ca/~bengioy/cifar/NCAP2014-summerschool/slides/Ryan_adams_140814_bayesopt_ncap.pdf" rel="nofollow">Tutorial on Bayesian Optimisation for Machine Learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://blog.shakirm.com/2015/10/bayesian-reasoning-and-deep-learning/" rel="nofollow">Bayesian Reasoning and Deep Learning</a>, <a href="http://blog.shakirm.com/wp-content/uploads/2015/10/Bayes_Deep.pdf" rel="nofollow">Slides</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://greenteapress.com/wp/think-bayes/" rel="nofollow">Bayesian Statistics Made Simple</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python">Kalman &amp; Bayesian Filters in Python</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Markov_chain" rel="nofollow">Markov Chain Wikipedia Page</a></p>
+</li>
+</ul>
+<a name="user-content-semi">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Semi Supervised Learning</h2></a><a id="user-content-semi-supervised-learning" class="anchor" aria-label="Permalink: Semi Supervised Learning" href="#semi-supervised-learning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://en.wikipedia.org/wiki/Semi-supervised_learning" rel="nofollow">Wikipedia article on Semi Supervised Learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://pages.cs.wisc.edu/~jerryzhu/pub/sslicml07.pdf" rel="nofollow">Tutorial on Semi Supervised Learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://graph-ssl.wdfiles.com/local--files/blog%3A_start/graph_ssl_acl12_tutorial_slides_final.pdf" rel="nofollow">Graph Based Semi Supervised Learning for NLP</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://is.tuebingen.mpg.de/fileadmin/user_upload/files/publications/taxo_%5B0%5D.pdf" rel="nofollow">Taxonomy</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.youtube.com/watch?v=sWxcIjZFGNM" rel="nofollow">Video Tutorial Weka</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://stats.stackexchange.com/questions/517/unsupervised-supervised-and-semi-supervised-learning" rel="nofollow">Unsupervised, Supervised and Semi Supervised learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://mlg.eng.cam.ac.uk/zoubin/papers/zglactive.pdf" rel="nofollow">Research Papers 1</a>, <a href="http://mlg.eng.cam.ac.uk/zoubin/papers/zgl.pdf" rel="nofollow">2</a>, <a href="http://icml.cc/2012/papers/616.pdf" rel="nofollow">3</a></p>
+</li>
+</ul>
+<a name="user-content-opt">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Optimization</h2></a><a id="user-content-optimization" class="anchor" aria-label="Permalink: Optimization" href="#optimization"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="http://www.wdiam.com/2012/06/10/mean-variance-portfolio-optimization-with-r-and-quadratic-programming/?utm_content=buffer04c12&amp;utm_medium=social&amp;utm_source=linkedin.com&amp;utm_campaign=buffer" rel="nofollow">Mean Variance Portfolio Optimization with R and Quadratic Programming</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.ima.umn.edu/2011-2012/W3.26-30.12/activities/Wright-Steve/sjw-ima12" rel="nofollow">Algorithms for Sparse Optimization and Machine Learning</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://pages.cs.wisc.edu/~swright/nips2010/sjw-nips10.pdf" rel="nofollow">Optimization Algorithms in Machine Learning</a>, <a href="http://videolectures.net/nips2010_wright_oaml/" rel="nofollow">Video Lecture</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.birs.ca/workshops/2011/11w2035/files/Wright.pdf" rel="nofollow">Optimization Algorithms for Data Analysis</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://videolectures.net/stephen_j_wright/" rel="nofollow">Video Lectures on Optimization</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://pages.cs.wisc.edu/~swright/talks/sjw-complearning.pdf" rel="nofollow">Optimization Algorithms in Support Vector Machines</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://jmlr.org/papers/volume7/MLOPT-intro06a/MLOPT-intro06a.pdf" rel="nofollow">The Interplay of Optimization and Machine Learning Research</a></p>
+</li>
+<li>
+<p dir="auto"><a href="http://vooban.com/en/tips-articles-geek-stuff/hyperopt-tutorial-for-optimizing-neural-networks-hyperparameters/" rel="nofollow">Hyperopt tutorial for Optimizing Neural Networks’ Hyperparameters</a></p>
+</li>
+</ul>
+<a name="user-content-other">
+</a><div class="markdown-heading" dir="auto"><a><h2 class="heading-element" dir="auto">Other Tutorials</h2></a><a id="user-content-other-tutorials" class="anchor" aria-label="Permalink: Other Tutorials" href="#other-tutorials"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto">For a collection of Data Science Tutorials using R, please refer to <a href="https://github.com/ujjwalkarn/DataScienceR">this list</a>.</p>
+</li>
+<li>
+<p dir="auto">For a collection of Data Science Tutorials using Python, please refer to <a href="https://github.com/ujjwalkarn/DataSciencePython">this list</a>.</p>
+</li>
+</ul>
+</article></div>

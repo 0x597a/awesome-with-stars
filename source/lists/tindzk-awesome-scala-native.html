@@ -1,0 +1,166 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Scala Native <a href="https://awesome.re" rel="nofollow"><img src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-scala-native-" class="anchor" aria-label="Permalink: Awesome Scala Native " href="#awesome-scala-native-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="http://www.scala-native.org/" rel="nofollow"><img alt="Scala Native" align="right" width="250" height="250" src="logo.png" style="max-width: 100%; height: auto; max-height: 250px;"></a></p>
+<p dir="auto"><a href="http://www.scala-native.org/" rel="nofollow">Scala Native</a> is an optimising ahead-of-time compiler for the <a href="https://www.scala-lang.org/" rel="nofollow">Scala programming language</a>. Traditionally, a virtual machine, the <a href="https://en.wikipedia.org/wiki/Java_virtual_machine" rel="nofollow">JVM</a>, was required to run Scala programs. Scala Native taps into the compiler to emit <a href="http://llvm.org/docs/LangRef.html" rel="nofollow">LLVM intermediate representation</a> rather than JVM bytecode. Then, the <a href="http://llvm.org/" rel="nofollow">LLVM</a> compiler infrastructure is used to produce native libraries and executables. Given that Scala Native executables are stand-alone programs, they generally have a shorter start-up time and low memory consumption. This opens up new avenues to deploy Scala programs where previously the virtual machine would be the limiting factor. For example, developers could write programs for the command line or embedded devices.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#awesome-scala-native-">Awesome Scala Native </a>
+<ul dir="auto">
+<li><a href="#contents">Contents</a></li>
+<li><a href="#tutorials-and-examples">Tutorials and Examples</a></li>
+<li><a href="#build-tools">Build Tools</a></li>
+<li><a href="#functional-programming">Functional Programming</a></li>
+<li><a href="#unit-tests">Unit Tests</a></li>
+<li><a href="#bindings">Bindings</a></li>
+<li><a href="#file-formats-and-parsers">File Formats and Parsers</a></li>
+<li><a href="#databases">Databases</a></li>
+<li><a href="#web-development">Web Development</a></li>
+<li><a href="#concurrency">Concurrency</a></li>
+<li><a href="#logging">Logging</a></li>
+<li><a href="#console">Console</a></li>
+<li><a href="#robotics">Robotics</a></li>
+<li><a href="#programs">Programs</a></li>
+<li><a href="#infrastructure">Infrastructure</a></li>
+<li><a href="#licence">Licence</a></li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tutorials and Examples</h2><a id="user-content-tutorials-and-examples" class="anchor" aria-label="Permalink: Tutorials and Examples" href="#tutorials-and-examples"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/scala-native/scala-native.g8">Giter8 template for a minimal Scala Native project</a> - Official <a href="http://www.foundweekends.org/giter8/" rel="nofollow">Giter8</a> template for a minimal Scala Native project.</li>
+<li><a href="https://github.com/MasseGuillaume/hands-on-scala-native">Hands on Scala Native</a> - Tutorial for implementing a bandwidth monitor with Ncurses.</li>
+<li><a href="https://github.com/GnaneshKunal/scala-native-starter">Starter for Scala Native</a> - Scala Native project that links to a custom C library.</li>
+<li><a href="https://github.com/nadavwr/scala-native-sbt-jni-example">Building C code using sbt-jni</a> - Example for compiling C code in a Scala Native project using <a href="https://github.com/jodersky/sbt-jni">sbt-jni</a>.</li>
+<li><a href="https://github.com/lihaoyi/scala-native-example-app">Example project with external dependencies</a> - Example project that uses external dependencies to generate HTML and run a test suite.</li>
+<li><a href="https://github.com/jokade/scalanative-gtk-seed.g8">Starter for Gtk+ Projects</a> - <a href="http://www.foundweekends.org/giter8/" rel="nofollow">Giter8</a> template for Scala Native GUI projects using <a href="https://developer.gnome.org/gtk3/stable/index.html" rel="nofollow">Gtk+</a>.</li>
+<li><a href="https://pragprog.com/titles/rwscala/modern-systems-programming-with-scala-native/" rel="nofollow">Modern systems programming with scala native</a> book.</li>
+<li><a href="https://github.com/ItoYo16u/prettytable-native">Write a simple CLI application in Scala Native</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Build Tools</h2><a id="user-content-build-tools" class="anchor" aria-label="Permalink: Build Tools" href="#build-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.scala-sbt.org/" rel="nofollow">sbt</a> - Scala's standard build tool.</li>
+<li><a href="https://github.com/com-lihaoyi/mill">Mill</a> - Build tool striving for simplicity, inspired by <a href="https://www.bazel.build/" rel="nofollow">Bazel</a>.</li>
+<li><a href="https://github.com/scalacenter/bloop">Bloop</a> - Scala build server and command-line tool for fast developer workflows.</li>
+<li><a href="https://github.com/tindzk/seed">Seed</a> - Build tool based on Bloop. Focuses on user experience and cross-platform builds, inspired by <a href="https://github.com/rust-lang/cargo">Cargo</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Functional Programming</h2><a id="user-content-functional-programming" class="anchor" aria-label="Permalink: Functional Programming" href="#functional-programming"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/milessabin/shapeless">Shapeless</a> - Library for generic programming.</li>
+<li><a href="https://github.com/typelevel/squants">Squants</a> - DSL for quantities, units of measure and dimensional analysis.</li>
+<li><a href="https://github.com/scalaz/scalaz">scalaz</a> - Type classes and instances for data structures.</li>
+<li><a href="https://github.com/xuwei-k/nobox">nobox</a> - Immutable primitive array wrapper without boxing.</li>
+<li><a href="https://github.com/lihaoyi/PPrint">PPrint</a> - Pretty-print values and types.</li>
+<li><a href="https://github.com/lihaoyi/sourcecode">SourceCode</a> - Implicits providing meta data similar to <code>__LINE__</code> in C.</li>
+<li><a href="https://github.com/outr/reactify">reactify</a> - Functional Reactive Programming framework for Scala.</li>
+<li><a href="https://github.com/scalalandio/chimney">chimney</a> - Boilerplate-free data transformations.</li>
+<li><a href="https://github.com/softwaremill/quicklens">Quicklens</a> - Modify deeply nested case class fields.</li>
+<li><a href="https://github.com/typelevel/cats">Cats</a> - Abstractions for functional programming in Scala.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Unit Tests</h2><a id="user-content-unit-tests" class="anchor" aria-label="Permalink: Unit Tests" href="#unit-tests"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/lihaoyi/utest">µTest</a> - Library for unit tests.</li>
+<li><a href="https://github.com/monix/minitest">minitest</a> - Lightweight testing library.</li>
+<li><a href="https://github.com/scalaprops/scalaprops">scalaprops</a> - Library for property-based testing.
+<ul dir="auto">
+<li><a href="https://github.com/scalaprops/scalaprops-shapeless">scalaprops-shapeless</a> - Generation of arbitrary ADT instances.</li>
+<li><a href="https://github.com/scalaprops/scalaprops-cross-example">scalaprops-cross-example</a> - Cross-platform example.</li>
+</ul>
+</li>
+<li><a href="https://github.com/typelevel/scalacheck">ScalaCheck</a> - Property-based testing for Scala.</li>
+<li><a href="https://github.com/scalatest/scalatest">ScalaTest</a> - Testing library.</li>
+<li><a href="https://github.com/etorreborre/specs2">specs2</a> - Software Specifications for Scala.</li>
+<li><a href="https://github.com/nadavwr/makeshift">Makeshift</a> - Library for unit tests.</li>
+<li><a href="https://github.com/scalameta/munit">MUnit</a> - Scala testing library with actionable errors and extensible APIs.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Bindings</h2><a id="user-content-bindings" class="anchor" aria-label="Permalink: Bindings" href="#bindings"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/sparsetech/cmark-scala">cmark</a> - Bindings for the <a href="https://github.com/commonmark/cmark">cmark</a> CommonMark parser library.</li>
+<li><a href="https://github.com/TimothyKlim/scala-native-libuv">libuv</a> - Bindings for <a href="https://github.com/libuv/libuv">libuv</a>, a library for asynchronous I/O.</li>
+<li><a href="https://github.com/regb/scalanative-graphics-bindings">SDL2 and OpenGL</a> - Bindings for the graphical frameworks <a href="https://www.libsdl.org/" rel="nofollow">SDL2</a> and <a href="https://www.opengl.org" rel="nofollow">OpenGL</a>.</li>
+<li><a href="https://github.com/jokade/scalanative-cocoa">Cocoa</a> - Bindings for the macOS graphical framework <a href="https://en.wikipedia.org/wiki/Cocoa_(API)" rel="nofollow">Cocoa</a>.</li>
+<li><a href="https://github.com/ruivieira/scala-gsl">GNU Scientific Library</a> - Bindings for <a href="https://www.gnu.org/software/gsl" rel="nofollow">GNU Scientific Library (GSL)</a>.</li>
+<li><a href="https://github.com/ekrich/sblas">BLAS</a> - Bindings for <a href="http://www.netlib.org/blas/" rel="nofollow">BLAS</a>, a library for Linear Algebra.</li>
+<li><a href="https://github.com/jokade/scalanative-gtk">Gtk+</a> - Bindings for the <a href="https://www.gtk.org/" rel="nofollow">GTK+</a> graphical toolkit.</li>
+<li><a href="https://github.com/jokade/scalanative-libsoup">libsoup</a> - Bindings for the <a href="https://wiki.gnome.org/Projects/libsoup" rel="nofollow">libsoup</a> HTTP client/server library.</li>
+<li><a href="https://github.com/lolgab/scalaui">libui</a> - GUI framework based on <a href="https://github.com/andlabs/libui">libui</a>.</li>
+<li><a href="https://github.com/jokade/scalanative-gstreamer">GStreamer</a> - Bindings for the <a href="https://gstreamer.freedesktop.org" rel="nofollow">GStreamer</a> multimedia framework.</li>
+<li><a href="https://github.com/jokade/scalanative-qt5">Qt</a> - Bindings for <a href="https://www.qt.io" rel="nofollow">Qt</a>.</li>
+<li><a href="https://github.com/edadma/ncurses">ncurses</a> - Bindings for the <a href="https://www.gnu.org/software/ncurses/" rel="nofollow">GNU Ncurses Library</a>.</li>
+<li><a href="https://github.com/edadma/readline">readline</a> - Bindings for the <a href="https://www.gnu.org/software/readline/" rel="nofollow">GNU Readline Library</a>.</li>
+<li><a href="https://github.com/edadma/libsndfile">libsndfile</a> - Bindings for the <a href="https://tiswww.cwru.edu/php/chet/libsndfile/rltop.html" rel="nofollow">Libsndfile</a> C library for sampled sound manipulation.</li>
+<li><a href="https://github.com/edadma/libpng">libpng</a> - Bindings for the <a href="http://www.libpng.org/" rel="nofollow">libpng</a> C reference library for reading and writing PNGs.</li>
+<li><a href="https://github.com/edadma/libcairo">libcairo</a> - Bindings for the <a href="https://www.cairographics.org/" rel="nofollow">Cairo</a> 2D graphics C library.</li>
+<li><a href="https://github.com/edadma/cairo-xlib">cairo-xlib</a> - Bindings for the <a href="https://www.cairographics.org/" rel="nofollow">Cairo</a> 2D graphics <a href="https://www.cairographics.org/manual/cairo-XLib-Surfaces.html" rel="nofollow">XLib Surfaces</a> with bindings for <a href="https://www.x.org/releases/current/doc/libX11/libX11/libX11.html" rel="nofollow">XLib</a> as well.</li>
+<li><a href="https://github.com/edadma/libyaml">libyaml</a> - Bindings for the <a href="https://pyyaml.org/wiki/LibYAML" rel="nofollow">LibYAML</a> C library for parsing <a href="https://yaml.org/" rel="nofollow">YAML</a>.</li>
+<li><a href="https://github.com/edadma/iup">iup</a> - Bindings for the <a href="https://www.tecgraf.puc-rio.br/iup/" rel="nofollow">IUP</a> multi-platform toolkit for building graphical user interfaces.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">File Formats and Parsers</h2><a id="user-content-file-formats-and-parsers" class="anchor" aria-label="Permalink: File Formats and Parsers" href="#file-formats-and-parsers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/msgpack4z/msgpack4z-native">msgpack4z</a> - Implementation of <a href="https://msgpack.org/" rel="nofollow">MessagePack</a>, a binary serialisation format.</li>
+<li><a href="https://github.com/com-lihaoyi/fastparse">FastParse</a> - Library for defining and running parsers.</li>
+<li><a href="https://github.com/com-lihaoyi/scalatags">scalatags</a> - HTML/XML construction and rendering.</li>
+<li><a href="https://github.com/sparsetech/pine">Pine</a> - HTML/XML parsing, manipulation and rendering.</li>
+<li><a href="https://github.com/MediaMath/scala-json">scala-json</a> - JSON parser.</li>
+<li><a href="https://github.com/com-lihaoyi/upickle">uPickle</a> - uPickle: a simple, fast, dependency-free JSON &amp; Binary (MessagePack) serialization library for Scala</li>
+<li><a href="https://github.com/sparsetech/toml-scala">toml-scala</a> - <a href="https://github.com/toml-lang/toml">TOML</a> parser with codec derivation.</li>
+<li><a href="https://github.com/argonaut-io/argonaut">argonaut</a> - Purely functional JSON parser and library.</li>
+<li><a href="https://github.com/scalapb/ScalaPB">ScalaPB</a> - <a href="https://developers.google.com/protocol-buffers/" rel="nofollow">Protocol Buffer</a> compiler for Scala.
+<ul dir="auto">
+<li><a href="https://github.com/scalapb-json/scalapb-argonaut">scalapb-argonaut</a> - JSON and Protocol Buffer converters for ScalaPB based on <a href="http://argonaut.io" rel="nofollow">Argonaut</a>.</li>
+</ul>
+</li>
+<li><a href="https://github.com/ekrich/sconfig">sconfig</a> - <a href="https://github.com/ekrich/sconfig/blob/master/docs/original/HOCON.md">HOCON</a> parser.</li>
+<li><a href="https://github.com/edadma/squiggly">squiggly</a> - Cross-platform template language for Scala, inspired by Liquid and Hugo templates.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Databases</h2><a id="user-content-databases" class="anchor" aria-label="Permalink: Databases" href="#databases"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/lolgab/scala-native-jdbc">scala-native-jdbc</a> - Port of the database access layer <a href="https://en.wikipedia.org/wiki/Java_Database_Connectivity" rel="nofollow">JDBC</a> to Scala Native.</li>
+<li><a href="https://github.com/david-bouyssie/sqlite4s">SQLite4S</a> - Port of the Java library <a href="https://bitbucket.org/almworks/sqlite4java" rel="nofollow">Sqlite4java</a>. Includes bindings for the SQLite native library.</li>
+<li><a href="https://github.com/david-bouyssie/libpq4s">libpq4s</a> - Scala wrapper around the async PostgreSQL C library libpq.</li>
+<li><a href="https://github.com/typelevel/skunk">skunk</a> -  A data access library for Scala + Postgres.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Web Development</h2><a id="user-content-web-development" class="anchor" aria-label="Permalink: Web Development" href="#web-development"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/sparsetech/trail">Trail</a> - Routing library.</li>
+<li><a href="https://github.com/softwaremill/sttp">sttp</a> - HTTP Client library.</li>
+<li><a href="https://github.com/lolgab/snunit">snunit</a> - Scala Native HTTP server based on NGINX Unit.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Concurrency</h2><a id="user-content-concurrency" class="anchor" aria-label="Permalink: Concurrency" href="#concurrency"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/scala-native/scala-native-loop">scala-native-loop</a> - Event loop and async-oriented IO for Scala Native</li>
+<li><a href="https://github.com/com-lihaoyi/castor">castor</a> - Lightweight, typed Actor library for Scala.</li>
+<li><a href="https://github.com/devlaam/Leucine">Leucine</a> - Small cross-platform actor framework</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Logging</h2><a id="user-content-logging" class="anchor" aria-label="Permalink: Logging" href="#logging"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/outr/scribe">scribe</a> - Fast and simple logging library.</li>
+<li><a href="https://github.com/jokade/slogging">slogging</a> - <a href="https://github.com/lightbend/scala-logging">Typesafe-logging</a> and <a href="https://www.slf4j.org/" rel="nofollow">SLF4J</a>-compatible logging library based on macros.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Console</h2><a id="user-content-console" class="anchor" aria-label="Permalink: Console" href="#console"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/com-lihaoyi/fansi">fansi</a> - Library for creating <a href="https://en.wikipedia.org/wiki/ANSI_escape_code" rel="nofollow">ANSI-coloured strings</a>.</li>
+<li><a href="https://github.com/scopt/scopt">scopt</a> - Command-line argument parser.</li>
+<li><a href="https://github.com/xuwei-k/optparse-applicative">scala-optparse-applicative</a> - Port of Haskell's CLI argument parsing library <a href="https://hackage.haskell.org/package/optparse-applicative" rel="nofollow">optparse-applicative</a>.</li>
+<li><a href="https://github.com/scallop/scallop">scallop</a> - A simple Scala CLI parsing library.</li>
+<li><a href="https://github.com/com-lihaoyi/mainargs">mainargs</a> - Small, dependency-free library for command line argument parsing in Scala.</li>
+<li><a href="https://github.com/bkirwi/decline">decline</a> - A composable command-line parser for Scala.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Robotics</h2><a id="user-content-robotics" class="anchor" aria-label="Permalink: Robotics" href="#robotics"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Team846/potassium">Potassium</a> - Framework for writing robot software.</li>
+<li><a href="https://github.com/Team846/scala-native-wpilib">WPILib</a> - Reimplementation of the <a href="http://first.wpi.edu/FRC/roborio/release/docs/java/" rel="nofollow">FIRST Robotics WPILib libraries</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Programs</h2><a id="user-content-programs" class="anchor" aria-label="Permalink: Programs" href="#programs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Milyardo/sglgears">sglgears</a> - Port of GL <a href="https://github.com/JoakimSoderberg/mesademos/blob/master/src/xdemos/glxgears.c">gears.c</a>.</li>
+<li><a href="https://github.com/fsat/k8s-cli">k8s-cli</a> - CLI tools to generate <a href="https://kubernetes.io/" rel="nofollow">Kubernetes</a> resources for <a href="https://akka.io/" rel="nofollow">Akka</a>, <a href="https://www.playframework.com/" rel="nofollow">Play Framework</a> and <a href="https://www.lagomframework.com/" rel="nofollow">Lagom</a>-based applications.</li>
+<li><a href="https://github.com/coursier/coursier">Coursier</a> - Coursier's <a href="https://get-coursier.io/docs/cli-native-bootstrap" rel="nofollow"><code>bootstrap</code> command</a> generates native launchers.</li>
+<li><a href="https://github.com/Rusty-Bike/fractals">fractals</a> - A self-similar fractal generator with basic animation support.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Infrastructure</h2><a id="user-content-infrastructure" class="anchor" aria-label="Permalink: Infrastructure" href="#infrastructure"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://hub.docker.com/r/tindzk/seed/tags" rel="nofollow">Seed Docker image</a> - Docker image for cross-platform builds with <a href="https://github.com/tindzk/seed">Seed</a>.</li>
+<li><a href="https://github.com/ScalaWilliam/scala-native-sbt-docker">scala-native-sbt-docker</a> - Docker image for Scala Native and sbt.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Licence</h2><a id="user-content-licence" class="anchor" aria-label="Permalink: Licence" href="#licence"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="http://creativecommons.org/licenses/by/4.0/" rel="nofollow"><img alt="Creative Commons Licence" src="https://camo.githubusercontent.com/1316fe052cddce2fecb68a2a9a55e1f000bf10fd50aef066ed368680efca89ba/68747470733a2f2f6d6972726f72732e6372656174697665636f6d6d6f6e732e6f72672f70726573736b69742f627574746f6e732f38387833312f7376672f62792e737667" data-canonical-src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg" style="max-width: 100%;"></a><br>This work is licenced under a <a href="http://creativecommons.org/licenses/by/4.0/" rel="nofollow">Creative Commons Attribution 4.0 International Licence</a>.</p>
+</article></div>

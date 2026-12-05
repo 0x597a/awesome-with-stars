@@ -1,0 +1,263 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Fiber <a href="https://awesome.re" rel="nofollow"><img src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-fiber-" class="anchor" aria-label="Permalink: Awesome Fiber " href="#awesome-fiber-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<a href="https://gofiber.io" rel="nofollow">
+  <themed-picture data-catalyst-inline="true"><picture alt="Fiber Logo" align="right">
+    <source height="75" media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gofiber/docs/master/static/img/logo-dark.svg">
+    <img height="75" alt="Fiber Logo" align="right" style="margin-right: 25px" src="https://raw.githubusercontent.com/gofiber/docs/master/static/img/logo.svg">
+  </picture></themed-picture>
+</a>
+<blockquote>
+<p dir="auto"><strong>Fiber</strong> is an <a href="https://github.com/expressjs/express">Express</a> inspired <strong>web framework</strong> built on top of <a href="https://github.com/valyala/fasthttp">Fasthttp</a>, the <strong>fastest</strong> HTTP engine for <a href="https://golang.org/doc/" rel="nofollow">Go</a>. Designed to <strong>ease</strong> things up for <strong>fast</strong> development with <strong>zero memory allocation</strong> and <strong>performance</strong> in mind.</p>
+</blockquote>
+<p dir="auto">A curated list of awesome Fiber middlewares, boilerplates, recipes, articles and tools.
+<br></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+
+<ul dir="auto">
+<li><a href="#%EF%B8%8F-middlewares">⚙️ Middlewares</a>
+<ul dir="auto">
+<li><a href="#-core">🧬 Core</a></li>
+<li><a href="#-external">🔗 External</a></li>
+<li><a href="#-contrib">💻 Contrib</a></li>
+<li><a href="#-third-party">🌱 Third Party</a></li>
+</ul>
+</li>
+<li><a href="#-boilerplates">🚧 Boilerplates</a></li>
+<li><a href="#-recipes">📁 Recipes</a></li>
+<li><a href="#%EF%B8%8F-tools">🛠️ Tools</a></li>
+<li><a href="#-articles">📖 Articles</a></li>
+<li><a href="#-videos">📺 Videos</a></li>
+<li><a href="#-benchmarks">🤖 Benchmarks</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">⚙️ Middlewares</h2><a id="user-content-️-middlewares" class="anchor" aria-label="Permalink: ⚙️ Middlewares" href="#️-middlewares"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Where to discover Fiber middlewares.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">🧬 Core</h3><a id="user-content--core" class="anchor" aria-label="Permalink: 🧬 Core" href="#-core"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">List of middlewares that are included within the Fiber framework.</p>
+<ul dir="auto">
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/adaptor">Adaptor</a> - Converter for net/http handlers to/from Fiber request handlers.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/basicauth">BasicAuth</a> - Basic auth middleware provides an HTTP basic authentication. It calls the next handler for valid credentials and 401 Unauthorized for missing or invalid credentials.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/cache">Cache</a> - Intercept and cache responses.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/compress">Compress</a> - Compression middleware for Fiber, it supports <code>deflate</code>, <code>gzip</code> and <code>brotli</code> by default.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/cors">CORS</a> - Enable cross-origin resource sharing (CORS) with various options.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/csrf">CSRF</a> - Protect from CSRF exploits.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/deprecation">Deprecation</a> - Marks routes as deprecated or scheduled for removal with the <code>Deprecation</code> (RFC 9745) and <code>Sunset</code> (RFC 8594) headers.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/earlydata">Earlydata</a> - Early data support for Fiber.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/encryptcookie">Encrypt Cookie</a> - Encrypt middleware which encrypts cookie values.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/envvar">EnvVar</a> - Expose environment variables with providing an optional config.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/etag">ETag</a> - Lets caches be more efficient and save bandwidth, as a web server does not need to resend a full response if the content has not changed.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/expvar">Expvar</a> - Serves runtime exposed variants in JSON format via its HTTP server.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/favicon">Favicon</a> - Ignore favicon from logs or serve from memory if a file path is provided.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/healthcheck">Healthcheck</a> - Adds health-check endpoints for readiness and liveness probes.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/helmet">Helmet</a> - Helps secure your apps by setting various HTTP headers.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/hostauthorization">Host Authorization</a> - Validates the <code>Host</code> header against an allowlist to protect against DNS rebinding attacks.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/idempotency">Idempotency</a> - Enables fault-tolerant APIs when duplicate requests occur.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/keyauth">Keyauth</a> - Key auth middleware provides a key based authentication.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/limiter">Limiter</a> - Rate-limiting middleware. Use to limit repeated requests to public APIs and/or endpoints such as password reset.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/logger">Logger</a> - HTTP request/response logger.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/paginate">Paginate</a> - Parses pagination parameters from the query string, supporting page-based, offset-based and cursor-based strategies.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/pprof">Pprof</a> - Serves runtime profiling data in the format expected by the pprof visualization tool.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/proxy">Proxy</a> - Allows you to proxy requests to a multiple servers.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/recover">Recover</a> - Recovers from panics anywhere in the stack chain and hands control to the centralized ErrorHandler.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/redirect">Redirect</a> - Handles HTTP redirects in Fiber.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/requestid">RequestID</a> - Adds a requestid to every request.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/responsetime">Responsetime</a> - Adds an <code>X-Response-Time</code> header to responses.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/rewrite">Rewrite</a> - Rewrites the URL path based on provided rules for backward compatibility or cleaner links.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/session">Session</a> - Provides session management. NOTE: This middleware uses our Storage package.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/skip">Skip</a> - Skips a wrapped handler when a predicate is true.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/sse">SSE</a> - Server-Sent Events transport that handles headers, event formatting, flushing, heartbeats and disconnect detection.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/static">Static</a> - Serves static files from a local or custom file system.</li>
+<li><a href="https://github.com/gofiber/fiber/tree/main/middleware/timeout">Timeout</a> - Adds a max time for a request and forwards to ErrorHandler if it is exceeded.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">🔗 External</h3><a id="user-content--external" class="anchor" aria-label="Permalink: 🔗 External" href="#-external"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">List of externally hosted middleware modules and maintained by the <a href="https://github.com/orgs/gofiber/people">Fiber team</a>.</p>
+<ul dir="auto">
+<li><a href="https://github.com/gofiber/storage">storage</a> - Premade storage drivers that implement the Storage interface, designed to be used with various Fiber middlewares.</li>
+<li><a href="https://github.com/gofiber/template">template</a> - This package contains 8 template engines that can be used with Fiber v1.10.x Go version 1.13 or higher is required.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">‍💻 Contrib</h3><a id="user-content-‍-contrib" class="anchor" aria-label="Permalink: ‍💻 Contrib" href="#‍-contrib"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">List of third party middlewares and maintained by the Fiber team and community.</p>
+<ul dir="auto">
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/casbin">casbin</a> - Authorization middleware for Fiber powered by Casbin.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/circuitbreaker">circuitbreaker</a> - Circuit breaker middleware for Fiber.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/coraza">coraza</a> - Web application firewall middleware for Fiber powered by Coraza.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/fgprof">fgprof</a> - Fiber profiling support via fgprof.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/hcaptcha">hcaptcha</a> - Bot-protection middleware using hCaptcha.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/i18n">i18n</a> - Internationalization middleware built on go-i18n.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/jwt">jwt</a> - JSON Web Token (JWT) auth middleware.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/loadshed">loadshed</a> - Load-shedding middleware to protect Fiber services under pressure.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/monitor">monitor</a> - Server metrics monitor middleware for Fiber.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/newrelic">newrelic</a> - New Relic instrumentation support for Fiber.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/opa">opa</a> - Open Policy Agent (OPA) middleware support for Fiber.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/otel">otel</a> - OpenTelemetry middleware support for Fiber.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/paseto">paseto</a> - Platform-Agnostic Security Tokens (PASETO) auth middleware.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/prometheus">prometheus</a> - Middleware that instruments incoming requests and serves a metrics endpoint for Prometheus.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/sentry">sentry</a> - Error monitoring and reporting integration for Fiber with Sentry.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/socketio">socketio</a> - Socket.IO-inspired WebSocket wrapper middleware for Fiber.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/spnego">spnego</a> - Kerberos authentication middleware for Fiber using the SPNEGO mechanism.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/swaggo">swaggo</a> - Middleware for serving Swag-generated API docs in Fiber.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/swaggerui">swaggerui</a> - Swagger UI middleware for serving OpenAPI specs in Fiber.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/testcontainers">testcontainers</a> - Service implementation for integrating Testcontainers with Fiber.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/uptime">uptime</a> - Records heartbeat history and serves a status dashboard with a JSON API for monitoring uptime.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/websocket">WebSocket</a> - Fasthttp-based WebSocket integration for Fiber with <code>fiber.Ctx</code> support.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/zap">zap</a> - Logging middleware support for Fiber with Zap.</li>
+<li><a href="https://github.com/gofiber/contrib/tree/main/v3/zerolog">zerolog</a> - Logging middleware support for Fiber with Zerolog.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">🌱 Third Party</h3><a id="user-content--third-party" class="anchor" aria-label="Permalink: 🌱 Third Party" href="#-third-party"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">List of middlewares that are created by the Fiber community.</p>
+<ul dir="auto">
+<li><a href="https://github.com/shareed2k/fiber_tracing">shareed2k/fiber_tracing</a> - Middleware trace requests on Fiber framework with OpenTracing API.</li>
+<li><a href="https://github.com/shareed2k/fiber_limiter">shareed2k/fiber_limiter</a> - Limiter using Redis as store for rate limit with two algorithms for choosing sliding window, gcra leaky bucket.</li>
+<li><a href="https://github.com/ansrivas/fiberprometheus">ansrivas/fiberprometheus</a> - Prometheus middleware for gofiber.</li>
+<li><a href="https://github.com/sacsand/gofiber-firebaseauth">sacsand/gofiber-firebaseauth</a> - Fiber Firebase Auth Middleware.</li>
+<li><a href="https://github.com/aschenmaker/fiber-health-check">aschenmaker/fiber-health-check</a> - Health-check middleware support health-check for Fiber️ framework.</li>
+<li><a href="https://github.com/elastic/apm-agent-go/tree/master/module/apmfiber">elastic/apmfiber</a> - APM Agent for Go Fiber.</li>
+<li><a href="https://github.com/eozer/fiber_ldapauth">eozer/fiber_ldapauth</a> - LDAP Authentication Middleware for Fiber.</li>
+<li><a href="https://github.com/fugue-labs/gollem/tree/main/contrib/fiberhandler">fugue-labs/gollem</a> - Handler adapter that wraps a gollem AI agent as a Fiber handler with SSE streaming support.</li>
+<li><a href="https://github.com/DavidHoenisch/fiber-coraza">DavidHoenisch/fiber-coraza</a> - Coraza WAF middleware for Fiber, providing web application firewall protection with ModSecurity-compatible rules.</li>
+<li><a href="https://github.com/darkweak/souin">darkweak/souin</a> - HTTP cache, RFC compliant, alternative to Varnish available as a middleware.</li>
+<li><a href="https://github.com/witer33/fiberpow">witer33/fiberpow</a> - Anti DDoS/Bot Middleware with a customizable Proof Of Work challenge.</li>
+<li><a href="https://github.com/beyer-stefan/gofiber-minifier">beyer-stefan/gofiber-minifier</a> - Minifying middleware for HTML5, CSS3, and JavaScript.</li>
+<li><a href="https://github.com/Joffref/opa-middleware">joffref/opa-middleware</a> - Provides an OPA middleware integration for fiber.</li>
+<li><a href="https://github.com/vladfr/fiber-servertiming">vladfr/fiber-servertiming</a> - A middleware to add Server-Timing headers based on the W3C Server-Timing Spec.</li>
+<li><a href="https://github.com/airbrake/gobrake/tree/master/examples/fiber">airbrake/gobrake</a> - An Airbrake middleware that reports performance data (route stats).</li>
+<li><a href="https://github.com/samber/slog-fiber">samber/slog-fiber</a> - A logger middleware that uses Go slog library.</li>
+<li><a href="https://github.com/mikhail-bigun/fiberlogrus">mikhail-bigun/fiberlogrus</a> - A logger middleware that uses logrus and its structured logging features.</li>
+<li><a href="https://github.com/Idan-Fishman/fiber-bind">Idan-Fishman/fiber-bind</a> - Request schema validator middleware that validates sources such as the request body, query string parameters, route parameters and even form files.</li>
+<li><a href="https://gitlab.com/rodrigoodhin/fiper" rel="nofollow">rodrigoodhin/fiper</a> - FiPer is a library that provides Fiber with Role Based Access Control (RBAC) using JWT and with database persistence using two ORM libraries are supported: Gorm and Bun.</li>
+<li><a href="https://github.com/ZEISS/fiber-goth">zeiss/fiber-goth</a> - Simple middleware to integrate authentication to your Fiber applications.</li>
+<li><a href="https://github.com/ZEISS/fiber-authz">zeiss/fiber-authz</a> - A middleware to secure routes in Fiber with a defined RBAC model.</li>
+<li><a href="https://github.com/ZEISS/fiber-htmx">zeiss/fiber-htmx</a> - A middleware for using HTMX in Fiber.</li>
+<li><a href="https://github.com/jsorb84/ssefiber">jsorb84/ssefiber</a> - A basic SSE Implementation for Fiber.</li>
+<li><a href="https://github.com/streamerd/fibergun">streamerd/fibergun</a> - A GunDB middleware for Fiber. Enables easy integration of GunDB, a decentralized database.</li>
+<li><a href="https://github.com/apitally/apitally-go">apitally/apitally-go</a> - Simple API monitoring tool for Fiber. Tracks API usage, errors, and performance, and includes request logging and alerting features.</li>
+<li><a href="https://github.com/newrelic/go-agent/tree/master/v3/integrations/nrfiber">newrelic/go-agent</a> - Official New Relic middleware for Fiber that manages instrumentation for New Relic monitoring.</li>
+<li><a href="https://github.com/narmadaweb/limiter">narmadaweb/limiter</a> - A high-performance Redis-backed rate limiter middleware for Fiber, supporting fixed window, sliding window, and token bucket algorithms.</li>
+<li><a href="https://github.com/narmadaweb/gonify">narmadaweb/gonify</a> - Fiber Minifying middleware for HTML5, CSS3, JavaScript, Json, XML and SVG.</li>
+<li><a href="https://github.com/oaswrap/spec/tree/main/adapter/fiberopenapi">oaswrap/fiberopenapi</a> - Fiber adapter for OpenAPI 3.x specification generation with automatic route documentation.</li>
+<li><a href="https://github.com/Guard-Core/fiber-guard">Guard-Core/fiber-guard</a> - Security middleware for Fiber with IP filtering, rate limiting with automatic bans, attack pattern detection and security headers.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">🚧 Boilerplates</h2><a id="user-content--boilerplates" class="anchor" aria-label="Permalink: 🚧 Boilerplates" href="#-boilerplates"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Premade boilerplates for Fiber.</p>
+<ul dir="auto">
+<li><a href="https://github.com/gofiber/boilerplate">gofiber/boilerplate</a> - Official fiber boilerplate.</li>
+<li><a href="https://github.com/thomasvvugt/fiber-boilerplate">fiber-boilerplate</a> - A boilerplate for the Fiber web framework.</li>
+<li><a href="https://github.com/sujit-baniya/fiber-boilerplate">sujit-baniya/fiber-boilerplate</a> - Boilerplate on the top of fiber web framework with many middlewares and features.</li>
+<li><a href="https://github.com/goravel/fiber">goravel/fiber</a> - Laravel similar boilerplate with support for Fiber.</li>
+<li><a href="https://github.com/create-go-app/fiber-go-template">create-go-app/fiber-go-template</a> - Fiber backend template for Create Go App CLI.</li>
+<li><a href="https://github.com/efectn/fiber-boilerplate">efectn/fiber-boilerplate</a> - Simple and scalable boilerplate to build powerful and organized REST projects with Fiber.</li>
+<li><a href="https://github.com/embedmode/fiberseed">embedmode/fiberseed</a> - Fiber boilerplate api with many middlewares.</li>
+<li><a href="https://github.com/GalvinGao/gofiber-template">GalvinGao/gofiber-template</a> - A production-ready, container-first opinionated gofiber project template. Config by envvars, DI by go.uber.org/fx, Database by uptrace/bun, with out-of-the-box MVC folder structure and CI/CD support.</li>
+<li><a href="https://github.com/mikhail-bigun/go-app-template">mikhail-bigun/go-app-template</a> - Clean architecture Go application boilerplate with enriched Fiber implementation.</li>
+<li><a href="https://github.com/FelipeAfonso/go-htmx-starter">felipeafonso/go-htmx-starter</a> - A front-end opinionated boilerplate for Go + HTMX development, using Tailwind and Vite for Bundling and Hot Reloading.</li>
+<li><a href="https://github.com/amrebada/go-modules">amrebada/go-modules</a> - Nest JS like structure for Go Fiber.</li>
+<li><a href="https://github.com/ingeniousambivert/fiber-bootstrapped">ingeniousambivert/fiber-bootstrapped</a> - A toolkit for Go projects embracing a service-centric architecture, inspired by the principles of FeathersJS.</li>
+<li><a href="https://github.com/sebajax/go-vertical-slice-architecture">sebajax/go-vertical-slice-architecture</a> - Vertical Slice Architecture code archetype using Fiber and Uber dig. A maintainable, and scalable code organization.</li>
+<li><a href="https://github.com/go-rat/fiber-skeleton">go-rat/fiber-skeleton</a> - Fiber skeleton to powers web projects, support wire-based dependency injection.</li>
+<li><a href="https://github.com/rachmanzz/fiber-starter">rachmanzz/fiber-starter</a> - A Go backend boilerplate using Fiber v3, PostgreSQL (pgx v5), and SQLC.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">📁 Recipes</h2><a id="user-content--recipes" class="anchor" aria-label="Permalink: 📁 Recipes" href="#-recipes"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Recipes for Fiber.</p>
+<ul dir="auto">
+<li><a href="https://github.com/gofiber/recipes">gofiber/recipes</a> - Official Fiber cookbook.</li>
+<li><a href="https://github.com/kiyonlin/fiblar-demo">kiyonlin/fiblar-demo</a> - Fiber v1 + angular demo.</li>
+<li><a href="https://github.com/koddr/tutorial-go-fiber-rest-api">koddr/tutorial-go-fiber-rest-api</a> - Tutorial for building a restful api with fiber.</li>
+<li><a href="https://github.com/firebase007/go-rest-api-with-fiber">firebase007/go-rest-api-with-fiber</a> - Demo project with fiber, logging, basicAuth and postgresql.</li>
+<li><a href="https://github.com/chawk/go_fiber_quickstart">chawk/go_fiber_quickstart</a> - Fiber quick start example project.</li>
+<li><a href="https://github.com/EricLau1/go-fiber-auth-api">EricLau1/go-fiber-auth-api</a> - Golang Authentication API with Fiber MongoDB and JWT.</li>
+<li><a href="https://github.com/alpody/golang-fiber-realworld-example-app">alpody/golang-fiber-realworld-example-app</a> - Example real world backend API built with Fiber, Gorm, Swagger.</li>
+<li><a href="https://github.com/kubestellar/console">kubestellar/console</a> - AI-powered multi-cluster Kubernetes dashboard built on Fiber, with real-time observability and CNCF integrations.</li>
+<li><a href="https://github.com/paundraP/Go-Starter-Template">paundraP/golang-starter-template</a> - Golang REST API with authentication, authorization, and integrated payment gateway support.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">🛠️ Tools</h2><a id="user-content-️-tools" class="anchor" aria-label="Permalink: 🛠️ Tools" href="#️-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Several tools to make Fiber usage easier.</p>
+<ul dir="auto">
+<li><a href="https://github.com/alibaba/opentelemetry-go-auto-instrumentation">Alibaba/opentelemetry-go-auto-instrumentation</a> - A tool to monitor fiber application without changing any code with OpenTelemetry APIs.</li>
+<li><a href="https://github.com/deepmap/oapi-codegen">deepmap/oapi-codegen</a> - Generate Go client and server boilerplate from OpenAPI 3 specifications.</li>
+<li><a href="https://github.com/go-dawn/dawn">go-dawn/dawn</a> - Dawn is an opinionated web framework that provides rapid development capabilities which on top of Fiber.</li>
+<li><a href="https://github.com/gofiber/cli">gofiber/cli</a> - Official Fiber command line interface for project generation, live reloading and version migration.</li>
+<li><a href="https://github.com/keploy/keploy">keploy/keploy</a> - Records real traffic to a Fiber app and replays it as tests with mocked SQL, Redis, and HTTP calls.</li>
+<li><a href="https://github.com/MUlt1mate/protoc-gen-httpgo">MUlt1mate/protoc-gen-httpgo</a> - A protoc plugin that generates Fiber HTTP server and client code from proto files.</li>
+<li><a href="https://github.com/ryanbekhen/feserve">ryanbekhen/feserve</a> - Feserve is a lightweight application or Docker image to serve frontend and load balancer applications.</li>
+<li><a href="https://github.com/tompston/gomakeme">tompston/gomakeme</a> - Generate boilerplate + endpoints for Fiber or Gin REST APIs.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">📖 Articles</h2><a id="user-content--articles" class="anchor" aria-label="Permalink: 📖 Articles" href="#-articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Articles about Fiber written by the community.</p>
+<ul dir="auto">
+<li><a href="https://dev.to/koddr/go-fiber-by-examples-working-with-middlewares-and-boilerplates-3p0m" rel="nofollow">Working with middlewares and boilerplates</a></li>
+<li><a href="https://dev.to/koddr/go-fiber-by-examples-testing-the-application-1ldf" rel="nofollow">Testing the application</a></li>
+<li><a href="https://dev.to/koddr/go-fiber-by-examples-delving-into-built-in-functions-1p3k" rel="nofollow">Delving into built-in functions</a></li>
+<li><a href="https://dev.to/koddr/go-fiber-by-examples-how-can-the-fiber-web-framework-be-useful-487a" rel="nofollow">Go Fiber by Examples: How can the Fiber Web Framework be useful?</a></li>
+<li><a href="https://dev.to/koddr/build-a-restful-api-on-go-fiber-postgresql-jwt-and-swagger-docs-in-isolated-docker-containers-475j" rel="nofollow">Build a RESTful API on Go: Fiber, PostgreSQL, JWT and Swagger docs in isolated Docker containers</a></li>
+<li><a href="https://dev.to/fenny/getting-started-with-fiber-36b6" rel="nofollow">Getting started with Fiber</a></li>
+<li><a href="https://blog.logrocket.com/express-style-api-go-fiber/" rel="nofollow">Building an Express-style API in Go with Fiber</a></li>
+<li><a href="https://dev.to/koddr/fiber-v1-9-5-how-to-improve-performance-by-817-and-stay-fast-flexible-and-friendly-2dp6" rel="nofollow">Fiber v1.9.6 How to improve performance by 817% and stay fast, flexible and friendly?</a></li>
+<li><a href="https://blog.yongweilun.me/create-a-travel-list-app-with-go-fiber-angular-mongodb-and-google-cloud-secret-manager-ck9fgxy0p061pcss1xt1ubu8t" rel="nofollow">Create a travel list app with Go, Fiber, Angular, MongoDB and Google Cloud Secret Manager</a></li>
+<li><a href="https://tutorialedge.net/golang/basic-rest-api-go-fiber/" rel="nofollow">Building a Basic REST API in Go using Fiber</a></li>
+<li><a href="https://dev.to/jozsefsallai/creating-fast-apis-in-go-using-fiber-59m9" rel="nofollow">Creating Fast APIs In Go Using Fiber</a></li>
+<li><a href="https://dev.to/koddr/are-sure-what-your-lovely-web-framework-running-so-fast-2jl1" rel="nofollow">Is switching from Express to Fiber worth it?</a></li>
+<li><a href="https://dev.to/koddr/fiber-v1-8-what-s-new-updated-and-re-thinked-339h" rel="nofollow">Fiber v1.8. What's new, updated and re-thinked?</a></li>
+<li><a href="https://dev.to/koddr/fiber-v2-is-out-now-what-s-new-and-is-he-still-fast-flexible-and-friendly-3ipf" rel="nofollow">Fiber released v1.7! What's new and is it still fast, flexible and friendly?</a></li>
+<li><a href="https://dev.to/koddr/welcome-to-fiber-an-express-js-styled-fastest-web-framework-written-with-on-golang-497" rel="nofollow">Welcome to Fiber — an Express.js styled web framework written in Go with ❤️</a></li>
+<li><a href="https://medium.com/trendyol-tech/golang-blazing-fast-unit-tests-fiber-fasthttp-http-internals-and-optimizing-http-server-tests-bbd1fe7b944b" rel="nofollow">Blazing Fast Unit Tests - Fiber/fasthttp/http Internals</a></li>
+<li><a href="https://saadfarhan124.medium.com/building-microservices-in-go-part-1-e7e58893bc5e" rel="nofollow">Building Microservices in Go : Part 1 - Project Setup, Dockerization</a></li>
+<li><a href="https://saadfarhan124.medium.com/building-microservices-in-go-part-2-f9c6c535805c" rel="nofollow">Building Microservices in Go : Part 2 - Live Reload</a></li>
+<li><a href="https://saadfarhan124.medium.com/building-microservices-in-go-part-3-database-models-migrations-a4455121bb11" rel="nofollow">Building Microservices in Go : Part 3 - Database, Models, Migrations</a></li>
+<li><a href="https://dev.to/divrhino/build-a-rest-api-from-scratch-with-go-and-docker-3o54" rel="nofollow">Build a REST API from scratch with Go, Docker &amp; PostgreSQL</a></li>
+<li><a href="https://dev.to/divrhino/build-a-fullstack-app-with-go-fiber-docker-and-postgres-1jg6" rel="nofollow">Build a fullstack app with Go Fiber, Docker, and PostgreSQL</a></li>
+<li><a href="https://dev.to/divrhino/create-a-crud-app-with-go-fiber-docker-and-postgres-47e3" rel="nofollow">Create a CRUD app with Go Fiber, Docker, and PostgreSQL</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">📺 Videos</h2><a id="user-content--videos" class="anchor" aria-label="Permalink: 📺 Videos" href="#-videos"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Video tutorials created by the community about Fiber.</p>
+<ul dir="auto">
+<li><a href="https://youtu.be/10miByMOGfY" rel="nofollow">Is Fiber the best Go web framework? Better than Gin?</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">🤖 Benchmarks</h2><a id="user-content--benchmarks" class="anchor" aria-label="Permalink: 🤖 Benchmarks" href="#-benchmarks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Several benchmarks to compare Fiber with other frameworks.</p>
+<ul dir="auto">
+<li><a href="https://www.techempower.com/benchmarks/#section=data-r20&amp;hw=ph&amp;test=json" rel="nofollow">TechEmpower</a> - Project provides performance measures across a wide field of web application frameworks.</li>
+<li><a href="https://web-frameworks-benchmark.netlify.app/result" rel="nofollow">web-frameworks-benchmark</a> - Project aims to measure the differences between the various programming language frameworks.</li>
+<li><a href="https://github.com/smallnest/go-web-framework-benchmark">go-web-framework-benchmark</a> - This benchmark suite aims to compare the performance of Go web frameworks.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">👍 Contributing</h3><a id="user-content--contributing" class="anchor" aria-label="Permalink: 👍 Contributing" href="#-contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Contribution guidelines can be found on <a href="https://github.com/gofiber/awesome-fiber/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a></p>
+
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">☕ Supporters</h2><a id="user-content--supporters" class="anchor" aria-label="Permalink: ☕ Supporters" href="#-supporters"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Fiber is an open-source project that runs on donations to pay the bills, e.g., our domain name, hosting, and serverless infrastructure. If you want to support Fiber, please become a <a href="https://github.com/sponsors/gofiber">GitHub Sponsor</a>.</p>
+<p align="center" dir="auto">
+  <a href="https://www.coderabbit.ai/?utm_source=gofiber&amp;utm_medium=sponsor&amp;utm_content=readme" rel="nofollow">
+    <themed-picture data-catalyst-inline="true"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://camo.githubusercontent.com/8c4a5787f4e7dd495c8c2d588907fab460dcce0b8899af59bb3c786a97afe9a9/68747470733a2f2f7777772e636f64657261626269742e61692f696d616765732f6c6f676f2d6461726b2e737667" data-canonical-src="https://www.coderabbit.ai/images/logo-dark.svg">
+      <img width="280" height="52" alt="CodeRabbit" src="https://camo.githubusercontent.com/4c9dff86f2289f1a4d6628c9b63a7d4416b166b034e7e74fe988d5e044b3981b/68747470733a2f2f7777772e636f64657261626269742e61692f696d616765732f6c6f676f2d6f72616e67652e737667" data-canonical-src="https://www.coderabbit.ai/images/logo-orange.svg">
+    </picture></themed-picture>
+  </a>
+</p>
+<p align="center" dir="auto">
+  <a href="https://blacksmith.sh/?utm_source=gofiber&amp;utm_medium=sponsor&amp;utm_content=readme" rel="nofollow">
+    <img width="280" height="96" alt="Blacksmith" src="https://raw.githubusercontent.com/gofiber/.github/main/assets/sponsors/blacksmith.png" style="max-width: 100%; height: auto; max-height: 96px;; aspect-ratio: 280 / 96; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback">
+  </a>
+</p>
+<p align="center" dir="auto">
+  <sub><b>Tool Sponsors</b> - supporting Fiber with free IDE licenses and AI credits</sub>
+</p>
+<p align="center" dir="auto">
+  <a href="https://www.jetbrains.com/?from=gofiber" title="JetBrains - IDE licenses" rel="nofollow"><img width="36" height="36" alt="JetBrains" src="https://github.com/JetBrains.png?size=72" style="max-width: 100%; height: auto; max-height: 36px;"></a>
+   
+  <a href="https://openai.com/?utm_source=gofiber&amp;utm_medium=sponsor&amp;utm_content=readme" title="OpenAI - AI credits" rel="nofollow"><img width="36" height="36" alt="OpenAI" src="https://github.com/openai.png?size=72" style="max-width: 100%; height: auto; max-height: 36px;"></a>
+   
+  <a href="https://www.anthropic.com/?utm_source=gofiber&amp;utm_medium=sponsor&amp;utm_content=readme" title="Anthropic - AI credits" rel="nofollow"><img width="36" height="36" alt="Anthropic" src="https://github.com/anthropics.png?size=72" style="max-width: 100%; height: auto; max-height: 36px;"></a>
+</p>
+
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">📅 Monthly Sponsors</h3><a id="user-content--monthly-sponsors" class="anchor" aria-label="Permalink: 📅 Monthly Sponsors" href="#-monthly-sponsors"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<tbody><tr><td valign="top"><strong>🔥 Fiber Guardian</strong></td><td><a href="https://www.coderabbit.ai/?utm_source=cr_org&amp;utm_medium=github" title="@coderabbitai" rel="nofollow"><img src="https://github.com/coderabbitai.png" width="50" alt="@coderabbitai" style="max-width: 100%;"></a></td></tr>
+<tr><td valign="top"><strong>☕ Fiber Supporter</strong></td><td><a href="https://ndole.studio" title="@NdoleStudio" rel="nofollow"><img src="https://github.com/NdoleStudio.png" width="34" alt="@NdoleStudio" style="max-width: 100%;"></a></td></tr>
+<tr><td valign="top"><strong>🪴 Fiber Friend</strong></td><td><a href="https://www.kamaslau.com/works?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=always-on" title="@kamaslau" rel="nofollow"><img src="https://github.com/kamaslau.png" width="32" alt="@kamaslau" style="max-width: 100%;"></a> <a href="https://github.com/simonheisstpeter" title="@simonheisstpeter"><img src="https://github.com/simonheisstpeter.png" width="32" alt="@simonheisstpeter" style="max-width: 100%;"></a></td></tr>
+</tbody></table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">🎁 One-time Sponsors</h3><a id="user-content--one-time-sponsors" class="anchor" aria-label="Permalink: 🎁 One-time Sponsors" href="#-one-time-sponsors"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<tbody><tr><td valign="top"><strong>🚀 Fiber Hero</strong></td><td><a href="https://www.thanks.dev" title="@thnxdev" rel="nofollow"><img src="https://github.com/thnxdev.png" width="40" alt="@thnxdev" style="max-width: 100%;"></a></td></tr>
+<tr><td valign="top"><strong>🪴 Fiber Friend</strong></td><td><a href="https://github.com/Gl1tchedPixzl" title="@Gl1tchedPixzl"><img src="https://github.com/Gl1tchedPixzl.png" width="26" alt="@Gl1tchedPixzl" style="max-width: 100%;"></a></td></tr>
+</tbody></table></markdown-accessiblity-table>
+
+
+</article></div>

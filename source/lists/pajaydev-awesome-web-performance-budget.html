@@ -1,0 +1,157 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Web Performance Budget <a href="https://awesome.re" rel="nofollow"><img src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-web-performance-budget-" class="anchor" aria-label="Permalink: Awesome Web Performance Budget " href="#awesome-web-performance-budget-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<blockquote>
+<p dir="auto">A curated list of articles, tools and case studies for setting, enforcing and monitoring web performance budgets.</p>
+</blockquote>
+<p dir="auto">A <strong>performance budget</strong> is a set of limits on the things that affect how fast your site feels, such as page weight, load timings or Lighthouse scores. Your team agrees not to exceed these limits. Budgets turn performance into a shared, measurable goal. Your build or CI can enforce them, so regressions get caught before they ship.</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Budget type</th>
+<th>What it limits</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Quantity-based</td>
+<td>Asset size or count</td>
+<td>JavaScript ≤ 170 KB compressed on mobile</td>
+</tr>
+<tr>
+<td>Milestone timing</td>
+<td>User-centric metrics</td>
+<td>LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1</td>
+</tr>
+<tr>
+<td>Rule-based</td>
+<td>Scores from audit tools</td>
+<td>Lighthouse performance score ≥ 90</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><strong>New to performance budgets?</strong> Read <em>Performance budgets 101</em> under Articles, pick limits with the <em>Performance Budget Calculator</em>, then enforce them with one of the build and CI tools.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#learn">Learn</a>
+<ul dir="auto">
+<li><a href="#articles">Articles</a></li>
+<li><a href="#videos">Videos</a></li>
+<li><a href="#books">Books</a></li>
+<li><a href="#case-studies">Case Studies</a></li>
+<li><a href="#blogs">Blogs</a></li>
+<li><a href="#podcasts">Podcasts</a></li>
+</ul>
+</li>
+<li><a href="#tools">Tools</a>
+<ul dir="auto">
+<li><a href="#build-and-ci-tools">Build and CI Tools</a></li>
+<li><a href="#measurement-tools">Measurement Tools</a></li>
+<li><a href="#monitoring">Monitoring</a></li>
+<li><a href="#bundle-analyzers">Bundle Analyzers</a></li>
+<li><a href="#website-analyzers">Website Analyzers</a></li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Learn</h2><a id="user-content-learn" class="anchor" aria-label="Permalink: Learn" href="#learn"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Articles</h3><a id="user-content-articles" class="anchor" aria-label="Permalink: Articles" href="#articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://web.dev/articles/performance-budgets-101" rel="nofollow">Performance budgets 101</a> - What a budget is and how to start setting one.</li>
+<li><a href="https://web.dev/articles/your-first-performance-budget" rel="nofollow">Your first performance budget</a> - Define your first performance budget in a few simple steps.</li>
+<li><a href="https://web.dev/articles/incorporate-performance-budgets-into-your-build-tools" rel="nofollow">Incorporate performance budgets into your build process</a> - Enforce budgets with webpack, bundlesize and Lighthouse.</li>
+<li><a href="https://addyosmani.com/blog/performance-budgets/" rel="nofollow">Start Performance Budgeting</a> - Addy Osmani's guide to choosing metrics and setting budgets.</li>
+<li><a href="https://medium.com/reloading/javascript-start-up-performance-69200f43b201" rel="nofollow">JavaScript Start-up Performance</a> - Why JavaScript parse and compile cost matters, by Addy Osmani.</li>
+<li><a href="https://infrequently.org/2017/10/can-you-afford-it-real-world-web-performance-budgets/" rel="nofollow">Can You Afford It?: Real-world Web Performance Budgets</a> - Alex Russell on deriving budgets from real devices and networks.</li>
+<li><a href="https://web.archive.org/web/20230224133739/http://v3.danielmall.com/articles/how-to-make-a-performance-budget/" rel="nofollow">How to Make a Performance Budget</a> - Dan Mall's step-by-step approach to building a budget (archived).</li>
+<li><a href="https://web.archive.org/web/20241110185738/https://www.invisionapp.com/inside-design/setting-a-web-performance-budget/" rel="nofollow">Setting a Web Performance Budget</a> - InVision's Inside Design guide to setting a budget (archived).</li>
+<li><a href="https://uxify.com/blog/web-performance-budget-guide/" rel="nofollow">Web Performance Budget: How to Set Up, Calculate, and Apply</a> - End-to-end guide from choosing metrics to applying the budget.</li>
+<li><a href="https://bradfrost.com/blog/post/performance-as-design/" rel="nofollow">Performance as Design</a> - Brad Frost on treating performance as an essential design feature.</li>
+<li><a href="https://csswizardry.com/2013/01/front-end-performance-for-web-designers-and-front-end-developers/" rel="nofollow">Front-end Performance for Web Designers and Front-end Developers</a> - Harry Roberts' primer on front-end performance fundamentals.</li>
+<li><a href="https://medium.com/dailyjs/how-did-angular-cli-budgets-save-my-day-and-how-they-can-save-yours-300d534aae7a" rel="nofollow">How Angular CLI Budgets Saved My Day</a> - Implementing performance budgets in Angular projects.</li>
+<li><a href="https://paulcalvano.com/2018-07-02-impact-of-page-weight-on-load-time/" rel="nofollow">Impact of Page Weight on Load Time</a> - Paul Calvano's HTTP Archive analysis of how page weight affects load time.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Videos</h3><a id="user-content-videos" class="anchor" aria-label="Permalink: Videos" href="#videos"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/watch?list=PLYo5nh8xQFpkwsu9QNlCpPGkmCCuTTWDJ&amp;v=yqejmZrtmNg" rel="nofollow">Concept of Performance Budget</a> - Performance budgets explained by Tim Kadlec.</li>
+<li><a href="https://www.youtube.com/watch?v=vVlpCmK1l5k" rel="nofollow">Implementing Performance Budgets</a> - #AskChrome Live session on using budgets to prevent regressions.</li>
+<li><a href="https://vimeo.com/108328247" rel="nofollow">Design Decisions Through the Lens of a Performance Budget</a> - Making smarter design decisions from the start of a project so the site performs well.</li>
+<li><a href="https://www.youtube.com/watch?v=cnr3CJwpaps" rel="nofollow">Revisiting Performance Budgets</a> - Tammy Everts at performance.now() 2022 on what makes budgets work in practice.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Books</h3><a id="user-content-books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://designingforperformance.com/" rel="nofollow">Designing for Performance</a> - Lara Hogan's book on weighing aesthetics and speed, free to read online.</li>
+<li><a href="https://www.oreilly.com/library/view/web-performance-warrior/9781492048114/" rel="nofollow">Web Performance Warrior</a> - Andy Still on building performance into your development process.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Case Studies</h3><a id="user-content-case-studies" class="anchor" aria-label="Permalink: Case Studies" href="#case-studies"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://wpostats.com/" rel="nofollow">WPO Stats</a> - Case studies and experiments showing the impact of web performance on user experience and business metrics.</li>
+<li><a href="https://www.zillow.com/engineering/bigger-faster-more-engaging-budget/" rel="nofollow">Zillow's Performance Budget</a> - How Zillow uses performance budgeting.</li>
+<li><a href="https://medium.com/dev-channel/a-netflix-web-performance-case-study-c0bcde26a9d9" rel="nofollow">Netflix: Shipping Less JavaScript</a> - A Netflix web performance case study.</li>
+<li><a href="https://medium.com/dev-channel/a-pinterest-progressive-web-app-performance-case-study-3bd6ed2e6154" rel="nofollow">Pinterest PWA</a> - A Pinterest Progressive Web App performance case study.</li>
+<li><a href="https://medium.com/@addyosmani/a-tinder-progressive-web-app-performance-case-study-78919d98ece0" rel="nofollow">Tinder PWA</a> - A Tinder Progressive Web App performance case study.</li>
+<li><a href="https://medium.com/@paularmstrong/twitter-lite-and-high-performance-react-progressive-web-apps-at-scale-d28a00e780a3" rel="nofollow">Twitter Lite</a> - Building a high-performance React PWA at scale.</li>
+<li><a href="https://medium.com/dev-channel/treebo-a-react-and-preact-progressive-web-app-performance-case-study-5e4f450d5299" rel="nofollow">Treebo PWA</a> - A React and Preact PWA performance case study.</li>
+<li><a href="https://medium.com/the-telegraph-engineering/improving-third-party-web-performance-at-the-telegraph-a0a1000be5" rel="nofollow">The Telegraph: Creating a Web Performance Culture</a> - Improving third-party performance at The Telegraph.</li>
+<li><a href="https://medium.com/caspertechteam/we-shaved-1-7-seconds-off-casper-com-by-self-hosting-optimizely-2704bcbff8ec" rel="nofollow">Casper.com: Self-hosting Optimizely</a> - How Casper shaved 1.7 seconds off load time.</li>
+<li><a href="https://www.smashingmagazine.com/2014/09/improving-smashing-magazine-performance-case-study/" rel="nofollow">Smashing Magazine</a> - Improving Smashing Magazine's web performance.</li>
+<li><a href="https://responsivenews.co.uk/post/18948466399/cutting-the-mustard" rel="nofollow">BBC: Cutting the Mustard</a> - How BBC News served a lean core experience to every browser.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Blogs</h3><a id="user-content-blogs" class="anchor" aria-label="Permalink: Blogs" href="#blogs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://calendar.perfplanet.com/" rel="nofollow">Web Performance Calendar</a> - Yearly advent calendar of web performance articles, a favorite of speed geeks.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Podcasts</h3><a id="user-content-podcasts" class="anchor" aria-label="Permalink: Podcasts" href="#podcasts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://web.archive.org/web/20241208004024/https://chasingwaterfalls.io/" rel="nofollow">Chasing Waterfalls</a> - Conversations with people making the web faster, hosted by <a href="https://timkadlec.com/" rel="nofollow">Tim Kadlec</a> (archived).</li>
+<li><a href="https://shoptalkshow.com/" rel="nofollow">ShopTalk Show</a> - A podcast about building websites that often covers performance.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tools</h2><a id="user-content-tools" class="anchor" aria-label="Permalink: Tools" href="#tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Build and CI Tools</h3><a id="user-content-build-and-ci-tools" class="anchor" aria-label="Permalink: Build and CI Tools" href="#build-and-ci-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://web.dev/articles/use-lighthouse-for-performance-budgets" rel="nofollow">Lighthouse Budgets</a> - Set a performance budget with <a href="https://developer.chrome.com/docs/lighthouse/overview/" rel="nofollow">Lighthouse</a> and automate it with <a href="https://web.dev/articles/using-lighthouse-bot-to-set-a-performance-budget" rel="nofollow">Lighthouse Bot</a>.</li>
+<li><a href="https://webpack.js.org/configuration/performance/" rel="nofollow">webpack Performance Hints</a> - Built-in webpack warnings or errors when assets exceed size limits.</li>
+<li><a href="https://github.com/ai/size-limit">Size Limit</a> - Calculate the real cost to run your JS app or library and fail the pull request if it exceeds the limit.</li>
+<li><a href="https://github.com/siddharthkp/bundlesize">bundlesize</a> - Keep your bundle size in check.</li>
+<li><a href="https://github.com/GoogleChromeLabs/size-plugin">size-plugin</a> - Track compressed webpack asset sizes over time.</li>
+<li><a href="https://github.com/GoogleChromeLabs/pr-bot">pr-bot</a> - Compare your base branch with a pull request and report size differences.</li>
+<li><a href="https://github.com/TrySound/rollup-plugin-size-snapshot">rollup-plugin-size-snapshot</a> - Track Rollup bundle sizes and treeshakability.</li>
+<li><a href="https://github.com/tkadlec/grunt-perfbudget">grunt-perfbudget</a> - Grunt task for performance budgeting with WebPageTest.</li>
+<li><a href="https://github.com/paulirish/pwmetrics">pwmetrics</a> - CLI for collecting Lighthouse metrics and asserting budgets (no longer maintained).</li>
+<li><a href="https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost" rel="nofollow">Import Cost</a> - VS Code extension that shows the size of imported packages inline.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Measurement Tools</h3><a id="user-content-measurement-tools" class="anchor" aria-label="Permalink: Measurement Tools" href="#measurement-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.performancebudget.io/" rel="nofollow">Performance Budget Calculator</a> - Calculate a performance budget for your site.</li>
+<li><a href="https://www.webpagetest.org/easy" rel="nofollow">WebPageTest</a> - Run lab tests from real browsers, devices and locations.</li>
+<li><a href="https://www.speedcurve.com/" rel="nofollow">SpeedCurve</a> - Synthetic and real-user monitoring with budget alerts.</li>
+<li><a href="https://www.sitespeed.io/" rel="nofollow">sitespeed.io</a> - Open source toolset to monitor and measure your site's performance.</li>
+<li><a href="https://yellowlab.tools/" rel="nofollow">Yellow Lab Tools</a> - Online test to help speed up heavy web pages.</li>
+<li><a href="https://lightest.app/" rel="nofollow">lightest</a> - Visualize your web performance against competitors.</li>
+<li><a href="https://perf-track.web.app/" rel="nofollow">Perf Track</a> - Track framework performance at scale.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Monitoring</h3><a id="user-content-monitoring" class="anchor" aria-label="Permalink: Monitoring" href="#monitoring"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://zizzamia.github.io/perfume/" rel="nofollow">Perfume.js</a> - Tiny web performance monitoring library that reports field data to your analytics tool.</li>
+<li><a href="https://github.com/theodo/falco">Falco</a> - Open source dashboard to monitor, analyze and optimize your websites.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Bundle Analyzers</h3><a id="user-content-bundle-analyzers" class="anchor" aria-label="Permalink: Bundle Analyzers" href="#bundle-analyzers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://bundlephobia.com/" rel="nofollow">Bundlephobia</a> - Find the cost of adding an npm package to your bundle.</li>
+<li><a href="https://github.com/webpack/webpack-bundle-analyzer">webpack-bundle-analyzer</a> - Visualize webpack bundle contents as an interactive, zoomable treemap.</li>
+<li><a href="https://github.com/btd/rollup-plugin-visualizer">Rollup Visualizer</a> - Visualize and analyze your Rollup bundle to see which modules take up space.</li>
+<li><a href="https://bundle-buddy.firebaseapp.com/" rel="nofollow">bundle-buddy</a> - Find source code duplication across your JavaScript chunks.</li>
+<li><a href="https://github.com/gregtillbrook/parcel-plugin-bundle-visualiser">Parcel Bundle Visualiser</a> - Parcel plugin to visualise bundle contents.</li>
+<li><a href="http://hughsk.io/disc/" rel="nofollow">Disc</a> - Visualise the module tree of Browserify bundles and track down bloat.</li>
+<li><a href="https://github.com/pajaydev/lasso-analyzer">lasso-analyzer</a> - Analyze and visualise bundles created by Lasso.</li>
+<li><a href="https://github.com/macbre/analyze-css">analyze-css</a> - CSS selector complexity and performance analyzer.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Website Analyzers</h3><a id="user-content-website-analyzers" class="anchor" aria-label="Permalink: Website Analyzers" href="#website-analyzers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://lighthouse-metrics.com/" rel="nofollow">Lighthouse Metrics</a> - Run Lighthouse tests from multiple locations at once.</li>
+<li><a href="https://dxsrc.org/tools/check/" rel="nofollow">dxsrc Site Check</a> - Test your website in more than 90 tools (web-based and free).</li>
+<li><a href="https://pageguard.org" rel="nofollow">PageGuard</a> - Free website health scanner that measures Core Web Vitals and suggests action plans. No signup required.</li>
+<li><a href="https://screpy.com/" rel="nofollow">Screpy</a> - Track Core Web Vitals and page-speed changes across monitored pages.</li>
+<li><a href="https://betterloopai.com/check" rel="nofollow">Betterloop</a> - Free website checker that ranks fixes and shows mobile and desktop PageSpeed Insights results. No signup required.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contributing</h2><a id="user-content-contributing" class="anchor" aria-label="Permalink: Contributing" href="#contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Contributions are welcome! Please read the <a href="CONTRIBUTING.md">contribution guidelines</a> first.</p>
+</article></div>

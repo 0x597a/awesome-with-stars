@@ -1,0 +1,2021 @@
+{
+  "0pandadev/awesome-windows": {
+    "etag": "\"9163dbc44403f5f1530c5f16ac5619ed85fd0a34\""
+  },
+  "0xnr/awesome-analytics": {
+    "etag": "\"20e2a545d0ddf865948b608dc764706da5890bee\""
+  },
+  "0xnr/awesome-bigdata": {
+    "etag": "\"44de6f6aa3e8fdf2836a43940c0613302e1f350a\""
+  },
+  "30-seconds/30-seconds-of-code": {
+    "etag": "\"ee297cc3bdced7bb73ee3ee24bc90a4a2b4d1a5a\""
+  },
+  "44bits/awesome-opensource-documents": {
+    "etag": "\"b16ac094fefc9626982d690d92508b04d476f807\""
+  },
+  "APA-Technology-Division/urban-and-regional-planning-resources": {
+    "etag": "\"2ee713b78b84a91607afe400f337685e3395a679\""
+  },
+  "AchoArnold/discount-for-student-dev": {
+    "etag": "\"8d91344723c89d09220508c13e0ff7ec121fc61c\""
+  },
+  "AdrienTorris/awesome-blazor": {
+    "etag": "\"5317f128e67127645eb29f74accb187ed014e294\""
+  },
+  "AllThingsSmitty/css-protips": {
+    "etag": "\"ea7e0ec85be2bab95da8fe7bcd062de68e496fbe\""
+  },
+  "AllThingsSmitty/jquery-tips-everyone-should-know": {
+    "etag": "\"b8bd5839a050ec474799529d2f0f0ab9820ce444\""
+  },
+  "AllThingsSmitty/must-watch-css": {
+    "etag": "\"1fb87a7ee7c6cf07e2020d287e1f77f401d056b9\""
+  },
+  "AppImageCommunity/awesome-appimage": {
+    "etag": "\"616f74f42e69d0ad03ec3461ce74ce6e9a6a6ef4\""
+  },
+  "BubuAnabelas/awesome-markdown": {
+    "etag": "\"1b68071c3872aeaec99c1cff24a4d64174840162\""
+  },
+  "ChristosChristofidis/awesome-deep-learning": {
+    "etag": "\"f5539fa7257124fbf214d26d7817569969898a47\""
+  },
+  "ChromeDevTools/awesome-chrome-devtools": {
+    "etag": "\"0dc317ef65edb1b97979e638f35e91dee2ba5f78\""
+  },
+  "Code-and-Sorts/awesome-copilot-agents": {
+    "etag": "\"2cf28865b2dd6445306335cf9035d76c69eef11e\""
+  },
+  "Codepoints/awesome-codepoints": {
+    "etag": "\"54e401d50f5fc7320d1e087c0d5693045d6e27fb\""
+  },
+  "CodyReichert/awesome-cl": {
+    "etag": "\"fa28e05bb1a63dc088250c5e38aeebc34c6c4b03\""
+  },
+  "ConstructCommunity/awesome-construct": {
+    "etag": "\"85688f3f2fa973fa3bc323b6f069d557924c77b2\""
+  },
+  "DanailMinchev/awesome-eosio": {
+    "etag": "\"4434b8f2a4d004838deb5a3d9f2c8e272dde71c4\""
+  },
+  "DanailMinchev/awesome-payload": {
+    "etag": "\"45da425c0c7866ec5441afb4ea1a7d10ec0d8750\""
+  },
+  "DataDaoDe/awesome-foss-apps": {
+    "etag": "\"13205ea78dea796f61d486fa2fd7550aaeaa934e\""
+  },
+  "DavidLambauer/awesome-magento2": {
+    "etag": "\"f92fe24ee276065d8fe6a2e4a704d0139cd0876d\""
+  },
+  "DevOpsHiveHQ/awesome-kustomize": {
+    "etag": "\"f65bd2b40ef75e42530d55478c809a232610efa7\""
+  },
+  "Dvergar/awesome-haxe-gamedev": {
+    "etag": "\"ab99cff65413400f64ca1ede9e8d132ad0853b5e\""
+  },
+  "EbookFoundation/free-programming-books": {
+    "etag": "\"4381df60280381cac21503d7ad91ac0babf17936\""
+  },
+  "Esri/awesome-arcgis-developer": {
+    "etag": "\"5a7a894bb723e2038c0f6f73c144dce71de8410f\""
+  },
+  "Famolus/awesome-sass": {
+    "etag": "\"4cb2989686249b4667154e43f3263373a3878b1b\""
+  },
+  "FonduAI/awesome-prompt-injection": {
+    "etag": "\"f490c7846da2092759fb4b42acd0a0fbd64bc8a9\""
+  },
+  "FoxFil/awesome-geocaching": {
+    "etag": "\"c1d31b1c9ce17a019701f63da7a94d99be45576c\""
+  },
+  "Fr0sT-Brutal/awesome-pascal": {
+    "etag": "\"12b9a708080a01f170af122bed4a579a3e61772d\""
+  },
+  "Friz-zy/awesome-linux-containers": {
+    "etag": "\"0749049d65c82c1b36e705a5cd8c01f80a8c2cb6\""
+  },
+  "Granze/awesome-polymer": {
+    "etag": "\"480f5948fef6663efe0ea74c4f56bc44b523efc8\""
+  },
+  "GustavBertram/awesome-common-lisp-learning": {
+    "etag": "\"bff6e3fad8336ae00ee39ef1d97756ab79373502\""
+  },
+  "HQarroum/awesome-iot": {
+    "etag": "\"aece84f21c66bb0d5173d68495b5221143db5c88\""
+  },
+  "HollyAdele/awesome-programming-for-kids": {
+    "etag": "\"1cb9db1ebd775592d09082cd2de7abe0529efff5\""
+  },
+  "IAmCoder/awesome-lucid-dreams": {
+    "etag": "\"9692d48ddc0143bddb47af41a9e66e1a5c4f4759\""
+  },
+  "J2TeaM/awesome-AutoIt": {
+    "etag": "\"0f7546a8eb98ab62183fa6d2b52dccfb98d260bc\""
+  },
+  "JStumpp/awesome-android": {
+    "etag": "\"69c6478f5a719697c4d1932d0c1918bccce96b6c\""
+  },
+  "JanVanRyswyck/awesome-talks": {
+    "etag": "\"40f19ebb774f27a0fc8aeba069cf6c34e298d848\""
+  },
+  "JoseDeFreitas/awesome-youtubers": {
+    "etag": "\"c28823d86eba114bf29be29ac87e8de594c16b65\""
+  },
+  "Karneades/awesome-malware-persistence": {
+    "etag": "\"c4c4dc802604236686faf97d295dd91a992af9b9\""
+  },
+  "Karneades/awesome-security-card-games": {
+    "etag": "\"a79968abdbd6c63e2bcd9ad2d9f2783d75b02ae8\""
+  },
+  "Kazhnuz/awesome-gnome": {
+    "etag": "\"d659100bd0fd7f6ebb8e9485242ccc5a6aedc37c\""
+  },
+  "Kikobeats/awesome-network-js": {
+    "etag": "\"febb412d026175cbf3ca4425b3d435c5a863df82\""
+  },
+  "Kiloreux/awesome-robotics": {
+    "etag": "\"9b5c0c91b38d11641dabad84bdbcd22c47f4276f\""
+  },
+  "KimberlyMunoz/empathy-in-engineering": {
+    "etag": "\"d5b5ed5d38b95cca8be55573067a268487ac4239\""
+  },
+  "KotlinBy/awesome-kotlin": {
+    "etag": "\"37559455ba4d0de495afbf68dcd8953cc721fd1e\""
+  },
+  "LewisJEllis/awesome-lua": {
+    "etag": "\"5b00b47e078d69b939477aa15316df9f7ece81b0\""
+  },
+  "LucasBassetti/awesome-less": {
+    "etag": "\"9cdfcfeb97adc450eed727723c2380f59b9e36a7\""
+  },
+  "MartinMiles/Awesome-Sitecore": {
+    "etag": "\"36849e63004b755c97e3c8c290ae75d43cbcefdd\""
+  },
+  "MartinZikmund/awesome-uno-platform": {
+    "etag": "\"a79de20845ecc62f654725c644c791e9871103ac\""
+  },
+  "Matthias84/awesome-flying-fpv": {
+    "etag": "\"d028fde54051458b6be1ae38010c9ca65c413ffa\""
+  },
+  "Mo-way/awesome-aoip": {
+    "etag": "\"2a1e30d5caa04df55c21c6595b4dbfd8d16f2e2e\""
+  },
+  "MobilityData/awesome-transit": {
+    "etag": "\"3d34b8cfcdd398d9b1d722a7ab5c77ce13f59c75\""
+  },
+  "MunGell/awesome-for-beginners": {
+    "etag": "\"0e2208685121514856c482ca6fca344643860490\""
+  },
+  "MyHoneyBadger/awesome-github-wiki": {
+    "etag": "\"b87d938de30ec553b80b2474c1bc1de37e01f99b\""
+  },
+  "MystenLabs/awesome-move": {
+    "etag": "\"6bb41f17710c8c05fff1b73d6d2ee7182165e09c\""
+  },
+  "NARKOZ/guides": {
+    "etag": "\"bff99db24277af77b9560d43684f75f72cba34da\""
+  },
+  "NPACore/awesome-neuroimaging": {
+    "etag": "\"ec8f47f11e23dc48ad402d696f0e70f8a4650b1a\""
+  },
+  "NoahBuscher/Inspire": {
+    "etag": "\"999dbf2dfd237133754426b586c021a8be42504c\""
+  },
+  "PanXProject/awesome-certificates": {
+    "etag": "\"2c9d3deffaefba2727ae2ad04d3e44bfea6a92cd\""
+  },
+  "PandaFoss/Awesome-Arch": {
+    "etag": "\"f3ed4089eb7b3e56734750d0c532cf087ad230b9\""
+  },
+  "PatrickJS/awesome-angular": {
+    "etag": "\"c50932e270adfa593f84f7e74bf59fcbc3bb8116\""
+  },
+  "PerfectCarl/awesome-play1": {
+    "etag": "\"eec3535bc9c8770bc849f6f2f0a5bc08c9bf4d65\""
+  },
+  "PhantomYdn/awesome-wicket": {
+    "etag": "\"1207175a7f4afc386b22da1eb736b64906c9c61b\""
+  },
+  "Piebald-AI/awesome-gemini-cli": {
+    "etag": "\"65d43069e49e2f0618574d3febb8fda701bb90cc\""
+  },
+  "RahulBirCodes/awesome-steam": {
+    "etag": "\"83afb9a363ea62dab20d3d07db1857d1031c2784\""
+  },
+  "RayBB/awesome-social-enterprise": {
+    "etag": "\"4aa58d8091bd5c52158eaf577344d12736519091\""
+  },
+  "Renaller/awesome-position-based-quantum-cryptography": {
+    "etag": "\"6b2abd00cdff17079e0b597453eb1cd1f11b34ef\""
+  },
+  "RichardLitt/awesome-fantasy": {
+    "etag": "\"48d41e56ed67cec77e6307cf29abfd24e856ec0c\""
+  },
+  "Richienb/awesome-ponyfills": {
+    "etag": "\"5c0fc1f689e1f58b1a5b5cae19a5a0f3cf78f0ab\""
+  },
+  "RomanTsegelskyi/rbooks": {
+    "etag": "\"c6f2dd7ecd188d3e32d0f2cbab80b4ea53c6a94f\""
+  },
+  "RyanZim/awesome-npm-scripts": {
+    "etag": "\"362d6348762861bb6d52fd91d81b96f9a63ed5ed\""
+  },
+  "SE-ML/awesome-seml": {
+    "etag": "\"7a0f48a6213d7796fc54a3bf5cb38060d37a7f95\""
+  },
+  "ScaleLeap/awesome-amazon-seller": {
+    "etag": "\"086827501d77d5cd5751fda5bf6d2b0c5f52ec3e\""
+  },
+  "Siddharth11/Colorful": {
+    "etag": "\"9406c5beeab8e1e9cd228846d4031900730e1508\""
+  },
+  "Siilwyn/awesome-pixel-art": {
+    "etag": "\"725c792bc533024fb707d9513ae8939eb3e901b6\""
+  },
+  "Solido/awesome-flutter": {
+    "etag": "\"f0ecc0e318d591e00a65ea52d4ea7077d8cf9b24\""
+  },
+  "SrinivasanTarget/awesome-appium": {
+    "etag": "\"1c1060a1497190d7bf0d27ae0f72448c666475a4\""
+  },
+  "Symbitic/awesome-babylonjs": {
+    "etag": "\"df85eb95527624f9afef3f1ebefece7a1407ef43\""
+  },
+  "TalAter/awesome-book-authoring": {
+    "etag": "\"138568e96f1575504e7c533ffd944e2f7daa7408\""
+  },
+  "TalAter/awesome-progressive-web-apps": {
+    "etag": "\"6c40c11382aed7e4da4f079661602b17e0e6ede7\""
+  },
+  "TalAter/awesome-service-workers": {
+    "etag": "\"6258ccb4d4bb105fd355beade796dc83fe30bc87\""
+  },
+  "TaptuIT/awesome-devsecops": {
+    "etag": "\"fa54e335ac36c5ff9f4da40c31d5ea90b1db7dc0\""
+  },
+  "TheComputerM/awesome-svelte": {
+    "etag": "\"fc8f77e124e189558736e439a2b2ee8f978564e6\""
+  },
+  "TheJambo/awesome-testing": {
+    "etag": "\"a86a244ed978c299f22b21a1e0da2a0664853194\""
+  },
+  "TupleType/awesome-cicd-attacks": {
+    "etag": "\"7ef25c2b7790b51078448d29ac59d4c39c787372\""
+  },
+  "Urigo/awesome-meteor": {
+    "etag": "\"067db07efd3be1b24753d418fe886864f3160722\""
+  },
+  "YuzheSHI/awesome-agi-cocosci": {
+    "etag": "\"c6c5e0ec3c74c16600e9247d7e5fca14440894c7\""
+  },
+  "ZYSzys/awesome-captcha": {
+    "etag": "\"f9e60a94878b17af1900c8236833338da746f8a9\""
+  },
+  "Zheaoli/awesome-coins": {
+    "etag": "\"0f508f2e242441e341af880f8eba76d2164e3ea5\""
+  },
+  "aaronhma/awesome-tensorflow-js": {
+    "etag": "\"2174de984d2a9f229a673c53e3935f43abb47acc\""
+  },
+  "academic/awesome-datascience": {
+    "etag": "\"533d14375c811ad9e5e4d56e79b4b84896ea34ac\""
+  },
+  "accelerated-text/awesome-nlg": {
+    "etag": "\"f03e7c0516d6869254a61d7e683a391cf1d2a902\""
+  },
+  "adafruit/awesome-adafruitio": {
+    "etag": "\"3b8ef02fa1d7333c48a258a4a0d2e6017ac7b66a\""
+  },
+  "adafruit/awesome-circuitpython": {
+    "etag": "\"c64d304c141ad0a3ece4cb3175ce7e91c9bcebff\""
+  },
+  "addyosmani/critical-path-css-tools": {
+    "etag": "\"cb0ab231b47f12afda415be0c17190b0e596f69f\""
+  },
+  "addyosmani/es6-tools": {
+    "etag": "\"46f73e7a38247705d4cd089a665435830d7fea51\""
+  },
+  "afonsopacifer/awesome-flexbox": {
+    "etag": "\"552fc8e493f1e579de5ba3295c22b9afba48e0ac\""
+  },
+  "agamm/awesome-developer-first": {
+    "etag": "\"6e6c922aec626c49e7df5e00f424bf763cb02ed3\""
+  },
+  "agarrharr/awesome-cli-apps": {
+    "etag": "\"4989f8135b44b523f66631cc035433d82d8f17ae\""
+  },
+  "agarrharr/awesome-macos-screensavers": {
+    "etag": "\"6abf9eb64601256a9732c87efb57af0bcd569733\""
+  },
+  "agarrharr/awesome-static-website-services": {
+    "etag": "\"abc071187944bd381fb74e701a2945af55cd38c6\""
+  },
+  "agucova/awesome-esp": {
+    "etag": "\"5f3baf6ab92b011c2ffe765c1c64f9620994fe0d\""
+  },
+  "ahkscript/awesome-AutoHotkey": {
+    "etag": "\"e9cb49cd2897a660a370012a877b7e12c40e34f4\""
+  },
+  "airscripts/awesome-steam-deck": {
+    "etag": "\"3cb434785d950da01de0734f2d1503f1d9a19b9a\""
+  },
+  "akullpp/awesome-java": {
+    "etag": "\"7678928926ed2042f3634d252945326a1a14e132\""
+  },
+  "alebcay/awesome-shell": {
+    "etag": "\"75f75693a1baa253840a2b721cc933fcf9468202\""
+  },
+  "aleixmorgadas/awesome-engineering-strategy": {
+    "etag": "\"cce55c1fbe902f0776711342ce4c6260e04b0211\""
+  },
+  "alexk111/awesome-bitcoin-payment-processors": {
+    "etag": "\"345ddfef3cc42259f87d5a9508adc441372274c8\""
+  },
+  "alferov/awesome-gulp": {
+    "etag": "\"ea6302b8b5697f3a940743e5f7f77a2856415d72\""
+  },
+  "aliesbelik/awesome-gatling": {
+    "etag": "\"b3e45ff15ed60fa15cb8616ea5f68a6549e85758\""
+  },
+  "aliesbelik/awesome-jmeter": {
+    "etag": "\"1634777bbe2063d3d573f7962eca5d7da568aa75\""
+  },
+  "altamiracorp/awesome-xai": {
+    "etag": "\"6ee0f4ef7205f525e7dbd04facc5642d69accb49\""
+  },
+  "ambster-public/awesome-qlik": {
+    "etag": "\"18ae9f42e3fb89075c44ca9642a31b2e04b9e771\""
+  },
+  "analysis-tools-dev/static-analysis": {
+    "etag": "\"d17457bf2eb5bc0eb1a8c3acd7b145a61c75c785\""
+  },
+  "analyticalmonk/awesome-neuroscience": {
+    "etag": "\"10c6c5cbdffb7e3439f3baeda0d795c0ddb92a4c\""
+  },
+  "andrewda/awesome-frc": {
+    "etag": "\"2b8eb8cf43304aaeced726185c3b87a081a67876\""
+  },
+  "angrykoala/awesome-esolangs": {
+    "etag": "\"e5baf658c7868e8e3ab5e53c927f09025be2788f\""
+  },
+  "aniftyco/awesome-tailwindcss": {
+    "etag": "\"74400325ee2af311db6940c4f52c50fff859e853\""
+  },
+  "ansible-community/awesome-ansible": {
+    "etag": "\"bd11d3544da55890a1956d59b4ee95ae4020b339\""
+  },
+  "antontarasenko/awesome-economics": {
+    "etag": "\"08638d4da4c89f2e830bdbfc90e6a6453c226aeb\""
+  },
+  "aorumbayev/awesome-algorand": {
+    "etag": "\"24b6d6753ed23cb78b8a4b89bfc37e44a8422e1a\""
+  },
+  "aorumbayev/awesome-omarchy": {
+    "etag": "\"490841e4ac0c0620ee76ab463586241c5e9a2670\""
+  },
+  "apsdehal/awesome-ctf": {
+    "etag": "\"6aaadca79fec69347f5ed7ef02b398a31f1b0e8c\""
+  },
+  "arbox/machine-learning-with-ruby": {
+    "etag": "\"7f9e60fe708dbc1f1ff614244b9b302d17f6f3e9\""
+  },
+  "arbox/nlp-with-ruby": {
+    "etag": "\"2a467db74bf54ff6821f061ff79830109e8fa165\""
+  },
+  "arslanbilal/git-cheat-sheet": {
+    "etag": "\"9a9bd9a8e5873c20a0671440aeea43908b08ffbd\""
+  },
+  "ashishb/android-security-awesome": {
+    "etag": "\"8865c14a38c3ed31096d8dd393bdb5d69e883778\""
+  },
+  "atblueprints/awesome-atproto": {
+    "etag": "\"f34c023f25cb8cc43cf59844070e7e4569ba8a70\""
+  },
+  "atkirtland/awesome-computational-geometry": {
+    "etag": "\"8eb5fcd875f8d2933472a45c903d09350501cdd6\""
+  },
+  "aurelia-contrib/awesome-aurelia": {
+    "etag": "\"37e9ee6616f7d4d0565b996671fc921d5ebf690b\""
+  },
+  "automata/awesome-jamstack": {
+    "etag": "\"366afa891eb0fbfe11026efe31743f572df67bd1\""
+  },
+  "avajs/awesome-ava": {
+    "etag": "\"d22dceadbaaaa4c1950141e0f9eae9652b90a8f7\""
+  },
+  "avelino/awesome-go": {
+    "etag": "\"fd028d714935afb4e6ac14ead181aecca85c6b8c\""
+  },
+  "aviaryan/awesome-no-login-web-apps": {
+    "etag": "\"111f45d68de2210310335f3e23bff5a34a0694b2\""
+  },
+  "awesome-css-group/awesome-css": {
+    "etag": "\"9e9cb6ff065e3dfa0d89ece0ff47451ff24fff22\""
+  },
+  "awesome-roblox/awesome-roblox": {
+    "etag": "\"12b1dae0871d635af8a717aed68106d0f99d0c5e\""
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+    "etag": "\"337844c5d74a3e2f6f6b17c7746b973d48f87556\""
+  },
+  "awesome-spark/awesome-spark": {
+    "etag": "\"d87acbac0ef23205541288ea2f2cf0b3edc9dc64\""
+  },
+  "awesomedata/awesome-public-datasets": {
+    "etag": "\"a00b3186f989d7e7b400e6db1ef7c2ee7a98777d\""
+  },
+  "awkward/awesome-netherlands-events": {
+    "etag": "\"1726380e6e0cd88e63c1861de9805e044366e9bd\""
+  },
+  "ayr-ton/awesome-geek-podcasts": {
+    "etag": "\"2ab9f6814716c75ce5d66e28a78e4c014c8a0e8b\""
+  },
+  "bakke92/awesome-gdpr": {
+    "etag": "\"e8b22df19d9cb016777bc15f89bb131126f8c32d\""
+  },
+  "balintkissdev/awesome-dos": {
+    "etag": "\"b683e2b4b91b0f4c78a2a36303ca84d7b1e2baae\""
+  },
+  "basharovV/StumbleUponAwesome": {
+    "etag": "\"7eeee2623542a43891b088b1f72be1f040c3865a\""
+  },
+  "bcoe/awesome-cross-platform-nodejs": {
+    "etag": "\"31d78b9d23879e6eef12e68c0a01cf62bbdf2167\""
+  },
+  "beardicus/awesome-plotters": {
+    "etag": "\"26d9e290b0a91559da52cbdd2ed3b6a09a8645fe\""
+  },
+  "benallfree/awesome-pocketbase": {
+    "etag": "\"acd5ceb0b1de392a20eeb7f3e42607212ade4754\""
+  },
+  "bnb/awesome-hyper": {
+    "etag": "\"6f2ddaa1161209f44a4540f6ef256b41cb8dc09a\""
+  },
+  "bolshchikov/js-must-watch": {
+    "etag": "\"45feefd2eadcf7cf7b495f9f76309325ad374e44\""
+  },
+  "brabadu/awesome-fonts": {
+    "etag": "\"461b152e232f2e59b052ac787b10c3a50c4475ef\""
+  },
+  "briatte/awesome-network-analysis": {
+    "etag": "\"d4a1c8d7820d632d21b59c860de91d972500806a\""
+  },
+  "brillout/awesome-redux": {
+    "etag": "\"71dc82b4160bc4dfcb4fff0bda79b5aedb709acc\""
+  },
+  "brootware/awesome-cyber-security-university": {
+    "etag": "\"c2b0ba66720e288d913fe231914f28cc039edd30\""
+  },
+  "browserify/awesome-browserify": {
+    "etag": "\"11924cc71172fb885cfba07430605e6ac61e385f\""
+  },
+  "brunopulis/awesome-a11y": {
+    "etag": "\"3269d86affbe36b45386bb263a99937bba5d5cc5\""
+  },
+  "brycejohnston/awesome-agriculture": {
+    "etag": "\"7be6922b8b1a27530cc6ad73777c76cd203bc39c\""
+  },
+  "bs-community/awesome-minecraft": {
+    "etag": "\"209d2286b521342c080e234ed4dbe654f23785fc\""
+  },
+  "burningtree/awesome-json": {
+    "etag": "\"b8352e37a732ceb150f207a6744d0d803215ad3d\""
+  },
+  "busterc/awesome-cordova": {
+    "etag": "\"63ecb7631b4239ade717181b8649991846d3795f\""
+  },
+  "bvolpato/awesome-userscripts": {
+    "etag": "\"5d19586a616acd47b592bbc19dfbb7bbc95f7f3f\""
+  },
+  "bytecauldron/awesome-gamemaker": {
+    "etag": "\"d570f81c80c625e9b142600ff7412b063af6559b\""
+  },
+  "caesar0301/awesome-pcaptools": {
+    "etag": "\"5c8c8fe9e0d116733fe2571de430561f19e7ddcb\""
+  },
+  "candelibas/awesome-ionic": {
+    "etag": "\"034665ee7e6589ae5ecb8ec6dd8c2061c308fa9c\""
+  },
+  "carpedm20/awesome-hacking": {
+    "etag": "\"d39c551a83ad9c64287c139944884124a5666dbd\""
+  },
+  "catalinmiron/awesome-prisma": {
+    "etag": "\"85ea0566b9bf5b45fb3e1b94c703cfb81ead52af\""
+  },
+  "caufieldjh/awesome-bioie": {
+    "etag": "\"f8786ef9b9b12aa236b8886a38b7a6f6480b43f7\""
+  },
+  "cenoura/awesome-ads": {
+    "etag": "\"2dd648cda0f38cf78fad162f06fb7d77651d1bba\""
+  },
+  "cerberauth/awesome-openid-connect": {
+    "etag": "\"9e42ba0c53849a20832ae3f6a9e8a946e430017a\""
+  },
+  "chainstack/awesome-corda": {
+    "etag": "\"c1151aa11601967af4b1633bc59992a523026efc\""
+  },
+  "chentsulin/awesome-graphql": {
+    "etag": "\"bd0077bef1d3599377bff626ce2cd0ebe92d4582\""
+  },
+  "chiraggude/awesome-laravel": {
+    "etag": "\"027845762e256b2b25b98db55eddc1c36f9036a6\""
+  },
+  "choojs/awesome-choo": {
+    "etag": "\"786c210f202f054c391938e60ab0daa69b404179\""
+  },
+  "chrissimpkins/codeface": {
+    "etag": "\"14acb6ca76776eb5493f39834ad1d48250a36364\""
+  },
+  "christian-bromann/awesome-selenium": {
+    "etag": "\"d2033a901e16a45d682bfc6a802821ce122b7bde\""
+  },
+  "cicdops/awesome-ciandcd": {
+    "etag": "\"6c8ec647ad83c1e5cd30ed773b31f31fe3478884\""
+  },
+  "ciconia/awesome-music": {
+    "etag": "\"236eef6439da6233449748746b40c74c77230ecc\""
+  },
+  "cjbarber/ToolsOfTheTrade": {
+    "etag": "\"9bc5944e60411d5abb6aafd7511800a208445246\""
+  },
+  "cjwirth/awesome-ios-ui": {
+    "etag": "\"a7a02f57d8fc71faceaeab2dd50b6d530890a9a4\""
+  },
+  "coderabbitai/awesome-coderabbit": {
+    "etag": "\"3793a23ad0ed97c7f067a7632f3dfefda54fbf8b\""
+  },
+  "collective/awesome-plone": {
+    "etag": "\"7bbdbc4b851801d85261dae6202b868f4a04eb72\""
+  },
+  "componently-com/awesome-building-blocks-for-web-apps": {
+    "etag": "\"1380195b2a0faab50372df71b984809523aec2fa\""
+  },
+  "compscilauren/awesome-git-hooks": {
+    "etag": "\"ef7f98132b061767cfb157f0686d59b1195e0e74\""
+  },
+  "coq-community/awesome-coq": {
+    "etag": "\"f7da460e0f0a305e126fc814232252a8ea6a1708\""
+  },
+  "cosmos/awesome-cosmos": {
+    "etag": "\"e4be679b73025dc0c0d8bb94df68bec111faa146\""
+  },
+  "cpuu/awesome-fuzzing": {
+    "etag": "\"7bb2f53084e6298b86739096aecc525e166b6225\""
+  },
+  "craftcms/awesome": {
+    "etag": "\"cf66ba3471034d24daa3475a33f202e58e00395e\""
+  },
+  "cristianoliveira/awesome4girls": {
+    "etag": "\"eb5055ed06cea9e60d626d2e58dac20dce040e27\""
+  },
+  "csabapalfi/awesome-pagespeed-metrics": {
+    "etag": "\"03241c5b2f8ccfb7283ec719ec44c78f95166964\""
+  },
+  "cvyl/awesome-transgender": {
+    "etag": "\"46239e2d764e96be3aea27135c7b44b3c15d8b25\""
+  },
+  "cyclejs-community/awesome-cyclejs": {
+    "etag": "\"853f70e0b7c5a9adc621e09e109b680734d65398\""
+  },
+  "cytodata/awesome-cytodata": {
+    "etag": "\"e39361fb0395241ba014adb3bf9e51a817643e9b\""
+  },
+  "d3viant0ne/awesome-rethinkdb": {
+    "etag": "\"4ac435c061882ae7dccafc35995140c7257ae9e5\""
+  },
+  "dahlia/awesome-sqlalchemy": {
+    "etag": "\"55d927392cd3bc7052267b1a23943ba477350de4\""
+  },
+  "danielecook/Awesome-Bioinformatics": {
+    "etag": "\"08d8f9b498dba0f65d70792ca4f0cfebd328096f\""
+  },
+  "danvoyce/awesome-creative-tech-events": {
+    "etag": "\"c162891ac113215b45de9d6e4e9088d4f62e2f42\""
+  },
+  "dariubs/GoBooks": {
+    "etag": "\"355ccfd5d93ac123d15de6edb651c474592d6087\""
+  },
+  "dastergon/awesome-sre": {
+    "etag": "\"97b7f5ecf6645ff4a0bb575ba24109de0bb8b184\""
+  },
+  "dav009/awesome-spanish-nlp": {
+    "etag": "\"fd31560030601a758bc057225b9f62a15e5c610d\""
+  },
+  "daviddias/awesome-hacking-locations": {
+    "etag": "\"c6622049054583e22166236e334ef3acac12bcfc\""
+  },
+  "davidsonfellipe/awesome-wpo": {
+    "etag": "\"464597c616ce138fa950ad56dc9f6d39cb0438b5\""
+  },
+  "davidtheclark/scalable-css-reading-list": {
+    "etag": "\"eb5eac54de254d1c569d9432840214837e7b920b\""
+  },
+  "davisonio/awesome-gif": {
+    "etag": "\"8dbe93846a551d346be729748664575d73bb0112\""
+  },
+  "davisonio/awesome-irc": {
+    "etag": "\"1c871a8173cd9811b9c1e70fd968d5ffebf0f586\""
+  },
+  "deanhume/typography": {
+    "etag": "\"c9968d8fb039b7b19c009b1d1b93bc595b99b115\""
+  },
+  "deephacks/awesome-jvm": {
+    "etag": "\"220a66cb9a4e706b73bb447fbd17aacac90dd76b\""
+  },
+  "delftopenhardware/awesome-open-hardware": {
+    "etag": "\"adc0315069182c8342ef3e760f9a31c96a52d6ad\""
+  },
+  "dend/awesome-product-management": {
+    "etag": "\"657a6e77b5de321559707a9428ed74dd764d21df\""
+  },
+  "denolib/awesome-deno": {
+    "etag": "\"484ec6486c9323f2879afcaaf7d5b0013fae7f43\""
+  },
+  "dersvenhesse/awesome-scriptable": {
+    "etag": "\"24a4de215423ea343e888f60c84319ee0db0d066\""
+  },
+  "desiderantes/awesome-vala": {
+    "etag": "\"26cbbe3bb5bbba442c60c4d15dd4a5caa903e60a\""
+  },
+  "desireevl/awesome-quantum-computing": {
+    "etag": "\"a82e4edfebcaf9350e1d8648e1bb633c58992190\""
+  },
+  "dh-tech/awesome-digital-humanities": {
+    "etag": "\"e9403c503117361e9a02fb14a4efc2b3be5a37ce\""
+  },
+  "dhamaniasad/awesome-postgres": {
+    "etag": "\"796ad98093ea9466f1b5fe0977353879c180b203\""
+  },
+  "dhondta/awesome-executable-packing": {
+    "etag": "\"0fecbf4d75505f227c81c95d50371ebbcf5d9fde\""
+  },
+  "diegocard/awesome-html5": {
+    "etag": "\"89871d369d464713679376a9f03a458bd843d047\""
+  },
+  "directus-community/awesome-directus": {
+    "etag": "\"a74136dad7dbe0d597a167b8af10c497b1343336\""
+  },
+  "dlang-community/awesome-d": {
+    "etag": "\"89113f85a1c6adc6e56ed289a9d369f79b096c18\""
+  },
+  "dnbard/awesome-knockout": {
+    "etag": "\"e08ba74b129f93e588d58c3ce2f361f05efc4af7\""
+  },
+  "dok/awesome-text-editing": {
+    "etag": "\"da0eced02ce32308249edba200d73412b7e6b965\""
+  },
+  "domenicosolazzo/awesome-okr": {
+    "etag": "\"8cec94b2f45db966f0d7ded42d82ed779f2fa0be\""
+  },
+  "donBarbos/awesome-standards": {
+    "etag": "\"6fdcdd0eebfc08645769b43ac640efdca97fbd83\""
+  },
+  "donnemartin/awesome-aws": {
+    "etag": "\"06066c1c9fcd0f9df3b2ddb79541d12dc125e006\""
+  },
+  "dotintent/awesome-ble": {
+    "etag": "\"a8b6b4b1537f1abc053d8a496554d687cccb4f77\""
+  },
+  "dreamingechoes/awesome-mental-health": {
+    "etag": "\"485319963ce35c0bf60881969f1e94bcc63c8a0b\""
+  },
+  "dreikanter/sublime-bookmarks": {
+    "etag": "\"32b990936d7fba7bc17d276c92cae8b90a52a8e9\""
+  },
+  "drewrwilson/toolsforactivism": {
+    "etag": "\"10efefc94b72e2af10c43ce7bdf4811f49ce7b13\""
+  },
+  "dribdat/awesome-hackathon": {
+    "etag": "\"62e0ea09e3128d90aad0bd7954f3c9db2737a4fa\""
+  },
+  "drmonkeyninja/awesome-textpattern": {
+    "etag": "\"cebf3b126e0f95c8e844c357f7479215cac8b101\""
+  },
+  "drobakowski/awesome-erlang": {
+    "etag": "\"f8a6b731970995a16430715fa2860f99be42f3a2\""
+  },
+  "dspinellis/awesome-msr": {
+    "etag": "\"6e3d10d0160fd5d8fe220b200194aaad3b1f7f18\""
+  },
+  "dstdev/awesome-hpc": {
+    "etag": "\"9d591a11ecf51da7f1306a81926abae3d2881b9f\""
+  },
+  "dustinspecker/awesome-eslint": {
+    "etag": "\"1aa8b3ce8060705ac433261b22d3d8f6d5e14ffd\""
+  },
+  "dylanrees/citizen-science": {
+    "etag": "\"63abeb28741c12a6a65bca6d8c5b1819b6247e51\""
+  },
+  "dypsilon/frontend-dev-bookmarks": {
+    "etag": "\"d7c788932f8d012c74b6c40ad971a1d23d98b902\""
+  },
+  "ebraminio/awesome-qsharp": {
+    "etag": "\"cf1ba686744e04c0cedabac2527b5e2822e7db35\""
+  },
+  "ebu/awesome-broadcasting": {
+    "etag": "\"ccdebb2e22a6ad20685fc8c64290125d3f54a1b8\""
+  },
+  "ecohealthalliance/awesome-parasite": {
+    "etag": "\"f6f270f62c82102e3fe1174b00f2c3db9d3e7015\""
+  },
+  "edm00se/awesome-board-games": {
+    "etag": "\"9646ab7d3c64b72273995199c810953ad761539c\""
+  },
+  "edobashira/speech-language-processing": {
+    "etag": "\"2e8766516dad5eac19958b78a2d4069abb46ddc5\""
+  },
+  "egeerardyn/awesome-LaTeX": {
+    "etag": "\"aab89ca6a2931961a4f984798bbaf46a5e332072\""
+  },
+  "eleventigers/awesome-rxjava": {
+    "etag": "\"bccf0c2545b5945faaa2338b9a60fa34cd2c0f04\""
+  },
+  "ellisonleao/magictools": {
+    "etag": "\"06cf4cfb808f0652307cc9a631cb5f24cbf662c4\""
+  },
+  "emacs-tw/awesome-emacs": {
+    "etag": "\"63eac0dd60eeb25ed8d6e60be1c53a8a5dfbcc86\""
+  },
+  "ember-community-russia/awesome-ember": {
+    "etag": "\"ea5986f91ace6ecf0b35f99db8e0ad6496403753\""
+  },
+  "eminyagiz42/awesome-sap-commerce": {
+    "etag": "\"355231d7d277a902b799dd27aca67bd947588e20\""
+  },
+  "emptymalei/awesome-research": {
+    "etag": "\"e45c84ffbc1029560b6630f54faf5c16c1080e04\""
+  },
+  "enaqx/awesome-react": {
+    "etag": "\"82e74fccb41e53332f8756d71f5da92f14761a53\""
+  },
+  "enjalot/algovis": {
+    "etag": "\"10b9471675bdd41f419f14c3857ddea2646f600a\""
+  },
+  "eozer/awesome-snmp": {
+    "etag": "\"7e7e067fe315c6d10236a4a51bf6a2c6c5664bcd\""
+  },
+  "erictleung/awesome-nosql-guides": {
+    "etag": "\"4df5c74b3540d82a4ee74e8e611fce8dbebcbae2\""
+  },
+  "erwanlemerrer/awesome-audit-algorithms": {
+    "etag": "\"518dc3ddd6d1bf281a66a7302384e26d0f9a8c25\""
+  },
+  "eselkin/awesome-computational-neuroscience": {
+    "etag": "\"7b69f4cdf38971b75640a567f0e219b7d875a1f4\""
+  },
+  "eug/awesome-opengl": {
+    "etag": "\"c9ca34230f99a18653ef545529ee320ac7e74ca5\""
+  },
+  "exAspArk/awesome-chatops": {
+    "etag": "\"d69d42f78615bedd3bcc8b406bd0a247bdd8543d\""
+  },
+  "expede/awesome-relay": {
+    "etag": "\"ad20d877c15afd7fb5a79a634f7d551fc104c146\""
+  },
+  "fabacab/awesome-cybersecurity-blueteam": {
+    "etag": "\"37750186076fc2109bc9f634ebf7fd65cc68a834\""
+  },
+  "fabacab/awesome-lockpicking": {
+    "etag": "\"70f0968824de16ed2022a75a4d41aebb44c78e9e\""
+  },
+  "faroit/awesome-python-scientific-audio": {
+    "etag": "\"97ee828a7e1fad28b3dc43a2bfbc7cdfabbe1f90\""
+  },
+  "fcambus/nginx-resources": {
+    "etag": "\"8bbf668bf8b3869f9bfb7589cee924a3f276acc4\""
+  },
+  "feross/awesome-mad-science": {
+    "etag": "\"ce37843b5213bd6d1788bc67b421e2f6abed4a50\""
+  },
+  "fffaraz/awesome-cpp": {
+    "etag": "\"e5149cdcfe0d3f5843d0e460ba82c422f49f860c\""
+  },
+  "filipelinhares/awesome-slack": {
+    "etag": "\"3158a17cdb271cd00c86cb6bbea78cd9a6f48084\""
+  },
+  "fityanos/awesome-quality-assurance-roadmap": {
+    "etag": "\"8dfbf26dcbc0749d6eaeb85e95f0040be32d0666\""
+  },
+  "fkie-cad/awesome-embedded-and-iot-security": {
+    "etag": "\"3da7c9d6d7728b6091df5fb297f94519c79dcb32\""
+  },
+  "flame-engine/awesome-flame": {
+    "etag": "\"c117d8b0db1b5bef60c28a93e9e138b6b5ed281e\""
+  },
+  "fliptheweb/motion-ui-design": {
+    "etag": "\"aa48b1d7ff12e720864d046ed65ac14d32194db3\""
+  },
+  "folkswhocode/awesome-diversity": {
+    "etag": "\"7e32d796b734ed9a88bd806ed616205ddc7f3f39\""
+  },
+  "francoism90/awesome-kde": {
+    "etag": "\"f0f6ef30d2a7c1e8a8ce0e8825407fccb5f9bd0d\""
+  },
+  "fregante/Awesome-WebExtensions": {
+    "etag": "\"9ac6475ef1fefe136b014488ca60bbe9296f3285\""
+  },
+  "frenck/awesome-home-assistant": {
+    "etag": "\"a457b3e36487b0019308215d2b8fbea0c17ba9dc\""
+  },
+  "friedger/awesome-stacks-chain": {
+    "etag": "\"aa3a3b7efa38bcb1f201787f6bbd6fcf6436d43b\""
+  },
+  "friendsofcake/awesome-cakephp": {
+    "etag": "\"68367533a565ab889c9ba2ad9e78b878de8e72fa\""
+  },
+  "fsprojects/awesome-fsharp": {
+    "etag": "\"385cabae0732af4cafd55cbe5e30a23aa81dc7bb\""
+  },
+  "fukuball/Awesome-Laravel-Education": {
+    "etag": "\"1b5a0d8c49dfbbd384eb8e978b6eb90d6b04ebe6\""
+  },
+  "fuse-compound/awesome-fuse": {
+    "etag": "\"95274f3369b4278e1762567c62fcadb90ee2d15d\""
+  },
+  "gaerae/awesome-algorithms-education": {
+    "etag": "\"b1fce9ae368cf2f7f209a963294728b8eca0cc2d\""
+  },
+  "gamontal/awesome-katas": {
+    "etag": "\"ebe88abb7572978fa17637451dfb30dcc5d70858\""
+  },
+  "gbdev/awesome-gbdev": {
+    "etag": "\"29de0c90a682ebb6bc48fb77f775b9b06cc882bc\""
+  },
+  "georgezouq/awesome-ai-in-finance": {
+    "etag": "\"0ef549bff1363400d6d2aec0cac4364c494e985d\""
+  },
+  "git-tips/tips": {
+    "etag": "\"ec5c99a378063478f39ace7b14160f294f5d37fa\""
+  },
+  "gitfrage/guitarspecs": {
+    "etag": "\"e1866d4cbdb35bb74434e391d9fcbe9656fbe67b\""
+  },
+  "glauberfc/awesome-react-hooks": {
+    "etag": "\"4032e58263eed32dec3c7f24f0f6f4ce23eb8cfc\""
+  },
+  "godotengine/awesome-godot": {
+    "etag": "\"50c4ef53ecca4bed21f8cb8955e0ceb9a4414e2f\""
+  },
+  "gofiber/awesome-fiber": {
+    "etag": "\"19af35684c7466b5991ab73993b8e5348729eb96\""
+  },
+  "gokayfem/awesome-vlm-architectures": {
+    "etag": "\"763bed5a5e1bb8364abd6a0fcdc4840306cef65e\""
+  },
+  "golemfactory/awesome-golem": {
+    "etag": "\"07d83bbc1903173476012e3e52dcde9e012c07a8\""
+  },
+  "grafana/awesome-k6": {
+    "etag": "\"f6d5986fee17d8b4086edd4f08fcb09cf6591061\""
+  },
+  "gramantin/awesome-rails": {
+    "etag": "\"7079bcf105998584573692aa9e47af133b6ec8c2\""
+  },
+  "gruhn/awesome-naming": {
+    "etag": "\"133e9346aae4f5c2776591b912c389272c46c067\""
+  },
+  "guillaume-chevalier/awesome-deep-learning-resources": {
+    "etag": "\"3f12d1174ca2dbf8c15ff918ce4f7d5593cb8c7a\""
+  },
+  "h2oai/awesome-h2o": {
+    "etag": "\"04bcb1073338784733c1c00174277fff7ee8d8e1\""
+  },
+  "h4cc/awesome-elixir": {
+    "etag": "\"8ea1d22c179238069799d4db2b1ae04de6c293b4\""
+  },
+  "hachiojipm/awesome-perl": {
+    "etag": "\"3b5dccdec45d7c1919878112ce80f26771d4f6b0\""
+  },
+  "hackerkid/Mind-Expanding-Books": {
+    "etag": "\"2949d5039520d27ea958f005b39f4658ce00bc3c\""
+  },
+  "hackerkid/bots": {
+    "etag": "\"5abdc2a2b9183cbd3aed0b79c1a1b46fdf7f1807\""
+  },
+  "hallvaaw/awesome-biological-image-analysis": {
+    "etag": "\"77db14312d20415a4935a98336d584808fdac38a\""
+  },
+  "hantuzun/awesome-clojurescript": {
+    "etag": "\"abb908c822a5fcb162609d489316a97e0ecbae92\""
+  },
+  "harpribot/awesome-information-retrieval": {
+    "etag": "\"c0a88d410e787ad6f1213ff43ff182889e2f9c59\""
+  },
+  "henrikwirth/awesome-wordpress-gatsby": {
+    "etag": "\"66658ea9ed52855a6d690e4496c59e8fea45266b\""
+  },
+  "hesreallyhim/awesome-claude-code": {
+    "etag": "\"40432613e1f106ff7e35beb5fc3deea3b1cfe704\""
+  },
+  "heynickc/awesome-ddd": {
+    "etag": "\"e4b5e2410f5f9f043239dc9f952449aab60bd78e\""
+  },
+  "hkirat/awesome-chess": {
+    "etag": "\"d60cb1d653b94663a6c47f5e22ca67a7d2f73432\""
+  },
+  "hlaueriksson/awesome-powertoys-run-plugins": {
+    "etag": "\"a28bdf8997c4d8b1685196a617bb9f807d46048a\""
+  },
+  "hobbyquaker/awesome-mqtt": {
+    "etag": "\"a0efa6bf322d6135a08c71e699f0be47af92c9fa\""
+  },
+  "homematic-community/awesome-homematic": {
+    "etag": "\"f970151b0c77cb0e3c2de1142a9dbf62b8ff5ba3\""
+  },
+  "hothero/awesome-rails-gem": {
+    "etag": "\"ec4ae935b2ce2d0913072e40811c0113e3919823\""
+  },
+  "hsavit1/Awesome-Swift-Education": {
+    "etag": "\"60dcb2f53204968083c66467a49cdae310d4b8a2\""
+  },
+  "hsiaoyi0504/awesome-cheminformatics": {
+    "etag": "\"e8199f33c89543dd2d972578d6cf3f8d744ed89b\""
+  },
+  "hstsethi/awesome-j2me": {
+    "etag": "\"e431bd38a1b7ec47817ffea055e7bd7278ea03ca\""
+  },
+  "hyperupcall/awesome-mastodon": {
+    "etag": "\"a2a648957a7ec8b4cdc47523e7476195cd320e4d\""
+  },
+  "hzoo/awesome-gametalks": {
+    "etag": "\"4270593f0271ba1b5725bfdd90b76f02bb37c6f9\""
+  },
+  "iJackUA/awesome-vagrant": {
+    "etag": "\"326b4958008a9d4eed4d8438032187842a904e2b\""
+  },
+  "iamericfletcher/awesome-r-learning-resources": {
+    "etag": "\"4eda45755ac83911aa5c83dc229c109104e9257b\""
+  },
+  "ianstormtaylor/awesome-heroku": {
+    "etag": "\"b4f255805011cae900992c4a7e8cdca23d292276\""
+  },
+  "ibaaj/awesome-OpenSourcePhotography": {
+    "etag": "\"9da25935fc199cb2191f53579f506287730a7007\""
+  },
+  "idematos/awesome-permacomputing": {
+    "etag": "\"92f4efafe55ec1d6b6c0db1f84e7cfa35f9490fa\""
+  },
+  "idematos/awesome-webassembly": {
+    "etag": "\"e83181c96aa4f104a9407aee2ab47081f8a22727\""
+  },
+  "igorbarinov/awesome-bitcoin": {
+    "etag": "\"a239737c491f67766414101f82b550def53b04e6\""
+  },
+  "igorbarinov/awesome-data-engineering": {
+    "etag": "\"b25539642577a5307bb0971d69e22c055745ca1e\""
+  },
+  "iipc/awesome-web-archiving": {
+    "etag": "\"844f9c8fc675070cb592a0caf0deb73f7608d329\""
+  },
+  "ildoc/awesome-italy-events": {
+    "etag": "\"eb0b825161be08fb195bbd7aa11a2e586408aa95\""
+  },
+  "infosecB/awesome-detection-engineering": {
+    "etag": "\"0fee3983da0a4161e584e919c91b50ad6277829e\""
+  },
+  "innocenzi/awesome-inertiajs": {
+    "etag": "\"3b4d085c6087308fd88bdceed5df3159a908f65d\""
+  },
+  "inoue0426/awesome-computational-biology": {
+    "etag": "\"762305cdad94a24f7c0738ed85634d480d3633a8\""
+  },
+  "inspectit-labs/awesome-inspectit": {
+    "etag": "\"3511565bfef05abfb023a72b78743e81888e01c7\""
+  },
+  "ipfs/awesome-ipfs": {
+    "etag": "\"19480be7b9d628bfb38a8c73c806660312c1cd59\""
+  },
+  "irazasyed/awesome-cloudflare": {
+    "etag": "\"6dfde7538974a0b330aea21a7e1b26ef2a5db8e6\""
+  },
+  "ironcev/awesome-roslyn": {
+    "etag": "\"860affb21a64d8a82a3cd42b2d1910a378c2a393\""
+  },
+  "j0hnm4r5/awesome-creative-technology": {
+    "etag": "\"e67135ed1fc6bbc924985b87b1c02b3942c9e2e6\""
+  },
+  "jacobdjwilson/awesome-annual-security-reports": {
+    "etag": "\"97b6577872bae61cb03cfe7edf09c60f9a22167f\""
+  },
+  "jagracey/Awesome-Unicode": {
+    "etag": "\"bed608e8c39b95471f1b287dbf6511c4233e1e32\""
+  },
+  "jakoch/awesome-composer": {
+    "etag": "\"a34200ec5db423fe31305ea23d4eeebdece29f0f\""
+  },
+  "jaredthecoder/awesome-vehicle-security": {
+    "etag": "\"a8cc26e59247ec28e729f1a32d33566de6cd9d96\""
+  },
+  "javierluraschi/awesome-dataviz": {
+    "etag": "\"57c7fb7a0d671437a1706fef9487daf2f040b0b0\""
+  },
+  "jaywcjlove/awesome-mac": {
+    "etag": "\"d3cb5a5663857d3b59663e56b918e2711e88fad6\""
+  },
+  "jbhuang0604/awesome-computer-vision": {
+    "etag": "\"b221ddfdb2bc5d2f02d24ac11dc04967c83348bf\""
+  },
+  "jbmoelker/progressive-enhancement-resources": {
+    "etag": "\"c7847c3529541bf4a763ad055a919410bcd13bdc\""
+  },
+  "jdrgomes/awesome-postcss": {
+    "etag": "\"46f4649098dd028be84dc351b7525ec909d77e6d\""
+  },
+  "jetli/awesome-yew": {
+    "etag": "\"d4dc26f86381cf1c424e6f9051d06fd7fef56267\""
+  },
+  "joaomilho/awesome-idris": {
+    "etag": "\"29c6f2e59d13e2fc938086a4c595f393017aef91\""
+  },
+  "joewdavies/awesome-frontend-gis": {
+    "etag": "\"bcf900fc7a887e0b248db3ca824c28877db5b85c\""
+  },
+  "johnjago/awesome-ad-free": {
+    "etag": "\"2a5f863329149ae5d9bb241658609478f9439333\""
+  },
+  "johnjago/awesome-free-software": {
+    "etag": "\"989a3426a428783be7fca54dfbc894931c1d70ca\""
+  },
+  "johnjago/awesome-theravada": {
+    "etag": "\"f2f7fd7c437458c99b58aa0f1da463e8a999c976\""
+  },
+  "johnjago/awesome-uncopyright": {
+    "etag": "\"6c98f97ab5a218ec194f768a6b082d15a34177b3\""
+  },
+  "joho/awesome-code-review": {
+    "etag": "\"fc6637aa9d818fdfbeca26a65593e043d7bfe3ee\""
+  },
+  "jonathandion/awesome-emails": {
+    "etag": "\"95392386088abc6a1ce9315571fa93981d236724\""
+  },
+  "jondot/awesome-devenv": {
+    "etag": "\"1d4e5a9d2d7d83e9ba27941d7f10edefbfd020aa\""
+  },
+  "jondot/awesome-react-native": {
+    "etag": "\"842ac98d404fc818a209a10194b8e5b04448e440\""
+  },
+  "jonleibowitz/awesome-digitalocean": {
+    "etag": "\"06bf25afb1ca3adf97ff8fb8a36c52320e5713d9\""
+  },
+  "jorgebucaran/awsm.fish": {
+    "etag": "\"cf834aa6a0e0b8c613296748ce8ff9e13e7793f4\""
+  },
+  "josephmisiti/awesome-machine-learning": {
+    "etag": "\"0397475663a02ee21ba76969641702f9de9a0eb3\""
+  },
+  "jthegedus/awesome-firebase": {
+    "etag": "\"060c286177192123273c625a8efe588efe99e4f2\""
+  },
+  "jtoy/awesome-tensorflow": {
+    "etag": "\"7ad410ed77c6faf64945084b149a227966fd138e\""
+  },
+  "jyguyomarch/awesome-conversational-ai": {
+    "etag": "\"935e93eb9d5c50874c65f97d45f718b9a639f32b\""
+  },
+  "jyguyomarch/awesome-productivity": {
+    "etag": "\"4706714f88f23dad75360e0b4b8ecd2eb88feeaa\""
+  },
+  "jzarca01/awesome-food": {
+    "etag": "\"afa2740f5b216bf9093d464e06699152eb423560\""
+  },
+  "k4m4/terminals-are-sexy": {
+    "etag": "\"2d13a1a56f082025e5727d6baa58d0691ec51443\""
+  },
+  "kakoni/awesome-healthcare": {
+    "etag": "\"f97720c415aeb699fb937a07193cd760dd6a09d0\""
+  },
+  "kareniel/awesome-evm-security": {
+    "etag": "\"984c93be47aaa7f521dd2bd4a1c2feca24f63c23\""
+  },
+  "karlhorky/awesome-speakers": {
+    "etag": "\"2a863826e2a310ae47164694a47a731b1d528a63\""
+  },
+  "karlhorky/learn-to-program": {
+    "etag": "\"ab279ab683ec0a569a360e9fc54b915f53cf4050\""
+  },
+  "kdabir/awesome-groovy": {
+    "etag": "\"a3dbb4ed723ca40129dce33b9ed6c8844f8a4c79\""
+  },
+  "kdeldycke/awesome-billing": {
+    "etag": "\"5052c729be0493ee3810ba970616533ab376ba5a\""
+  },
+  "kdeldycke/awesome-engineering-team-management": {
+    "etag": "\"a519ff68ad52be338bd1e001e2cb072357554af0\""
+  },
+  "kdeldycke/awesome-falsehood": {
+    "etag": "\"311d0d5d8ef4fc29292d057580fa715d03210703\""
+  },
+  "kdeldycke/awesome-iam": {
+    "etag": "\"11993be05a5d5a1b80c906eaead8fd430dd36a6e\""
+  },
+  "keller-mark/awesome-biological-visualizations": {
+    "etag": "\"e577b1ad29a956e40a662338d1687ff58d7e1d04\""
+  },
+  "kilimchoi/engineering-blogs": {
+    "etag": "\"d521de3574f58ce579e7bd989c1ba4998ad3ddac\""
+  },
+  "kitspace/awesome-electronics": {
+    "etag": "\"71c1176ea07698e39438c3f88a4001b20722f2a0\""
+  },
+  "kjw0612/awesome-deep-vision": {
+    "etag": "\"840181f172ba0a1865ef479821583a4251e1542f\""
+  },
+  "klaufel/awesome-design-systems": {
+    "etag": "\"2f434e476714f260d9733939e6821ffbf4a6f2a3\""
+  },
+  "kolomied/awesome-cdk": {
+    "etag": "\"d19104fd00d98c0e8b0b1b60815ad6d9cfb2f944\""
+  },
+  "koolamusic/awesome-imba": {
+    "etag": "\"111e1c19c4fc106e4f6704163af927b92eb5e658\""
+  },
+  "krispo/awesome-haskell": {
+    "etag": "\"3d137798994f33b1d6b8cfe5d18ea7f97340d738\""
+  },
+  "krzjoa/awesome-python-data-science": {
+    "etag": "\"14a91fcce912c2406bda61fb6b207e847e0f76ba\""
+  },
+  "kyleterry/awesome-radio": {
+    "etag": "\"307595e9fa461a21fa1d75f9bc3f2022110831c1\""
+  },
+  "lauris/awesome-scala": {
+    "etag": "\"896006896691a1e66f0fa9785779bec96a636e12\""
+  },
+  "lauthieb/awesome-storybook": {
+    "etag": "\"3a48c9021d6bd6d90f7e7eb7873f0828d8df2298\""
+  },
+  "leomaurodesenv/game-datasets": {
+    "etag": "\"1194b5c531991e285abefca5495e259efcf77ee8\""
+  },
+  "likedan/Awesome-CoreML-Models": {
+    "etag": "\"42e9b21beaade6218f7b6811424d5b929d106253\""
+  },
+  "liuchong/awesome-roadmaps": {
+    "etag": "\"67b42be9ec3904a747c1b5d09b85d716bbae88c2\""
+  },
+  "lnishan/awesome-competitive-programming": {
+    "etag": "\"c05bf870c9abb80a9e08c209bf09a66295281a70\""
+  },
+  "love2d-community/awesome-love2d": {
+    "etag": "\"58d151d7dd8720b8ecb6ada09922cbcc77d08c17\""
+  },
+  "loverajoel/jstips": {
+    "etag": "\"799379b618c7bb7f0e15334b9a9ad215b5834249\""
+  },
+  "lucasviola/awesome-functional-programming": {
+    "etag": "\"fcd57b4003be3c182b362506bd8eb97d81272aec\""
+  },
+  "lucasviola/awesome-tech-videos": {
+    "etag": "\"c98e74f497aed48569d3c13866d44f113626b1a5\""
+  },
+  "lukasz-madon/awesome-remote-job": {
+    "etag": "\"8c9c6dae92850de7e5d30a9c4ff7fe6f59780627\""
+  },
+  "lunohodov/awesome-astrophotography": {
+    "etag": "\"4252b7483c6b4cae5f207dada036ba578fd7d258\""
+  },
+  "lutzh/awesome-event-driven-architecture": {
+    "etag": "\"c820746c9248e3ff7f739272c42dfc13bfff881b\""
+  },
+  "lvwzhen/tools": {
+    "etag": "\"f221bbb0b37d0409ed2157d27300fda09e7a927b\""
+  },
+  "lyqht/awesome-supabase": {
+    "etag": "\"0b03945da78e6255f303df943007b2ba314c4544\""
+  },
+  "machinomy/awesome-non-financial-blockchain": {
+    "etag": "\"bf6c5b689c44d399fef1239b3fb998bea2a9773c\""
+  },
+  "maehr/awesome-digital-history": {
+    "etag": "\"041254a4aa1b764f6e9ce8434b4ddeeb6fc93d1c\""
+  },
+  "mailtoharshit/awesome-salesforce": {
+    "etag": "\"c7283088024ad28f971cf9f6a565edda4422206d\""
+  },
+  "make-github-pseudonymous-again/awesome-qr-code": {
+    "etag": "\"9626075b7d7875be4c55d2ea2befc395c5821b70\""
+  },
+  "manuzhang/awesome-streaming": {
+    "etag": "\"f6a2a464d7f68949ff1b45e728a7aa8c748ae5ed\""
+  },
+  "marcobiedermann/search-engine-optimization": {
+    "etag": "\"2ee124bdf06026032cd4d6af2c9f0bb7e43ca34a\""
+  },
+  "margaretmz/awesome-tensorflow-lite": {
+    "etag": "\"6ca401b10da32d17f1288721b27a591fb7497671\""
+  },
+  "mark-rushakoff/awesome-influxdb": {
+    "etag": "\"92c9a139062f09184f5cf73d754af8827e53c5c6\""
+  },
+  "markets/awesome-ruby": {
+    "etag": "\"c2fdf8c285ce6b3966c79c009b4cb7df8414f751\""
+  },
+  "markusschanta/awesome-jupyter": {
+    "etag": "\"3bfdb73d43c55e4c8362d4f3ce51fa5d5ebc0779\""
+  },
+  "marmelab/awesome-rest": {
+    "etag": "\"0be40ba596b296fed85fe273903c0683131818c5\""
+  },
+  "master-co/awesome-master-css": {
+    "etag": "\"0f6750d69f5a98aa330ce606829350d21c39856a\""
+  },
+  "matchai/awesome-pinned-gists": {
+    "etag": "\"697c8b7f4528a9c2d2c0cf54a664edeca1dc5ac0\""
+  },
+  "matiassingers/awesome-readme": {
+    "etag": "\"77798b9815ecc421791fd83ed772de5dda4cb85a\""
+  },
+  "matiassingers/awesome-slack": {
+    "etag": "\"1c29dea1a1cbe178284c7aa8f83becc08458db3d\""
+  },
+  "matteocrippa/awesome-swift": {
+    "etag": "\"ae1f3255056c157b0b230b4ffaa2bbbd00a02516\""
+  },
+  "matteofigus/awesome-speaking": {
+    "etag": "\"93afeb909f411aa05153f105bf9a23cfcd95cfa2\""
+  },
+  "maxogden/maintenance-modules": {
+    "etag": "\"aa85f2c2e15d71557951ebb7909772e516638b0c\""
+  },
+  "mbiesiad/awesome-translations": {
+    "etag": "\"90a562059401c518273a97228be5f799addb5b85\""
+  },
+  "mcanouil/awesome-quarto": {
+    "etag": "\"4a61eabc425ca01ccc82434c2478e4f26c552890\""
+  },
+  "mcauser/awesome-micropython": {
+    "etag": "\"50fc37c97884688f2727f2d394e54fe9f325d702\""
+  },
+  "mdbootstrap/awesome-mdbootstrap": {
+    "etag": "\"891665e20a3cf4c50a77a0f21530ae3903dfc586\""
+  },
+  "meirwah/awesome-incident-response": {
+    "etag": "\"bed48ce44eb12c94e45258a1a85e889f33f5d7ab\""
+  },
+  "melvin0008/awesome-projects-boilerplates": {
+    "etag": "\"b38bcc7c6ffd9bbbf4ad2c780c54f52a38b995cc\""
+  },
+  "mezod/awesome-indie": {
+    "etag": "\"da026337f404d29cd1cc4a1dea3f941e518d864b\""
+  },
+  "mfkl/awesome-vlc": {
+    "etag": "\"1af7b5f0b45f8ade290329e77d922914f836fceb\""
+  },
+  "mfornos/awesome-microservices": {
+    "etag": "\"cd473eee4a99bc36009c84ffb99d60e823199800\""
+  },
+  "mgramin/awesome-db-tools": {
+    "etag": "\"99baa909b9c3fe7b66e4aa843424216f3f38a9ff\""
+  },
+  "mhinz/vim-galore": {
+    "etag": "\"7362e1d994471140bc33c12192af9b3149e712e5\""
+  },
+  "mhxion/awesome-discord-communities": {
+    "etag": "\"e0ff32c86ef34187d46d3de3c5d839d0527a4015\""
+  },
+  "michaelbrusegard/awesome-wezterm": {
+    "etag": "\"8a2a99a7a0b3b7d59247a7a2ade90f0e0d201f1c\""
+  },
+  "michelpereira/awesome-games-of-coding": {
+    "etag": "\"7de9e46ea99579d58fffebd01965b1cbfaedceb3\""
+  },
+  "michelpereira/awesome-open-source-games": {
+    "etag": "\"2e29fd5851d533b2dc31aee44d71605d58671115\""
+  },
+  "micromata/awesome-css-learning": {
+    "etag": "\"ff49813f596a00192fd1055d486a726e5b185e7e\""
+  },
+  "micromata/awesome-javascript-learning": {
+    "etag": "\"48f14440ef4fc70a7c0673a248230aa66168807a\""
+  },
+  "mikbry/awesome-webgpu": {
+    "etag": "\"93ebc975da48884d954f2a740ea5c1f031626ce9\""
+  },
+  "mislavcimpersak/awesome-dev-fun": {
+    "etag": "\"f8f2ba44480eea0230d11cb4de90d56893d7436c\""
+  },
+  "mjhea0/awesome-fastapi": {
+    "etag": "\"0d44f2ab273e5bb8a52ce3a02fc0d532b0398de9\""
+  },
+  "mjhea0/awesome-flask": {
+    "etag": "\"d671da6be282e6046a5dd96fb8afba33e3b228fb\""
+  },
+  "mmccaff/PlacesToPostYourStartup": {
+    "etag": "\"44f754b3f64dd5162d453e5d74ca4e6387018621\""
+  },
+  "mmcgrana/services-engineering": {
+    "etag": "\"018e8b12e38e2c5a84dc47b8e807aade052a28fc\""
+  },
+  "mohataher/awesome-tinkerpop": {
+    "etag": "\"e1f65f76550002c50676e55b28be70d847f11677\""
+  },
+  "mojoaxel/awesome-regression-testing": {
+    "etag": "\"cbc2617746ac629d327400bdd4f3fb648def6650\""
+  },
+  "mostafatouny/awesome-theoretical-computer-science": {
+    "etag": "\"0b84776bc54d2ef81a4985965eab2a087fd2ba05\""
+  },
+  "moul/awesome-ssh": {
+    "etag": "\"756bff1247ee40e37ebe715bc27adedffacc7488\""
+  },
+  "mourarthur/awesome-credit-modeling": {
+    "etag": "\"7f92fa4c9ac264b51fbdcfe7102e759fb0e8039d\""
+  },
+  "msmolyakov/awesome-waves": {
+    "etag": "\"640b39fd76b30cf6d7c6bddedabac45cf28d0021\""
+  },
+  "msub2/awesome-webxr": {
+    "etag": "\"c04471f9c1ec7f8e28495f07a0c5c7f67d3ff21a\""
+  },
+  "mxschmitt/awesome-playwright": {
+    "etag": "\"45f8e425341eb1a57935aa24836e2589301ec370\""
+  },
+  "myshov/awesome-mobile-web-development": {
+    "etag": "\"91e6772945a7559e26d882d8d58c5d632c3ef466\""
+  },
+  "n0kovo/awesome-password-cracking": {
+    "etag": "\"d9ba1a76339544829cced0a495f5fd774672e323\""
+  },
+  "n2cholas/awesome-jax": {
+    "etag": "\"1ca73d5d6c2bb511b55e49347628b6efbd57c09b\""
+  },
+  "nadunindunil/awesome-material-ui": {
+    "etag": "\"c65c46399a4d2bd46f0350903ae9156d5d4c866f\""
+  },
+  "naimo84/awesome-nodered": {
+    "etag": "\"eecc2daf6e641af9f92300bc01c437ffebf253d7\""
+  },
+  "nayafia/awesome-maintainers": {
+    "etag": "\"ec46d1aff19aaf64c1c74f5d3bb997b0801ae94c\""
+  },
+  "nekofar/awesome-slim": {
+    "etag": "\"b81c721f2fcc2c19eb6c772322233a5e5e16cb2c\""
+  },
+  "neueda/awesome-neo4j": {
+    "etag": "\"8eb63e2ce307ec74f54dbf072966107858e62d13\""
+  },
+  "neutraltone/awesome-stock-resources": {
+    "etag": "\"9b768506ff82ecc4aca43f9d5bdaa48d227061ca\""
+  },
+  "nglgzz/awesome-clean-tech": {
+    "etag": "\"4081ad0212ad4b333d700e88fba8841ac9b50612\""
+  },
+  "nicolesaidy/awesome-web-design": {
+    "etag": "\"67188a20de0a0951e8f85db849d1ff643d69f8ce\""
+  },
+  "nikgraf/awesome-draft-js": {
+    "etag": "\"d79db090770243803d25b048d600888f84c1068b\""
+  },
+  "nirgn975/awesome-drupal": {
+    "etag": "\"9f8cd4a0bd86e858fafa4dfda46cf6099987896b\""
+  },
+  "nix-community/awesome-nix": {
+    "etag": "\"3034076e09e53fed0236a4085d665efb39460450\""
+  },
+  "notlmn/awesome-icons": {
+    "etag": "\"de04850d390effdc5dbe376bee162d73ffd3d4f2\""
+  },
+  "notpresident35/awesome-learn-gamedev": {
+    "etag": "\"ea02900f953b417abd2e71286e7f51cf640baf02\""
+  },
+  "notthetup/awesome-webaudio": {
+    "etag": "\"73e853780ec025b5ad755aa0419cf3d554181e7f\""
+  },
+  "nschloe/awesome-scientific-computing": {
+    "etag": "\"3ee1529dba22d3add94a7844deccc8741bad4c14\""
+  },
+  "numetriclabz/awesome-db": {
+    "etag": "\"4d13add4a9debe385ae7f5932ecdd5162f243449\""
+  },
+  "ocaml-community/awesome-ocaml": {
+    "etag": "\"a4804bb8714dcccdffad1623d256247feb6b1a02\""
+  },
+  "ohenley/awesome-ada": {
+    "etag": "\"565199e64e8095c7a88b096418525385602278f0\""
+  },
+  "onqtam/awesome-cmake": {
+    "etag": "\"c046e592a1c44ccb9e78f4aede69b6d56b5092fd\""
+  },
+  "opencompany/awesome-open-company": {
+    "etag": "\"edcba902a0eda4d1e7edb2be3e4ac8e6c465bf3c\""
+  },
+  "osmlab/awesome-openstreetmap": {
+    "etag": "\"1dd071abbb530066c0ba15e3e25053d6803847cc\""
+  },
+  "ossu/computer-science": {
+    "etag": "\"3136a04b5f84536561b2cbca0e98f63a4cc41c1f\""
+  },
+  "owainlewis/awesome-artificial-intelligence": {
+    "etag": "\"63de0e4d7d24c040c0a8f0e23c7efd0f090cdc17\""
+  },
+  "pFarb/awesome-crypto-papers": {
+    "etag": "\"05e7275be309e4f42db206de3775392be7de01bc\""
+  },
+  "pajaydev/awesome-web-performance-budget": {
+    "etag": "\"03d71a89373489524b7b1c0fa9e93c685f3d12ec\""
+  },
+  "papers-we-love/papers-we-love": {
+    "etag": "\"9764cc9f03173b2cb62632c537abaa5c1426dd0b\""
+  },
+  "paragonie/awesome-appsec": {
+    "etag": "\"d97880848e5a9ac28c9c0ad794009458573872a5\""
+  },
+  "paralax/awesome-honeypots": {
+    "etag": "\"49a7bae65c69108e090a0907a0b320815165c51b\""
+  },
+  "parro-it/awesome-micro-npm-packages": {
+    "etag": "\"9d879fcf743281bff62e1e14b994bd988c836258\""
+  },
+  "passy/awesome-purescript": {
+    "etag": "\"1d642b720a4dd2bdd3e68b8e67c3a3273b9ee55d\""
+  },
+  "passy/awesome-recursion-schemes": {
+    "etag": "\"5d5d0b7f8e7de66cef5196ea24d0e7aad64f9dc1\""
+  },
+  "pazguille/offline-first": {
+    "etag": "\"b3eb7801643c10c7547b497fcb3bc24587c3c5a5\""
+  },
+  "pehapkari/awesome-symfony-education": {
+    "etag": "\"d1fa1f99affb8794aaee3051074f81103c506e76\""
+  },
+  "pest-parser/awesome-pest": {
+    "etag": "\"8fbe2995f834c9e78d65050def7c960e8ab59993\""
+  },
+  "petk/awesome-dojo": {
+    "etag": "\"94fd77af25f980b422f6966bbfcd48eaea8446fe\""
+  },
+  "petk/awesome-jquery": {
+    "etag": "\"dddd2ca5d9924dc94104c0ee7f5f33f822146704\""
+  },
+  "phalcon/awesome-phalcon": {
+    "etag": "\"d850a9aa11365b1dc2f5d2d368b15a5fca7f7b6d\""
+  },
+  "phanan/htaccess": {
+    "etag": "\"d3980e25ace03d0022ae233c2a23a87fb10ed866\""
+  },
+  "phillipadsmith/awesome-github": {
+    "etag": "\"b79e776e35dedd1c9ef27d2fb902df52f7efb740\""
+  },
+  "philsturgeon/awesome-earth": {
+    "etag": "\"3eb62f34aa4a3582009e5c535473f15e42d8ad05\""
+  },
+  "pico-8/awesome-PICO-8": {
+    "etag": "\"5ced75ca0f01d36e08e9dad3309d9f26fef7a04e\""
+  },
+  "playcanvas/awesome-playcanvas": {
+    "etag": "\"a6c1e879da28d1e819397b2c22b3ead34a2a83b3\""
+  },
+  "pmuens/awesome-serverless": {
+    "etag": "\"3cef2794ffcc303474dd3f43f3971e5a7c940442\""
+  },
+  "podo/awesome-framer": {
+    "etag": "\"e53c4d50639dd5a6fce4ff9551e7aa7a941e611e\""
+  },
+  "polycarbohydrate/awesome-tor": {
+    "etag": "\"918121aca9027730878c9beda6641af1528eb332\""
+  },
+  "prakhar1989/awesome-courses": {
+    "etag": "\"b9f69e8f0813ff98b42319d55eb6c31c8416c294\""
+  },
+  "preactjs/awesome-preact": {
+    "etag": "\"2eb30fdc0f3e570c1b195c4fe057ab5781390409\""
+  },
+  "protontypes/awesome-robotic-tooling": {
+    "etag": "\"574e80c632d7330776ea4de701ad60505a575e59\""
+  },
+  "qazbnm456/awesome-web-security": {
+    "etag": "\"2051c003d34979f471510527c11efe101e1d3b25\""
+  },
+  "qinwf/awesome-R": {
+    "etag": "\"c60ec89437f338c85fb6212045caae190b0dde7c\""
+  },
+  "quangv/awesome-couchdb": {
+    "etag": "\"6005476d69d9565c4ddfd98e42bebe5241a29eb4\""
+  },
+  "quozd/awesome-dotnet": {
+    "etag": "\"83b8e99b5640f63e3fab8c94e528bfc93929fccd\""
+  },
+  "rabbiabram/awesome-fortran": {
+    "etag": "\"7861e8999182accb44230395f1b7927e90ed54ae\""
+  },
+  "rabschi/awesome-beacon": {
+    "etag": "\"7515d215bc7f4a8e515cf4d619779b4de10243b4\""
+  },
+  "radek-sprta/awesome-game-remakes": {
+    "etag": "\"4954b3e1cdfc3e192307aff2fb66c85bb28219bb\""
+  },
+  "rafaskb/awesome-libgdx": {
+    "etag": "\"9d1c7827687ff0213032b247eafd48da28807f44\""
+  },
+  "ramitsurana/awesome-kubernetes": {
+    "etag": "\"f75511bf83c7a1d5d810597e834a702a72d6aed9\""
+  },
+  "ramnes/awesome-mongodb": {
+    "etag": "\"60001b95c681403cd9964186e345a114e2f4d9de\""
+  },
+  "raphamorim/awesome-canvas": {
+    "etag": "\"35ab446e49c7b17c6a999234b51b83473831e60e\""
+  },
+  "ravirupareliya/awesome-actions-on-google": {
+    "etag": "\"0984b6f08043b3abc7c12d660db707b9a2a35984\""
+  },
+  "rayokota/awesome-hbase": {
+    "etag": "\"48e62a2aa373eba39735b1d46e7802599a109abd\""
+  },
+  "razum2um/awesome-clojure": {
+    "etag": "\"65b529c4638514e91750b2468ee75244c860a27c\""
+  },
+  "readthedocs-examples/awesome-read-the-docs": {
+    "etag": "\"4197474e4507115fc6f99059f0db40e7b5343be5\""
+  },
+  "refinerycms-contrib/awesome-refinerycms": {
+    "etag": "\"f8a06b27c7ebf2de3c3747c90a804b6eedfa1f63\""
+  },
+  "reflex-dev/awesome-reflex": {
+    "etag": "\"e5416dcb47cb5bf3d98d1a064df02476396e1174\""
+  },
+  "rickstaa/awesome-adsb": {
+    "etag": "\"78361ec0515ed497bc6afdf425a00499a6864ed9\""
+  },
+  "riderx/awesome-capacitor": {
+    "etag": "\"ad8fbfb88f08117289bbe80e55dcb545198538d4\""
+  },
+  "ripienaar/free-for-dev": {
+    "etag": "\"d8587229116c2250d385d0b357a5187d6204e6cc\""
+  },
+  "roaldnefs/awesome-prometheus": {
+    "etag": "\"be0d5c962b8916030259e21f435e3bda3ec28990\""
+  },
+  "robinrodricks/awesome-actionscript3": {
+    "etag": "\"44230c8c52789c66bc8f5706bee00de70ea5abe8\""
+  },
+  "robinstickel/awesome-design-principles": {
+    "etag": "\"262a5a6bb30daf80ebb7dd666716eea1c87cf0b3\""
+  },
+  "rockerBOO/awesome-neovim": {
+    "etag": "\"b214730609bc59895b9a2c2954a3a73cae55f06b\""
+  },
+  "rossant/awesome-math": {
+    "etag": "\"9c65e0a0ef7a4d7c1a46729eea9624f5330436ea\""
+  },
+  "rshipp/awesome-malware-analysis": {
+    "etag": "\"e60bfd63eb9e95be48e1cd2881a65fb053aa5098\""
+  },
+  "rtckit/awesome-rtc": {
+    "etag": "\"16ca9bd12480ddcb6fde08836a45f0055ec54cec\""
+  },
+  "rust-unofficial/awesome-rust": {
+    "etag": "\"e8064bfa4dc21d70a8ba256ce7353d33beb95bf0\""
+  },
+  "sachin1092/awesome-material": {
+    "etag": "\"a33339ba62ff96693ec1188c5674779e998e3860\""
+  },
+  "sadcitizen/awesome-backbone": {
+    "etag": "\"2cb4a34c349938a8ceaf1d0677ac7c312c7fd5a3\""
+  },
+  "sadcitizen/awesome-marionette": {
+    "etag": "\"344fd5259765f1f92b0f28f483e4370beb4b999f\""
+  },
+  "sampart/awesome-tech-ethics": {
+    "etag": "\"ba6e8c8d7ff2a0dc26de6e99666f6b3a03efec3c\""
+  },
+  "sancarn/awesome-vba": {
+    "etag": "\"aae29d674496fa13214cbc3f5dd21d27c8d51787\""
+  },
+  "satta/awesome-suricata": {
+    "etag": "\"bbd673e833aa04c3391c50a4b8b9dccb53e3f10f\""
+  },
+  "sbilly/awesome-security": {
+    "etag": "\"1b61b334df9ec96aeb206bb32487b6f613a0beb5\""
+  },
+  "schlessera/awesome-wp-cli": {
+    "etag": "\"b0c05215e2c6dbc756ed8a2f7933b5d23fa9a603\""
+  },
+  "scholtzm/awesome-steam": {
+    "etag": "\"c947cd78a56ed9a7c8147d4845553c9dde7e0006\""
+  },
+  "sdassow/awesome-veganism": {
+    "etag": "\"a7b523b07da5cefc0d4215510ba956961ff6e1a7\""
+  },
+  "sdras/awesome-actions": {
+    "etag": "\"f38a630e1db1b3cfce6a28d15a62cc6c5c53b755\""
+  },
+  "sduff/awesome-splunk": {
+    "etag": "\"6539d7cdab04db10f9c51f1a8bd5232f67069a92\""
+  },
+  "seancoyne/awesome-coldfusion": {
+    "etag": "\"feea199e0e077653cffad88088d1c90b51394876\""
+  },
+  "secdev/awesome-scapy": {
+    "etag": "\"fde42a22fd0e74237771acff39dfd7e066c92040\""
+  },
+  "secretGeek/awesomeCSV": {
+    "etag": "\"e613cfe1a89de3d879382f2aeb684a0279b5a777\""
+  },
+  "seed-rs/awesome-seed-rs": {
+    "etag": "\"8518a23c70bbc0ad372e08491aab7382ca7b0c21\""
+  },
+  "seifrajhi/awesome-cilium": {
+    "etag": "\"d9a5ad5defa87c1ac2db18d93cfcb9bb8ead01f5\""
+  },
+  "sellisd/awesome-complexity": {
+    "etag": "\"366f5e22fc821d371945677efc03d5a0f653fa71\""
+  },
+  "sergey-pimenov/awesome-web-animation": {
+    "etag": "\"47502589aae33ecb449a520f3a24bf27b9d8fc3c\""
+  },
+  "serhii-londar/open-source-mac-os-apps": {
+    "etag": "\"db8d7505838206d311c9a5f3cbe0ff01e2d8e90b\""
+  },
+  "seriousran/awesome-qa": {
+    "etag": "\"f9c4de59f3bb6b7ff82f2faeedab28a0b439403d\""
+  },
+  "sfischer13/awesome-ledger": {
+    "etag": "\"568bed8f0731e60ebac62981a05e6c21ed78d5ad\""
+  },
+  "sger/ElixirBooks": {
+    "etag": "\"164124767b8513bef11162aa637b86c31f50c237\""
+  },
+  "shano/awesome-backstage": {
+    "etag": "\"1d34130ebb6e29ea69443dc8804f86199e8edb09\""
+  },
+  "shi-rudo/awesome-stock-trading": {
+    "etag": "\"4736f85580e3cc68455e1104ac5a6c7a65144907\""
+  },
+  "shlomi-noach/awesome-mysql": {
+    "etag": "\"4979faaad5b5805b7e0e344bf8e95f681a7044bb\""
+  },
+  "shopify/awesome-hydrogen": {
+    "etag": "\"47f5f767747f3d598c9dae45b8525616387bef77\""
+  },
+  "shuaibiyy/awesome-terraform": {
+    "etag": "\"a036d08ff23b9758d15952737b3f7cf70ec88d54\""
+  },
+  "siboehm/awesome-learn-datascience": {
+    "etag": "\"7aa5bf65ded7b2f6c71a8dbd70cec986f4312420\""
+  },
+  "simskij/awesome-software-architecture": {
+    "etag": "\"12cf94c418bbfa3ff4e340958b49a80757ad02cd\""
+  },
+  "sindresorhus/amas": {
+    "etag": "\"9889c66f4fadd2984135137da71f16a97baf691c\""
+  },
+  "sindresorhus/awesome": {
+    "etag": "\"0acaa99d5f45582ecf70f987213f59ae1855226f\""
+  },
+  "sindresorhus/awesome-chatgpt": {
+    "etag": "\"c3fb674ba32c677a8ff284d40a7c6afaaf6e6c97\""
+  },
+  "sindresorhus/awesome-electron": {
+    "etag": "\"a16961f2067a5950570ea8ca2b0ed48ce4029c65\""
+  },
+  "sindresorhus/awesome-nodejs": {
+    "etag": "\"329009f8d6a94007c3aa05a92b79317073b95001\""
+  },
+  "sindresorhus/awesome-npm": {
+    "etag": "\"497964a13119c80967ba63cc674f0b797606e7e3\""
+  },
+  "sindresorhus/awesome-observables": {
+    "etag": "\"b1ecef932b4a73f7f9c44a5d5dc0ab32a5847375\""
+  },
+  "sindresorhus/awesome-scifi": {
+    "etag": "\"c10a0b97e66e3478ba3509bb800a83ad478aded4\""
+  },
+  "sindresorhus/awesome-tap": {
+    "etag": "\"5d5ba058b8994af81288aa509be3fc0024add0e0\""
+  },
+  "sindresorhus/awesome-whisper": {
+    "etag": "\"3e00d639281d5747d7c14081020b0e7ad3aa5c24\""
+  },
+  "sindresorhus/quick-look-plugins": {
+    "etag": "\"0839ed69f15e982c51f817710f800f59678127e6\""
+  },
+  "sitepoint-editors/awesome-symfony": {
+    "etag": "\"f7fb9feb399fd84c75fb21c78bfb288a4618a5a7\""
+  },
+  "sjfricke/awesome-webgl": {
+    "etag": "\"2387d2f6b70b9a855c29e881c31de1e0c089ea29\""
+  },
+  "slevithan/awesome-regex": {
+    "etag": "\"590592611ab4fad7fa6b01eae880438bad354d94\""
+  },
+  "sobolevn/awesome-cryptography": {
+    "etag": "\"c8793a63248286347cd3bd6c3d2720dd6877faeb\""
+  },
+  "sorrycc/awesome-javascript": {
+    "etag": "\"1b5e4d916ecae0ad80dcd134f409071aaad02edd\""
+  },
+  "sporto/awesome-elm": {
+    "etag": "\"4f12e67ba9b9d7fa2b681e8527da0035c674ab24\""
+  },
+  "springload/awesome-wagtail": {
+    "etag": "\"485d06a6507cc670fd9a1056e68dd41f663898d7\""
+  },
+  "stackshareio/awesome-stacks": {
+    "etag": "\"d3d67a5ebd30aaba61fa3aa5a397078b2d165644\""
+  },
+  "standard/awesome-standard": {
+    "etag": "\"f1bad198eca19e6028b9e2b012deb2792e31aee5\""
+  },
+  "stefanbuck/awesome-browser-extensions-for-github": {
+    "etag": "\"5203cc97f73e544a0314fbd9705189d6a83b9494\""
+  },
+  "stetso/awesome-gideros": {
+    "etag": "\"38727cd4177fbdc58aa0bf76bafa591d365f0f82\""
+  },
+  "stevemao/awesome-git-addons": {
+    "etag": "\"2af9081445df6e2173bb11f616661a2dd3d737e4\""
+  },
+  "steven2358/awesome-blockchain-ai": {
+    "etag": "\"1bae915f4e64b47d2f3b31dde5a6912378b098ae\""
+  },
+  "steven2358/awesome-generative-ai": {
+    "etag": "\"e0fa5dd39abdc2d811b9a9b0d930ba8a5f433d99\""
+  },
+  "stevesong/awesome-connectivity-info": {
+    "etag": "\"5955b1cf06018a0cb569d4955aa020d19935be81\""
+  },
+  "stevinz/awesome-game-engine-dev": {
+    "etag": "\"5b29eefc23720ac0a1c696e0a619162cf12857a7\""
+  },
+  "stingalleman/awesome-audiovisual": {
+    "etag": "\"7a2c91f802fee1cc31880bfa88cc90f4510fb674\""
+  },
+  "stn1slv/awesome-integration": {
+    "etag": "\"f7afc7e9fedb72ed64b9f182abc7b2d82b68bc61\""
+  },
+  "stoeffel/awesome-ama-answers": {
+    "etag": "\"60c523cd8603d9f9361df0a9aafede8393147f79\""
+  },
+  "stoeffel/awesome-fp-js": {
+    "etag": "\"d52263490540c427da67f187511d017bf9cec83a\""
+  },
+  "strift/awesome-esports": {
+    "etag": "\"93f546acd6d9979191025616532308f41fb552e3\""
+  },
+  "sturobson/BEM-resources": {
+    "etag": "\"09faa11cc83dc019262ac27edcf9c6a6f98d6a6a\""
+  },
+  "stve/awesome-dropwizard": {
+    "etag": "\"24e948e4739d5b6d726b6274fb43d9f4cd22973e\""
+  },
+  "sublimino/awesome-funny-markov": {
+    "etag": "\"9427bafa283ed64d948d18c65831072e105bf9d2\""
+  },
+  "substrate-developer-hub/awesome-substrate": {
+    "etag": "\"ba21acbc6848bbf06537af581fef5657901b7359\""
+  },
+  "svaksha/Julia.jl": {
+    "etag": "\"87b44160591effd6bbdccd571d1e17d01e51b82c\""
+  },
+  "szenergy/awesome-lidar": {
+    "etag": "\"7c4f5203952c4c24f19931d0d152fbd34eb16fd6\""
+  },
+  "tayllan/awesome-algorithms": {
+    "etag": "\"dc9dfa78b8160281b0f906406aab13dd2e504c3e\""
+  },
+  "terkelg/awesome-creative-coding": {
+    "etag": "\"31bbe349632f7e59e5b6324e53236f69d4e9b2ee\""
+  },
+  "terryum/awesome-deep-learning-papers": {
+    "etag": "\"f3319104f7533a2c5a0ea2fa5759b5a2e6a21900\""
+  },
+  "thangchung/awesome-dotnet-core": {
+    "etag": "\"3fb59904a45f039dec4be04e89cae9976198a79f\""
+  },
+  "theimpossibleastronaut/awesome-linguistics": {
+    "etag": "\"b869ef88bea337284fba0271740f31e0d38fb855\""
+  },
+  "therebelrobot/awesome-workshopper": {
+    "etag": "\"48c529178dd4167bc90a25327a3e5b0c236934ac\""
+  },
+  "thibmaek/awesome-raspberry-pi": {
+    "etag": "\"8cb71338e5ce4f4963307ed17aed178b0af7bab9\""
+  },
+  "thomasbnt/awesome-web-monetization": {
+    "etag": "\"b0507b7303183fbc9226df7e2b4b7089d032a9ec\""
+  },
+  "thoughtspile/awesome-tiny-js": {
+    "etag": "\"3488d6d10b27f040bdfc886922b1e1a891fe98ef\""
+  },
+  "tiimgreen/github-cheat-sheet": {
+    "etag": "\"6b8c9aed4c80832d9b8ea59a6778b461c911f1e8\""
+  },
+  "timofurrer/awesome-asyncio": {
+    "etag": "\"0985bf54cfedb39dd25a7183534dade9730f684e\""
+  },
+  "tindzk/awesome-scala-native": {
+    "etag": "\"c16a3dacd9272994c74b8ec1858ac8778c8f8a63\""
+  },
+  "tmcw/awesome-geojson": {
+    "etag": "\"ef9e4f5d6b25694e81fb8d57903288f53d975f1c\""
+  },
+  "tobiasbueschel/awesome-pokemon": {
+    "etag": "\"4e46b2bfedbe81b64d7afb1ecea577dd31716cd7\""
+  },
+  "tobiasvl/awesome-chip-8": {
+    "etag": "\"7234beee64193c101b3a29f2480a41d68c673a74\""
+  },
+  "tomodachi94/awesome-computercraft": {
+    "etag": "\"40a89141c5ef43b62a98169fc856a91e402b7916\""
+  },
+  "tramcar/awesome-job-boards": {
+    "etag": "\"52bcb7113d46648d1024117f6ae4a3542bc1aab7\""
+  },
+  "transitive-bullshit/awesome-ffmpeg": {
+    "etag": "\"925dd2607f328a9e7428d8548359798f2fd6b9aa\""
+  },
+  "troxler/awesome-css-frameworks": {
+    "etag": "\"4a85d79d93139ae685c05a4857c30f6f4c8c324b\""
+  },
+  "ttt30ga/awesome-product-design": {
+    "etag": "\"b85a3b4d7bfa33043a0fc22ad244450c6463189f\""
+  },
+  "ttumiel/Awesome-Ethereum": {
+    "etag": "\"74eb1df89d4d238ace2bf5114a0ee41d8a39349e\""
+  },
+  "tvvocold/FOSS-for-Dev": {
+    "etag": "\"60df73348c4e7ec1f270b57296bae29e96c211b8\""
+  },
+  "tyaga001/awesome-neon": {
+    "etag": "\"6713ca03e8ebd4fe92c799b66f07cc4a30d7d100\""
+  },
+  "typeddjango/awesome-python-typing": {
+    "etag": "\"f9c8a5d7b221e676ec07de813d9e9e2e5c84524d\""
+  },
+  "ucg8j/awesome-dash": {
+    "etag": "\"b54f1d8b443e03f86d2eba3e5ba39d46a31e42e9\""
+  },
+  "ujjwalkarn/Machine-Learning-Tutorials": {
+    "etag": "\"07c9532fde15f3d57b4e45443d9be6ff0f01545f\""
+  },
+  "umbraco-community/awesome-umbraco": {
+    "etag": "\"8a282f1895fa3264b451c3a6085e3f73f6f2a64b\""
+  },
+  "umutphp/awesome-cli": {
+    "etag": "\"4673e460e16137ba9f2ba60a904ca12fe0be89ad\""
+  },
+  "unicodeveloper/awesome-lumen": {
+    "etag": "\"a033279fc4b448154645748268a42062d342e589\""
+  },
+  "unicodeveloper/awesome-nextjs": {
+    "etag": "\"7573724e15d8456205c08a7daad286fe73194e4f\""
+  },
+  "unixorn/awesome-zsh-plugins": {
+    "etag": "\"9e7586fbdc0665e2afaa21bb40020e14b92bdbc0\""
+  },
+  "uraimo/Awesome-Swift-Playgrounds": {
+    "etag": "\"03c9caa236b02e481f27e52c1f9b1c7d7a416e47\""
+  },
+  "uraimo/awesome-software-patreons": {
+    "etag": "\"0e982c6326b0f0e1efe1437e3fa82aba9d6af59f\""
+  },
+  "uralbash/awesome-pyramid": {
+    "etag": "\"41ab8cc52edaf935ada0df69bdcaca85bb7b7d1e\""
+  },
+  "vapor-community/awesome-vapor": {
+    "etag": "\"15f6d379d4643294c6618489119a7d2d0eb317c6\""
+  },
+  "vaticle/typedb-awesome": {
+    "etag": "\"99b624ae20df5b4a8b15a68b08845ceaef835921\""
+  },
+  "veelenga/awesome-crystal": {
+    "etag": "\"c83e8479681ba2e5d5a56191d1ed52f94d4e53dd\""
+  },
+  "veggiemonk/awesome-docker": {
+    "etag": "\"c789e8dffdbde6a247044d604258502192bd08ce\""
+  },
+  "vert-x3/vertx-awesome": {
+    "etag": "\"19c4c4de8f9340f2fd3b99c8301401af4d4b38df\""
+  },
+  "vhladiienko/awesome-game-production": {
+    "etag": "\"fd4c2566ce6e13acea704067431c443c8aa50597\""
+  },
+  "vhpoet/awesome-ripple": {
+    "etag": "\"e5568863fc3511f387e46e71877c5751772f2b7c\""
+  },
+  "viatsko/awesome-vscode": {
+    "etag": "\"90778db16704d80f352d0d9ba1224ee11bf48510\""
+  },
+  "victorlaerte/awesome-it-quotes": {
+    "etag": "\"356ae9d0dc1af80deb4fbcad52d8ffaf0e524249\""
+  },
+  "victorshinya/awesome-ibmcloud": {
+    "etag": "\"0ca7b6486c7de8e41f05b37c61f8d263b7ef4442\""
+  },
+  "vinjn/awesome-vulkan": {
+    "etag": "\"ae8096fc92282bac005d2775c5f5f6246f08fea1\""
+  },
+  "vinta/awesome-python": {
+    "etag": "\"e004c288c572a81da600e27daa44057c3d3047d0\""
+  },
+  "virtualroot/awesome-opentofu": {
+    "etag": "\"3cb5b50638e4a90017f18cf85111d007a2ffab46\""
+  },
+  "vitalets/awesome-smart-tv": {
+    "etag": "\"2aeb1e22b4575713a4a38b8ce3d8ef00106d7435\""
+  },
+  "vlang/awesome-v": {
+    "etag": "\"eea559e621cfb4b2d300da90c020b194eb854afd\""
+  },
+  "vorpaljs/awesome-vorpal": {
+    "etag": "\"45e015a9076b75943197fddde67df8e5d0756eb9\""
+  },
+  "vsouza/awesome-ios": {
+    "etag": "\"863c1524e077290f4e385afe29e747b5e0088700\""
+  },
+  "vuejs/awesome-vue": {
+    "etag": "\"e9894456b285e655879e94bf2698892bfde4def6\""
+  },
+  "wardley-maps-community/awesome-wardley-maps": {
+    "etag": "\"6e034a8262f64c0bb560536ad561d58ba1523a88\""
+  },
+  "wasabeef/awesome-android-ui": {
+    "etag": "\"46ae9df9669bc2a8c97a9221109343dc4b9b029e\""
+  },
+  "watson/awesome-computer-history": {
+    "etag": "\"bad5a60ce735ccf90a649210356d05ae79b9ec60\""
+  },
+  "wbinnssmith/awesome-promises": {
+    "etag": "\"13557ad1099a28291fe8fbb014c91efee2d47abc\""
+  },
+  "wbkd/awesome-d3": {
+    "etag": "\"a3c7cdaaf46a61afde7bc554e5b66b3a8f2fa18f\""
+  },
+  "web-padawan/awesome-lit": {
+    "etag": "\"b8f2ddd4c48aad87f8e78854c16765037f70bd47\""
+  },
+  "web-padawan/awesome-web-components": {
+    "etag": "\"e95ac2e372ff7a1de9bc6e3a67b85caf384ba724\""
+  },
+  "weblancaster/awesome-IoT-hybrid": {
+    "etag": "\"19c26b54f6eb883c87277e8ff851b650bc1b5f08\""
+  },
+  "webpro/awesome-dotfiles": {
+    "etag": "\"b7865f56795750aae81cdbc5733d0453bb03b3f5\""
+  },
+  "websemantics/awesome-ant-design": {
+    "etag": "\"94b5b55bc0d55aae2b0b30933281a11d3a1df308\""
+  },
+  "wernerkrauss/awesome-silverstripe-cms": {
+    "etag": "\"6339f29bac6cb147234ff285a00924ed1c7ffc90\""
+  },
+  "willianjusten/awesome-audio-visualization": {
+    "etag": "\"65b889da840faf4e26cefc61c38b1f2e43c957f2\""
+  },
+  "willianjusten/awesome-svg": {
+    "etag": "\"499d224ea2290213d650553838245b17dadd0691\""
+  },
+  "woop/awesome-quantified-self": {
+    "etag": "\"615ac2cf5ea9328f6b5a38a12978a66b8e827e7d\""
+  },
+  "writing-resources/awesome-scientific-writing": {
+    "etag": "\"320850cb2f7adf95d63af95dc9d53c0fc83a55f5\""
+  },
+  "xavidop/awesome-firebase-genkit": {
+    "etag": "\"7ce0f7512965f45e7a34bb6016f32cd611a457cb\""
+  },
+  "xen0l/awesome-dtrace": {
+    "etag": "\"f38c982d099b25f185a55de623f4ff29bc7e00a9\""
+  },
+  "xiaohanyu/awesome-tikz": {
+    "etag": "\"c0ba41fab381253c40c0852d48f6601a34bfdb85\""
+  },
+  "xxczaki/awesome-calculators": {
+    "etag": "\"d3077344b45952d93b8351a3e942f53ded31cb92\""
+  },
+  "yenchenlin/awesome-watchos": {
+    "etag": "\"9c214f26b71ece1e2c8dddcb0ca0422ab2cced8a\""
+  },
+  "yissachar/awesome-dart": {
+    "etag": "\"eb79ffd33de4de33d6bc6699d90dea66e46f008f\""
+  },
+  "youngwookim/awesome-hadoop": {
+    "etag": "\"6412f951c9a48063ef94aad0c7bc9c3cf4827337\""
+  },
+  "yrgo/awesome-educational-games": {
+    "etag": "\"71e3304ed4c0dec877f2aff7682c77c2925dea66\""
+  },
+  "zachflower/awesome-open-source-supporters": {
+    "etag": "\"3e2cca0df1c4cf1f21ecac21496585d7d58daaec\""
+  },
+  "zenitysec/awesome-low-code": {
+    "etag": "\"cd28a84d2304eccb3a4e26268183fe3fff907b8c\""
+  },
+  "ziadoz/awesome-php": {
+    "etag": "\"1fe8f7abf4112635d996094518d154439449f74f\""
+  },
+  "zingchart/awesome-charting": {
+    "etag": "\"c94b25a4f9c3db6a8a1841c28200097a40d45cdf\""
+  },
+  "zoidbergwill/awesome-ebpf": {
+    "etag": "\"b2e03f26d7534a7becddc743ff11607da75a8680\""
+  },
+  "zolagonano/awesome-zeronet": {
+    "etag": "\"e086f8eb87c120d9d2bb8f1664521c48309540ee\""
+  },
+  "zudochkin/awesome-newsletters": {
+    "etag": "\"c048aa03920db7714e6f4b83fade8c5e5c75f1bf\""
+  }
+}

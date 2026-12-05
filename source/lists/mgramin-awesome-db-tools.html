@@ -1,0 +1,540 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Database Tools <a href="https://awesome.re" rel="nofollow"><img src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-database-tools-" class="anchor" aria-label="Permalink: Awesome Database Tools " href="#awesome-database-tools-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<blockquote>
+<p dir="auto">Community driven list of database tools</p>
+</blockquote>
+<p dir="auto">Here we will collect information about awesome useful and awesome experimental tools that simplify working with databases for DBA, DevOps, Developers and mere mortals.</p>
+<p dir="auto">Feel free to add information about your own db-tools or your favorite third-party db-tools.</p>
+<p dir="auto">For updates on <code>awesome-db-tools</code> and thoughts/news about databases/tools/SQL follow me at <a href="https://twitter.com/GraminMaksim" rel="nofollow">@GraminMaksim</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#ide">IDE</a></li>
+<li><a href="#gui">GUI</a></li>
+<li><a href="#cli">CLI</a></li>
+<li><a href="#schema">Schema</a>
+<ul dir="auto">
+<li><a href="#changes">Changes</a></li>
+<li><a href="#code-generation">Code generation</a></li>
+<li><a href="#diagrams">Diagrams</a></li>
+<li><a href="#documentations">Documentations</a></li>
+<li><a href="#design">Design</a></li>
+<li><a href="#samples">Samples</a></li>
+</ul>
+</li>
+<li><a href="#api">API</a></li>
+<li><a href="#application-platforms">Application platforms</a></li>
+<li><a href="#backup">Backup</a></li>
+<li><a href="#cloning">Cloning</a></li>
+<li><a href="#monitoringstatisticsperformance">Monitoring/Statistics/Performance</a>
+<ul dir="auto">
+<li><a href="#prometheus">Prometheus</a></li>
+<li><a href="#zabbix">Zabbix</a></li>
+</ul>
+</li>
+<li><a href="#testing">Testing</a></li>
+<li><a href="#hafailoversharding">HA/Failover/Sharding</a></li>
+<li><a href="#kubernetes">Kubernetes</a></li>
+<li><a href="#configuration-tuning">Configuration Tuning</a></li>
+<li><a href="#devops">DevOps</a></li>
+<li><a href="#reporting">Reporting</a></li>
+<li><a href="#distributions">Distributions</a></li>
+<li><a href="#security">Security</a></li>
+<li><a href="#sql">SQL</a>
+<ul dir="auto">
+<li><a href="#analyzers">Analyzers</a></li>
+<li><a href="#code-generators">Code Generators</a></li>
+<li><a href="#extensions">Extensions</a></li>
+<li><a href="#frameworks">Frameworks</a></li>
+<li><a href="#formatters">Formatters</a></li>
+<li><a href="#games">Games</a></li>
+<li><a href="#parsers">Parsers</a></li>
+<li><a href="#%C3%BCber-sql">Über SQL</a></li>
+<li><a href="#language-server-protocol">Language Server Protocol</a></li>
+<li><a href="#learning">Learning</a></li>
+<li><a href="#plan">Plan</a></li>
+<li><a href="#scripts">Scripts</a></li>
+</ul>
+</li>
+<li><a href="#data">Data</a>
+<ul dir="auto">
+<li><a href="#catalog">Catalog</a></li>
+<li><a href="#lineage">Lineage</a></li>
+<li><a href="#generationmaskingsubsetting">Generation/Masking/Subsetting</a></li>
+<li><a href="#data-profilers">Data Profilers</a></li>
+<li><a href="#replication">Replication</a></li>
+<li><a href="#compare">Compare</a></li>
+</ul>
+</li>
+<li><a href="#papers">Papers</a></li>
+<li><a href="#machine-learning">Machine Learning</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">IDE</h2><a id="user-content-ide" class="anchor" aria-label="Permalink: IDE" href="#ide"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.sqlmaestro.com/products/anysql/maestro" rel="nofollow">AnySQL Maestro</a> - Premier multi-purpose admin tool for database management, control and development 💰 🔒.</li>
+<li><a href="https://www.aquafold.com/aquadatastudio" rel="nofollow">Aqua Data Studio</a> - Productivity software for Database Developers, DBAs, and Analysts 💰 🔒.</li>
+<li><a href="https://www.coginiti.co/products/coginiti-pro/" rel="nofollow">Coginiti Pro</a> - Modern IDE for analyst and analytics engineers with powerful script and grid functionality 💰 🔒.</li>
+<li><a href="http://fishcodelib.com/Database.htm" rel="nofollow">Database .net</a> - Multiple database management tool with support for 20+ databases 🔒.</li>
+<li><a href="https://www.upscene.com/database_workbench/" rel="nofollow">Database Workbench</a> - Complete IDE for database design, development and testing for Oracle, SQL Server, PostgreSQL, MySQL, MariaDB, Firebird, InterBase, SQLite and NexusDB 💰 🔒.</li>
+<li><a href="https://www.jetbrains.com/datagrip" rel="nofollow">DataGrip</a> - Cross-Platform IDE for Databases &amp; SQL by JetBrains 💰 🔒.</li>
+<li><a href="https://github.com/multiprocessio/datastation">DataStation</a> - Easily query, script, and visualize data from every database, file, and API.</li>
+<li><a href="https://github.com/dbeaver/dbeaver">DBeaver</a> - Free universal database manager and SQL client.</li>
+<li><a href="https://www.devart.com/dbforge/edge/" rel="nofollow">dbForge Edge</a> - Multidatabase solution for DB development, design, management, and administration of MySQL, MariaDB, SQL Server, Oracle, PostgreSQL databases, and various cloud services 💰 🔒.</li>
+<li><a href="https://www.devart.com/dbforge/mysql/studio" rel="nofollow">dbForge Studio for MySQL</a> - Universal IDE for MySQL and MariaDB database development, management, and administration 💰 🔒.</li>
+<li><a href="https://www.devart.com/dbforge/oracle/studio" rel="nofollow">dbForge Studio for Oracle</a> - Powerful IDE for Oracle management, administration, and development 💰 🔒.</li>
+<li><a href="https://www.devart.com/dbforge/postgresql/studio" rel="nofollow">dbForge Studio for PostgreSQL</a> - GUI tool for managing and developing databases and objects 💰 🔒.</li>
+<li><a href="https://www.devart.com/dbforge/sql/studio" rel="nofollow">dbForge Studio for SQL Server</a> - Powerful integrated development environment for SQL Server development, management, administration, data analysis, and reporting 💰 🔒.</li>
+<li><a href="https://www.datasparc.com/" rel="nofollow">DBHawk</a> - Datasparc offers database security, database management, database governance and data analytics - all in one solution 💰 🔒.</li>
+<li><a href="https://github.com/SouthbankSoftware/dbkoda">dbKoda</a> - Modern (JavaScript/Electron framework), open source IDE for MongoDB. It has features to support development, administration and performance tuning on MongoDB databases.</li>
+<li><a href="http://www.ibexpert.net/ibe" rel="nofollow">IBExpert</a> - Comprehensive GUI tool for Firebird and InterBase 💰 🔒.</li>
+<li><a href="https://github.com/HeidiSQL/HeidiSQL">HeidiSQL</a> - A lightweight client for managing MySQL, MSSQL and PostgreSQL, written in Delphi.</li>
+<li><a href="https://github.com/dbkangaroo/kangaroo">Kangaroo</a> - A AI-powered SQL client and admin tool for popular databases(SQLite / MySQL / PostgreSQL / etc) on Windows / macOS / Linux, support table design, query, model, sync, export/import etc, focus on comfortable, fun and developer friendly.</li>
+<li><a href="https://keeptool.com" rel="nofollow">KeepTool</a> - A professional suite of tools for Oracle Database developers, administrators and advanced application users 💰 🔒.</li>
+<li><a href="https://www.mysql.com/products/workbench" rel="nofollow">MySQL Workbench</a> - Unified visual tool for database architects, developers, and DBAs.</li>
+<li><a href="https://www.navicat.com/en/products#navicat" rel="nofollow">Navicat</a> - A database development tool that allows you to simultaneously connect to MySQL, MariaDB, SQL Server, Oracle, PostgreSQL, and SQLite databases from a single application 💰 🔒.</li>
+<li><a href="http://www.oracle.com/technetwork/developer-tools/sql-developer" rel="nofollow">Oracle SQL Developer</a> - Free, integrated development environment that simplifies the development and management of Oracle Database in both traditional and Cloud deployments 🔒.</li>
+<li><a href="https://www.pgadmin.org" rel="nofollow">pgAdmin</a> - The most popular and feature rich Open Source administration and development platform for PostgreSQL, the most advanced Open Source database in the world.</li>
+<li><a href="https://www.bigsql.org/pgadmin3" rel="nofollow">pgAdmin3</a> - Long Term Support for pgAdmin3.</li>
+<li><a href="https://www.allroundautomations.com/products/pl-sql-developer" rel="nofollow">PL/SQL Developer</a> - IDE that is specifically targeted at the development of stored program units for Oracle Databases 💰 🔒.</li>
+<li><a href="https://www.sqlmaestro.com/products/postgresql/maestro" rel="nofollow">PostgreSQL Maestro</a> - Complete and powerful database management, admin and development tool for PostgreSQL 💰 🔒.</li>
+<li><a href="https://github.com/pinterest/querybook">Querybook</a> - Pinterest open-source Big Data Querying UI, combining collocated table metadata and a simple notebook IDE interface.</li>
+<li><a href="https://github.com/slashbaseide/slashbase">Slashbase</a> - The open-source collaborative IDE for your databases. Connect to your database, browse data, run a bunch of SQL commands or share SQL queries with your team, right from your browser.</li>
+<li><a href="https://docs.microsoft.com/en-us/sql/ssms/sql-server-management-studio-ssms" rel="nofollow">Sql Server Management Studio</a> - Integrated environment for managing any SQL infrastructure, for SQL Server and Azure SQL Databases 🔒.</li>
+<li><a href="https://www.quest.com/toad/" rel="nofollow">Toad</a> - Premier database solution for developers, admins and data analysts. Manage complex database changes with a single database management tool 💰 🔒.</li>
+<li><a href="https://www.toadworld.com/products/toad-edge" rel="nofollow">Toad Edge</a> - Simplified database development tool for MySQL and PostgreSQL 💰 🔒.</li>
+<li><a href="https://github.com/tora-tool/tora">TOra</a> - Open source SQL IDE for Oracle, MySQL and PostgreSQL dbs.</li>
+<li><a href="https://www.valentina-db.com/en/valentina-studio-overview" rel="nofollow">Valentina Studio</a> - Create, administer, query and explore Valentina DB, MySQL, MariaDB, PostgreSQL and SQLite databases for FREE 💰 🔒.</li>
+<li><a href="https://webdb.app" rel="nofollow">WebDB</a> - Free Efficient Database IDE. Featuring Server Discovery, ERD, Data Generator, AI, NoSQL Structure Manager, Database Versioning and many more.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">GUI</h2><a id="user-content-gui" class="anchor" aria-label="Permalink: GUI" href="#gui"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/vrana/adminer">Adminer</a> - Database management in a single PHP file.</li>
+<li><a href="https://github.com/qishibo/AnotherRedisDesktopManager">Another Redis Desktop Manager</a> - Free Open Source Redis Manager. Available on Mac, Linux, Windows, Homebrew, Snap, winget, and more.</li>
+<li><a href="https://github.com/antares-sql/antares">Antares SQL</a> - A modern, fast and productivity driven SQL client with a focus in UX. Available for Mac, Linux and Windows.</li>
+<li><a href="https://github.com/microsoft/azuredatastudio">Azure Data Studio</a> - A data management tool that enables working with SQL Server, PostgreSQL, Azure SQL DB and SQL DW from Windows, macOS and Linux.</li>
+<li><a href="https://github.com/beekeeper-studio/beekeeper-studio">Beekeeper Studio</a> - Open Source SQL Editor and Database Manager with a privacy commitment in their mission statement.</li>
+<li><a href="https://github.com/clidey/whodb">Clidey WhoDB</a> - A lightweight database explorer with next-gen UX for all SQL, NoSQL, Caches, and Queues.</li>
+<li><a href="https://github.com/dbgate/dbgate">DbGate</a> - Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others. Runs under Windows, Linux, Mac or as web application.</li>
+<li><a href="https://github.com/dblens/app">DB Lens</a> - Open Source PostgreSQL GUI - Automatic ER diagrams, Internal DB Insights, Disk Utilisation, Performance Metrics, Index Usage, Sequential scan counts and more.</li>
+<li><a href="https://www.dbvis.com" rel="nofollow">DbVisualizer</a> - Universal database tool for developers, DBAs and analysts.</li>
+<li><a href="https://www.jackdb.com" rel="nofollow">JackDB</a> - Direct SQL access to all your data, no matter where it lives.</li>
+<li><a href="https://github.com/Wisser/Jailer">Jailer</a> - Database Subsetting and Relational Data Browsing Tool/Client.</li>
+<li><a href="https://github.com/mgramin/malewicz">Malewicz</a> - Yet Another WEB client for DB schema exploring and performance analysis, but originally created specifically for hacking and extending.</li>
+<li><a href="https://www.missionkontrol.io" rel="nofollow">MissionKontrol</a> - Modern drag &amp; drop admin panel/client with full user permissions for non-technical users.</li>
+<li><a href="https://github.com/ocelot-inc/ocelotgui">ocelotgui</a> - For MySQL, MariaDB, and Tarantool. Developed for Linux but can run on Windows.</li>
+<li><a href="https://github.com/OmniDB/OmniDB">OmniDB</a> - Web tool for database management.</li>
+<li><a href="https://github.com/sosedoff/pgweb">Pgweb</a> - Web-based database browser for PostgreSQL, written in Go and works on macOS, Linux and Windows machines.</li>
+<li><a href="https://www.phpliteadmin.org" rel="nofollow">phpLiteAdmin</a> - Web-based SQLite database admin tool written in PHP with support for SQLite3 and SQLite2.</li>
+<li><a href="https://github.com/phpmyadmin/phpmyadmin">phpMyAdmin</a> - A web interface for MySQL and MariaDB.</li>
+<li><a href="http://www.psequel.com" rel="nofollow">psequel</a> - Provides a clean and simple interface for you to perform common PostgreSQL tasks quickly.</li>
+<li><a href="https://popsql.com" rel="nofollow">PopSQL</a> - Modern, collaborative SQL editor for your team.</li>
+<li><a href="https://eggerapps.at/postico" rel="nofollow">Postico</a> - A Modern PostgreSQL Client for the Mac.</li>
+<li><a href="https://github.com/Studio3T/robomongo">Robo 3T</a> - Shell-centric cross-platform MongoDB management tool.</li>
+<li><a href="https://github.com/Sequel-Ace/Sequel-Ace">Sequel Ace</a> - MySQL/MariaDB database management for macOS.</li>
+<li><a href="https://github.com/sequelpro/sequelpro">Sequel Pro</a> - Fast, easy-to-use Mac database management application for working with MySQL &amp; MariaDB databases.</li>
+<li><a href="http://www.sqliteexpert.com/index.html" rel="nofollow">SQLite Expert</a> - Graphical interface supports all SQLite features.</li>
+<li><a href="https://github.com/mathaou/sqlite-tui">sqlite-tui</a> - A TUI for viewing SQLite databases, written in Go.</li>
+<li><a href="https://github.com/rickbergfalk/sqlpad">sqlpad</a> - Web-based SQL editor run in your own private cloud.</li>
+<li><a href="https://www.macpostgresclient.com" rel="nofollow">SQLPro</a> - A simple, powerful PostgreSQL manager for macOS.</li>
+<li><a href="https://sourceforge.net/projects/squirrel-sql" rel="nofollow">SQuirreL</a> - Graphical SQL client written in Java that will allow you to view the structure of a JDBC compliant database, browse the data in tables, issue SQL commands etc.</li>
+<li><a href="https://github.com/mtxr/vscode-sqltools">SQLTools</a> - Database management for VSCode.</li>
+<li><a href="https://www.webyog.com/product/sqlyog" rel="nofollow">SQLyog</a> - The most complete and easy to use MySQL GUI.</li>
+<li><a href="https://github.com/tabixio/tabix">Tabix</a> - SQL Editor &amp; Open source simple business intelligence for Clickhouse.</li>
+<li><a href="https://github.com/TablePlus/TablePlus">TablePlus</a> - Modern, native, and friendly GUI tool for relational databases: MySQL, PostgreSQL, SQLite &amp; more.</li>
+<li><a href="http://www.teampostgresql.com" rel="nofollow">TeamPostgreSQL</a> - PostgreSQL Web Administration GUI - use your PostgreSQL databases from anywhere, with rich, lightning-fast AJAX web interface.</li>
+<li><a href="https://query.me" rel="nofollow">Query.me</a> - Collaborative SQL editor in Notebook format. Let's you reference query results using JINJA, visualize data, and schedule runs and exports.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">CLI</h2><a id="user-content-cli" class="anchor" aria-label="Permalink: CLI" href="#cli"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/catherinedevlin/ipython-sql">ipython-sql</a> - Connect to a database for issue SQL commands within IPython or IPython Notebook.</li>
+<li><a href="https://github.com/laixintao/iredis">iredis</a> - A Cli for Redis with AutoCompletion and Syntax Highlighting.</li>
+<li><a href="https://github.com/lesovsky/pgcenter">pgcenter</a> - Top-like admin tool for PostgreSQL.</li>
+<li><a href="https://github.com/julmon/pg_activity">pg_activity</a> - Top-like application for PostgreSQL server activity monitoring.</li>
+<li><a href="https://github.com/markwkm/pg_top">pg_top</a> - Top for PostgreSQL.</li>
+<li><a href="https://github.com/okbob/pspg">pspg</a> - PostgreSQL Pager.</li>
+<li><a href="https://github.com/ayarotsky/diesel-guard">diesel-guard</a> - Linter for dangerous PostgreSQL migration patterns. It works seamlessly with PostgreSQL SQL files and integrates natively with projects using Diesel and SQLx.</li>
+<li><a href="http://www.oracle.com/technetwork/developer-tools/sqlcl/overview/index.html" rel="nofollow">SQLcl</a> - Oracle SQL Developer Command Line (SQLcl) is a free command line interface for Oracle Database.</li>
+<li><a href="https://github.com/simonw/sqlite-utils">sqlite-utils</a> - CLI tools for manipulating SQLite database files - inserting data, running queries, creating indexes, configuring full-text search and more.</li>
+<li><a href="https://github.com/julianhyde/sqlline">SQLLine</a> - Command-line shell for issuing SQL to relational databases via JDBC.</li>
+<li><a href="https://github.com/xo/usql">usql</a> - A universal command-line interface for PostgreSQL, MySQL, Oracle Database, SQLite3, Microsoft SQL Server, and many other databases including NoSQL and non-relational databases!</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">dbcli</h3><a id="user-content-dbcli" class="anchor" aria-label="Permalink: dbcli" href="#dbcli"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/dbcli/athenacli">athenacli</a> - CLI tool for AWS Athena service that can do auto-completion and syntax highlighting.</li>
+<li><a href="https://github.com/dbcli/litecli">litecli</a> - CLI for SQLite Databases with auto-completion and syntax highlighting.</li>
+<li><a href="https://github.com/dbcli/mssql-cli">mssql-cli</a> - A command-line client for SQL Server with auto-completion and syntax highlighting.</li>
+<li><a href="https://github.com/dbcli/mycli">mycli</a> - A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting.</li>
+<li><a href="https://github.com/dbcli/pgcli">pgcli</a> - PostgreSQL CLI with autocompletion and syntax highlighting.</li>
+<li><a href="https://github.com/dbcli/vcli">vcli</a> - Vertica CLI with auto-completion and syntax highlighting.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Schema</h2><a id="user-content-schema" class="anchor" aria-label="Permalink: Schema" href="#schema"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Changes</h3><a id="user-content-changes" class="anchor" aria-label="Permalink: Changes" href="#changes"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/CourseOrchestra/2bass">2bass</a> - Database configuration-as-code tool that utilizes concept of idempotent DDL scripts.</li>
+<li><a href="https://github.com/ariga/atlas">Atlas</a> - Inspect and Apply changes to your database schema.</li>
+<li><a href="https://github.com/bytebase/bytebase">Bytebase</a> - Web-based, zero-config, dependency-free database schema change and version control tool for teams.</li>
+<li><a href="https://github.com/flyway/flyway">flyway</a> - Database migration tool.</li>
+<li><a href="https://github.com/github/gh-ost">gh-ost</a> - Online schema migration for MySQL.</li>
+<li><a href="https://github.com/liquibase/liquibase">liquibase</a> - Database-independent library for tracking, managing and applying database schema changes.</li>
+<li><a href="https://github.com/djrobstep/migra">migra</a> - Like diff but for PostgreSQL schemas.</li>
+<li><a href="https://github.com/salsita/node-pg-migrate">node-pg-migrate</a> - Node.js database migration management built exclusively for PostgreSQL. (But can also be used for other DBs conforming to SQL standard - e.g. CockroachDB.)</li>
+<li><a href="https://github.com/shayonj/pg-osc">pg-osc</a> - Easy CLI tool for making zero downtime schema changes and backfills in PostgreSQL.</li>
+<li><a href="https://github.com/prisma/migrate">Prisma Migrate</a> - Declarative database schema migration tool that uses a declarative data modeling syntax to describe your database schema.</li>
+<li><a href="https://github.com/perseas/Pyrseas">Pyrseas</a> - Provides utilities to describe a PostgreSQL database schema as YAML.</li>
+<li><a href="https://github.com/fabianlindfors/reshape">Reshape</a> - An easy-to-use, zero-downtime schema migration tool for Postgres.</li>
+<li><a href="https://github.com/schemahero/schemahero">SchemaHero</a> - A Kubernetes operator for declarative database schema management (gitops for database schemas).</li>
+<li><a href="https://github.com/skeema/skeema">Skeema</a> - Declarative pure-SQL schema management system for MySQL and MariaDB, with support for sharding and external online schema change tools.</li>
+<li><a href="https://github.com/sqitchers/sqitch">Sqitch</a> - Sensible database-native change management for framework-free development and dependable deployment.</li>
+<li><a href="https://github.com/k0kubun/sqldef">sqldef</a> - Idempotent schema management for MySQL, PostgreSQL, and more.</li>
+<li><a href="https://github.com/rdagumampan/yuniql">yuniql</a> - Yet another schema versioning and migration tool just made with native .NET Core 3.0+ and hopefully better.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Code generation</h3><a id="user-content-code-generation" class="anchor" aria-label="Permalink: Code generation" href="#code-generation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/catherinedevlin/ddl-generator">ddl-generator</a> - Infers SQL DDL (Data Definition Language) from table data.</li>
+<li><a href="https://github.com/qwazer/scheme2ddl">scheme2ddl</a> - Command line util for export Oracle schema to set of ddl init scripts with ability to filter undesirable information, separate DDL in different files, pretty format output.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Diagrams</h3><a id="user-content-diagrams" class="anchor" aria-label="Permalink: Diagrams" href="#diagrams"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/azimuttapp/azimutt">Azimutt</a> - An Entity Relationship diagram (ERD) visualization tool, with various filters and inputs to help understand your database schema.</li>
+<li><a href="https://github.com/chartdb/chartdb">ChartDB</a> - Free and Open-source database diagrams editor, visualize and design your DB with a single query.</li>
+<li><a href="https://github.com/drawdb-io/drawdb">DrawDB</a> - Free, simple, and intuitive online database design tool and SQL generator.</li>
+<li><a href="https://drawsql.app" rel="nofollow">DrawSQL</a> - Online database schema diagram editor with SQL import, AI generation, and real-time team collaboration.</li>
+<li><a href="https://github.com/Alexis-benoist/eralchemy">ERAlchemy</a> - Entity Relation Diagrams generation tool.</li>
+<li><a href="https://www.erdlab.io/" rel="nofollow">ERD Lab</a> - Free cloud based entity relationship diagram (ERD) tool made for developers.</li>
+<li><a href="https://github.com/liam-hq/liam">Liam ERD</a> - Open-source tool that generates beautiful and easy-to-read Entity Relationship Diagrams from your database and ORMs.</li>
+<li><a href="https://www.quickdatabasediagrams.com/" rel="nofollow">QuickDBD</a> - Simple online tool to quickly draw database diagrams.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Documentations</h3><a id="user-content-documentations" class="anchor" aria-label="Permalink: Documentations" href="#documentations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://dbdocs.io/" rel="nofollow">dbdocs</a> - Create web-based database documentation using DSL code.</li>
+<li><a href="https://github.com/holistics/dbml">DBML</a> - Database Markup Language, designed to define and document database structures.</li>
+<li><a href="https://github.com/schemacrawler/SchemaCrawler">SchemaCrawler</a> - A free database schema discovery and comprehension tool.</li>
+<li><a href="https://github.com/schemaspy/schemaspy">Schema Spy</a> - Generating your database to HTML documentation, including Entity Relationship diagrams.</li>
+<li><a href="https://github.com/k1LoW/tbls">tbls</a> - CI-Friendly tool for document a database, written in Go.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Design</h3><a id="user-content-design" class="anchor" aria-label="Permalink: Design" href="#design"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/alextanhongpin/database-design">Database Design</a> - Useful tips for designing robust database schema.</li>
+<li><a href="https://dbdiagram.io" rel="nofollow">DBDiagram</a> - A free, simple tool to draw ER diagrams by just writing code.</li>
+<li><a href="https://dbschema.com/" rel="nofollow">DbSchema</a> - Universal database designer for out-of-the-box schema management, schema documentation, design in a team, and deployment on multiple databases. DbSchema features tools for writing and executing queries, exploring the data, generating data, and building reports.</li>
+<li><a href="https://soft-builder.com/erbuilder-data-modeler" rel="nofollow">ERBuilder Data Modeler</a> - Easy-to-use database modeling software for high-quality data models. It's a complete data modeling solution for data modelers and data architects.</li>
+<li><a href="https://www.datensen.com" rel="nofollow">Moon Modeler</a> - Data modeling tool for both noSQL and relational databases. Available for Windows, Linux and macOS.</li>
+<li><a href="https://www.navicat.com/en/products/navicat-data-modeler" rel="nofollow">Navicat Data Modeler</a> - A powerful and cost-effective database design tool which helps you build high-quality conceptual, logical and physical data models.</li>
+<li><a href="http://www.oracle.com/technetwork/developer-tools/datamodeler/overview/index.html" rel="nofollow">Oracle SQL Developer Data Modeler</a> - Free graphical tool that enhances productivity and simplifies data modeling tasks.</li>
+<li><a href="https://github.com/pgmodeler/pgmodeler">pgmodeler</a> - Data modeling tool designed for PostgreSQL.</li>
+<li><a href="https://github.com/ondras/wwwsqldesigner">WWW SQL Designer</a> - Online SQL diagramming tool.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Samples</h3><a id="user-content-samples" class="anchor" aria-label="Permalink: Samples" href="#samples"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/oracle/db-sample-schemas">Oracle Database Sample Schemas</a> - Sample schemas for Oracle Database.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">API</h2><a id="user-content-api" class="anchor" aria-label="Permalink: API" href="#api"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Building API for your Data</p>
+<ul dir="auto">
+<li><a href="https://github.com/simonw/datasette">Datasette</a> - A tool for exploring and publishing data.</li>
+<li><a href="https://github.com/dreamfactorysoftware/dreamfactory">DreamFactory</a> - A open source REST API backend for mobile, web, and IoT applications.</li>
+<li><a href="https://github.com/exogee-technology/graphweaver">Graphweaver</a> - Turn multiple data sources into a single GraphQL API.</li>
+<li><a href="https://github.com/hasura/graphql-engine">Hasura GraphQL Engine</a> - Blazing fast, instant realtime GraphQL APIs on PostgreSQL with fine grained access control, also trigger webhooks on database events.</li>
+<li><a href="https://github.com/synthesized-io/jdbcrest/">JdbcREST</a> - REST API for any JDBC-backed database, a PostgREST clone written in Java.</li>
+<li><a href="http://www.oracle.com/technetwork/developer-tools/rest-data-services" rel="nofollow">Oracle REST Data Services</a> - A mid-tier Java application, ORDS maps HTTP(S) verbs (GET, POST, PUT, DELETE, etc.) to database transactions and returns any results formatted using JSON.</li>
+<li><a href="https://github.com/prismagraphql/prisma">Prisma</a> - Turns your database into a realtime GraphQL API.</li>
+<li><a href="https://github.com/graphile/postgraphile">PostGraphile</a> - Instantly spin-up a GraphQL API server by pointing PostGraphile at your existing PostgreSQL database.</li>
+<li><a href="https://github.com/PostgREST/postgrest">PostgREST</a> - REST API for any PostgreSQL database.</li>
+<li><a href="https://github.com/prest/prest">prest</a> - Is a way to serve a RESTful API from any databases written in Go.</li>
+<li><a href="https://github.com/remult/remult">Remult</a> - End-to-end type-safe CRUD via REST API for your database, with fine-grained access control.</li>
+<li><a href="https://github.com/restsql/restsql">restSQL</a> - SQL generator with Java and HTTP APIs, uses a simple RESTful HTTP API with XML or JSON serialization.</li>
+<li><a href="https://github.com/formio/resquel">resquel</a> - Easily convert your SQL database into a REST API.</li>
+<li><a href="https://github.com/jeffknupp/sandman2">sandman2</a> - Automatically generate a RESTful API service for your legacy database.</li>
+<li><a href="https://github.com/thevahidal/soul">soul</a> - Automatic SQLite RESTful and realtime API server.</li>
+<li><a href="https://github.com/Canner/vulcan-sql">VulcanSQL</a> - Write templated SQL to automatically exposing RESTful APIs from your database/data warehouse/data lake.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Application platforms</h2><a id="user-content-application-platforms" class="anchor" aria-label="Permalink: Application platforms" href="#application-platforms"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Low-code and no-code platforms for application building</p>
+<ul dir="auto">
+<li><a href="https://github.com/appsmithorg/appsmith">Appsmith</a> - Powerful open source low code framework to build internal applications really quickly.</li>
+<li><a href="https://github.com/Budibase/budibase">Budibase</a> - Low-code platform for creating internal apps in minutes.</li>
+<li><a href="https://github.com/illacloud/illa-builder">ILLA Cloud</a> - Low-code internal tool building platform.</li>
+<li><a href="https://github.com/nhost/nhost">Nhost</a> - The Open Source Firebase Alternative with GraphQL.</li>
+<li><a href="https://github.com/saltcorn/saltcorn">Saltcorn</a> - Open source no-code builder for web database applications. Server and drag-and-drop UI builder, data stored in PostgreSQL or SQLite.</li>
+<li><a href="https://github.com/sqlpage/SQLPage">SQLPage</a> - Fast SQL-only data application builder. Automatically build a UI on top of SQL queries.</li>
+<li><a href="https://github.com/ToolJet/ToolJet">Tooljet</a> - Open-source low-code platform to build internal tools.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Backup</h2><a id="user-content-backup" class="anchor" aria-label="Permalink: Backup" href="#backup"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/2ndquadrant-it/barman">BaRMan</a> - Backup and Recovery Manager for PostgreSQL.</li>
+<li><a href="https://github.com/databasus/databasus">Databasus</a> - Tool for scheduled PostgreSQL backups via web UI with external storages (local, S3, FTP, Google Drive, etc.), notifications (webhook, Discord, Slack, etc.) and team management.</li>
+<li><a href="https://github.com/pgbackrest/pgbackrest">pgbackrest</a> - Reliable PostgreSQL Backup &amp; Restore.</li>
+<li><a href="https://github.com/dimitri/pgcopydb">pgcopydb</a> - Copy a PostgreSQL database to a target PostgreSQL server (pg_dump | pg_restore on steroids).</li>
+<li><a href="https://github.com/postgrespro/pg_probackup">pg_probackup</a> - A backup and recovery manager for PostgreSQL.</li>
+<li><a href="https://github.com/Portabase/portabase">Portabase</a> - Agent-based platform for PostgreSQL backups and restores with decentralized execution and centralized orchestration.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Cloning</h2><a id="user-content-cloning" class="anchor" aria-label="Permalink: Cloning" href="#cloning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://gitlab.com/postgres-ai/database-lab" rel="nofollow">Database Lab Engine</a> - Instant thin cloning for PostgreSQL to scale the development process.</li>
+<li><a href="https://github.com/denishpatel/pg-clone-schema">clone_schema</a> - PostgreSQL clone schema utility without need of going outside of database.</li>
+<li><a href="https://spawn.cc/" rel="nofollow">Spawn</a> - Cloud service for creating instant database copies for development and CI. No more local db installs, instant recovery to arbitrary save points, isolated copies for each feature branch or test. Instant provisioning regardless of database size.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Monitoring/Statistics/Performance</h2><a id="user-content-monitoringstatisticsperformance" class="anchor" aria-label="Permalink: Monitoring/Statistics/Performance" href="#monitoringstatisticsperformance"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/akardapolov/ASH-Viewer">ASH Viewer</a> - Provides a graphical view of active session history data within the Oracle and PostgreSQL DB.</li>
+<li><a href="https://www.metisdata.io/product/troubleshooting" rel="nofollow">Metis</a> - Provides observability and performance tuning for SQL databases.</li>
+<li><a href="https://www.webyog.com/product/monyog" rel="nofollow">Monyog</a> - Agentless &amp; Cost-effective MySQL Monitoring Tool.</li>
+<li><a href="https://github.com/microsoft/mssql-monitoring">mssql-monitoring</a> - Monitor your SQL Server on Linux performance using collectd, InfluxDB and Grafana.</li>
+<li><a href="https://www.navicat.com/en/products/navicat-monitor" rel="nofollow">Navicat Monitor</a> - A safe, simple and agentless remote server monitoring tool that is packed with powerful features to make your monitoring effective as possible.</li>
+<li><a href="https://github.com/percona/pmm">Percona Monitoring and Management</a> - Open source platform for managing and monitoring MySQL and MongoDB performance.</li>
+<li><a href="https://github.com/pganalyze/collector">pganalyze collector</a> - Pganalyze statistics collector for gathering PostgreSQL metrics and log data.</li>
+<li><a href="https://github.com/dalibo/pgbadger">pgbadger</a> - A fast PostgreSQL Log Analyzer.</li>
+<li><a href="https://pgdash.io" rel="nofollow">pgDash</a> - Measure and track every aspect of your PostgreSQL databases.</li>
+<li><a href="https://github.com/ankane/pghero">PgHero</a> - A performance dashboard for PostgreSQL - health checks, suggested indexes, and more.</li>
+<li><a href="https://github.com/rapidloop/pgmetrics">pgmetrics</a> - Collect and display information and stats from a running PostgreSQL server.</li>
+<li><a href="https://github.com/CrunchyData/pgmonitor">pgMonitor</a> - All-in-one tool to easily create an environment to visualize the health and performance of your PostgreSQL cluster.</li>
+<li><a href="https://www.pgmustard.com" rel="nofollow">pgMustard</a> - A user interface for PostgreSQL explain plans, plus tips to improve performance.</li>
+<li><a href="https://github.com/gleu/pgstats">pgstats</a> - Collects PostgreSQL statistics, and either saves them in CSV files or print them on the stdout.</li>
+<li><a href="https://github.com/cybertec-postgresql/pgwatch2">pgwatch2</a> - Flexible self-contained PostgreSQL metrics monitoring/dashboarding solution.</li>
+<li><a href="https://github.com/spotify/postgresql-metrics">PostgreSQL Metrics</a> - Service to extract and provide metrics on your PostgreSQL database.</li>
+<li><a href="https://postgresmonitor.com" rel="nofollow">PostgreSQL Monitor</a> - An easy-to-use monitoring service for PostgreSQL providing alerts, dashboards, query stats and dynamic recommendations.</li>
+<li><a href="https://gitlab.com/postgres-ai/postgres-checkup" rel="nofollow">postgres-checkup</a> - New-generation diagnostics tool that allows users to do a deep analysis of the health of PostgreSQL databases.</li>
+<li><a href="https://github.com/timescale/promscale">Promscale</a> - The open-source observability backend for metrics and traces powered by SQL.</li>
+<li><a href="https://releem.com" rel="nofollow">Releem</a> - Performance monitoring and optimization tool for MySQL &amp; MariaDB that delivers actionable insights and safe automation for misconfigurations, slow queries, schema issues, and deadlocks, reducing manual work at scale.</li>
+<li><a href="https://github.com/influxdata/telegraf/tree/master/plugins/inputs/postgresql">Telegraf PostgreSQL plugin</a> - Provides metrics for your PostgreSQL database.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Prometheus</h3><a id="user-content-prometheus" class="anchor" aria-label="Permalink: Prometheus" href="#prometheus"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/weaponry/pgscv">pgSCV</a> - Metrics exporter for PostgreSQL and PostgreSQL-related services.</li>
+<li><a href="https://github.com/wrouesnel/postgres_exporter">postgres_exporter</a> - Prometheus exporter for PostgreSQL server metrics.</li>
+<li><a href="https://github.com/Vonng/pg_exporter">pg_exporter</a> - Fully customizable Prometheus exporter for PostgreSQL &amp; Pgbouncer with fine-grained execution control.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Zabbix</h3><a id="user-content-zabbix" class="anchor" aria-label="Permalink: Zabbix" href="#zabbix"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/postgrespro/mamonsu">Mamonsu</a> - Monitoring agent for PostgreSQL.</li>
+<li><a href="http://www.smartmarmot.com/wiki/index.php?title=Orabbix" rel="nofollow">Orabbix</a> - Plugin designed to work with Zabbix Enterprise Monitor to provide multi-tiered monitoring, performance and availability reporting and measurement for Oracle Databases, along with server performance metrics.</li>
+<li><a href="https://github.com/pg-monz/pg_monz">pg_monz</a> - This is the Zabbix monitoring template for PostgreSQL Database.</li>
+<li><a href="https://github.com/bicofino/Pyora">Pyora</a> - Python script to monitor Oracle Databases.</li>
+<li><a href="https://github.com/anetrusov/ZabbixDBA">ZabbixDBA</a> - Fast, flexible, and continuously developing plugin to monitor your RDBMS.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Testing</h2><a id="user-content-testing" class="anchor" aria-label="Permalink: Testing" href="#testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/dbfit/dbfit">DbFit</a> - A database testing framework that supports easy test-driven development of your database code.</li>
+<li><a href="https://github.com/theory/pgtap">pgTAP</a> - Unit Testing for PostgreSQL.</li>
+<li><a href="https://github.com/dimitri/regresql">RegreSQL</a> - Regression Testing your SQL queries.</li>
+<li><a href="https://github.com/sqlancer/sqlancer">SQLancer</a> - Automatically test DBMS in order to find logic bugs in their implementation.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">HA/Failover/Sharding</h2><a id="user-content-hafailoversharding" class="anchor" aria-label="Permalink: HA/Failover/Sharding" href="#hafailoversharding"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/citusdata/citus">Citus</a> - PostgreSQL extension that distributes your data and your queries across multiple nodes.</li>
+<li><a href="https://github.com/zalando/patroni">patroni</a> - A template for PostgreSQL High Availability with ZooKeeper, etcd, or Consul.</li>
+<li><a href="https://github.com/percona/percona-xtradb-cluster">Percona XtraDB Cluster</a> - A High Scalability Solution for MySQL Clustering and High Availability.</li>
+<li><a href="https://github.com/apache/shardingsphere">ShardingSphere</a> - Distributed SQL transaction &amp; query engine for data sharding, scaling, encryption, and more - on any database.</li>
+<li><a href="https://github.com/sorintlab/stolon">stolon</a> - Cloud native PostgreSQL manager for PostgreSQL high availability.</li>
+<li><a href="https://github.com/citusdata/pg_auto_failover">pg_auto_failover</a> - PostgreSQL extension and service for automated failover and high-availability.</li>
+<li><a href="https://github.com/aiven/pglookout">pglookout</a> - PostgreSQL replication monitoring and failover daemon.</li>
+<li><a href="https://github.com/ankane/pgslice">pgslice</a> - PostgreSQL partitioning as easy as pie.</li>
+<li><a href="https://github.com/ClusterLabs/PAF">PostgreSQL Automatic Failover</a> - High-Availability for PostgreSQL, based on industry references Pacemaker and Corosync.</li>
+<li><a href="https://github.com/vitabaks/autobase">autobase</a> - Open-source DBaaS that automates the deployment and management of highly available PostgreSQL clusters.</li>
+<li><a href="https://github.com/vitessio/vitess">Vitess</a> - Database clustering system for horizontal scaling of MySQL through generalized sharding.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Kubernetes</h2><a id="user-content-kubernetes" class="anchor" aria-label="Permalink: Kubernetes" href="#kubernetes"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://kubedb.com" rel="nofollow">KubeDB</a> - Making running production-grade databases easy on Kubernetes.</li>
+<li><a href="https://github.com/zalando/postgres-operator">PostgreSQL operator</a> - The PostgreSQL Operator enables highly-available PostgreSQL clusters on Kubernetes (Kubernetes) powered by Patroni.</li>
+<li><a href="https://github.com/zalando/spilo">Spilo</a> - HA PostgreSQL Clusters with Docker.</li>
+<li><a href="https://gitlab.com/ongresinc/stackgres" rel="nofollow">StackGres</a> - Enterprise-grade, Full Stack PostgreSQL on Kubernetes.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Configuration Tuning</h2><a id="user-content-configuration-tuning" class="anchor" aria-label="Permalink: Configuration Tuning" href="#configuration-tuning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/major/MySQLTuner-perl">MySQLTuner-perl</a> - Script written in Perl that allows you to review a MySQL installation quickly and make adjustments to increase performance and stability.</li>
+<li><a href="https://pgconfigurator.cybertec-postgresql.com" rel="nofollow">PGConfigurator</a> - Free online tool to generate an optimized <code>postgresql.conf</code>.</li>
+<li><a href="https://github.com/gregs1104/pgtune">pgtune</a> - PostgreSQL configuration wizard.</li>
+<li><a href="https://github.com/jfcoz/postgresqltuner">postgresqltuner.pl</a> - Simple script to analyse your PostgreSQL database configuration, and give tuning advice.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">DevOps</h2><a id="user-content-devops" class="anchor" aria-label="Permalink: DevOps" href="#devops"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.dbmaestro.com" rel="nofollow">DBmaestro</a> - Accelerates release cycles &amp; supports agility across the entire IT ecosystem.</li>
+<li><a href="https://www.quest.com/products/toad-devops-toolkit/" rel="nofollow">Toad DevOps Toolkit</a> - Executes key database development functions within your DevOps workflow —without compromising quality, performance or reliability.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Reporting</h2><a id="user-content-reporting" class="anchor" aria-label="Permalink: Reporting" href="#reporting"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://chartbrew.com" rel="nofollow">Chartbrew</a> - Create live dashboards, charts, and client reports from multiple databases and services.</li>
+<li><a href="https://github.com/shzlw/poli">Poli</a> - An easy-to-use SQL reporting application built for SQL lovers.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Distributions</h2><a id="user-content-distributions" class="anchor" aria-label="Permalink: Distributions" href="#distributions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/datacharmer/dbdeployer">DBdeployer</a> - Tool that deploys MySQL database servers easily.</li>
+<li><a href="https://github.com/sqlcollaborative/dbatools">dbatools</a> - PowerShell module that you may think of like a command-line SQL Server Management Studio.</li>
+<li><a href="https://github.com/PostgresApp/PostgresApp">Postgres.app</a> - Full-featured PostgreSQL installation packaged as a standard Mac app.</li>
+<li><a href="https://www.bigsql.org" rel="nofollow">BigSQL</a> - A developer-friendly distribution of PostgreSQL.</li>
+<li><a href="https://github.com/credativ/elephant-shed">Elephant Shed</a> - Web-based PostgreSQL management front-end that bundles several utilities and applications for use with PostgreSQL.</li>
+<li><a href="https://github.com/Vonng/pigsty">Pigsty</a> - Battery-Included Open-Source Distribution for PostgreSQL with ultimate observability &amp; Database-as-Code toolbox for developers.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Security</h2><a id="user-content-security" class="anchor" aria-label="Permalink: Security" href="#security"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/cossacklabs/acra">Acra</a> - Database security suite. Database proxy with field-level encryption, search through encrypted data, SQL injections prevention, intrusion detection, honeypots. Supports client-side and proxy-side ("transparent") encryption. SQL, NoSQL.</li>
+<li><a href="https://github.com/securitybunker/databunker">Databunker</a> - Special GDPR compliant secure vault for customer records built on top of regular DB.</li>
+<li><a href="https://github.com/poonai/inspektor">Inspektor</a> - Access control layer for databases. Inspektor leverages open policy agent to make policy decisions.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">SQL</h2><a id="user-content-sql" class="anchor" aria-label="Permalink: SQL" href="#sql"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Analyzers</h3><a id="user-content-analyzers" class="anchor" aria-label="Permalink: Analyzers" href="#analyzers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://holistic.dev" rel="nofollow">Holistic.dev</a> - Automatic detection service for database performance, security, and architecture issues.</li>
+<li><a href="https://github.com/jarulraj/sqlcheck">SQLCheck</a> - Automatically detects common SQL anti-patterns.</li>
+<li><a href="https://github.com/sqlfluff/sqlfluff">SQLFluff</a> - Dialect-flexible and configurable SQL linter.</li>
+<li><a href="https://github.com/reata/sqllineage">SQLLineage</a> - SQL Lineage Analysis Tool powered by Python.</li>
+<li><a href="https://github.com/tsqllint/tsqllint">TSQLLint</a> - A tool for describing, identifying, and reporting the presence of anti-patterns in TSQL scripts.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Code Generators</h3><a id="user-content-code-generators" class="anchor" aria-label="Permalink: Code Generators" href="#code-generators"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://sqlc.dev" rel="nofollow">sqlc</a> - SQL-first code generator producing type-safe bindings for various languages and various databases.</li>
+<li><a href="https://sqldelight.github.io/sqldelight" rel="nofollow">SQLDelight</a> - SQL-first code generator producing type-safe bindings for Kotlin and various databases.</li>
+<li><a href="https://pgenie.io" rel="nofollow">pGenie</a> - SQL-first code generator producing type-safe bindings for various languages and specializing on the PostgreSQL database.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Extensions</h3><a id="user-content-extensions" class="anchor" aria-label="Permalink: Extensions" href="#extensions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://partiql.org" rel="nofollow">PartiQL</a> - SQL-compatible access to relational, semi-structured, and nested data.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Frameworks</h3><a id="user-content-frameworks" class="anchor" aria-label="Permalink: Frameworks" href="#frameworks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://calcite.apache.org" rel="nofollow">Apache Calcite</a> - Dynamic data management framework with advanced SQL features.</li>
+<li><a href="https://github.com/google/zetasql">ZetaSQL</a> - Analyzer Framework for SQL.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Formatters</h3><a id="user-content-formatters" class="anchor" aria-label="Permalink: Formatters" href="#formatters"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/antlr/codebuff">CodeBuff</a> - Language-agnostic pretty-printing through machine learning.</li>
+<li><a href="https://github.com/manticore-projects/jsqlformatter">JSQLFormatter</a> - Open Source Java SQL Formatter for many RDBMS based on JSqlParser.</li>
+<li><a href="https://sqlonline.in" rel="nofollow">SQL Online</a> - A Free Tool to format your SQL Queries followed by content for Analysts.</li>
+<li><a href="https://github.com/darold/pgFormatter">pgFormatter</a> - A PostgreSQL SQL syntax beautifier.</li>
+<li><a href="https://poorsql.com" rel="nofollow">Poor SQL</a> - Instant free and open-source T-SQL formatting.</li>
+<li><a href="https://github.com/zeroturnaround/sql-formatter">SQL Formatter</a> - JavaScript library for pretty-printing SQL queries.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Games</h3><a id="user-content-games" class="anchor" aria-label="Permalink: Games" href="#games"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://lost-at-sql.therobinlord.com" rel="nofollow">Lost at SQL</a> - A SQL learning game to help you pick up basic SQL skills - so that you can use queries to get information.</li>
+<li><a href="https://codepip.com/games/querymon/" rel="nofollow">Querymon</a> - Learn to use SQL queries on the Querydex, a database of monsters from common to legendary.</li>
+<li><a href="https://datalemur.com/blog/games-to-learn-sql#schemaverse" rel="nofollow">Schemaverse</a> - A Space-based strategy game implemented entirely within a PostgreSQL database.</li>
+<li><a href="https://sql-island.informatik.uni-kl.de" rel="nofollow">SQL Island</a> - After the survived plane crash, you will be stuck on SQL Island for the time being. By making progress in the game, you will find a way to escape from this island.</li>
+<li><a href="https://mystery.knightlab.com" rel="nofollow">SQL Murder Mystery</a> - Designed to be both a self-directed lesson to learn SQL concepts and commands and a fun game for experienced SQL users to solve an intriguing crime.</li>
+<li><a href="https://sqlpd.com" rel="nofollow">SQL Police Department</a> - In SQLPD, you get to solve crimes while learning SQL at the same time.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Parsers</h3><a id="user-content-parsers" class="anchor" aria-label="Permalink: Parsers" href="#parsers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.sqlparser.com" rel="nofollow">General SQL Parser</a> - Parsing, formatting, modification and analysis for SQL.</li>
+<li><a href="https://github.com/jOOQ/jOOQ">jOOQ</a> - Parses SQL, translates it to other dialects, and allows for expression tree transformations.</li>
+<li><a href="https://github.com/JSQLParser/JSqlParser">JSqlParser</a> - Parses an SQL statement and translate it into a hierarchy of Java classes.</li>
+<li><a href="https://github.com/pganalyze/libpg_query">libpg_query</a> - C library for accessing the PostgreSQL parser outside of the server environment.</li>
+<li><a href="https://github.com/klahnakoski/mo-sql-parsing">More SQL Parsing!</a> - Parse SQL into JSON.</li>
+<li><a href="https://github.com/andialbrecht/sqlparse">sqlparse</a> - Non-validating SQL parser for Python.</li>
+<li><a href="https://github.com/tobymao/sqlglot">SQLGlot</a> - Pure Python SQL parser, transpiler, and builder.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Über SQL</h3><a id="user-content-über-sql" class="anchor" aria-label="Permalink: Über SQL" href="#über-sql"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Run SQL queries against anything</p>
+<ul dir="auto">
+<li><a href="https://github.com/cloudquery/cloudquery">CloudQuery</a> - Extracts, transforms, and loads your cloud assets into normalized PostgreSQL tables.</li>
+<li><a href="https://github.com/mithrandie/csvq">csvq</a> - SQL-like query language for CSV.</li>
+<li><a href="https://github.com/multiprocessio/dsq">dsq</a> - Commandline tool for running SQL queries against JSON, CSV, Excel, Parquet, and more.</li>
+<li><a href="https://github.com/vlsi/mat-calcite-plugin">MAT Calcite plugin</a> - This plugin for Eclipse Memory Analyzer allows to query heap dump via SQL.</li>
+<li><a href="https://github.com/cube2222/octosql">OctoSQL</a> - Query tool that allows you to join, analyse and transform data from multiple databases and file formats using SQL.</li>
+<li><a href="https://github.com/osquery/osquery">osquery</a> - SQL powered operating system instrumentation, monitoring, and analytics.</li>
+<li><a href="https://www.resmo.com" rel="nofollow">Resmo</a> - Audit and evaluate resources using SQL.</li>
+<li><a href="https://github.com/neilotoole/sq">sq</a> - Command line tool that provides jq-style access to structured data sources: SQL databases, or document formats like CSV or Excel. It is the lovechild of sql+jq.</li>
+<li><a href="https://github.com/turbot/steampipe">Steampipe</a> - Use SQL to instantly query your cloud services (AWS, Azure, GCP and more).</li>
+<li><a href="https://github.com/dinedal/textql">TextQL</a> - Execute SQL against structured text like CSV or TSV.</li>
+<li><a href="https://github.com/noborus/trdsql">trdsql</a> - CLI tool that can execute SQL queries on CSV, LTSV, JSON and TBLN.</li>
+<li><a href="https://github.com/trinodb/trino">Trino</a> - Distributed SQL query engine designed to query large data sets distributed over one or more heterogeneous data sources.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Language Server Protocol</h3><a id="user-content-language-server-protocol" class="anchor" aria-label="Permalink: Language Server Protocol" href="#language-server-protocol"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/joe-re/sql-language-server">SQLLanguageServer</a> - SQL Language Server.</li>
+<li><a href="https://github.com/lighttiger2505/sqls">sqls</a> - SQL Language Server written in Go.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Learning</h3><a id="user-content-learning" class="anchor" aria-label="Permalink: Learning" href="#learning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Learning and puzzles for SQL</p>
+<ul dir="auto">
+<li><a href="https://github.com/smpetersgithub/AdvancedSQLPuzzles">Advanced SQL Puzzles</a> - Difficult set-based SQL puzzles.</li>
+<li><a href="https://www.hackerrank.com/domains/sql" rel="nofollow">Hackerrank</a> - Practice coding, prepare for interviews, and get hired.</li>
+<li><a href="https://www.manning.com/books/learn-sql-in-a-month-of-lunches" rel="nofollow">Learn SQL in a Month of Lunches</a> - A book about how to use SQL to retrieve, filter, and analyze data.</li>
+<li><a href="https://leetcode.com/problemset/database" rel="nofollow">LeetCode</a> - Enhance your skills, expand your knowledge and prepare for technical interviews.</li>
+<li><a href="https://selectstarsql.com" rel="nofollow">Select Star SQL</a> - Free interactive book which aims to be the best place on the internet for learning SQL.</li>
+<li><a href="https://www.stratascratch.com/blog/categories/sql" rel="nofollow">StrataScratch</a> - Data science educational resources.</li>
+<li><a href="https://github.com/NUKnightLab/sql-mysteries">SQL Murder Mystery</a> - Self-directed lesson to learn SQL concepts and commands and a fun game for experienced SQL users to solve an intriguing crime.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Plan</h3><a id="user-content-plan" class="anchor" aria-label="Permalink: Plan" href="#plan"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/dalibo/pev2">pev2</a> - A Vue.js component to show a graphical visualization of a PostgreSQL execution plan.</li>
+<li><a href="https://github.com/mgartner/pg_flame">pg_flame</a> - A flamegraph generator for PostgreSQL <code>EXPLAIN ANALYZE</code> output.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Scripts</h3><a id="user-content-scripts" class="anchor" aria-label="Permalink: Scripts" href="#scripts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Useful SQL-scripts for various purposes</p>
+<ul dir="auto">
+<li><a href="https://github.com/LowlyDBA/dba-multitool">DBA MultiTool</a> - T-SQL scripts for the long haul: optimizing storage, on-the-fly documentation, and general administrative needs for SQL Server.</li>
+<li><a href="https://github.com/pgexperts/pgx_scripts">pgx_scripts</a> - A collection of useful little scripts for database analysis and administration, created by our team at PostgreSQL Experts.</li>
+<li><a href="https://github.com/ioguix/pgsql-bloat-estimation">pgsql-bloat-estimation</a> - Queries to measure statistical bloat in indexes and tables for PostgreSQL.</li>
+<li><a href="https://gitlab.com/depesz/pgWikiDont" rel="nofollow">pgWikiDont</a> - SQL test that checks if your database follows rules from <a href="https://wiki.postgresql.org/wiki/Don't_Do_This" rel="nofollow">https://wiki.postgresql.org/wiki/Don't_Do_This</a>.</li>
+<li><a href="https://github.com/dataegret/pg-utils">pg-utils</a> - Useful PostgreSQL utilities.</li>
+<li><a href="https://postgrescheatsheet.com" rel="nofollow">PostgreSQL cheat sheet</a> - Useful SQL-scripts and commands by &lt;timescale.com&gt;.</li>
+<li><a href="https://github.com/NikolayS/postgres_dba">postgres_dba</a> - The missing set of useful tools for PostgreSQL DBAs and all engineers.</li>
+<li><a href="https://gist.github.com/rgreenjr/3637525">postgres_queries_and_commands.sql</a> - Useful PostgreSQL Queries and Commands.</li>
+<li><a href="https://github.com/tanelpoder/tpt-oracle">TPT</a> - These sqlplus scripts are for Oracle Database performance optimization &amp; troubleshooting.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Data</h2><a id="user-content-data" class="anchor" aria-label="Permalink: Data" href="#data"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/dbt-labs/dbt-core">dbt</a> - Transform your data by simply writing select statements, while dbt handles turning these statements into tables and views in a data warehouse.</li>
+<li><a href="https://quicktable.io" rel="nofollow">QuickTable</a> - Empowers everyone to access, clean, analyze, transform, and model data with no code.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Catalog</h3><a id="user-content-catalog" class="anchor" aria-label="Permalink: Catalog" href="#catalog"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/amundsen-io/amundsen">Amundsen</a> - Metadata driven application for improving the productivity of data analysts, data scientists and engineers when interacting with data.</li>
+<li><a href="https://github.com/datahub-project/datahub">DataHub</a> - The Metadata Platform for the Modern Data Stack.</li>
+<li><a href="https://github.com/MarquezProject/marquez">Marquez</a> - Collect, aggregate, and visualize a data ecosystem's metadata.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Lineage</h3><a id="user-content-lineage" class="anchor" aria-label="Permalink: Lineage" href="#lineage"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://dwh.dev" rel="nofollow">Dwh.dev</a> - Nexgen data lineage for Snowflake.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Generation/Masking/Subsetting</h3><a id="user-content-generationmaskingsubsetting" class="anchor" aria-label="Permalink: Generation/Masking/Subsetting" href="#generationmaskingsubsetting"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/rapiddweller/rapiddweller-benerator-ce">Benerator</a> - Generate, obfuscate (anonymize / pseudonymize) and migrate data for development, testing and training purposes.</li>
+<li><a href="https://www.devart.com/dbforge/mysql/data-generator" rel="nofollow">dbForge Data Generator for MySQL</a> - Powerful GUI tool for creating massive volumes of realistic test data.</li>
+<li><a href="https://www.devart.com/dbforge/oracle/data-generator" rel="nofollow">dbForge Data Generator for Oracle</a> - Small but mighty GUI tool for populating Oracle schemas with tons of realistic test data.</li>
+<li><a href="https://www.devart.com/dbforge/sql/data-generator" rel="nofollow">dbForge Data Generator for SQL Server</a> - Powerful GUI tool for a fast generation of meaningful test data for databases.</li>
+<li><a href="https://github.com/faker-js/faker">Faker</a> - Generate massive amounts of fake data in the browser and Node.js.</li>
+<li><a href="https://github.com/GreenmaskIO/greenmask">Greenmask</a> - Database anonymization and synthetic data generation tool for MySQL and PostgreSQL.</li>
+<li><a href="https://github.com/ppomes/myanon">myanon</a> - Streaming anonymizer for MySQL dump files. Reads mysqldump from stdin, writes anonymized version to stdout. Supports deterministic hashing, fixed values, JSON field anonymization, and Python extensions.</li>
+<li><a href="https://github.com/lesovsky/noisia">Noisia</a> - Harmful workload generator for PostgreSQL.</li>
+<li><a href="https://github.com/miit-daga/quick-seed">quick-seed</a> - Database-agnostic seeding tool for generating realistic test data with support for PostgreSQL, MySQL, SQLite, Prisma, and Drizzle ORM.</li>
+<li><a href="https://soft-builder.com/sb-data-generator" rel="nofollow">SB Data Generator</a> - Simple and powerful tool to generate and populate selected tables or entire databases with realistic test data for your applications. Generate test data for: Oracle, MS SQL Server, MySQL, PostgreSQL, Firebird, SQLite, Azure SQL Database, Amazon Redshift and Amazon RDS.</li>
+<li><a href="https://sqlable.com/generator/" rel="nofollow">SQLable</a> - Generate fake data in the browser.</li>
+<li><a href="https://docs.synthesized.io/tdk/latest" rel="nofollow">Synthesized TDK</a> - DevOps' best friend for database masking and generation.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Data Profilers</h3><a id="user-content-data-profilers" class="anchor" aria-label="Permalink: Data Profilers" href="#data-profilers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/capitalone/dataprofiler">Data Profiler</a> - The DataProfiler is a Python library designed to make data analysis, monitoring, and sensitive data detection easy.</li>
+<li><a href="https://github.com/desbordante/desbordante-core">Desbordante</a> - An open-source data profiler specifically focused on discovery and validation of complex patterns in data.</li>
+<li><a href="https://github.com/ydataai/ydata-profiling">YData Profiling</a> - A general-purpose open-source data profiler for high-level analysis of a dataset.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Replication</h3><a id="user-content-replication" class="anchor" aria-label="Permalink: Replication" href="#replication"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/actiontech/dtle">dtle</a> - Distributed Data Transfer Service for MySQL.</li>
+<li><a href="https://github.com/benbjohnson/litestream">Litestream</a> - Streaming replication for SQLite.</li>
+<li><a href="https://github.com/ankane/pgsync">pgsync</a> - Sync PostgreSQL data between databases.</li>
+<li><a href="https://github.com/the4thdoctor/pg_chameleon">pg_chameleon</a> - MySQL to PostgreSQL replica system written in Python 3. The system use the library mysql-replication to pull the row images from MySQL which are stored into PostgreSQL as JSONB.</li>
+<li><a href="https://github.com/hasura/pgdeltastream">PGDeltaStream</a> - A Golang webserver to stream PostgreSQL changes at-least-once over websockets, using PostgreSQL logical decoding feature.</li>
+<li><a href="https://github.com/2ndQuadrant/repmgr">repmgr</a> - The Most Popular Replication Manager for PostgreSQL.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Compare</h3><a id="user-content-compare" class="anchor" aria-label="Permalink: Compare" href="#compare"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/datafold/data-diff">data-diff</a> - Command-line tool and Python library to efficiently diff rows across two different databases.</li>
+<li><a href="https://ksdbmerge.tools" rel="nofollow">KS DB Merge Tools</a> - GUI to compare and sync DB schema and data. For Oracle Database, MySQL, MariaDB, SQL Server, PostgreSQL, SQLite, MS Access and Cross-DBMS.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Papers</h2><a id="user-content-papers" class="anchor" aria-label="Permalink: Papers" href="#papers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Documents, articles, manifestos and other theoretical materials on database tools</p>
+<ul dir="auto">
+<li><a href="https://github.com/mgramin/database-as-code">The "Database as Code" Manifesto</a> - Treat your database as Code.</li>
+<li><a href="https://www.manning.com/books/grokking-relational-database-design" rel="nofollow">Grokking Relational Database Design</a> - A friendly illustrated guide to designing and implementing your first database.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Machine Learning</h2><a id="user-content-machine-learning" class="anchor" aria-label="Permalink: Machine Learning" href="#machine-learning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/mindsdb/mindsdb">MindsDB</a> - In-database Machine Learning.</li>
+<li><a href="https://github.com/sql-machine-learning/sqlflow">SQLFlow</a> - Brings SQL and AI together.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contributing</h2><a id="user-content-contributing" class="anchor" aria-label="Permalink: Contributing" href="#contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>Your contributions are always welcome! Please read the <a href="contributing.md">contribution guidelines</a> first.</li>
+</ul>
+</article></div>

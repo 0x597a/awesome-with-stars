@@ -1,192 +1,116 @@
-<!DOCTYPE html>
-<html lang="en-US">
-  <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vorpaljs/awesome-vorpal</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
 
-<!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Awesome Vorpal | Awesome Lists with GitHub stars</title>
-<meta name="generator" content="Jekyll v3.10.0">
-<meta property="og:title" content="Awesome Vorpal">
-<meta property="og:locale" content="en_US">
-<link rel="canonical" href="https://awesome.imyz.dev/lists/vorpaljs-awesome-vorpal.html">
-<meta property="og:url" content="https://awesome.imyz.dev/lists/vorpaljs-awesome-vorpal.html">
-<meta property="og:site_name" content="Awesome Lists with GitHub stars">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Awesome Vorpal">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","headline":"Awesome Vorpal","url":"https://awesome.imyz.dev/lists/vorpaljs-awesome-vorpal.html"}</script>
-<!-- End Jekyll SEO tag -->
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
-    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
-
-<!-- Setup Google Analytics -->
-
-
-
-<!-- You can set your favicon here -->
-<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
-
-<!-- end custom head snippets -->
-
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      
-      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
-      
-
-      <h1 id="awesome-vorpal-">Awesome Vorpal <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer"></a>
-</h1>
-
-<p>A curated list of delightful <a href="https://github.com/dthree/vorpal">Vorpal <img src="https://img.shields.io/github/stars/dthree/vorpal" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dthree/vorpal" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>-based projects and extensions.</p>
-
-<p><a href="https://github.com/dthree/vorpal">Vorpal is Node’s first framework for building immersive CLI applications. <img src="https://img.shields.io/github/stars/dthree/vorpal" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dthree/vorpal" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></p>
-
-<p>Inspired by the <a href="https://github.com/sindresorhus/awesome">awesome <img src="https://img.shields.io/github/stars/sindresorhus/awesome" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sindresorhus/awesome" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> list thing.</p>
-
-<h2 id="table-of-contents">Table of Contents</h2>
-
-<ul>
-  <li><a href="#community">Community</a></li>
-  <li><a href="#tutorials">Tutorials</a></li>
-  <li><a href="#projects">Projects</a></li>
-  <li><a href="#extensions">Extensions</a></li>
-  <li><a href="#contribute">Contribute</a></li>
-  <li><a href="#license">License</a></li>
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto"><a id="awesome-vorpal-" class="anchor" aria-label="Permalink: Awesome Vorpal " href="#awesome-vorpal-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Awesome Vorpal <a href="https://github.com/sindresorhus/awesome"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a></h1></div>
+<p dir="auto">A curated list of delightful <a href="https://github.com/dthree/vorpal">Vorpal <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dthree/vorpal"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dthree/vorpal"></a>-based projects and extensions.</p>
+<p dir="auto"><a href="https://github.com/dthree/vorpal">Vorpal is Node's first framework for building immersive CLI applications. <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dthree/vorpal"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dthree/vorpal"></a></p>
+<p dir="auto">Inspired by the <a href="https://github.com/sindresorhus/awesome">awesome <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sindresorhus/awesome"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sindresorhus/awesome"></a> list thing.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="table-of-contents" class="anchor" aria-label="Permalink: Table of Contents" href="#table-of-contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Table of Contents</h2></div>
+<ul dir="auto">
+<li><a href="#community">Community</a></li>
+<li><a href="#tutorials">Tutorials</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#extensions">Extensions</a></li>
+<li><a href="#contribute">Contribute</a></li>
+<li><a href="#license">License</a></li>
 </ul>
-
-<h2 id="community">Community</h2>
-
-<ul>
-  <li><a href="https://gitter.im/dthree/vorpal">Chat</a></li>
-  <li><a href="http://stackoverflow.com/questions/tagged/vorpal.js">Stack Overflow</a></li>
-  <li><a href="https://github.com/dthree/vorpal/wiki">Wiki <img src="https://img.shields.io/github/stars/dthree/vorpal" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dthree/vorpal" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="community" class="anchor" aria-label="Permalink: Community" href="#community"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Community</h2></div>
+<ul dir="auto">
+<li><a href="https://gitter.im/dthree/vorpal" rel="nofollow">Chat</a></li>
+<li><a href="http://stackoverflow.com/questions/tagged/vorpal.js" rel="nofollow">Stack Overflow</a></li>
+<li><a href="https://github.com/dthree/vorpal/wiki">Wiki <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dthree/vorpal"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dthree/vorpal"></a></li>
 </ul>
-
-<h2 id="tutorials">Tutorials</h2>
-
-<ul>
-  <li>
-    <p>[By Brian Rinaldi] (http://developer.telerik.com/featured/creating-node-js-command-line-utilities-improve-workflow/)</p>
-
-    <p>An excellent introduction to Vorpal, Brian Rinaldi from Telerik walks you through developing a sophisticated Vorpal app from scratch.</p>
-  </li>
-  <li>
-    <p><a href="http://daily-javascript.com/articles/vorpal/">By Ramon Gebben</a></p>
-
-    <p>A brief introduction to Vorpal by the author of <a href="daily-javascript.com">daily-javascript.com</a>.</p>
-  </li>
-</ul>
-
-<h2 id="projects">Projects</h2>
-
-<p><em>Awesome projects and applications built using Vorpal.</em></p>
-
-<ul>
-  <li>
-<a href="https://github.com/dthree/cash">Cash <img src="https://img.shields.io/github/stars/dthree/cash" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dthree/cash" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Cross-platform Linux commands without the suck.</li>
-  <li>
-<a href="https://developer.mozilla.org/en-US/Firefox_OS/Automated_testing/Raptor">Raptor</a> - Performance testing CLI for Firefox developers.</li>
-  <li>
-<a href="https://github.com/mischah/itunes-remote/">iTunes-remote <img src="https://img.shields.io/github/stars/mischah/itunes-remote" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mischah/itunes-remote" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Control iTunes on the CLI.</li>
-  <li>
-<a href="https://github.com/Kristories/phunt">phunt <img src="https://img.shields.io/github/stars/Kristories/phunt" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Kristories/phunt" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Access <a href="https://www.producthunt.com/">Product Hunt</a> on the CLI. <em>Trended on (you guessed it) Product Hunt.</em>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="tutorials" class="anchor" aria-label="Permalink: Tutorials" href="#tutorials"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Tutorials</h2></div>
+<ul dir="auto">
+<li>
+<p dir="auto">[By Brian Rinaldi] (<a href="http://developer.telerik.com/featured/creating-node-js-command-line-utilities-improve-workflow/" rel="nofollow">http://developer.telerik.com/featured/creating-node-js-command-line-utilities-improve-workflow/</a>)</p>
+<p dir="auto">An excellent introduction to Vorpal, Brian Rinaldi from Telerik walks you through developing a sophisticated Vorpal app from scratch.</p>
 </li>
-  <li>
-<a href="https://github.com/websitesfortrello/trelew">trelew <img src="https://img.shields.io/github/stars/websitesfortrello/trelew" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/websitesfortrello/trelew" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Access <a href="https://trello.com/">Trello</a> on the CLI.</li>
-  <li>
-<a href="https://github.com/dthree/wat">wat <img src="https://img.shields.io/github/stars/dthree/wat" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dthree/wat" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Community-built docs for every language, platform and library.</li>
-  <li>
-<a href="https://github.com/AljoschaMeyer/metronome-cli">metronome <img src="https://img.shields.io/github/stars/AljoschaMeyer/metronome-cli" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/AljoschaMeyer/metronome-cli" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A live metronome on the CLI.</li>
-  <li>
-<a href="https://github.com/fastack/cli">fastack <img src="https://img.shields.io/github/stars/fastack/cli" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/fastack/cli" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A zero-config tool that makes developing client-side apps easy.</li>
-  <li>
-<a href="https://www.npmjs.com/package/cbcluster">cbcluster</a> - CLI for Couchbase Server Clusters.</li>
-  <li>
-<a href="https://github.com/andrerpena/quotr">quotr <img src="https://img.shields.io/github/stars/andrerpena/quotr" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/andrerpena/quotr" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - View stock exchange quotes.</li>
-  <li>
-<a href="https://github.com/dthree/vantage">Vantage <img src="https://img.shields.io/github/stars/dthree/vantage" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dthree/vantage" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <code class="language-plaintext highlighter-rouge">CLI</code> + <code class="language-plaintext highlighter-rouge">SSH</code> + <code class="language-plaintext highlighter-rouge">REPL</code> for your live Node app.</li>
-  <li>
-<a href="https://github.com/vanita5/birdknife">birdknife <img src="https://img.shields.io/github/stars/vanita5/birdknife" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vanita5/birdknife" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A full featured <a href="https://twitter.com/">Twitter</a> CLI.</li>
-  <li>
-<a href="https://github.com/Glavin001/tv-remote-cli">tv-remote-cli <img src="https://img.shields.io/github/stars/Glavin001/tv-remote-cli" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Glavin001/tv-remote-cli" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - CLI for remotely controlling your Smart TV.</li>
-  <li>
-<a href="https://github.com/NewSpring/meteor-launch">launch <img src="https://img.shields.io/github/stars/NewSpring/meteor-launch" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/NewSpring/meteor-launch" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Automating meteor builds to the AppStore, TestFlight, Hockey, Google Play, and more</li>
-  <li>
-<a href="https://github.com/ristomatti/lifxsh">lifxsh <img src="https://img.shields.io/github/stars/ristomatti/lifxsh" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ristomatti/lifxsh" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Interactive shell for controlling <a href="http://www.lifx.com">LIFX</a> smart lights.</li>
+<li>
+<p dir="auto"><a href="http://daily-javascript.com/articles/vorpal/" rel="nofollow">By Ramon Gebben</a></p>
+<p dir="auto">A brief introduction to Vorpal by the author of <a href="daily-javascript.com">daily-javascript.com</a>.</p>
+</li>
 </ul>
-
-<h2 id="extensions">Extensions</h2>
-
-<p><em>Extensions add to the functionality of Vorpal - programmatically or live.</em></p>
-
-<h4 id="posix-implementations">POSIX implementations</h4>
-
-<ul>
-  <li>
-<a href="https://github.com/vorpaljs/vorpal-less">less <img src="https://img.shields.io/github/stars/vorpaljs/vorpal-less" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-less" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Implementation of the <code class="language-plaintext highlighter-rouge">less</code> command.</li>
-  <li>
-<a href="https://github.com/vorpaljs/vorpal-grep">grep <img src="https://img.shields.io/github/stars/vorpaljs/vorpal-grep" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-grep" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Implementation of the <code class="language-plaintext highlighter-rouge">grep</code> command.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="projects" class="anchor" aria-label="Permalink: Projects" href="#projects"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Projects</h2></div>
+<p dir="auto"><em>Awesome projects and applications built using Vorpal.</em></p>
+<ul dir="auto">
+<li><a href="https://github.com/dthree/cash">Cash <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dthree/cash"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dthree/cash"></a> - Cross-platform Linux commands without the suck.</li>
+<li><a href="https://developer.mozilla.org/en-US/Firefox_OS/Automated_testing/Raptor" rel="nofollow">Raptor</a> - Performance testing CLI for Firefox developers.</li>
+<li><a href="https://github.com/mischah/itunes-remote/">iTunes-remote <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mischah/itunes-remote"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mischah/itunes-remote"></a> - Control iTunes on the CLI.</li>
+<li><a href="https://github.com/Kristories/phunt">phunt <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Kristories/phunt"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Kristories/phunt"></a> - Access <a href="https://www.producthunt.com/" rel="nofollow">Product Hunt</a> on the CLI. <em>Trended on (you guessed it) Product Hunt.</em></li>
+<li><a href="https://github.com/websitesfortrello/trelew">trelew <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/websitesfortrello/trelew"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/websitesfortrello/trelew"></a> - Access <a href="https://trello.com/" rel="nofollow">Trello</a> on the CLI.</li>
+<li><a href="https://github.com/dthree/wat">wat <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dthree/wat"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dthree/wat"></a> - Community-built docs for every language, platform and library.</li>
+<li><a href="https://github.com/AljoschaMeyer/metronome-cli">metronome <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/AljoschaMeyer/metronome-cli"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/AljoschaMeyer/metronome-cli"></a> - A live metronome on the CLI.</li>
+<li><a href="https://github.com/fastack/cli">fastack <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fastack/cli"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fastack/cli"></a> - A zero-config tool that makes developing client-side apps easy.</li>
+<li><a href="https://www.npmjs.com/package/cbcluster" rel="nofollow">cbcluster</a> - CLI for Couchbase Server Clusters.</li>
+<li><a href="https://github.com/andrerpena/quotr">quotr <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/andrerpena/quotr"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/andrerpena/quotr"></a> - View stock exchange quotes.</li>
+<li><a href="https://github.com/dthree/vantage">Vantage <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dthree/vantage"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dthree/vantage"></a> - <code>CLI</code> + <code>SSH</code> + <code>REPL</code> for your live Node app.</li>
+<li><a href="https://github.com/vanita5/birdknife">birdknife <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vanita5/birdknife"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vanita5/birdknife"></a> - A full featured <a href="https://twitter.com/" rel="nofollow">Twitter</a> CLI.</li>
+<li><a href="https://github.com/Glavin001/tv-remote-cli">tv-remote-cli <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Glavin001/tv-remote-cli"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Glavin001/tv-remote-cli"></a> - CLI for remotely controlling your Smart TV.</li>
+<li><a href="https://github.com/NewSpring/meteor-launch">launch <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/NewSpring/meteor-launch"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/NewSpring/meteor-launch"></a> - Automating meteor builds to the AppStore, TestFlight, Hockey, Google Play, and more</li>
+<li><a href="https://github.com/ristomatti/lifxsh">lifxsh <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ristomatti/lifxsh"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ristomatti/lifxsh"></a> - Interactive shell for controlling <a href="http://www.lifx.com" rel="nofollow">LIFX</a> smart lights.</li>
 </ul>
-
-<h4 id="development-tools">Development tools</h4>
-
-<ul>
-  <li>
-<a href="https://github.com/vorpaljs/vorpal-repl">repl <img src="https://img.shields.io/github/stars/vorpaljs/vorpal-repl" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-repl" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Drops your CLI into a REPL within your app’s context.</li>
-  <li>
-<a href="https://github.com/vorpaljs/vorpal-tour">tour <img src="https://img.shields.io/github/stars/vorpaljs/vorpal-tour" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-tour" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Build an interactive tour for your Vorpal app.</li>
-  <li>
-<a href="https://github.com/vantagejs/vantage-watch">watch <img src="https://img.shields.io/github/stars/vantagejs/vantage-watch" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vantagejs/vantage-watch" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Updates your live Vorpal extensions in realtime.</li>
-  <li>
-<a href="https://github.com/AljoschaMeyer/vorpal-log">log <img src="https://img.shields.io/github/stars/AljoschaMeyer/vorpal-log" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/AljoschaMeyer/vorpal-log" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Advanced logging utility.</li>
-  <li>
-<a href="https://github.com/AljoschaMeyer/vorpal-setorprint">set-or-print <img src="https://img.shields.io/github/stars/AljoschaMeyer/vorpal-setorprint" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/AljoschaMeyer/vorpal-setorprint" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Easily set / get arguments with commands.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="extensions" class="anchor" aria-label="Permalink: Extensions" href="#extensions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Extensions</h2></div>
+<p dir="auto"><em>Extensions add to the functionality of Vorpal - programmatically or live.</em></p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto"><a id="posix-implementations" class="anchor" aria-label="Permalink: POSIX implementations" href="#posix-implementations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>POSIX implementations</h4></div>
+<ul dir="auto">
+<li><a href="https://github.com/vorpaljs/vorpal-less">less <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vorpaljs/vorpal-less"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-less"></a> - Implementation of the <code>less</code> command.</li>
+<li><a href="https://github.com/vorpaljs/vorpal-grep">grep <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vorpaljs/vorpal-grep"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-grep"></a> - Implementation of the <code>grep</code> command.</li>
 </ul>
-
-<h4 id="realtime">Realtime</h4>
-
-<ul>
-  <li>
-<a href="https://github.com/vorpaljs/vorpal-use">use <img src="https://img.shields.io/github/stars/vorpaljs/vorpal-use" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-use" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Import Vorpal extensions live: while your app is running.</li>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto"><a id="development-tools" class="anchor" aria-label="Permalink: Development tools" href="#development-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Development tools</h4></div>
+<ul dir="auto">
+<li><a href="https://github.com/vorpaljs/vorpal-repl">repl <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vorpaljs/vorpal-repl"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-repl"></a> - Drops your CLI into a REPL within your app's context.</li>
+<li><a href="https://github.com/vorpaljs/vorpal-tour">tour <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vorpaljs/vorpal-tour"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-tour"></a> - Build an interactive tour for your Vorpal app.</li>
+<li><a href="https://github.com/vantagejs/vantage-watch">watch <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vantagejs/vantage-watch"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vantagejs/vantage-watch"></a> - Updates your live Vorpal extensions in realtime.</li>
+<li><a href="https://github.com/AljoschaMeyer/vorpal-log">log <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/AljoschaMeyer/vorpal-log"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/AljoschaMeyer/vorpal-log"></a> - Advanced logging utility.</li>
+<li><a href="https://github.com/AljoschaMeyer/vorpal-setorprint">set-or-print <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/AljoschaMeyer/vorpal-setorprint"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/AljoschaMeyer/vorpal-setorprint"></a> - Easily set / get arguments with commands.</li>
 </ul>
-
-<h4 id="fun">Fun</h4>
-
-<ul>
-  <li>
-<a href="https://github.com/vorpaljs/vorpal-hacker-news">hacker-news <img src="https://img.shields.io/github/stars/vorpaljs/vorpal-hacker-news" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-hacker-news" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Pulls the top trending items from Hacker News.</li>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto"><a id="realtime" class="anchor" aria-label="Permalink: Realtime" href="#realtime"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Realtime</h4></div>
+<ul dir="auto">
+<li><a href="https://github.com/vorpaljs/vorpal-use">use <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vorpaljs/vorpal-use"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-use"></a> - Import Vorpal extensions live: while your app is running.</li>
 </ul>
-
-<h4 id="toolbox">Toolbox</h4>
-<ul>
-  <li>
-<a href="https://github.com/subk/vorpal-rc">rc <img src="https://img.shields.io/github/stars/subk/vorpal-rc" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/subk/vorpal-rc" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Simple .rc file support.</li>
-  <li>
-<a href="https://github.com/subk/vorpal-comment">comment <img src="https://img.shields.io/github/stars/subk/vorpal-comment" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/subk/vorpal-comment" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Bash-like comment support.</li>
-  <li>
-<a href="https://github.com/ialpert/vorpal-as-default">as-default <img src="https://img.shields.io/github/stars/ialpert/vorpal-as-default" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ialpert/vorpal-as-default" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Triggers Vorpal task in case it runs without any specificly defined task.</li>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto"><a id="fun" class="anchor" aria-label="Permalink: Fun" href="#fun"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Fun</h4></div>
+<ul dir="auto">
+<li><a href="https://github.com/vorpaljs/vorpal-hacker-news">hacker-news <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vorpaljs/vorpal-hacker-news"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vorpaljs/vorpal-hacker-news"></a> - Pulls the top trending items from Hacker News.</li>
 </ul>
-
-<h2 id="contribute">Contribute</h2>
-
-<p>Contributions welcome! Read the <a href="contributing.md">contribution guidelines</a> first.</p>
-
-<h2 id="license">License</h2>
-
-<p><a href="http://creativecommons.org/publicdomain/zero/1.0/"><img src="http://i.creativecommons.org/p/zero/1.0/88x31.png" alt="CC0" loading="lazy" referrerpolicy="no-referrer"></a></p>
-
-<p>To the extent possible under law, <a href="https://github.com/dthree">David Caccavella</a> has waived all copyright and related or neighboring rights to this work.</p>
-
-
-      
-    </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
-    <script>anchors.add();</script>
-  </body>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto"><a id="toolbox" class="anchor" aria-label="Permalink: Toolbox" href="#toolbox"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Toolbox</h4></div>
+<ul dir="auto">
+<li><a href="https://github.com/subk/vorpal-rc">rc <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/subk/vorpal-rc"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/subk/vorpal-rc"></a> - Simple .rc file support.</li>
+<li><a href="https://github.com/subk/vorpal-comment">comment <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/subk/vorpal-comment"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/subk/vorpal-comment"></a> - Bash-like comment support.</li>
+<li><a href="https://github.com/ialpert/vorpal-as-default">as-default <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ialpert/vorpal-as-default"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ialpert/vorpal-as-default"></a> - Triggers Vorpal task in case it runs without any specificly defined task.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="contribute" class="anchor" aria-label="Permalink: Contribute" href="#contribute"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Contribute</h2></div>
+<p dir="auto">Contributions welcome! Read the <a href="contributing.md">contribution guidelines</a> first.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>License</h2></div>
+<p dir="auto"><a href="http://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/776f3f8d46745eb5cab76fbb7322d388304e9b82dfe00bdfa59a2ea9481777e7/687474703a2f2f692e6372656174697665636f6d6d6f6e732e6f72672f702f7a65726f2f312e302f38387833312e706e67" alt="CC0" data-canonical-src="http://i.creativecommons.org/p/zero/1.0/88x31.png" style="max-width: 100%;"></a></p>
+<p dir="auto">To the extent possible under law, <a href="https://github.com/dthree">David Caccavella</a> has waived all copyright and related or neighboring rights to this work.</p>
+</article></div>
+</body>
 </html>

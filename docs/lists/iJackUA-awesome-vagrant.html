@@ -1,237 +1,135 @@
-<!DOCTYPE html>
-<html lang="en-US">
-  <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iJackUA/awesome-vagrant</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
 
-<!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Awesome Vagrant | Awesome Lists with GitHub stars</title>
-<meta name="generator" content="Jekyll v3.10.0">
-<meta property="og:title" content="Awesome Vagrant">
-<meta property="og:locale" content="en_US">
-<link rel="canonical" href="https://awesome.imyz.dev/lists/iJackUA-awesome-vagrant.html">
-<meta property="og:url" content="https://awesome.imyz.dev/lists/iJackUA-awesome-vagrant.html">
-<meta property="og:site_name" content="Awesome Lists with GitHub stars">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Awesome Vagrant">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","headline":"Awesome Vagrant","url":"https://awesome.imyz.dev/lists/iJackUA-awesome-vagrant.html"}</script>
-<!-- End Jekyll SEO tag -->
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
-    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
-
-<!-- Setup Google Analytics -->
-
-
-
-<!-- You can set your favicon here -->
-<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
-
-<!-- end custom head snippets -->
-
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      
-      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
-      
-
-      <h1 id="awesome-vagrant">Awesome Vagrant</h1>
-<p><a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer"></a> <a href="https://gitter.im/iJackUA/awesome-vagrant?utm_source=badge&amp;utm_medium=badge&amp;utm_campaign=pr-badge"><img src="https://badges.gitter.im/Join%20Chat.svg" alt="Gitter" loading="lazy" referrerpolicy="no-referrer"></a> <a href="https://travis-ci.org/iJackUA/awesome-vagrant"><img src="https://api.travis-ci.org/iJackUA/awesome-vagrant.svg?branch=master" alt="Build Status" loading="lazy" referrerpolicy="no-referrer"></a></p>
-
-<p>A curated list of awesome Vagrant resources, plugins, tutorials and other nice things.</p>
-
-<h2 id="official-resources">Official resources</h2>
-
-<ul>
-  <li>
-<a href="https://www.vagrantup.com/">Vagrant site</a> - installation instruction, official manuals and docs.</li>
-  <li>
-<a href="https://github.com/hashicorp/vagrant">GitHub repo <img src="https://img.shields.io/github/stars/hashicorp/vagrant" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hashicorp/vagrant" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - source code, issues discussion and collaboration.</li>
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto"><a id="awesome-vagrant" class="anchor" aria-label="Permalink: Awesome Vagrant" href="#awesome-vagrant"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Awesome Vagrant</h1></div>
+<p dir="auto"><a href="https://github.com/sindresorhus/awesome"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a> <a href="https://gitter.im/iJackUA/awesome-vagrant?utm_source=badge&amp;utm_medium=badge&amp;utm_campaign=pr-badge" rel="nofollow"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/f8e22607664fd12aea806f5f8fe7b0f4472d72d9fe8b6fbb12bff9ebd4fbe1dc/68747470733a2f2f6261646765732e6769747465722e696d2f4a6f696e253230436861742e737667" alt="Gitter" data-canonical-src="https://badges.gitter.im/Join%20Chat.svg" style="max-width: 100%;"></a> <a href="https://travis-ci.org/iJackUA/awesome-vagrant" rel="nofollow"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/9e07a0c6962e8244793bd59b6acdbe41faa59bcbedda52f5ca3514ef2d84f7cb/68747470733a2f2f6170692e7472617669732d63692e6f72672f694a61636b55412f617765736f6d652d76616772616e742e7376673f6272616e63683d6d6173746572" alt="Build Status" data-canonical-src="https://api.travis-ci.org/iJackUA/awesome-vagrant.svg?branch=master" style="max-width: 100%;"></a></p>
+<p dir="auto">A curated list of awesome Vagrant resources, plugins, tutorials and other nice things.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="official-resources" class="anchor" aria-label="Permalink: Official resources" href="#official-resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Official resources</h2></div>
+<ul dir="auto">
+<li><a href="https://www.vagrantup.com/" rel="nofollow">Vagrant site</a> - installation instruction, official manuals and docs.</li>
+<li><a href="https://github.com/hashicorp/vagrant">GitHub repo <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hashicorp/vagrant"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hashicorp/vagrant"></a> - source code, issues discussion and collaboration.</li>
 </ul>
-
-<h2 id="boxes">Boxes</h2>
-
-<p><em>Where to find OS boxes ?</em></p>
-
-<ul>
-  <li>
-<a href="http://www.vagrantbox.es/">Vagrantbox.es</a> - the biggest list of all available boxes, maintained by community via GitHub pull requests.</li>
-  <li>
-<a href="https://app.vagrantup.com/boxes/search">Vagrant Cloud</a> - config share, boxes distribution and discovery (also premium features of private collaboration and sharing).</li>
-  <li>
-<a href="https://cloud-images.ubuntu.com/vagrant/">Cloud Images Ubuntu.com</a> - “clean” official Ubuntu cloud images.</li>
-  <li>
-<a href="https://github.com/chef/bento#current-baseboxes">Baseboxes from Opscode <img src="https://img.shields.io/github/stars/chef/bento" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/chef/bento" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - CentOS, Fedora, Debian, FreeBSD, Ubuntu.</li>
-  <li>
-<a href="http://puppet-vagrant-boxes.puppetlabs.com/">Puppet Labs Vagrant Boxes</a> - these boxes are provided to be used by various Puppet projects.</li>
-  <li>
-<a href="https://cloudsmith.io">Cloudsmith</a> - A fully managed package management SaaS with support for Vagrant repositories (and many others).</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="boxes" class="anchor" aria-label="Permalink: Boxes" href="#boxes"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Boxes</h2></div>
+<p dir="auto"><em>Where to find OS boxes ?</em></p>
+<ul dir="auto">
+<li><a href="http://www.vagrantbox.es/" rel="nofollow">Vagrantbox.es</a> - the biggest list of all available boxes, maintained by community via GitHub pull requests.</li>
+<li><a href="https://app.vagrantup.com/boxes/search" rel="nofollow">Vagrant Cloud</a> - config share, boxes distribution and discovery (also premium features of private collaboration and sharing).</li>
+<li><a href="https://cloud-images.ubuntu.com/vagrant/" rel="nofollow">Cloud Images Ubuntu.com</a> - "clean" official Ubuntu cloud images.</li>
+<li><a href="https://github.com/chef/bento#current-baseboxes">Baseboxes from Opscode <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/chef/bento"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/chef/bento"></a> - CentOS, Fedora, Debian, FreeBSD, Ubuntu.</li>
+<li><a href="http://puppet-vagrant-boxes.puppetlabs.com/" rel="nofollow">Puppet Labs Vagrant Boxes</a> - these boxes are provided to be used by various Puppet projects.</li>
+<li><a href="https://cloudsmith.io" rel="nofollow">Cloudsmith</a> - A fully managed package management SaaS with support for Vagrant repositories (and many others).</li>
 </ul>
-
-<h2 id="provisioning">Provisioning</h2>
-
-<ul>
-  <li>
-<a href="https://www.vagrantup.com/docs/provisioning">All available build in provisioning providers</a> - official doc.</li>
-  <li>
-<a href="http://fideloper.github.io/Vaprobash/index.html">Vaprobash</a> - Vagrant Provisioning Bash Scripts.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="provisioning" class="anchor" aria-label="Permalink: Provisioning" href="#provisioning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Provisioning</h2></div>
+<ul dir="auto">
+<li><a href="https://www.vagrantup.com/docs/provisioning" rel="nofollow">All available build in provisioning providers</a> - official doc.</li>
+<li><a href="http://fideloper.github.io/Vaprobash/index.html" rel="nofollow">Vaprobash</a> - Vagrant Provisioning Bash Scripts.</li>
 </ul>
-
-<h2 id="notable-plugins">Notable plugins</h2>
-
-<p><em>You can install these modules by this command <code class="language-plaintext highlighter-rouge">vagrant plugin install MODULE-NAME</code></em></p>
-
-<ul>
-  <li>
-<a href="https://github.com/hashicorp/vagrant/wiki/Available-Vagrant-Plugins">List of available Vagrant plugins from GitHub wiki <img src="https://img.shields.io/github/stars/hashicorp/vagrant" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hashicorp/vagrant" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/dotless-de/vagrant-vbguest">vagrant-vbguest <img src="https://img.shields.io/github/stars/dotless-de/vagrant-vbguest" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dotless-de/vagrant-vbguest" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - autoupdate VirtualBox guest additions (according to VB version).</li>
-  <li>
-<a href="https://github.com/cogitatio/vagrant-hostsupdater">vagrant-hostsupdater <img src="https://img.shields.io/github/stars/cogitatio/vagrant-hostsupdater" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cogitatio/vagrant-hostsupdater" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - adds an entry to your /etc/hosts file on the host system.</li>
-  <li>
-<a href="http://fgrehm.viewdocs.io/vagrant-cachier/">vagrant-cachier</a> - share a common package (apt-get, npm, etc.) cache among similar VM instances.</li>
-  <li>
-<a href="https://github.com/phinze/vagrant-host-shell">vagrant-host-shell <img src="https://img.shields.io/github/stars/phinze/vagrant-host-shell" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/phinze/vagrant-host-shell" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - a vagrant provisioner to run commands on the host when a VM boots.</li>
-  <li>
-<a href="https://github.com/jaugustin/vagrant-ansible-local">vagrant-ansible-local <img src="https://img.shields.io/github/stars/jaugustin/vagrant-ansible-local" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jaugustin/vagrant-ansible-local" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>  allow provisioning your VM with ansible playbooks directly from the guest VM.</li>
-  <li>
-<a href="https://github.com/jedi4ever/sahara">sahara <img src="https://img.shields.io/github/stars/jedi4ever/sahara" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jedi4ever/sahara" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - easy manage VM state (commit/rollback while experimenting with software stack).</li>
-  <li>
-<a href="https://github.com/projectatomic/adb-vagrant-registration">vagrant-registration <img src="https://img.shields.io/github/stars/projectatomic/adb-vagrant-registration" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/projectatomic/adb-vagrant-registration" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - add “register” and “unregister” capabilities to Vagrant guests for updates on systems with a subscription model(like Red Hat Enterprise Linux).</li>
-  <li>
-<a href="https://github.com/projectatomic/vagrant-service-manager">vagrant-service-manager <img src="https://img.shields.io/github/stars/projectatomic/vagrant-service-manager" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/projectatomic/vagrant-service-manager" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - enable easier access to the features and services provided by the <a href="https://github.com/projectatomic/adb-atomic-developer-bundle">Atomic Developer Bundle (ADB) <img src="https://img.shields.io/github/stars/projectatomic/adb-atomic-developer-bundle" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/projectatomic/adb-atomic-developer-bundle" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/invernizzi/vagrant-scp">vagrant-scp <img src="https://img.shields.io/github/stars/invernizzi/vagrant-scp" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/invernizzi/vagrant-scp" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Copy files to a Vagrant VM via SCP.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="notable-plugins" class="anchor" aria-label="Permalink: Notable plugins" href="#notable-plugins"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Notable plugins</h2></div>
+<p dir="auto"><em>You can install these modules by this command <code>vagrant plugin install MODULE-NAME</code></em></p>
+<ul dir="auto">
+<li><a href="https://github.com/hashicorp/vagrant/wiki/Available-Vagrant-Plugins">List of available Vagrant plugins from GitHub wiki <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hashicorp/vagrant"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hashicorp/vagrant"></a>.</li>
+<li><a href="https://github.com/dotless-de/vagrant-vbguest">vagrant-vbguest <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dotless-de/vagrant-vbguest"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dotless-de/vagrant-vbguest"></a> - autoupdate VirtualBox guest additions (according to VB version).</li>
+<li><a href="https://github.com/cogitatio/vagrant-hostsupdater">vagrant-hostsupdater <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cogitatio/vagrant-hostsupdater"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cogitatio/vagrant-hostsupdater"></a> - adds an entry to your /etc/hosts file on the host system.</li>
+<li><a href="http://fgrehm.viewdocs.io/vagrant-cachier/" rel="nofollow">vagrant-cachier</a> - share a common package (apt-get, npm, etc.) cache among similar VM instances.</li>
+<li><a href="https://github.com/phinze/vagrant-host-shell">vagrant-host-shell <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/phinze/vagrant-host-shell"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/phinze/vagrant-host-shell"></a> - a vagrant provisioner to run commands on the host when a VM boots.</li>
+<li><a href="https://github.com/jaugustin/vagrant-ansible-local">vagrant-ansible-local <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jaugustin/vagrant-ansible-local"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jaugustin/vagrant-ansible-local"></a>  allow provisioning your VM with ansible playbooks directly from the guest VM.</li>
+<li><a href="https://github.com/jedi4ever/sahara">sahara <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jedi4ever/sahara"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jedi4ever/sahara"></a> - easy manage VM state (commit/rollback while experimenting with software stack).</li>
+<li><a href="https://github.com/projectatomic/adb-vagrant-registration">vagrant-registration <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/projectatomic/adb-vagrant-registration"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/projectatomic/adb-vagrant-registration"></a> - add "register" and "unregister" capabilities to Vagrant guests for updates on systems with a subscription model(like Red Hat Enterprise Linux).</li>
+<li><a href="https://github.com/projectatomic/vagrant-service-manager">vagrant-service-manager <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/projectatomic/vagrant-service-manager"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/projectatomic/vagrant-service-manager"></a> - enable easier access to the features and services provided by the <a href="https://github.com/projectatomic/adb-atomic-developer-bundle">Atomic Developer Bundle (ADB) <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/projectatomic/adb-atomic-developer-bundle"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/projectatomic/adb-atomic-developer-bundle"></a>.</li>
+<li><a href="https://github.com/invernizzi/vagrant-scp">vagrant-scp <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/invernizzi/vagrant-scp"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/invernizzi/vagrant-scp"></a> - Copy files to a Vagrant VM via SCP.</li>
 </ul>
-
-<h2 id="helpers--tools">Helpers / Tools</h2>
-
-<ul>
-  <li>
-<a href="https://www.packer.io/">Packer</a> - a tool for creating identical machine images for multiple platforms from a single source configuration. For fast infrastructure deployment with multi-provider portability.</li>
-  <li>
-<a href="https://github.com/Thomvaill/tads-boilerplate">T.A.D.S. boilerplate <img src="https://img.shields.io/github/stars/Thomvaill/tads-boilerplate" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Thomvaill/tads-boilerplate" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - boilerplate to create, develop and deploy a Docker Swarm environment, using Vagrant to reproduce production environment locally.</li>
-  <li>
-<a href="https://github.com/jedi4ever/veewee">Veewee <img src="https://img.shields.io/github/stars/jedi4ever/veewee" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jedi4ever/veewee" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - a tool for easily (and repeatedly) building custom Vagrant base boxes, KVMs, and virtual machine images.</li>
-  <li>
-<a href="https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins#vagrant">Vagrant plugin for ZSH shell <img src="https://img.shields.io/github/stars/robbyrussell/oh-my-zsh" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/robbyrussell/oh-my-zsh" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - auto-complete for commands, task names, box names and built-in documentation.</li>
-  <li>
-<a href="https://github.com/MunGell/vgm">CLI Vagrant Manager <img src="https://img.shields.io/github/stars/MunGell/vgm" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/MunGell/vgm" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - simple command-line tool to manage multiple vagrant boxes</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="helpers--tools" class="anchor" aria-label="Permalink: Helpers / Tools" href="#helpers--tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Helpers / Tools</h2></div>
+<ul dir="auto">
+<li><a href="https://www.packer.io/" rel="nofollow">Packer</a> - a tool for creating identical machine images for multiple platforms from a single source configuration. For fast infrastructure deployment with multi-provider portability.</li>
+<li><a href="https://github.com/Thomvaill/tads-boilerplate">T.A.D.S. boilerplate <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Thomvaill/tads-boilerplate"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Thomvaill/tads-boilerplate"></a> - boilerplate to create, develop and deploy a Docker Swarm environment, using Vagrant to reproduce production environment locally.</li>
+<li><a href="https://github.com/jedi4ever/veewee">Veewee <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jedi4ever/veewee"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jedi4ever/veewee"></a> - a tool for easily (and repeatedly) building custom Vagrant base boxes, KVMs, and virtual machine images.</li>
+<li><a href="https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins#vagrant">Vagrant plugin for ZSH shell <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/robbyrussell/oh-my-zsh"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/robbyrussell/oh-my-zsh"></a> - auto-complete for commands, task names, box names and built-in documentation.</li>
+<li><a href="https://github.com/MunGell/vgm">CLI Vagrant Manager <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/MunGell/vgm"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MunGell/vgm"></a> - simple command-line tool to manage multiple vagrant boxes</li>
 </ul>
-
-<h2 id="desktop-tools">Desktop tools</h2>
-
-<ul>
-  <li>
-<a href="http://vagrantmanager.com/">Vagrant Manager</a> for OS X.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="desktop-tools" class="anchor" aria-label="Permalink: Desktop tools" href="#desktop-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Desktop tools</h2></div>
+<ul dir="auto">
+<li><a href="http://vagrantmanager.com/" rel="nofollow">Vagrant Manager</a> for OS X.</li>
 </ul>
-
-<h2 id="web-services">Web services</h2>
-
-<p><em>To generate Vagrantfile with automated provisioning scripts.</em></p>
-
-<ul>
-  <li>
-<a href="http://phansible.com/">Phansible</a> - provides an easy to use interface that helps you generate Ansible Playbooks for PHP based projects.</li>
-  <li>
-<a href="https://puphpet.com/">PuPHPet</a> - a simple GUI to set up virtual machines for <s>PHP</s> Web development.</li>
-  <li>
-<a href="http://getprotobox.com/">Protobox</a> - PuPHPet analog, but uses own installer with YAML configuration format to control everything that is installed on the virtual machine.</li>
-  <li>
-<a href="http://rove.io/">Rove</a> - a service that allows you to pregenerate typical Vagrant builds.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="web-services" class="anchor" aria-label="Permalink: Web services" href="#web-services"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Web services</h2></div>
+<p dir="auto"><em>To generate Vagrantfile with automated provisioning scripts.</em></p>
+<ul dir="auto">
+<li><a href="http://phansible.com/" rel="nofollow">Phansible</a> - provides an easy to use interface that helps you generate Ansible Playbooks for PHP based projects.</li>
+<li><a href="https://puphpet.com/" rel="nofollow">PuPHPet</a> - a simple GUI to set up virtual machines for <s>PHP</s> Web development.</li>
+<li><a href="http://getprotobox.com/" rel="nofollow">Protobox</a> - PuPHPet analog, but uses own installer with YAML configuration format to control everything that is installed on the virtual machine.</li>
+<li><a href="http://rove.io/" rel="nofollow">Rove</a> - a service that allows you to pregenerate typical Vagrant builds.</li>
 </ul>
-
-<h2 id="proxy-services">Proxy services</h2>
-
-<p><em>To proxy your local web server and make it publicly available over the internet.</em></p>
-
-<ul>
-  <li>
-<a href="https://www.vagrantup.com/docs/share/">Vagrant share</a> - allows you to share your Vagrant environment with anyone in the world.</li>
-  <li>
-<a href="http://nip.io">nip.io</a> - a magic domain name that provides wildcard DNS
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="proxy-services" class="anchor" aria-label="Permalink: Proxy services" href="#proxy-services"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Proxy services</h2></div>
+<p dir="auto"><em>To proxy your local web server and make it publicly available over the internet.</em></p>
+<ul dir="auto">
+<li><a href="https://www.vagrantup.com/docs/share/" rel="nofollow">Vagrant share</a> - allows you to share your Vagrant environment with anyone in the world.</li>
+<li><a href="http://nip.io" rel="nofollow">nip.io</a> - a magic domain name that provides wildcard DNS
 for any IP address.</li>
-  <li>
-<a href="https://ngrok.com/">ngrok</a> - tool to create secure tunnels to expose a local server behind a NAT or firewall to the internet.</li>
-  <li>
-<a href="https://serveo.net/">serveo</a> - expose local servers to the internet, without installing any client!</li>
-  <li>
-<a href="http://proxylocal.com">proxylocal.com</a> - proxy your local web-server and make it publicly available over the internet.</li>
-  <li>
-<a href="https://localtunnel.github.io/www/">localtunnel.me</a> - assign you a unique publicly accessible url that will proxy all requests to your locally running webserver.</li>
-  <li>
-<a href="https://portmap.io/">portmap.io</a> - OpenVPN based free port forwarding solution.</li>
+<li><a href="https://ngrok.com/" rel="nofollow">ngrok</a> - tool to create secure tunnels to expose a local server behind a NAT or firewall to the internet.</li>
+<li><a href="https://serveo.net/" rel="nofollow">serveo</a> - expose local servers to the internet, without installing any client!</li>
+<li><a href="http://proxylocal.com" rel="nofollow">proxylocal.com</a> - proxy your local web-server and make it publicly available over the internet.</li>
+<li><a href="https://localtunnel.github.io/www/" rel="nofollow">localtunnel.me</a> - assign you a unique publicly accessible url that will proxy all requests to your locally running webserver.</li>
+<li><a href="https://portmap.io/" rel="nofollow">portmap.io</a> - OpenVPN based free port forwarding solution.</li>
 </ul>
-
-<h2 id="tutorials">Tutorials</h2>
-
-<ul>
-  <li>
-<a href="http://www.thisprogrammingthing.com/2013/getting-started-with-vagrant/">Getting Started With Vagrant</a> by This Programming Thing.</li>
-  <li><a href="http://stdout.in/en/post/getting_started_with_vagrant_automated_dev_servers_deploy_and_provisioning">Getting started with Vagrant - automated dev servers deploy and provisioning.</a></li>
-  <li><a href="http://confluence.jetbrains.com/display/PhpStorm/Working+with+Advanced+Vagrant+features+in+PhpStorm">Working with Advanced Vagrant features in PhpStorm.</a></li>
-  <li>
-<a href="https://scotch.io/tutorials/sharing-your-virtual-machine-on-the-web-with-vagrant-share">Sharing Your Virtual Machine on the Web with Vagrant Share</a>.</li>
-  <li><a href="https://hackr.io/tutorials/learn-vagrant">Programming Community Curated Resources for Learning Vagrant</a></li>
-  <li>
-<a href="https://classpert.com/vagrant">Vagrant Online Courses at Classpert</a> List of Vagrant Online Courses (free and paid)</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="tutorials" class="anchor" aria-label="Permalink: Tutorials" href="#tutorials"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Tutorials</h2></div>
+<ul dir="auto">
+<li><a href="http://www.thisprogrammingthing.com/2013/getting-started-with-vagrant/" rel="nofollow">Getting Started With Vagrant</a> by This Programming Thing.</li>
+<li><a href="http://stdout.in/en/post/getting_started_with_vagrant_automated_dev_servers_deploy_and_provisioning" rel="nofollow">Getting started with Vagrant - automated dev servers deploy and provisioning.</a></li>
+<li><a href="http://confluence.jetbrains.com/display/PhpStorm/Working+with+Advanced+Vagrant+features+in+PhpStorm" rel="nofollow">Working with Advanced Vagrant features in PhpStorm.</a></li>
+<li><a href="https://scotch.io/tutorials/sharing-your-virtual-machine-on-the-web-with-vagrant-share" rel="nofollow">Sharing Your Virtual Machine on the Web with Vagrant Share</a>.</li>
+<li><a href="https://hackr.io/tutorials/learn-vagrant" rel="nofollow">Programming Community Curated Resources for Learning Vagrant</a></li>
+<li><a href="https://classpert.com/vagrant" rel="nofollow">Vagrant Online Courses at Classpert</a> List of Vagrant Online Courses (free and paid)</li>
 </ul>
-
-<h2 id="books">Books</h2>
-
-<ul>
-  <li>
-<a href="https://www.amazon.com/Vagrant-Running-Virtualized-Development-Environments/dp/1449335837">Vagrant: Up and Running</a> by Mitchell Hashimoto.</li>
-  <li>
-<a href="https://leanpub.com/vagrantcookbook">Vagrant CookBook</a> by Erika Heidi.</li>
-  <li>
-<a href="https://www.amazon.com/Pro-Vagrant-Wlodzimierz-Gajda/dp/1484200748/">Pro Vagrant</a> by by Wlodzimierz Gajda.</li>
-  <li>
-<a href="http://shop.oreilly.com/product/9781849519182.do">Creating Development Environments with Vagrant</a> / <a href="http://shop.oreilly.com/product/9781784397029.do">2nd Edition</a> by Michael Peacock</li>
-  <li>
-<a href="http://shop.oreilly.com/product/9781784393748.do">Vagrant Virtual Development Environment Cookbook</a> by Chad Thompson</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Books</h2></div>
+<ul dir="auto">
+<li><a href="https://www.amazon.com/Vagrant-Running-Virtualized-Development-Environments/dp/1449335837" rel="nofollow">Vagrant: Up and Running</a> by Mitchell Hashimoto.</li>
+<li><a href="https://leanpub.com/vagrantcookbook" rel="nofollow">Vagrant CookBook</a> by Erika Heidi.</li>
+<li><a href="https://www.amazon.com/Pro-Vagrant-Wlodzimierz-Gajda/dp/1484200748/" rel="nofollow">Pro Vagrant</a> by by Wlodzimierz Gajda.</li>
+<li><a href="http://shop.oreilly.com/product/9781849519182.do" rel="nofollow">Creating Development Environments with Vagrant</a> / <a href="http://shop.oreilly.com/product/9781784397029.do" rel="nofollow">2nd Edition</a> by Michael Peacock</li>
+<li><a href="http://shop.oreilly.com/product/9781784393748.do" rel="nofollow">Vagrant Virtual Development Environment Cookbook</a> by Chad Thompson</li>
 </ul>
-
-<h2 id="popular-readymade-environments">Popular readymade environments</h2>
-
-<ul>
-  <li>
-<a href="https://github.com/vagrantpress/vagrantpress">Vagrantpress <img src="https://img.shields.io/github/stars/vagrantpress/vagrantpress" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vagrantpress/vagrantpress" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - development environment for creating and modifying WordPress sites.</li>
-  <li>
-<a href="https://github.com/Varying-Vagrant-Vagrants/VVV">Varying Vagrant Vagrants <img src="https://img.shields.io/github/stars/Varying-Vagrant-Vagrants/VVV" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Varying-Vagrant-Vagrants/VVV" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - An open source Vagrant configuration focused on WordPress development.</li>
-  <li>
-<a href="https://github.com/joomlatools/joomlatools-vagrant">Joomla-Vagrant <img src="https://img.shields.io/github/stars/joomlatools/joomlatools-vagrant" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/joomlatools/joomlatools-vagrant" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://www.drupal.org/project/vdd">VDD</a> - Vagrant Drupal Development.</li>
-  <li>
-<a href="https://www.drupalvm.com/">Drupal VM</a> - A VM for local Drupal development, built with Vagrant + Ansible</li>
-  <li>
-<a href="https://github.com/iJackUA/try-yii2">Try Yii2 <img src="https://img.shields.io/github/stars/iJackUA/try-yii2" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/iJackUA/try-yii2" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - try Yii2 with Vagrant VM + Ansible provisioning = Complete readymade virtual server playground.</li>
-  <li>
-<a href="https://github.com/bryannielsen/Laravel4-Vagrant">Laravel4-Vagrant <img src="https://img.shields.io/github/stars/bryannielsen/Laravel4-Vagrant" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bryannielsen/Laravel4-Vagrant" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - run Laravel 4 inside a Ubuntu 12.04 Vagrant Virtual Machine w/PHP 5.5.</li>
-  <li>
-<a href="https://github.com/openstack-ansible/openstack-ansible">OpenStack on Ansible with Vagrant <img src="https://img.shields.io/github/stars/openstack-ansible/openstack-ansible" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/openstack-ansible/openstack-ansible" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://laravel.com/docs/master/homestead">Laravel Homestead</a> - Official Vagrant Box for Laravel development, based on Ubuntu 16.04 LTS, PHP 7, Nginx, and multiple database platforms.</li>
-  <li>
-<a href="https://scotch.io/bar-talk/announcing-scotch-box-2-0-our-dead-simple-vagrant-lamp-stack-improved">Scotch Box</a> - Simple Vagrant Box with <a href="https://en.m.wikipedia.org/wiki/LAMP_%28software_bundle%29">LAMP</a> stack, plus some useful extras, based on Ubuntu 14.04 LTS.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="popular-readymade-environments" class="anchor" aria-label="Permalink: Popular readymade environments" href="#popular-readymade-environments"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Popular readymade environments</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/vagrantpress/vagrantpress">Vagrantpress <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vagrantpress/vagrantpress"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vagrantpress/vagrantpress"></a> - development environment for creating and modifying WordPress sites.</li>
+<li><a href="https://github.com/Varying-Vagrant-Vagrants/VVV">Varying Vagrant Vagrants <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Varying-Vagrant-Vagrants/VVV"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Varying-Vagrant-Vagrants/VVV"></a> - An open source Vagrant configuration focused on WordPress development.</li>
+<li><a href="https://github.com/joomlatools/joomlatools-vagrant">Joomla-Vagrant <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/joomlatools/joomlatools-vagrant"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/joomlatools/joomlatools-vagrant"></a>.</li>
+<li><a href="https://www.drupal.org/project/vdd" rel="nofollow">VDD</a> - Vagrant Drupal Development.</li>
+<li><a href="https://www.drupalvm.com/" rel="nofollow">Drupal VM</a> - A VM for local Drupal development, built with Vagrant + Ansible</li>
+<li><a href="https://github.com/iJackUA/try-yii2">Try Yii2 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/iJackUA/try-yii2"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/iJackUA/try-yii2"></a> - try Yii2 with Vagrant VM + Ansible provisioning = Complete readymade virtual server playground.</li>
+<li><a href="https://github.com/bryannielsen/Laravel4-Vagrant">Laravel4-Vagrant <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bryannielsen/Laravel4-Vagrant"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bryannielsen/Laravel4-Vagrant"></a> - run Laravel 4 inside a Ubuntu 12.04 Vagrant Virtual Machine w/PHP 5.5.</li>
+<li><a href="https://github.com/openstack-ansible/openstack-ansible">OpenStack on Ansible with Vagrant <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/openstack-ansible/openstack-ansible"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/openstack-ansible/openstack-ansible"></a>.</li>
+<li><a href="https://laravel.com/docs/master/homestead" rel="nofollow">Laravel Homestead</a> - Official Vagrant Box for Laravel development, based on Ubuntu 16.04 LTS, PHP 7, Nginx, and multiple database platforms.</li>
+<li><a href="https://scotch.io/bar-talk/announcing-scotch-box-2-0-our-dead-simple-vagrant-lamp-stack-improved" rel="nofollow">Scotch Box</a> - Simple Vagrant Box with <a href="https://en.m.wikipedia.org/wiki/LAMP_%28software_bundle%29" rel="nofollow">LAMP</a> stack, plus some useful extras, based on Ubuntu 14.04 LTS.</li>
 </ul>
-
-<h2 id="license">License</h2>
-
-<p><a href="https://creativecommons.org/publicdomain/zero/1.0/"><img src="https://licensebuttons.net/p/zero/1.0/88x31.png" alt="CC0" loading="lazy" referrerpolicy="no-referrer"></a></p>
-
-<p>To the extent possible under law, <a href="http://stdout.in/">Ievgen Kuzminov</a> has waived all copyright and related or neighboring rights to this work.</p>
-
-
-      
-    </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
-    <script>anchors.add();</script>
-  </body>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>License</h2></div>
+<p dir="auto"><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/09dd3a00e719f37e836a42bef682198da4f6439a3928da57bb3d83f09c0addcd/68747470733a2f2f6c6963656e7365627574746f6e732e6e65742f702f7a65726f2f312e302f38387833312e706e67" alt="CC0" data-canonical-src="https://licensebuttons.net/p/zero/1.0/88x31.png" style="max-width: 100%;"></a></p>
+<p dir="auto">To the extent possible under law, <a href="http://stdout.in/" rel="nofollow">Ievgen Kuzminov</a> has waived all copyright and related or neighboring rights to this work.</p>
+</article></div>
+</body>
 </html>

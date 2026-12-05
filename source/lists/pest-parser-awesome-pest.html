@@ -1,0 +1,79 @@
+<div id="readme" class="md" data-path="readme.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Pest. The Elegant Parser <a href="https://awesome.re" rel="nofollow"><img src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-pest-the-elegant-parser-" class="anchor" aria-label="Permalink: Awesome Pest. The Elegant Parser " href="#awesome-pest-the-elegant-parser-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://github.com/pest-parser/pest/"><img src="https://avatars.githubusercontent.com/u/26044607" align="right" width="100" style="max-width: 100%;"></a></p>
+<blockquote>
+<p dir="auto">A curated list of resources, projects, and tools using or for the pest parser generator in Rust</p>
+</blockquote>
+<p dir="auto">pest is a general purpose parser written in Rust with a focus on accessibility, correctness, and performance. It uses parsing expression grammars (or <a href="https://en.wikipedia.org/wiki/Parsing_expression_grammar" rel="nofollow">PEG</a>) as input, which are similar in spirit to regular expressions, but which offer the enhanced expressivity needed to parse complex languages.</p>
+<p dir="auto">Contributions welcome! Read the <a href="contributing.md">contribution guidelines</a> first.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#resources">Resources</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#tooling">Tooling</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Resources</h2><a id="user-content-resources" class="anchor" aria-label="Permalink: Resources" href="#resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://pest.rs/book" rel="nofollow">Book</a> - The recommended way to start parsing with pest is to read this official book.</li>
+<li><a href="https://docs.rs/pest" rel="nofollow">API reference on docs.rs</a></li>
+<li><a href="https://pest.rs/#editor" rel="nofollow">fiddle editor on pest.rs</a> - Play with grammars and share them on the official website (and format them!).</li>
+<li><a href="https://gitter.im/pest-parser/pest" rel="nofollow">Gitter</a></li>
+<li><a href="https://discord.gg/XEGACtWpT2" rel="nofollow">Discord</a></li>
+<li><a href="https://github.com/pest-parser/pest/discussions">GitHub Discussions</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Projects</h2><a id="user-content-projects" class="anchor" aria-label="Permalink: Projects" href="#projects"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Here are some example projects using pest:</p>
+<ul dir="auto">
+<li><a href="https://github.com/pest-parser/pest/blob/master/meta/src/grammar.pest">pest_meta</a> - The pest itself is bootstrapped using pest.</li>
+<li><a href="https://github.com/shnewto/ashpaper">AshPaper</a> - Rust Inpterpreter for Esopo language AshPaper conceived by William Hicks.</li>
+<li><a href="https://github.com/mitnk/cicada">cicada</a> - An old-school bash-like Unix shell written in Rust.</li>
+<li><a href="https://github.com/cch123/elastic-rs">elastic-rs</a> - Convert bool expressions to Elasticsearch DSL in Rust.</li>
+<li><a href="https://github.com/sunng87/handlebars-rust">handlebars-rust</a> - Rust templating with Handlebars.</li>
+<li><a href="https://github.com/Luz/hexdino">hexdino</a> - A hex editor with vim like keybindings written in Rust.</li>
+<li><a href="https://github.com/mitsuhiko/insta">insta</a> - A snapshot testing library for rust.</li>
+<li><a href="https://github.com/yamafaktory/jql">jql</a> - A JSON Query Language CLI tool.</li>
+<li><a href="https://github.com/callum-oakley/json5-rs">json5-rs</a> - A Rust JSON5 serializer and deserializer which speaks Serde.</li>
+<li><a href="https://github.com/svenstaro/mt940-rs">mt940</a> - A MT940 parser in Rust.</li>
+<li><a href="https://github.com/jturner314/py_literal">py_literal</a> - Rust crate for parsing/formatting Python literals.</li>
+<li><a href="https://github.com/jarcane/rouler">rouler</a> - An easy to use dice rolling library for Rust.</li>
+<li><a href="https://github.com/lwandrebeck/RuSh">RuSh</a> - RuSh aims to be a bash compatible shell with candies, written in Rust.</li>
+<li><a href="https://github.com/wahn/rs_pbrt">rs_pbrt</a> - Rust crate to implement a counterpart to the PBRT book's (3rd edition) C++ code.</li>
+<li><a href="https://github.com/dgraham/stache">stache</a> - A Mustache template compiler.</li>
+<li><a href="https://github.com/Keats/tera">tera</a> - A template engine for Rust based on Jinja2/Django.</li>
+<li><a href="https://github.com/ZoKrates/ZoKrates">ZoKrates</a> - A toolbox for zkSNARKs on Ethereum.</li>
+<li><a href="https://github.com/timberio/vector">Vector</a> - A high-performance observability data pipeline.</li>
+<li><a href="https://github.com/huacnlee/autocorrect">AutoCorrect</a> - A linter and formatter to help you to improve copywriting, correct spaces, words, and punctuations between CJK (Chinese, Japanese, Korean).</li>
+<li><a href="https://github.com/aofdev/yaml-peg">yaml-peg</a> - PEG parser for YAML written in Rust.</li>
+<li><a href="https://github.com/abhimanyu003/qubit">qubit</a> - A handy calculator, based on Rust and WebAssembly.</li>
+<li><a href="https://github.com/Geobert/caith">caith</a> - A dice roller crate.</li>
+<li><a href="https://github.com/yoav-lavi/melody">Melody</a> - Melody is a language that compiles to regular expressions and aims to be more easily readable and maintainable.</li>
+<li><a href="https://github.com/AltaModaTech/pta-parser/">PTA-Parser</a> - A Plain Text Accounting parser built in Rust for <a href="https://github.com/beancount/beancount">Beancount</a>, <a href="https://github.com/ledger/ledger">Ledger</a>, and other PTA formats.</li>
+<li><a href="https://github.com/keadex/keadex">Keadex Mina</a> - Open Source, serverless IDE to code with C4-PlantUML and organize at a scale C4 model diagrams.</li>
+<li><a href="https://github.com/rust-utilities/liquid-grammar-pest/">Liquid Grammar</a> - Generate <code>Pairs</code> and/or <code>Rules</code> for <a href="https://shopify.github.io/liquid/" rel="nofollow">Shopify</a> Liquid (hash-tags <em>not-sponsored</em> or <em>affiliated</em>) for use in consuming crates</li>
+<li><a href="https://code.rosaelefanten.org/ws2markdown" rel="nofollow">ws2markdown</a> - Converts WordStar documents into Markdown files.</li>
+<li><a href="https://github.com/typedb/typeql/tree/master/rust">TypeQL Rust</a> - TypeDB's query language, written in Pest</li>
+<li><a href="https://github.com/ad-si/Woxi">Woxi</a> - Interpreter and computer algebra system for a subset of the Wolfram Language.</li>
+<li><a href="https://github.com/pygmy-twylyte/amble">Amble</a> - Parser (text adventure) game development platform (uses Pest both for parsing player input and for the DSL used in world creation).</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tooling</h2><a id="user-content-tooling" class="anchor" aria-label="Permalink: Tooling" href="#tooling"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">IDE Support</h3><a id="user-content-ide-support" class="anchor" aria-label="Permalink: IDE Support" href="#ide-support"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/pest-parser/pest-ide-tools">pest IDE tools</a> - A main repository with LSP server and VSCode extension.</li>
+<li><a href="https://marketplace.visualstudio.com/items?itemName=pest.pest-ide-tools" rel="nofollow">VSCode Extension</a></li>
+<li><a href="https://plugins.jetbrains.com/plugin/12046-pest" rel="nofollow">IntelliJ IDEA Plugin</a></li>
+<li><a href="https://github.com/pest-parser/pest.vim">pest.vim</a></li>
+<li><a href="https://github.com/pest-parser/pest-fmt">pest-fmt</a> - It can help to format
+pest grammars.</li>
+<li><a href="https://github.com/tomtau/pest-web-debug">pest web debugger</a> - Try it <a href="https://tomtau.github.io/pest-web-debug/" rel="nofollow">online</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Boilerplate reduction and testing</h3><a id="user-content-boilerplate-reduction-and-testing" class="anchor" aria-label="Permalink: Boilerplate reduction and testing" href="#boilerplate-reduction-and-testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/pest-parser/ast">pest-ast</a> - It can help to reduce boilerplate when converting pest parse trees to abstract syntax trees.</li>
+<li><a href="https://crates.io/crates/pest_consume" rel="nofollow">pest_consume</a> - This crate can help with the parse tree traversing boilerplate.</li>
+<li><a href="https://crates.io/crates/pest-test" rel="nofollow">pest-test</a> - It is a testing framework for pest grammars.</li>
+<li><a href="https://crates.io/crates/pest_ascii_tree" rel="nofollow">pest_ascii_tree</a> - Output <code>Pairs</code> in a tree on the console</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">CLI Debugger</h3><a id="user-content-cli-debugger" class="anchor" aria-label="Permalink: CLI Debugger" href="#cli-debugger"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://docs.rs/pest_debugger/latest/pest_debugger/" rel="nofollow">pest_debugger</a> - It is a crate for debugging pest grammars. It can be used as a CLI tool or as a library. <a href="debugger.md">See instructions for using the CLI debugger</a>.</li>
+</ul>
+</article></div>

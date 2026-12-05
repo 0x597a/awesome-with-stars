@@ -1,0 +1,966 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Hyper <a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a> <a href="https://travis-ci.org/bnb/awesome-hyper" rel="nofollow"><img src="https://camo.githubusercontent.com/7c081d61351ee52cfc7373169d0917fff5856520e7cdf255548f3e78e394e363/68747470733a2f2f696d672e736869656c64732e696f2f7472617669732f626e622f617765736f6d652d68797065722e737667" alt="Awesome" data-canonical-src="https://img.shields.io/travis/bnb/awesome-hyper.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-hyper--" class="anchor" aria-label="Permalink: Awesome Hyper " href="#awesome-hyper--"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://hyper.is" rel="nofollow"><img src="hyper-3-color-logo.svg" align="right" width="240" style="max-width: 100%;"></a></p>
+<blockquote>
+<p dir="auto">A curated list of sweet Hyper <a href="#packages">packages</a>, <a href="#themes">themes</a>, and <a href="#resources">resources</a>.</p>
+</blockquote>
+<p dir="auto"><em>Inspired by the <a href="https://github.com/sindresorhus/awesome">awesome</a> list thing. You might also like <a href="https://github.com/sindresorhus/awesome-nodejs">awesome-node</a> and <a href="https://github.com/sindresorhus/awesome-npm">awesome-npm</a>, which both have CLI stuff you can use with Hyper!</em></p>
+<p dir="auto"><em>Please read the <a href="CONTRIBUTING.md">contribution guidelines</a> before contributing.</em></p>
+<p dir="auto"><strong>Check out the official <a href="https://hyper.is" rel="nofollow">Hyper site</a>, check out <a href="https://vercel.com" rel="nofollow">Vercel</a>, and their interesting Hosting product, <a href="https://vercel.com/home" rel="nofollow">Now</a>.</strong></p>
+<p dir="auto">Want to add your awesome Hyper package, theme, or resource? Make the change and <a href="https://opensource.guide/how-to-contribute/#opening-a-pull-request" rel="nofollow">open a pull request</a>!</p>
+<p dir="auto">Like <code>awesome-hyper</code>? Reach out to <a href="https://twitter.com/bitandbang" rel="nofollow">@bitandbang</a>, <a href="https://twitter.com/matheusfrndes" rel="nofollow">@matheusfrndes</a>, and <a href="https://twitter.com/iamstarkov" rel="nofollow">@iamstarkov</a> on Twitter and say <em>hi</em>! 👋</p>
+
+<div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Contents</h1><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#packages">Packages</a>
+<ul dir="auto">
+<li><a href="#productivity">Productivity</a></li>
+<li><a href="#customization">Customization</a></li>
+<li><a href="#development">Development</a></li>
+<li><a href="#fun">Fun</a></li>
+</ul>
+</li>
+<li><a href="#themes">Themes</a></li>
+<li><a href="#resources">Resources</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Packages</h1><a id="user-content-packages" class="anchor" aria-label="Permalink: Packages" href="#packages"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Know of another Hyper package? <a href="https://github.com/bnb/awesome-hyper/issues/new">Help add it!</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Productivity</h2><a id="user-content-productivity" class="anchor" aria-label="Permalink: Productivity" href="#productivity"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Name and description</th>
+<th>Downloads</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperline" rel="nofollow">hyperline</a> - A status line at the bottom of your Hyper!</td>
+<td><a href="https://www.npmjs.com/package/hyperline" rel="nofollow"><img src="https://camo.githubusercontent.com/a515a55ae19e55d2105ba652a2fbbc0121666878167da42764aac2cb1e3e7608/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065726c696e652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperline.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hypercwd" rel="nofollow">hypercwd</a> - Open new tabs with the same directory as your current tab.</td>
+<td><a href="https://www.npmjs.com/package/hypercwd" rel="nofollow"><img src="https://camo.githubusercontent.com/75d09f848a543a19dc10b46a8cb0bba49a32e28f67fc02dfcc37f711fa8dcdf0/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065726377642e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hypercwd.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-visor" rel="nofollow">hyperterm-visor</a> - Show/hide your Hyper terminal with a global hotkey &amp; more.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-visor" rel="nofollow"><img src="https://camo.githubusercontent.com/d5baef74ad3f37ca7c9c053ee9fa7f84aeacdf76b2c1ac994b0b157f44bb0e80/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d7669736f722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-visor.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-sync-settings" rel="nofollow">hyper-sync-settings</a> - Easy way to backup and restore Hyper settings to Github.</td>
+<td><a href="https://www.npmjs.com/package/hyper-sync-settings" rel="nofollow"><img src="https://camo.githubusercontent.com/ce5b58a578bd6f6e3cc2e7cdfd17fc3efe37d08ed13667f9ae605cfbd2aaedfc/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d73796e632d73657474696e67732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-sync-settings.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-summon" rel="nofollow">hyperterm-summon</a> - Summon your Hyper windows with a system-wide hotkey.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-summon" rel="nofollow"><img src="https://camo.githubusercontent.com/2f1cf35e06758dde910ff0a561c4aa9814c21d48cbc3ac6c02780c1505948efb/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d73756d6d6f6e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-summon.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-paste" rel="nofollow">hyperterm-paste</a> - Pasting into terminal made safe and easy.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-paste" rel="nofollow"><img src="https://camo.githubusercontent.com/7ffedfd70fc7fad9b2e67abe8e4156e072e05fb08b8f4704a6d8354757aefbf2/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d70617374652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-paste.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-lastpass" rel="nofollow">hyperterm-lastpass</a> - LastPass plugin for autofilling passwords in Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-lastpass" rel="nofollow"><img src="https://camo.githubusercontent.com/801fe21361f48e460bbf1ed9ddf26bf6fd0fc2a163f3bcfd8a30dd6129eaabd2/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6c617374706173732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-lastpass.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-dibdabs" rel="nofollow">hyperterm-dibdabs</a> - Unique colored dot on the left of the tab is added for quick identification of commonly used tabs based on its title.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-dibdabs" rel="nofollow"><img src="https://camo.githubusercontent.com/2f6c43a1dfefd1abf0dee6f21001c33bfedb8708cdeb1a6b6c6963fe1262c9b9/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d646962646162732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-dibdabs.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-tabs" rel="nofollow">hyperterm-tabs</a> - Rearrange tabs by drag&amp;dropping them.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-tabs" rel="nofollow"><img src="https://camo.githubusercontent.com/4b6c0515defe199ded00d1d666812a969e8363efa5b710868c3c758d59f7a092/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d746162732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-tabs.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-focus-reporting" rel="nofollow">hyperterm-focus-reporting</a> - Adds focus reporting to Hyper - similar to iTerm2.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-focus-reporting" rel="nofollow"><img src="https://camo.githubusercontent.com/7951c2cd53dccf7aff543c3a9450900d0e89a6b5250ab72a8c843978570bff84/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d666f6375732d7265706f7274696e672e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-focus-reporting.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperlinks" rel="nofollow">hyperlinks</a> - Extension for Hyper that automatically links URLs.</td>
+<td><a href="https://www.npmjs.com/package/hyperlinks" rel="nofollow"><img src="https://camo.githubusercontent.com/1d64ba15db1f076a6aade948c4fe7b38da0a3d0fe28f590c9fbcb22b49ef2141/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065726c696e6b732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperlinks.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-statusline" rel="nofollow">hyper-statusline</a> - Status line showing current cwd and git branch status.</td>
+<td><a href="https://www.npmjs.com/package/hyper-statusline" rel="nofollow"><img src="https://camo.githubusercontent.com/e31f714601dc046d8b85e99614a591db182ce845c804027acf23e314ab81fd99/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7374617475736c696e652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-statusline.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-statusline-extended" rel="nofollow">hyper-statusline-extended</a> hyper-statusline rewritten and extended with more features for Hyper 3.</td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/c5813c45784e89e5043e9cc5ba51da098a9d62a2b0d667cf5f78df3f1df19dd9/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7374617475736c696e652d657874656e6465642e7376673f6c6162656c3d444c"><img src="https://camo.githubusercontent.com/c5813c45784e89e5043e9cc5ba51da098a9d62a2b0d667cf5f78df3f1df19dd9/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7374617475736c696e652d657874656e6465642e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-statusline-extended.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hypernpm" rel="nofollow">hypernpm</a> - Use keyboard shortcuts to run npm script commands.</td>
+<td><a href="https://www.npmjs.com/package/hypernpm" rel="nofollow"><img src="https://camo.githubusercontent.com/f2ba8566ab90472bd002dde12f60e877388fed1b477922a64da178b0a6ef4fb0/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065726e706d2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hypernpm.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-startup" rel="nofollow">hyper-startup</a> - Executes any configured commands when Hyper loads.</td>
+<td><a href="https://www.npmjs.com/package/hyper-startup" rel="nofollow"><img src="https://camo.githubusercontent.com/dc7f6ae22ffd89a1db1166475b1979385a779075c2fa90015e89f9e18827bb57/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d737461727475702e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-startup.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-fileio" rel="nofollow">hyper-fileio</a> - Ephemeral file sharing direct from Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-fileio" rel="nofollow"><img src="https://camo.githubusercontent.com/887728de900ffdc2b7bd24b7cecdab33750b96320e125c308aa1ba73aefc4756/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d66696c65696f2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-fileio.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-history" rel="nofollow">hyper-history</a> - Show a list of history commands.</td>
+<td><a href="https://www.npmjs.com/package/hyper-history" rel="nofollow"><img src="https://camo.githubusercontent.com/77d826e69828c6f8797e8c5f622128c7682c79a550fab5b5a58ec37ba8ce649c/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d686973746f72792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-history.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-alt-click" rel="nofollow">hyper-alt-click</a> - Allows moving the cursor by alt+click'ing where you want it to go.</td>
+<td><a href="https://www.npmjs.com/package/hyper-alt-click" rel="nofollow"><img src="https://camo.githubusercontent.com/0efc2aa4899229a9017f2a67e313f739865341be01dbd6f21aed450c14a361c9/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d616c742d636c69636b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-alt-click.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-safepaste" rel="nofollow">hyperterm-safepaste</a> - Edit your pastes before executing them.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-safepaste" rel="nofollow"><img src="https://camo.githubusercontent.com/608614154cecad6c939236a6c89f2184dd617339ae5c28be701a376e1b5efd85/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d7361666570617374652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-safepaste.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-broadcast" rel="nofollow">hyper-broadcast</a> - Broadcast user inputs to multiple terms.</td>
+<td><a href="https://www.npmjs.com/package/hyper-broadcast" rel="nofollow"><img src="https://camo.githubusercontent.com/5f3d5c5add31b03d093221a4dece5eeb8bc66859025779541b92d942d3bcea23/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d62726f6164636173742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-broadcast.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperdocs" rel="nofollow">hyperdocs</a> - Get documentation pages right in your terminal.</td>
+<td><a href="https://www.npmjs.com/package/hyperdocs" rel="nofollow"><img src="https://camo.githubusercontent.com/3102c01513810d55dce9ef7ef856469e06ebc467a7dfc395e18456da96731efe/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6879706572646f63732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperdocs.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-search" rel="nofollow">hyper-search</a> - Search text in your terminal.</td>
+<td><a href="https://www.npmjs.com/package/hyper-search" rel="nofollow"><img src="https://camo.githubusercontent.com/18ae70845dac689eccfcd6cd9288779e3edd101145f6b325cf80681d079340ab/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7365617263682e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-search.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hypergoogle" rel="nofollow">hypergoogle</a> - Search Google from your terminal.</td>
+<td><a href="https://www.npmjs.com/package/hypergoogle" rel="nofollow"><img src="https://camo.githubusercontent.com/ad87895213088a6e0c0c5e243b7a51384de5a31fb4b998771df5c754dff3b84c/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6879706572676f6f676c652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hypergoogle.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperduck" rel="nofollow">hyperduck</a> - Search DuckDuckGo from your terminal.</td>
+<td><a href="https://www.npmjs.com/package/hyperduck" rel="nofollow"><img src="https://camo.githubusercontent.com/ae4ebec2860e8d6fa8a21fcf48889f0f040ac38a226f172ceb39bbbb16d191b2/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065726475636b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperduck.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-quit" rel="nofollow">hyper-quit</a> - Quit Hyper on macOS when last window closes.</td>
+<td><a href="https://www.npmjs.com/package/hyper-quit" rel="nofollow"><img src="https://camo.githubusercontent.com/7f6e41ff4fbade54743ea0eaef26894c9bfc701c75f5db8c6525b9fdaed2f60d/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d717569742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-quit.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-confirm" rel="nofollow">hyper-confirm</a> - Displays a confirmation dialog before quitting Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-confirm" rel="nofollow"><img src="https://camo.githubusercontent.com/301645752ba2ace2ec5d7b35dcdb3b769d683868bfea882ea0ea576444757ad6/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d636f6e6669726d2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-confirm.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-match" rel="nofollow">hyper-match</a> - Links patterns such as urls, emails and file paths to configured commands.</td>
+<td><a href="https://www.npmjs.com/package/hyper-match" rel="nofollow"><img src="https://camo.githubusercontent.com/dc510336d4ca52026414b6016bd9b863905548a722664642a7843a217f648ef4/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d617463682e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-match.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-savetext" rel="nofollow">hyper-savetext</a> - Save your terminal's text to a file.</td>
+<td><a href="https://www.npmjs.com/package/hyper-savetext" rel="nofollow"><img src="https://camo.githubusercontent.com/af0373464c5fff6403d6764badfab7d7029f9e12578dc94db3968d83c24b15e2/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d73617665746578742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-savetext.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-visual" rel="nofollow">hyper-visual</a> - CLI commands from the history and the context now listed in a clickable GUI.</td>
+<td><a href="https://www.npmjs.com/package/hyper-visual" rel="nofollow"><img src="https://camo.githubusercontent.com/3a2c210f37c2025c3734d1f0a17222aadd676dc514f483bb312b2c902782750a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d76697375616c2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-visual.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-init" rel="nofollow">hyper-init</a> - The ultimate and most complete extension to initialize commands before and after Hyper terminal starts.</td>
+<td><a href="https://www.npmjs.com/package/hyper-init" rel="nofollow"><img src="https://camo.githubusercontent.com/be0daadec8e62f42398930ce81edf1bd80a16bb30814dfdd76cd09f6d01c11dc/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d696e69742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-init.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-gcp-status-line" rel="nofollow">hyper-gcp-status-line</a> - Status line showing the locally configured GCP project, GCE zone, and Kubernetes context, as well as current Google Cloud availability.</td>
+<td><a href="https://www.npmjs.com/package/hyper-gcp-status-line" rel="nofollow"><img src="https://camo.githubusercontent.com/fd1a531d7964fc4d3672952a6b6da3bf5c6e7d222fd638b47566e45f5f476a1c/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6763702d7374617475732d6c696e652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-gcp-status-line.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperalfred" rel="nofollow">hyperalfred</a> - Open Hyper from Alfred 3.</td>
+<td><a href="https://www.npmjs.com/package/hyperalfred" rel="nofollow"><img src="https://camo.githubusercontent.com/c37a67da697d6ba5d42b825d9aa2eb6e7c9aa5770dc2c65a5ebec5c43fb69cd6/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6879706572616c667265642e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperalfred.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperinator" rel="nofollow">hyperinator</a> - Layout automation tool likes tmuxinator for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyperinator" rel="nofollow"><img src="https://camo.githubusercontent.com/fe152a03ca3ade2335491acf4389d024229bad0e56a3c93bbe4843af4ec82ddd/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6879706572696e61746f722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperinator.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-drop-file" rel="nofollow">hyper-drop-file</a> - Drop file path from file explorer into your terminal.</td>
+<td><a href="https://www.npmjs.com/package/hyper-drop-file" rel="nofollow"><img src="https://camo.githubusercontent.com/da111b5e772ff772aaae2298c160b7b0f09a20f05a37c17c3863551f9f5ed6be/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d64726f702d66696c652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-drop-file.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-dnd-tabs" rel="nofollow">hyper-dnd-tabs</a> - Drag and drop tabs.</td>
+<td><a href="https://www.npmjs.com/package/hyper-dnd-tabs" rel="nofollow"><img src="https://camo.githubusercontent.com/023c64c19eaa0e2edded9ac22fbda06aa1ec51e6c9e09bb9f9aee506bce5af8a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d646e642d746162732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-dnd-tabs.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-manager" rel="nofollow">hyper-manager</a> - The ultimate and most complete extension to manage all your connections in one place.</td>
+<td><a href="https://www.npmjs.com/package/hyper-manager" rel="nofollow"><img src="https://camo.githubusercontent.com/73f6389215e140a8730873152d00a044a85da1a28ca57df4832236572dbbe678/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d616e616765722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-manager.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><a href="#contents">⬆ Back to top</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Customization</h2><a id="user-content-customization" class="anchor" aria-label="Permalink: Customization" href="#customization"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Name and description</th>
+<th>Downloads</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.npmjs.com/package/hypertheme" rel="nofollow">hypertheme</a> - A theme manager for Hyper, published right off the bat. You should import your favorite text editor or terminal theme and <a href="https://github.com/bnb/awesome-hyper/issues/new">add it to awesome-hyper</a>!</td>
+<td><a href="https://www.npmjs.com/package/hypertheme" rel="nofollow"><img src="https://camo.githubusercontent.com/ae11a6449313d0f211221dfa33a853485dfc846e2e77137ee16a584c0bab48b1/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727468656d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hypertheme.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-blink" rel="nofollow">hyper-blink</a> - Make your cursor blink.</td>
+<td><a href="https://www.npmjs.com/package/hyper-blink" rel="nofollow"><img src="https://camo.githubusercontent.com/2724440ecccc93ffb03097adf3f198c22dceb25323911866bc77bc6762b19a2e/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d626c696e6b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-blink.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperborder" rel="nofollow">hyperborder</a> - Add a gradient border with the same colors as in the Hyper logo.</td>
+<td><a href="https://www.npmjs.com/package/hyperborder" rel="nofollow"><img src="https://camo.githubusercontent.com/877efcb4530e03f06f5ef3067ec91f8b2e088bd6c009205d7f8f8a4bb66746b6/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6879706572626f726465722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperborder.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-transparent-bg" rel="nofollow">hyper-transparent-bg</a> - Add a transparent background to your Hyper through an interesting HTML hack.</td>
+<td><a href="https://www.npmjs.com/package/hyper-transparent-bg" rel="nofollow"><img src="https://camo.githubusercontent.com/18ab1c5d0d7f77425430275843ef9bfe38baa5ab1c6888e3d8ff74f80e931611/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7472616e73706172656e742d62672e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-transparent-bg.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-close-on-left" rel="nofollow">hyperterm-close-on-left</a> - Positions the close tab button on the left.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-close-on-left" rel="nofollow"><img src="https://camo.githubusercontent.com/b46bf9e16f779ec31eabffc55e247bc40a2036aacbf4b4c01096522915cd5ab1/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d636c6f73652d6f6e2d6c6566742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-close-on-left.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-mactabs" rel="nofollow">hyperterm-mactabs</a> - Better tab styles, with macOS-inspired design and close buttons on the left, compatible with most themes.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-mactabs" rel="nofollow"><img src="https://camo.githubusercontent.com/1f0a7c179ca5b0229de4143be6b15cb97e2933cec22c03c96f592f07e4f2b43f/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6d6163746162732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-mactabs.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-final-say" rel="nofollow">hyper-final-say</a> - Allows user-set overrides of any plugin or theme settings applied on top of the defaults <code>./.hyperterm.js</code>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-final-say" rel="nofollow"><img src="https://camo.githubusercontent.com/1b09882b972fd251bddf47291e12b13dd924c52b2a210a8e4b5d7829bc37dd39/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d66696e616c2d7361792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-final-say.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-overlay" rel="nofollow">hyperterm-overlay</a> - A complete and customizable solution for overlay window in your Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-overlay" rel="nofollow"><img src="https://camo.githubusercontent.com/d029b6129e778c29e59e0b6105052b8cd671d9fbe776b3ed4515bd36eff65504/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6f7665726c61792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-overlay.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-overlay" rel="nofollow">hyper-overlay</a> - An overlay solution for Hyper 2.</td>
+<td><a href="https://www.npmjs.com/package/hyper-overlay" rel="nofollow"><img src="https://camo.githubusercontent.com/25fe41ac445cf96afa0816af63b590a4d2e0e2d67baa1ab4e4169d8ef1210684/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6f7665726c61792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-overlay.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-tab-icons" rel="nofollow">hyper-tab-icons</a> - Add icons to the header tabs for the current running process in Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-tab-icons" rel="nofollow"><img src="https://camo.githubusercontent.com/5b93611e50b68e38b7971d6b2ea0fe6bd6a8ba0a5c790808983e9c95f1c99e0c/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7461622d69636f6e732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-tab-icons.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/config-hyperterm" rel="nofollow">config-hyperterm</a> - Easily set/get <code>Hyper</code> config.</td>
+<td><a href="https://www.npmjs.com/package/config-hyperterm" rel="nofollow"><img src="https://camo.githubusercontent.com/cbe2a40558da2ad93cfe552a04573fc04af669d10e4dfef49245a3155d28b035/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f636f6e6669672d68797065727465726d2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/config-hyperterm.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperfullscreen" rel="nofollow">hyperfullscreen</a> - Will start Hyper in full screen.</td>
+<td><a href="https://www.npmjs.com/package/hyperfullscreen" rel="nofollow"><img src="https://camo.githubusercontent.com/d3508f855bb5122ebaf44f612af4cc4f3c86e6186ac82b6975c5f60d8a31a711/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f687970657266756c6c73637265656e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperfullscreen.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-crosshair" rel="nofollow">hyperterm-crosshair</a> - Shows the cursor position with an horizontal and vertical highlight/ruler.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-crosshair" rel="nofollow"><img src="https://camo.githubusercontent.com/1245c2c7d2fce3ac162ca40715e1a0fe54061b3e9deeb880c6cb704ca8e4464f/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d63726f7373686169722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-crosshair.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-cursor" rel="nofollow">hyperterm-cursor</a> - Allows seeing the char behind your cursor by a color difference.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-cursor" rel="nofollow"><img src="https://camo.githubusercontent.com/d23462e69907a2d07e1142ea927893efe2f2b27f1a4328a95cb67f2366644b88/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d637572736f722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-cursor.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hypersixteen" rel="nofollow">hypersixteen</a> - A base16 loader for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hypersixteen" rel="nofollow"><img src="https://camo.githubusercontent.com/e44067db413ea54e1637373cb99cab0505c48a0da323a9e09f420212b89f36de/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727369787465656e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hypersixteen.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-stylesheet" rel="nofollow">hyper-stylesheet</a> - Adds support for an external hyper stylesheet.</td>
+<td><a href="https://www.npmjs.com/package/hyper-stylesheet" rel="nofollow"><img src="https://camo.githubusercontent.com/71005b6e0ee5b5ea93b71bc30b3445db17ddac66fa6d1c3fec6c549729b3083d/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7374796c6573686565742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-stylesheet.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperlayout" rel="nofollow">hyperlayout</a> - Layout presets for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyperlayout" rel="nofollow"><img src="https://camo.githubusercontent.com/2a17932c67517adf36a872350ac026c5938e589cb111001e085f44b194693f30/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065726c61796f75742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperlayout.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-autohide-tabs" rel="nofollow">hyper-autohide-tabs</a> - Autohide tab bar when there is only one tab.</td>
+<td><a href="https://www.npmjs.com/package/hyper-autohide-tabs" rel="nofollow"><img src="https://camo.githubusercontent.com/989b5cbfc3e558ca313ae2c7963bb98d1ccc7ec67eb73ab965cd4f38bcf7116f/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6175746f686964652d746162732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-autohide-tabs.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperminimal" rel="nofollow">hyperminimal</a> - Removes the window header for more space and less distraction.</td>
+<td><a href="https://www.npmjs.com/package/hyperminimal" rel="nofollow"><img src="https://camo.githubusercontent.com/b325601429c3a9e350eb82748b545d3ac517a1650e8433a3bc8009e99ac2413c/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065726d696e696d616c2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperminimal.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-autoprofile" rel="nofollow">hyper-autoprofile</a> - Change terminal appearance (backgroundColor, font...) according to current shell prompt.</td>
+<td><a href="https://www.npmjs.com/package/hyper-autoprofile" rel="nofollow"><img src="https://camo.githubusercontent.com/422abc9e70ff96e4dacb4504fad5724f89173be10799aef95b9c9295f1528c80/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6175746f70726f66696c652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-autoprofile.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-tabs-enhanced" rel="nofollow">hyper-tabs-enhanced</a> - Configurable enhanced tabs with tab icons and more.</td>
+<td><a href="https://www.npmjs.com/package/hyper-tabs-enhanced" rel="nofollow"><img src="https://camo.githubusercontent.com/035c4ad1ce526787a987e2afe38d2a45f7abcf32dc7df219715a4b61834d255c/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d746162732d656e68616e6365642e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-tabs-enhanced.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-arc-dark-controls" rel="nofollow">hyper-arc-dark-controls</a> - Pretty window controls from the Arc Dark theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-arc-dark-controls" rel="nofollow"><img src="https://camo.githubusercontent.com/d321b2749aa8d8deb9ca265de97c76951d8a3cef1c29aef0248287c695575fad/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6172632d6461726b2d636f6e74726f6c732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-arc-dark-controls.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-mac-controls" rel="nofollow">hyper-mac-controls</a> - Mac-like window controls for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-mac-controls" rel="nofollow"><img src="https://camo.githubusercontent.com/0b570bf5a16887d71aff500d7f37a5ecb5dbec31310610783fb85bfd0a1717ce/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d61632d636f6e74726f6c732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-mac-controls.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-terminal-tabs" rel="nofollow">hyper-terminal-tabs</a> - Brings Terminal.app look and feel to Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-terminal-tabs" rel="nofollow"><img src="https://camo.githubusercontent.com/c78722b77deaa29ac9fd7cfff64f5a22c857b81ac60bfd944be0f14de215d2a3/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7465726d696e616c2d746162732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-terminal-tabs.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-dark-scrollbar" rel="nofollow">hyper-dark-scrollbar</a> - Pretty scrollbar for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-dark-scrollbar" rel="nofollow"><img src="https://camo.githubusercontent.com/989297ecdf345d5e316c053f9e7e7d6b6e9656e90affbae6b842eb25b3fa95f8/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6461726b2d7363726f6c6c6261722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-dark-scrollbar.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-pane" rel="nofollow">hyper-pane</a> - Navigate through panes with arrows, jump directly to a specific pane with digit or change focus on mouse hover.</td>
+<td><a href="https://www.npmjs.com/package/hyper-pane" rel="nofollow"><img src="https://camo.githubusercontent.com/7965da2f4dbe1476a1dadea751e55e16abac7ddc01407899c086d041995fdc43/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d70616e652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-pane.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-always-on-top" rel="nofollow">hyper-always-on-top</a> - Add a menu item to keep application windows always on top.</td>
+<td><a href="https://www.npmjs.com/package/hyper-always-on-top" rel="nofollow"><img src="https://camo.githubusercontent.com/150e465b462f6855a5b274c246d97c6c2fd700209dae1b43b9770839c6710450/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d616c776179732d6f6e2d746f702e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-always-on-top.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-transparent-dynamic" rel="nofollow">hyper-transparent-dynamic</a> - Dynamically set transparent background based on current theming.</td>
+<td><a href="https://www.npmjs.com/package/hyper-transparent-dynamic" rel="nofollow"><img src="https://camo.githubusercontent.com/c5648359bb96a82d23f87acd80015a972de566d715cfee404869b9ce54be2def/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7472616e73706172656e742d64796e616d69632e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-transparent-dynamic.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-vsplit-fix" rel="nofollow">hyper-vsplit-fix</a> - Fixes the vertical split border height in Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-vsplit-fix" rel="nofollow"><img src="https://camo.githubusercontent.com/40451fd379bb5abcebc248fb29fc5b82c290e5f0be0fb341e1320cddaf032069/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7673706c69742d6669782e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-vsplit-fix.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-hide-title" rel="nofollow">hyper-hide-title</a> - Hide the window title when there is only one tab.</td>
+<td><a href="https://www.npmjs.com/package/hyper-hide-title" rel="nofollow"><img src="https://camo.githubusercontent.com/c426078ad7523749f89b724ee7a3170d6240ae39a25a6b8a15e0508f4c1ace55/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d686964652d7469746c652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-hide-title.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-wal" rel="nofollow">hyper-wal</a> - Extension for using color schemes generated by <a href="https://github.com/dylanaraps/wal">wal</a> in Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-wal" rel="nofollow"><img src="https://camo.githubusercontent.com/694c3b67f5e65521fa59b5516cb8391d90f199301e5753e028e6371c8e6b062d/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d77616c2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-wal.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-hover-header" rel="nofollow">hyper-hover-header</a> - Hidden header/title bar. Move the cursor to the top border of the window to have the header/title bar fade in.</td>
+<td><a href="https://www.npmjs.com/package/hyper-hover-header" rel="nofollow"><img src="https://camo.githubusercontent.com/57f22a555e16270d7c33c22a05383389c0e0813a09ec8ae283017d631f82f00b/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d686f7665722d6865616465722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-hover-header.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-transparent" rel="nofollow">hyper-transparent</a> - <a href="https://hyper.is" rel="nofollow">Hyper</a> plugin to easily set window transparency and vibrancy.</td>
+<td><a href="https://www.npmjs.com/package/hyper-transparent" rel="nofollow"><img src="https://camo.githubusercontent.com/df0e6b40820df1eeb6770a167d1cd659f2cf6c95a1f804fe22388aebfcb6b345/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7472616e73706172656e742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-transparent.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-spotify" rel="nofollow">hyper-spotify</a> - Displays currently playing song on Spotify at the bottom of the terminal and allows you to control your favourite music.</td>
+<td><a href="https://www.npmjs.com/package/hyper-spotify" rel="nofollow"><img src="https://camo.githubusercontent.com/f92fc871e4b2f0a1d661db069fd52c9310648475974cf54585f73f633f50585b/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d73706f746966792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-spotify.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-background" rel="nofollow">hyper-background</a> - Change the background of your Hyper terminal!</td>
+<td><a href="https://www.npmjs.com/package/hyper-background" rel="nofollow"><img src="https://camo.githubusercontent.com/af644a2eab05e31baf421c1986c6f863970d82b49f3a383de4771df26a817373/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6261636b67726f756e642e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-background.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-vertical-tabs" rel="nofollow">hyper-vertical-tabs</a> - Put the tabs on a sidebar to the left, as is possible in iTerm2 and ROXTerm.</td>
+<td><a href="https://www.npmjs.com/package/hyper-vertical-tabs" rel="nofollow"><img src="https://camo.githubusercontent.com/579b510dcfccc89aff58e1e5ef94b643c1c29b77dc12e4b1b7384f59833f56fd/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d766572746963616c2d746162732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-vertical-tabs.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/themer" rel="nofollow">themer</a> - Generate themes for Hyper and all your other development tools</td>
+<td><a href="https://www.npmjs.com/package/themer" rel="nofollow"><img src="https://camo.githubusercontent.com/6d02451e99138687a5dca1a0306d000c2fc36e77cdddcb4f83ff7e0170e37f88/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f7468656d65722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/themer.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-native-window-decoration" rel="nofollow">hyper-native-window-decoration</a> - Native window decorations in HyperTerm.</td>
+<td><a href="https://www.npmjs.com/package/hyper-native-window-decoration" rel="nofollow"><img src="https://camo.githubusercontent.com/34be7467b60e715933e8e6a5a935712ca4b9b222410e55d862bde9a89e746794/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6e61746976652d77696e646f772d6465636f726174696f6e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-native-window-decoration.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-hide-scroll" rel="nofollow">hyper-hide-scroll</a> - Extension to hide the scrollbar from your terminal.</td>
+<td><a href="https://www.npmjs.com/package/hyper-hide-scroll" rel="nofollow"><img src="https://camo.githubusercontent.com/9be95fd48b712fa5823b40e7de4bfdb919b66e4a2bc265def29042d14f102542/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d686964652d7363726f6c6c2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-hide-scroll.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-systray" rel="nofollow">hyper-systray</a> - Hyper in native Windows Systray. Hide from taskbar. Global shortcut for show/hide window.</td>
+<td><a href="https://www.npmjs.com/package/hyper-systray" rel="nofollow"><img src="https://camo.githubusercontent.com/ddf02f7140dc5e9efbcdbcdb633206cba1fff6074a76e0bf03c913d9ee6da3dc/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d737973747261792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-systray.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-window-size" rel="nofollow">hyper-window-size</a> - Set the default window size for Hyper!</td>
+<td><a href="https://www.npmjs.com/package/hyper-window-size" rel="nofollow"><img src="https://camo.githubusercontent.com/45e1c75430a9f3874686d48a8bc171a1591fc75260b642cf1f2d3382623012b1/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d77696e646f772d73697a652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-window-size.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-media-control" rel="nofollow">hyper-media-control</a> - Display and control the current song in a variety of media players.</td>
+<td><a href="https://npmjs.com/package/hyper-media-control" rel="nofollow"><img src="https://camo.githubusercontent.com/fd4b1a3a0b96c6f0415a979eec4be5fd461684c40c3087a4f4b577e1d8288859/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d656469612d636f6e74726f6c2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-media-control.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-folder-icon" rel="nofollow">hyper-folder-icon</a> - Show custom folder's icon for Mac and Linux in tabs.</td>
+<td><a href="https://www.npmjs.com/package/hyper-folder-icon" rel="nofollow"><img src="https://camo.githubusercontent.com/e5e65a1f10745eedee2e875c7a8bb71b67ff73b1a1f3876e30473f041fd46f61/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d666f6c6465722d69636f6e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-folder-icon.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-tab-touchbar" rel="nofollow">hyper-tab-touchbar</a> - See and access your terminal tabs from the MacBook Pro's Touch Bar. Supports icons with <code>hyper-folder-icon</code>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-tab-touchbar" rel="nofollow"><img src="https://camo.githubusercontent.com/89fff6b808373e7ebf7d85fbc86d5ab291890c930fb4610fda492a420baa2aa3/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7461622d746f7563686261722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-tab-touchbar.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-opacity" rel="nofollow">hyper-opacity</a> - Set the opacity of your Hyper window.</td>
+<td><a href="https://www.npmjs.com/package/hyper-opacity" rel="nofollow"><img src="https://camo.githubusercontent.com/63ee7e0e699444b697910311f450f915471a33ee3059572fe9407076e2980e23/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6f7061636974792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-opacity.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-custom-touchbar" rel="nofollow">hyper-custom-touchbar</a> - Add custom buttons in MacBook Pro's Touch Bar.</td>
+<td><a href="https://www.npmjs.com/package/hyper-custom-touchbar" rel="nofollow"><img src="https://camo.githubusercontent.com/0a193a3a6e5a51795acc579d40bf8980793b7264f909bfa9584e34bbd5725f18/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d637573746f6d2d746f7563686261722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-custom-touchbar.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-save-windowstate" rel="nofollow">hyper-save-windowstate</a> - Save and restore Hyper window position/size after restart.</td>
+<td><a href="https://www.npmjs.com/package/hyper-save-windowstate" rel="nofollow"><img src="https://camo.githubusercontent.com/88b293d5abb4cb74ff1276ccec714f5ee578d051c0044b51472d97384d28c19b/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d736176652d77696e646f7773746174652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-save-windowstate.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-tabs-autohide" rel="nofollow">hyper-tabs-autohide</a> - Hyper plugin for autohiding all tabs.</td>
+<td><a href="https://www.npmjs.com/package/hyper-tabs-autohide" rel="nofollow"><img src="https://camo.githubusercontent.com/479d80498822ca2f4341d5106f03cfde616badee7be8425efdafca4ef0ca7856/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d746162732d6175746f686964652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-tabs-autohide.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><a href="#contents">⬆ Back to top</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Development</h2><a id="user-content-development" class="anchor" aria-label="Permalink: Development" href="#development"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Name and description</th>
+<th>Downloads</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-open-devtools" rel="nofollow">hyperterm-open-devtools</a> - Open DevTools for currently showing web page with a hotkey.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-open-devtools" rel="nofollow"><img src="https://camo.githubusercontent.com/5cf3f93d9cbbcd425dd916bc4cb44664c5ca2340695b89fd926be0104e461a0f/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6f70656e2d646576746f6f6c732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-open-devtools.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-install-devtools" rel="nofollow">hyperterm-install-devtools</a> - Use Chrome DevTools extension on Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-install-devtools" rel="nofollow"><img src="https://camo.githubusercontent.com/768cbbcba55fc22ef504ab43233d739200c101d7a625c0701ba08b2cc179f1f7/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d696e7374616c6c2d646576746f6f6c732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-install-devtools.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/is-hyper" rel="nofollow">is-hyper</a> - Check if your Node.js script is running in Hyper.</td>
+<td><a href="https://www.npmjs.com/package/is-hyper" rel="nofollow"><img src="https://camo.githubusercontent.com/09d2a9bad67ebd6cfc3777d4f46b6d0d0b8c00fdcd63fdfa34627cec74dd5164/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f69732d68797065722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/is-hyper.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><a href="#contents">⬆ Back to top</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Fun</h2><a id="user-content-fun" class="anchor" aria-label="Permalink: Fun" href="#fun"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Name and description</th>
+<th>Downloads</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperpower" rel="nofollow">hyperpower</a> - Add a pinch of kick-arse raw POWER to your Hyper! Adds the pixel-explosion and shake effect that's been implemented in several text editors.</td>
+<td><a href="https://www.npmjs.com/package/hyperpower" rel="nofollow"><img src="https://camo.githubusercontent.com/338b1a08d8726aa98c66d887da38830740ebdd1a8448d5b86e18237391ef523d/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6879706572706f7765722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperpower.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/htyt" rel="nofollow">htyt</a> - Search and play youtube videos in Hyper.</td>
+<td><a href="https://www.npmjs.com/package/htyt" rel="nofollow"><img src="https://camo.githubusercontent.com/0c4250420d69c099c6bb0e990bc4fa068f9a32b37b102f8501e149c137697e0b/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f687479742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/htyt.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-john" rel="nofollow">hyper-john</a> - A 10% chance of getting hit with the John Cena theme when opening tabs, windows and splits.</td>
+<td><a href="https://www.npmjs.com/package/hyper-john" rel="nofollow"><img src="https://camo.githubusercontent.com/ac300a0e12c8b7d8a9a99295bbc78c9a0bada794f6d1ece507ab95ea205f9832/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6a6f686e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-john.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-command-gifs" rel="nofollow">hyper-command-gifs</a> - Gives you matching GIFs for your terminal commands.</td>
+<td><a href="https://www.npmjs.com/package/hyper-command-gifs" rel="nofollow"><img src="https://camo.githubusercontent.com/9a6d9e50d6bcf7fe91a81a95c22f908c93c295b82ff898006493a6c01cb9a896/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d636f6d6d616e642d676966732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-command-gifs.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-cat" rel="nofollow">hyper-cat</a> - Turn your terminal into nyan cat while typing.</td>
+<td><a href="https://www.npmjs.com/package/hyper-cat" rel="nofollow"><img src="https://camo.githubusercontent.com/156410339b4ec0ae5272d8097467c12697103953aceb94be1c518128936b300a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6361742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-cat.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-cat-cursor" rel="nofollow">hyper-cat-cursor</a> - Replaces the cursor with a cat emoji sequence.</td>
+<td><a href="https://www.npmjs.com/package/hyper-cat-cursor" rel="nofollow"><img src="https://camo.githubusercontent.com/e4ad610d7346e20db92da0b8ee2fef823cfddd84def5324ad8394190381ff26b/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6361742d637572736f722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-cat-cursor.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/gitrocket" rel="nofollow">gitrocket</a> - Launch a rocket ship in your terminal when you push code with Git!</td>
+<td><a href="https://www.npmjs.com/package/gitrocket" rel="nofollow"><img src="https://camo.githubusercontent.com/8dcaa3e295d10b18958481a278bcb2b46c519fcc37e310e0fc3276d9d67a82d9/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f676974726f636b65742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/gitrocket.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hypergravity" rel="nofollow">hypergravity</a> - Add some fancy physics to your terminal!</td>
+<td><a href="https://www.npmjs.com/package/hypergravity" rel="nofollow"><img src="https://camo.githubusercontent.com/dc4c2a7660da17a12fc548971db0e4e5a1a79aafac37baa63ae6f8b914f5bf4b/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6879706572677261766974792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hypergravity.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/space-pull" rel="nofollow">space-pull</a> - Add animation of landing rocket in your terminal when pulling code with git.</td>
+<td><a href="https://www.npmjs.com/package/space-pull" rel="nofollow"><img src="https://camo.githubusercontent.com/081334338f41185ef56fb8651ef6764203fa609ec1118dacd1d4efe7e6b1b175/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f73706163652d70756c6c2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/space-pull.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-bloodbath" rel="nofollow">hyper-bloodbath</a> - A brutal re-imagining of hyperpower. Dripping blood from your cursor.</td>
+<td><a href="https://www.npmjs.com/package/hyper-bloodbath" rel="nofollow"><img src="https://camo.githubusercontent.com/d4491105dae6745b5dd387da30108859355b2cb68fec2d91932ff61cd4a1651a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d626c6f6f64626174682e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-bloodbath.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-postprocessing" rel="nofollow">hyper-postprocessing</a> - Add fragment shaders to the Hyper terminal.</td>
+<td><a href="https://www.npmjs.com/package/hyper-postprocessing" rel="nofollow"><img src="https://camo.githubusercontent.com/d2337e3745f1ba28cb3d914334b1750f950e2aa6ae71dcf4a52d5f73b274e032/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d706f737470726f63657373696e672e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-postprocessing.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/git-falcon9" rel="nofollow">git-falcon9</a> - Launch and land SpaceX's Falcon rockets when pushing and pulling code with git!</td>
+<td><a href="https://www.npmjs.com/package/git-falcon9" rel="nofollow"><img src="https://camo.githubusercontent.com/fe28090b963f7f1c12bab99a9d65f34870200b71c7da07b8ce466bc5a46bd0bb/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6769742d66616c636f6e392e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/git-falcon9.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><a href="#contents">⬆ Back to top</a></p>
+<div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Themes</h1><a id="user-content-themes" class="anchor" aria-label="Permalink: Themes" href="#themes"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Name and description</th>
+<th>Downloads</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.npmjs.com/package/an-old-hype" rel="nofollow">an-old-hype</a> - A Hyper theme inspired by a galaxy far far away... and by Jesse Leites <a href="https://atom.io/themes/an-old-hope-syntax" rel="nofollow">atom syntax theme</a>.</td>
+<td><a href="https://www.npmjs.com/package/an-old-hype" rel="nofollow"><img src="https://camo.githubusercontent.com/aa51d6694f73fcb6d32a7798858d56e3f1587a738f7b5984e10a2bb320140849/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f616e2d6f6c642d687970652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/an-old-hype.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-adventure-time" rel="nofollow">hyper-adventure-time</a> - A Hyper port of the Adventure Time theme from <a href="https://github.com/mbadolato/iTerm2-Color-Schemes">iTerm2 Color Schemes</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-adventure-time" rel="nofollow"><img src="https://camo.githubusercontent.com/453b9249bbd3452e2f3e2c3bf557803edf6e584b4f01127a149edd32a7e263eb/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d616476656e747572652d74696d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-adventure-time.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-altair" rel="nofollow">hyper-altair</a> - A theme that is a elegant, customizable and has vivid colors.</td>
+<td><a href="https://www.npmjs.com/package/hyper-altair" rel="nofollow"><img src="https://camo.githubusercontent.com/5ae62407dcb11067f95aec5cb3910087d351c6e3ac8f0913fa04ec44f6c6b71f/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d616c746169722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-altair.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-atom-dark-transparent" rel="nofollow">hyper-atom-dark-transparent</a> - Hyper theme based on the hyperterm-atom-dark, but with transparency.</td>
+<td><a href="https://www.npmjs.com/package/hyper-atom-dark-transparent" rel="nofollow"><img src="https://camo.githubusercontent.com/649db66f409f5d21df256584d13783bbbb9ab8c243f19993b3a6e6df4ecbc08b/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d61746f6d2d6461726b2d7472616e73706172656e742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-atom-dark-transparent.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-aurora" rel="nofollow">hyper-aurora</a> - Theme based on Aurora Borealis.</td>
+<td><a href="https://www.npmjs.com/package/hyper-aurora" rel="nofollow"><img src="https://camo.githubusercontent.com/b76d282f07423fdc31c2b34b06bb379bb4a44117fc4f82b429833030b186671e/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6175726f72612e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-aurora.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-aww" rel="nofollow">hyper-aww</a> - A theme that changes the terminal background to a different cute animal gif each time you open Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-aww" rel="nofollow"><img src="https://camo.githubusercontent.com/cfb62f90ef35e2ae23ab9c90018fffdbbfd3902e831db23f7b61fbbb26b0149d/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6177772e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-aww.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-ayu" rel="nofollow">hyper-ayu</a> - Theme based on the Ayu Theme for Sublime Text.</td>
+<td><a href="https://www.npmjs.com/package/hyper-ayu" rel="nofollow"><img src="https://camo.githubusercontent.com/656997d454080e332cab06802809f5dd02f4bd0ad419c56c70293a0f256536cd/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6179752e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-ayu.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-ayu-light" rel="nofollow">hyper-ayu-light</a> - Theme based on the Ayu Light Theme for Sublime Text.</td>
+<td><a href="https://www.npmjs.com/package/hyper-ayu-light" rel="nofollow"><img src="https://camo.githubusercontent.com/65d970fa67f92b9e07ebce2dd18c5fcaf28b00d1ea50ffafc4dba22b54e19a9b/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6179752d6c696768742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-ayu-light.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-ayu-light-special" rel="nofollow">hyper-ayu-light-special</a> - Theme based on the Ayu Light Theme but added black for readability.</td>
+<td><a href="https://www.npmjs.com/package/hyper-ayu-light-special" rel="nofollow"><img src="https://camo.githubusercontent.com/58c391a2c9a1370945015ed6de2661f32da5bb849e507c89da159968070ea2fb/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6179752d6c696768742d7370656369616c2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-ayu-light-special.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-ayu-mirage" rel="nofollow">hyper-ayu-mirage</a> - Theme based on the Ayu Mirage Theme for Sublime Text.</td>
+<td><a href="https://www.npmjs.com/package/hyper-ayu-mirage" rel="nofollow"><img src="https://camo.githubusercontent.com/9dbc0eedaf7c0f83420d5992eb2e93da7a43b24360f06708ffa94b963187b434/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6179752d6d69726167652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-ayu-mirage.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-bloody" rel="nofollow">hyper-bloody</a> - An amazing dark theme with awesome vibrant colors.</td>
+<td><a href="https://www.npmjs.com/package/hyper-bloody" rel="nofollow"><img src="https://camo.githubusercontent.com/2f496b2f6c9faa439c588af3e95eb39e1d0fcbfa282179a554f411bcd7585054/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d626c6f6f64792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-bloody.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-captain-sweetheart" rel="nofollow">hyper-captain-sweetheart</a> - Tuff but sweet Hyper theme.</td>
+<td><a href="https://www.npmjs.com/package/hyper-captain-sweetheart" rel="nofollow"><img src="https://camo.githubusercontent.com/49b7e6c0278f0417717bc153b2044d2ed4f725ce73e4aacfb397bb3ed53b0fa9/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6361707461696e2d737765657468656172742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-captain-sweetheart.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-chesterish" rel="nofollow">hyper-chesterish</a> - Saturated theme based on Chester syntax.</td>
+<td><a href="https://www.npmjs.com/package/hyper-chesterish" rel="nofollow"><img src="https://camo.githubusercontent.com/a73c6d291f41a834b2cf1cbf124477b8d9ac4c9008fb0832b3eabef031fe4170/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d636865737465726973682e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-chesterish.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-city-lights" rel="nofollow">hyper-city-lights</a> - A dark theme based on the <a href="http://citylights.xyz" rel="nofollow">City Lights</a> syntax.</td>
+<td><a href="https://www.npmjs.com/package/hyper-city-lights" rel="nofollow"><img src="https://camo.githubusercontent.com/b7cbc02eb2203821e725fbccd1809f115b70c6eaff5cab83f51dd8034c15cdbf/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d636974792d6c69676874732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-city-lights.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-clean" rel="nofollow">hyper-clean</a> - A clean theme with <a href="https://github.com/IBM-Design/colors">IBM Design colors</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-clean" rel="nofollow"><img src="https://camo.githubusercontent.com/c784958884174c290920289218296bc8acd3b1816b1b52c50c1f87c3ec89cc58/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d636c65616e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-clean.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-cobalt-next" rel="nofollow">hyper-cobalt-next</a> - Theme based on <a href="https://marketplace.visualstudio.com/items?itemName=dline.CobaltNext" rel="nofollow">Cobalt Next VS Code Theme</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-cobalt-next" rel="nofollow"><img src="https://camo.githubusercontent.com/6ef6074e4e1dc28db0cec1444fb2aebe634d94f93e57603abd12fe47995f7e8e/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d636f62616c742d6e6578742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-cobalt-next.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-criollo" rel="nofollow">hyper-criollo</a> - Theme based in vaporwave colors.</td>
+<td><a href="https://www.npmjs.com/package/hyper-criollo" rel="nofollow"><img src="https://camo.githubusercontent.com/e863ebfe5fc0cfb762cf699861e1b01f0007a510794be78c675237261c47c584/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6372696f6c6c6f2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-criollo.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-cyan" rel="nofollow">hyper-cyan</a> - A beautiful minimalist theme created for the incredible hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-cyan" rel="nofollow"><img src="https://camo.githubusercontent.com/1752b20f47e8e817774acef5c8a2a8c9bd2699a7ad7559752ac90ca573a445f3/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6379616e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-cyan.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-darkmatter" rel="nofollow">hyper-darkmatter</a> - Dark - Darkmatter theme for Hyper, inspired by <a href="https://github.com/patrickemuller/Sublime-Darkmatter-Theme">Sublime Darkmatter</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-darkmatter" rel="nofollow"><img src="https://camo.githubusercontent.com/66f6d3f41d107e512e8d778890c5dc3880b5fdc0e7c18876b86851a8f1af5d84/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6461726b6d61747465722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-darkmatter.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-dracula" rel="nofollow">hyper-dracula</a> - A dark theme for Hyper based on the <a href="https://draculatheme.com/hyper/" rel="nofollow">Dracula theme</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-dracula" rel="nofollow"><img src="https://camo.githubusercontent.com/80c20586f64f2741d5b9159f01fbfcfa1b8604f2b450259a0827a5c8b9c0e4fe/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d64726163756c612e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-dracula.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-firewatch" rel="nofollow">hyper-firewatch</a> - A dark Hyper theme inspired by Campo Santo's Firewatch video game.</td>
+<td><a href="https://www.npmjs.com/package/hyper-firewatch" rel="nofollow"><img src="https://camo.githubusercontent.com/ba87f3ef201695b0248ba2d5d61f6c02257eb1299e9e0536b2b58020ae48c843/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6669726577617463682e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-firewatch.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-flat-2" rel="nofollow">hyper-flat-2</a> - Another Flat theme for Hyper based on Flat theme for Terminal.</td>
+<td><a href="https://www.npmjs.com/package/hyper-flat-2" rel="nofollow"><img src="https://camo.githubusercontent.com/0b11ebed7aa6d25261af578b35af10e5b57f0387534411e7aab733d104e4fe76/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d666c61742d322e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-flat-2.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-flat" rel="nofollow">hyper-flat</a> - A Flat theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-flat" rel="nofollow"><img src="https://camo.githubusercontent.com/3d51bb56114df7b5e50bf3eab10758df62c8c793e2b9779fc8b9c0c37e16ec7c/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d666c61742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-flat.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-frontend-delight" rel="nofollow">hyper-frontend-delight</a> - Dark - Based on Frontend Delight iTerm2 color scheme.</td>
+<td><a href="https://www.npmjs.com/package/hyper-frontend-delight" rel="nofollow"><img src="https://camo.githubusercontent.com/7f82d323aec3d5a7460e56423f9955471e391317f43ebd30c6272be197fe4420/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d66726f6e74656e642d64656c696768742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-frontend-delight.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-github-dark-dimmed" rel="nofollow">hyper-github-dark-dimmed</a> - Port of <a href="https://github.com/primer/github-vscode-theme">GitHub Dark Dimmed theme</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-github-dark-dimmed" rel="nofollow"><img src="https://camo.githubusercontent.com/4111f497fc244069acc15566e776467ff58b6bb1979c61bd69b617584e5ffe33/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6769746875622d6461726b2d64696d6d65642e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-github-dark-dimmed.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-github-light" rel="nofollow">hyper-github-light</a> - Port of <a href="https://github.com/primer/github-vscode-theme">GitHub Light theme</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-github-light" rel="nofollow"><img src="https://camo.githubusercontent.com/2f4f23714fd8cb022aec570a2ddd995f0d9049a1ccfd3b4c22322d4a37d7feb8/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6769746875622d6c696768742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-github-light.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-gruv" rel="nofollow">hyper-gruv</a> - Dark - Gruvbox Theme based off of <a href="https://github.com/morhetz/gruvbox">gruvbox</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-gruv" rel="nofollow"><img src="https://camo.githubusercontent.com/9f0c0221f3e9f7520e3d86a5834f60535c59028d23d1dba03a9d1cc84bd12c26/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d677275762e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-gruv.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-hybrid-reduced-contrast" rel="nofollow">hyper-hybrid-reduced-contrast</a> - A port of the reduced contrast version of <a href="https://github.com/w0ng/vim-hybrid">vim-hybrid</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-hybrid-reduced-contrast" rel="nofollow"><img src="https://camo.githubusercontent.com/2ff0cb4212fb817dd63a07d3887fba6c728f27b1aca3c648eb52fb4fc0dd81b9/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6879627269642d726564756365642d636f6e74726173742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-hybrid-reduced-contrast.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-hypest" rel="nofollow">hyper-hypest</a> - A beautiful and minimal macOS theme with vibrancy.</td>
+<td><a href="https://www.npmjs.com/package/hyper-hypest" rel="nofollow"><img src="https://camo.githubusercontent.com/08573d3311e307f867579558f123e529d26c4b088a02528747e205196e18277f/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6879706573742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-hypest.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-loved" rel="nofollow">hyper-loved</a> - A dark, elegant theme.</td>
+<td><a href="https://www.npmjs.com/package/hyper-loved" rel="nofollow"><img src="https://camo.githubusercontent.com/a6dbd5dc96e29ce4fabf28ec3835a0a97609fd15594d813a93c26095af51f119/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6c6f7665642e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-loved.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-macos" rel="nofollow">hyper-macos</a> - Native macOS theme with vibrancy support.</td>
+<td><a href="https://www.npmjs.com/package/hyper-macos" rel="nofollow"><img src="https://camo.githubusercontent.com/b94e981d444dc5d62f4f9cc207a51765ddc7b3388d3ec036788464961f0e7580/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d61636f732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-macos.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-mahoushoujo" rel="nofollow">hyper-mahoushoujo</a> - Light theme inspired by magical girls ✨</td>
+<td><a href="https://www.npmjs.com/package/hyper-mahoushoujo" rel="nofollow"><img src="https://camo.githubusercontent.com/1cca56c00d6a001b15ff5c891feab8d0e940ce66164c2715490fb6afcd9aa69b/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d61686f7573686f756a6f2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-mahoushoujo.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-material-box" rel="nofollow">hyper-material-box</a> - The most hackable theme for your favorite terminal Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-material-box" rel="nofollow"><img src="https://camo.githubusercontent.com/4384c3c137a8d8767bb4cffcf32b9e86b54f220c5c40eec949494ecda09a1f52/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d6174657269616c2d626f782e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-material-box.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-material-theme" rel="nofollow">hyper-material-theme</a> - Dark - The most epic material theme now on Hyper App.</td>
+<td><a href="https://www.npmjs.com/package/hyper-material-theme" rel="nofollow"><img src="https://camo.githubusercontent.com/959696fb45553b4d2fdda6c68e57c971b1be3be28304bb170d6401eb6d1bc310/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d6174657269616c2d7468656d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-material-theme.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-materialshell" rel="nofollow">hyper-materialshell</a> - A dark material design theme with a good contrast and color pops at the important parts. Designed to be easy on the eyes, based on <a href="https://github.com/carloscuesta/materialshell">materialshell</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-materialshell" rel="nofollow"><img src="https://camo.githubusercontent.com/57d9c8d096261eae43422849f59a9cc7d2bb90d72ed9582acbb91d6404cb52eb/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d6174657269616c7368656c6c2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-materialshell.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-midnight" rel="nofollow">hyper-midnight</a> - A minimalist theme for the Hyper terminal.</td>
+<td><a href="https://www.npmjs.com/package/hyper-midnight" rel="nofollow"><img src="https://camo.githubusercontent.com/d457cdc2390dcb0e9d11d9bc93dee99870659793235573ceb3d6061774122504/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d69646e696768742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-midnight.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-monochrome" rel="nofollow">hyper-monochrome</a> - Monochrome theme, based on <a href="https://github.com/fxn/vim-monochrome">vim-monochrome</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyper-monochrome" rel="nofollow"><img src="https://camo.githubusercontent.com/fa22e2d362f3ff27f5a9bf79f61686b961e19abe4d6f4039894cb9359ce4b0c1/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d6f6e6f6368726f6d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-monochrome.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-monokai-deluxe" rel="nofollow">hyper-monokai-deluxe</a> - Monokai Deluxe theme with hyperborder in a better way and tab highlighting.</td>
+<td><a href="https://www.npmjs.com/package/hyper-monokai-deluxe" rel="nofollow"><img src="https://camo.githubusercontent.com/f09df1eb807cbb7411df2a3f1efb49ea452889ce5f23fe2c5e82adb30403740d/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d6f6e6f6b61692d64656c7578652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-monokai-deluxe.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-moonlite" rel="nofollow">hyper-moonlite</a> - Spin-off of the <a href="https://github.com/taniarascia/new-moon">New Moon Syntax Theme</a> for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-moonlite" rel="nofollow"><img src="https://camo.githubusercontent.com/09150509adb1d8f8d503a4712df0d4cb66c6e41af4d8fa1ab9c231b5e1d6404d/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6d6f6f6e6c6974652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-moonlite.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-nord" rel="nofollow">hyper-nord</a> - Nord theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-nord" rel="nofollow"><img src="https://camo.githubusercontent.com/e649e612504e2cb77958ce33422986d9a0aaf9dbc58367848ba61eaa6ed8c868/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6e6f72642e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-nord.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-oceans16" rel="nofollow">hyper-oceans16</a> - Saturated theme based on Base16 Ocean syntax.</td>
+<td><a href="https://www.npmjs.com/package/hyper-oceans16" rel="nofollow"><img src="https://camo.githubusercontent.com/a5aa2fee603cdf92b13654a7ac24c4caf80219fcff46325663e22b02a0e8d8ab/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6f6365616e7331362e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-oceans16.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-oldschool" rel="nofollow">hyper-oldschool</a> - Old school terminal theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-oldschool" rel="nofollow"><img src="https://camo.githubusercontent.com/5edd590363f027d40cd3816d839e39f750756221ccbd92fa0d7837e58f7897eb/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6f6c647363686f6f6c2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-oldschool.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-omni-theme" rel="nofollow">hyper-omni-theme</a> - Omni theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-omni-theme" rel="nofollow"><img src="https://camo.githubusercontent.com/6e822ec91f8c244b1c42c185513ddc5328c74959b6f57e3b4009796080322721/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6f6d6e692d7468656d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-omni-theme.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-one-dark-vivid" rel="nofollow">hyper-one-dark-vivid</a> - Dark theme based on Atom One Dark with more vivid text colors.</td>
+<td><a href="https://www.npmjs.com/package/hyper-one-dark-vivid" rel="nofollow"><img src="https://camo.githubusercontent.com/3b34c32ab38e1e7047ba6485a804db94a15df1306520413c3eb57d30605e7978/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6f6e652d6461726b2d76697669642e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-one-dark-vivid.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-one-light" rel="nofollow">hyper-one-light</a> - Light - A very cute theme with extra light background based on the <a href="https://github.com/atom/one-light-syntax">Atom One Light</a> pallete.</td>
+<td><a href="https://www.npmjs.com/package/hyper-one-light" rel="nofollow"><img src="https://camo.githubusercontent.com/5b96c98c8556d43aa133335b76dc8a24d49b1fdbdb69f65f0920792ee4e74747/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d6f6e652d6c696768742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-one-light.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-papercolor" rel="nofollow">hyper-papercolor</a> - <a href="https://github.com/NLKNguyen/papercolor-theme">PaperColor</a> theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-papercolor" rel="nofollow"><img src="https://camo.githubusercontent.com/93b47c88ebcb7d8ec7beac032f7f5f7bf3cf52307eeb2610cc9d315e51619088/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7061706572636f6c6f722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-papercolor.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-peacock" rel="nofollow">hyper-peacock</a> - A Peacock theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-peacock" rel="nofollow"><img src="https://camo.githubusercontent.com/3d9b01b9793ab7edeb85d5e2cbcc9c7b02f6ebc307ac924f7248c08242db36cc/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d706561636f636b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-peacock.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-pokemon" rel="nofollow">hyper-pokemon</a> - Wondrous, tailor-made Pokémon themes for your Hyper terminal.</td>
+<td><a href="https://www.npmjs.com/package/hyper-pokemon" rel="nofollow"><img src="https://camo.githubusercontent.com/5eb65db06a9cae3e75c541a54448ad7f5bf65027a970250e95c56f421bd5b6e9/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d706f6b656d6f6e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-pokemon.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-polarbear" rel="nofollow">hyper-polarbear</a> - A beautiful white theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-polarbear" rel="nofollow"><img src="https://camo.githubusercontent.com/6764bb34e62cb20135d4f196c839b645e660972b392e069652503ab05c5d2c17/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d706f6c6172626561722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-polarbear.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-ramda" rel="nofollow">hyper-ramda</a> - Theme inspired by the RamdaJS REPL.</td>
+<td><a href="https://www.npmjs.com/package/hyper-ramda" rel="nofollow"><img src="https://camo.githubusercontent.com/098624a83c76ebe55e1913128f4bd67996392c67ebf76ee0b2dd9db2eba7b194/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d72616d64612e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-ramda.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-relaxed" rel="nofollow">hyper-relaxed</a> - A theme to take a more relaxed view of things.</td>
+<td><a href="https://www.npmjs.com/package/hyper-relaxed" rel="nofollow"><img src="https://camo.githubusercontent.com/c870d330c1b5fc1380371e6ba9211d747d594c5810a4c468d4ffe66c97452360/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d72656c617865642e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-relaxed.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-rose-pine" rel="nofollow">hyper-rose-pine</a> - All natural pine, faux fur and a bit of soho vibes for the classy minimalist.</td>
+<td><a href="https://www.npmjs.com/package/hyper-rose-pine" rel="nofollow"><img src="https://camo.githubusercontent.com/a167065ae65e4c8198ea2cc21bb8cdb290eb53702a135fb0eedb600d4748a87c/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d726f73652d70696e652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-rose-pine.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-seashells" rel="nofollow">hyper-seashells</a> - A Hyper port of the <a href="https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/screenshots/sea_shells.png">iTerm2 SeaShells</a> color scheme.</td>
+<td><a href="https://www.npmjs.com/package/hyper-seashells" rel="nofollow"><img src="https://camo.githubusercontent.com/ee9e9fb1e551604877b12baa86c64171b9fc1c8590a03cc495fa8e2ebd6905d8/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7365617368656c6c732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-seashells.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-sierra-vibrancy" rel="nofollow">hyper-sierra-vibrancy</a> - hyper-sierra with vibrancy.</td>
+<td><a href="https://www.npmjs.com/package/hyper-sierra-vibrancy" rel="nofollow"><img src="https://camo.githubusercontent.com/33b6f078eddde1c930704a3aceaba0d17aa697fa8ff9ca1ab328e84674d2dd1a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7369657272612d76696272616e63792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-sierra-vibrancy.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-sierra" rel="nofollow">hyper-sierra</a> - A dark theme for Hyper inspired by the Sierra Nevada.</td>
+<td><a href="https://www.npmjs.com/package/hyper-sierra" rel="nofollow"><img src="https://camo.githubusercontent.com/28edf77d14ac6c4dbd7b0b417639bb2243e86cedb55b12e9b21df782c47e1cac/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7369657272612e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-sierra.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-snazzy" rel="nofollow">hyper-snazzy</a> - Dark - Elegant theme with bright colors.</td>
+<td><a href="https://www.npmjs.com/package/hyper-snazzy" rel="nofollow"><img src="https://camo.githubusercontent.com/f89fdfb4bed2b106430353b2eb20c549d40fa2a112680e518651d4163e172088/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d736e617a7a792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-snazzy.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-solarized-dark" rel="nofollow">hyper-solarized-dark</a> - Pleasant and carefully chosen colors based on the popular <a href="https://ethanschoonover.com/solarized/" rel="nofollow">solarized</a> palette.</td>
+<td><a href="https://www.npmjs.com/package/hyper-solarized-dark" rel="nofollow"><img src="https://camo.githubusercontent.com/17bcc1799bbe74f2e2f492a1a012ab13179ebe7f0db7d1d511e46bd1be46891a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d736f6c6172697a65642d6461726b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-solarized-dark.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-solarized-light" rel="nofollow">hyper-solarized-light</a> - Pleasant and carefully chosen colors based on the popular <a href="https://ethanschoonover.com/solarized/" rel="nofollow">solarized</a> palette.</td>
+<td><a href="https://www.npmjs.com/package/hyper-solarized-light" rel="nofollow"><img src="https://camo.githubusercontent.com/1b4ea7b40d8a94d017f4793dd270707cd490b09cc904f65fdd4ac10da9e5e3c2/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d736f6c6172697a65642d6c696768742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-solarized-light.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-solarized-one" rel="nofollow">hyper-solarized-one</a> - A 2-for-1 <a href="https://ethanschoonover.com/solarized/" rel="nofollow">Solarized</a> theme for the Hyper Terminal. It knows what 🕐 it is...</td>
+<td><a href="https://www.npmjs.com/package/hyper-solarized-one" rel="nofollow"><img src="https://camo.githubusercontent.com/fca3808effd0a421150853697681466fb5a13757c563eef126dfc3c71b7f3832/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d736f6c6172697a65642d6f6e652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-solarized-one.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-star-wars" rel="nofollow">hyper-star-wars</a> - Super awesome, your Hyper terminal shall look.</td>
+<td><a href="https://www.npmjs.com/package/hyper-star-wars" rel="nofollow"><img src="https://camo.githubusercontent.com/63c4d9c523c1ba500ba77395ce5cc3e520023af76b5e707edd82a770028476c0/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d737461722d776172732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-star-wars.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-sweet" rel="nofollow">hyper-sweet</a> - A dark and modern theme with some neon for hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-sweet" rel="nofollow"><img src="https://camo.githubusercontent.com/cccef7f9d5441f39f964ea668ce54ae4f5dcb91c28afa942005297b251fc0292/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d73776565742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-sweet.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-teatime" rel="nofollow">hyper-teatime</a> - Light theme with sweet, pastel colors.</td>
+<td><a href="https://www.npmjs.com/package/hyper-teatime" rel="nofollow"><img src="https://camo.githubusercontent.com/a951d1954d89496581c7e36e411b9d6d0683f982c0d8f5b5afab4e46db98111a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d74656174696d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-teatime.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-tender" rel="nofollow">hyper-tender</a> - A dark theme inspired by tender.vim.</td>
+<td><a href="https://www.npmjs.com/package/hyper-tender" rel="nofollow"><img src="https://camo.githubusercontent.com/f26ad2e04a4095e997a89caede032b996e236c531b8ad86ba8742c0d74be6a10/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d74656e6465722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-tender.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-theme" rel="nofollow">hyper-theme</a> - Hyper colors theme for Hyper terminal.</td>
+<td><a href="https://www.npmjs.com/package/hyper-theme" rel="nofollow"><img src="https://camo.githubusercontent.com/f03e803d51a934ef93f0fc994386ba28807dd5a3afff52bdc15f93297d553c7b/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7468656d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-theme.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-thirtyone" rel="nofollow">hyper-thirtyone</a> - A slightly modified classic linux terminal theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-thirtyone" rel="nofollow"><img src="https://camo.githubusercontent.com/c9a4df696927e11aa90d085c08a2feaf64227fc97db7ad2c279ff9486e374abb/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7468697274796f6e652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-thirtyone.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-white-theme" rel="nofollow">hyper-white-theme</a> - White &amp; Purple theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-white-theme" rel="nofollow"><img src="https://camo.githubusercontent.com/0e7a4cd124d6b30fd7f73e716b300824f402247c2bc0943e26a5cb215c8cb543/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d77686974652d7468656d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-white-theme.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-zenburn" rel="nofollow">hyper-zenburn</a> - A classic low-contrast theme originally made for vim adapted for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-zenburn" rel="nofollow"><img src="https://camo.githubusercontent.com/b65b3712e13fb67e79e7e2d0461ab6347607d75b7475e9a0d41bade6acc56248/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7a656e6275726e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-zenburn.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-zigorat" rel="nofollow">hyper-zigorat</a> - A minimal syntax theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyper-zigorat" rel="nofollow"><img src="https://camo.githubusercontent.com/13c836fb817a4e2919d716cade49c872f2cb5236670d36b8226fec56882fd60a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d7a69676f7261742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-zigorat.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperambient" rel="nofollow">hyperambient</a> - Dark/Light - A theme that reacts to ambient light changes.</td>
+<td><a href="https://www.npmjs.com/package/hyperambient" rel="nofollow"><img src="https://camo.githubusercontent.com/9d199badab40106e29cf3695c43328dff6054fdba1ba149661ee6ec336e24c49/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6879706572616d6269656e742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperambient.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperatompunk" rel="nofollow">hyperatompunk</a> - Hyper extension to make your terminal look like a CRT in Fallout.</td>
+<td><a href="https://www.npmjs.com/package/hyperatompunk" rel="nofollow"><img src="https://camo.githubusercontent.com/9ab6a811abd00a9cfb1680b996913c4868a975240357426ee1c70e25be17ba6e/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f687970657261746f6d70756e6b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperatompunk.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperblue-vibrancy" rel="nofollow">hyperblue-vibrancy</a> - The same cool tones from hyperblue, now with vibrancy!</td>
+<td><a href="https://www.npmjs.com/package/hyperblue-vibrancy" rel="nofollow"><img src="https://camo.githubusercontent.com/7aab664e4f2b618d302262df384ce5e6d77a920c387cc11698d4e21b70505c53/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6879706572626c75652d76696272616e63792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperblue-vibrancy.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperblue" rel="nofollow">hyperblue</a> - Dark, cool hues. Turns Hyper blue.</td>
+<td><a href="https://www.npmjs.com/package/hyperblue" rel="nofollow"><img src="https://camo.githubusercontent.com/8ae7b0a3b6e1ecff52b4e8d6e54e6ed9568b66e81f42e8392da30150df459924/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6879706572626c75652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperblue.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperganymede" rel="nofollow">hyperganymede</a> - A color scheme inspired by the icy coldness of the moons of Jupiter.</td>
+<td><a href="https://www.npmjs.com/package/hyperganymede" rel="nofollow"><img src="https://camo.githubusercontent.com/1df0d37556b8320667e0b0d165a11204d7a0390c1b2c2a440e0cfb5ab1003966/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f687970657267616e796d6564652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperganymede.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperhue" rel="nofollow">hyperhue</a> - Dark/Rainbow - A theme that reacts to the colors of your Philips Hue lights.</td>
+<td><a href="https://www.npmjs.com/package/hyperhue" rel="nofollow"><img src="https://camo.githubusercontent.com/23306d2332bf07501c7c0335a328df93c6d64cb044e0851218dc1517c6940530/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065726875652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperhue.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hypernasa" rel="nofollow">hypernasa</a> - A theme which replaces the terminal background with NASA's Picture of the Day.</td>
+<td><a href="https://www.npmjs.com/package/hypernasa" rel="nofollow"><img src="https://camo.githubusercontent.com/b55e3765aad8c6880e7bd3bad3efb01f829e8a68771dbb152eefbaa38586059e/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065726e6173612e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hypernasa.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperocean" rel="nofollow">hyperocean</a> - Deep oceanic blue Hyper theme.</td>
+<td><a href="https://www.npmjs.com/package/hyperocean" rel="nofollow"><img src="https://camo.githubusercontent.com/75266c4273bb8b920e3d57adf4ecf967c57ec71c72ebb75c5c7b5766b8a6e8fc/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065726f6365616e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperocean.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperpanic" rel="nofollow">hyperpanic</a> - Dark - A very pretty theme close to the Panic theme's colors. Dark blue background with very bright highlight colors.</td>
+<td><a href="https://www.npmjs.com/package/hyperpanic" rel="nofollow"><img src="https://camo.githubusercontent.com/92d78c9eecd3a1e7c4dfaccb5c42943367a83b7d333ec1a74f286c772cdb247c/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f687970657270616e69632e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperpanic.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperpunk" rel="nofollow">hyperpunk</a> - Hyper extension to make your terminal look Cyberpunk / Sci-fi.</td>
+<td><a href="https://www.npmjs.com/package/hyperpunk" rel="nofollow"><img src="https://camo.githubusercontent.com/27da701eb9765b5d184420c52b4afab6e7e74c593a05f97e6e54f1f7877a47d4/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f687970657270756e6b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperpunk.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hypersolar-dark" rel="nofollow">hypersolar-dark</a> - A dark theme based loosely on Solarized Dark, with a fix for the usual solarized dark colours with blacks that actually show up in your terminal!</td>
+<td><a href="https://www.npmjs.com/package/hypersolar-dark" rel="nofollow"><img src="https://camo.githubusercontent.com/9d9eff4b736a5cb2cdcff8731efe06d95295f2fcdd29ed84f5c237dcb6005f55/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f6879706572736f6c61722d6461726b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hypersolar-dark.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-adventurous" rel="nofollow">hyperterm-adventurous</a> - An adventure time inspired theme based on the Adventurous Atom theme.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-adventurous" rel="nofollow"><img src="https://camo.githubusercontent.com/7041573f6d133d3c1cf91739ed9cca3e80cbc7e18c209cec38b74b243a47776c/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d616476656e7475726f75732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-adventurous.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-atom-dark" rel="nofollow">hyperterm-atom-dark</a> - Dark - Really beautiful import of Atom One Dark theme from the <a href="https://github.com/atom/one-dark-syntax">official Atom theme</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-atom-dark" rel="nofollow"><img src="https://camo.githubusercontent.com/858299e41dacddb9c343568399445a5c1130752551ee0c749d908abda0c71718/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d61746f6d2d6461726b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-atom-dark.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-base-16-ocean" rel="nofollow">hyperterm-base-16-ocean</a> - Simple Base 16 Ocean theme for hyperterm</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-base-16-ocean" rel="nofollow"><img src="https://camo.githubusercontent.com/66f91f77af304ce8ececbcd126019be0914e9d3de97c7e7feec6f8e7afa7bdd0/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d626173652d31362d6f6365616e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-base-16-ocean.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-base16-tomorrow-dark" rel="nofollow">hyperterm-base16-tomorrow-dark</a> - Dark - Hyper port of Atom's <code>Base16 Tomorrow Dark</code> Theme, with a pretty muted pastel pallette.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-base16-tomorrow-dark" rel="nofollow"><img src="https://camo.githubusercontent.com/1c313b6dc5cc58edb73cc675b2d62e3afc749d223a257a7e79b9f3d57bb01a55/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6261736531362d746f6d6f72726f772d6461726b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-base16-tomorrow-dark.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-bold-tab" rel="nofollow">hyperterm-bold-tab</a> - Bold's your active tab text. Makes keeping track of your current tab painless.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-bold-tab" rel="nofollow"><img src="https://camo.githubusercontent.com/e8a8c5f4c00e9b5156bfd5122bc165219deaf26c1ac4873ae91adb5dea2d3a4c/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d626f6c642d7461622e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-bold-tab.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-cobalt2-theme" rel="nofollow">hyperterm-cobalt2-theme</a> - Dusty Blue, dark with vibrant pops of colour for the important stuff. Goes well with Cobalt2 ZSH theme.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-cobalt2-theme" rel="nofollow"><img src="https://camo.githubusercontent.com/13c0a8a0689497cd0f953bdb1f3a27ceb0f51bc95a5836febc236b5f4523a990/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d636f62616c74322d7468656d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-cobalt2-theme.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-colors" rel="nofollow">hyperterm-colors</a> - Dark - Sweet dark color scheme with a chocolate-y brown background and a pretty set of muted colors!</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-colors" rel="nofollow"><img src="https://camo.githubusercontent.com/d65810f6bbcb0910d8e67a18622f35a24628ebbe2920a94c4da7bcb624b0c77e/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d636f6c6f72732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-colors.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-dark-drifter" rel="nofollow">hyperterm-dark-drifter</a> - A (dark) Hyper theme inspired by Heart Machine's Hyper Light Drifter.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-dark-drifter" rel="nofollow"><img src="https://camo.githubusercontent.com/2998b293cf9c2b35bbdf9aeea7c472c4b7a42a709883d4d69cd6dccab3dd7b7a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6461726b2d647269667465722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-dark-drifter.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-dark-fusion" rel="nofollow">hyperterm-dark-fusion</a> - Hyperterm theme based on atom-dark-fusion.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-dark-fusion" rel="nofollow"><img src="https://camo.githubusercontent.com/07eb8d9f2c06d95eac1758c90443ac1388559d4969e6b2d91fa84fb94e090fb4/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6461726b2d667573696f6e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-dark-fusion.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-dark-macos" rel="nofollow">hyperterm-dark-macos</a> - A theme that pairs nicely with macOS dark mode.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-dark-macos" rel="nofollow"><img src="https://camo.githubusercontent.com/d957f92f9778cbb3856fc16de03ffad3677bceab4284da123c17678a102ad8de/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6461726b2d6d61636f732e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-dark-macos.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-deep-space" rel="nofollow">hyperterm-deep-space</a> - Dark - Dark, muted theme with good color matching.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-deep-space" rel="nofollow"><img src="https://camo.githubusercontent.com/ac2b3f1be93bccdfe7d0cd9da7bb65cab74fad2864a1db1d293e66fb2570c978/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d646565702d73706163652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-deep-space.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-duotone-darkspace" rel="nofollow">hyperterm-duotone-darkspace</a> - Dark/Orange - A beautiful dark theme inspired by <a href="http://simurai.com/projects/2016/01/01/duotone-themes" rel="nofollow">Duotone Themes</a> by <a href="http://simurai.com/" rel="nofollow">Simurai</a>. More color variations can be found <a href="https://www.npmjs.com/search?q=hyperterm-duotone-*" rel="nofollow">here</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-duotone-darkspace" rel="nofollow"><img src="https://camo.githubusercontent.com/216e7e2113a0a245b0242b10930e0cd11365691905d9d6611c1da834394e60c7/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d64756f746f6e652d6461726b73706163652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-duotone-darkspace.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-earthsong" rel="nofollow">hyperterm-earthsong</a> - A natural and calming theme for Hyper. Ported from iTerm's Earthsong theme.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-earthsong" rel="nofollow"><img src="https://camo.githubusercontent.com/f7e45e3feaac80beded40639a6a5d7f83797a2bf46b8c81a9da6a3a474a7f709/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6561727468736f6e672e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-earthsong.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyper-electron-highlighter" rel="nofollow">hyper-electron-highlighter</a> - Dark - Port of Atom One Dark syntax colors with more vibrant colors. (previously <a href="https://www.npmjs.com/package/hyperterm-electron-highlighter" rel="nofollow">hyperterm-electron-highlighter</a>)</td>
+<td><a href="https://www.npmjs.com/package/hyper-electron-highlighter" rel="nofollow"><img src="https://camo.githubusercontent.com/c2fd964d3d802fc9c0be8a23830f84c31161d97a53b7b325e22fee8df2542e05/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065722d656c656374726f6e2d686967686c6967687465722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyper-electron-highlighter.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-firewatch" rel="nofollow">hyperterm-firewatch</a> - Dark – Glowing, dark theme heavily inspired by the <a href="http://www.firewatchgame.com/" rel="nofollow">Firewatch game</a> and the <a href="https://atom.io/themes/firewatch-syntax" rel="nofollow">atom syntax theme</a> based on it.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-firewatch" rel="nofollow"><img src="https://camo.githubusercontent.com/2fb472e17bda5845145ba46214201b07cfb8a8a98457bf159696f4ec458c551f/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6669726577617463682e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-firewatch.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-gooey" rel="nofollow">hyperterm-gooey</a> - A dark theme with striking green and purple, based off atom-dark.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-gooey" rel="nofollow"><img src="https://camo.githubusercontent.com/513bed09eca7c6664e79d051d1c3d6c6b46839b620ba801c99e43f596a8c3d7e/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d676f6f65792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-gooey.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-gruvbox-dark" rel="nofollow">hyperterm-gruvbox-dark</a> - Dark - Hyper theme with retro, earthy groove colors based on the <a href="https://github.com/morhetz/gruvbox">gruvbox</a> vim color scheme.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-gruvbox-dark" rel="nofollow"><img src="https://camo.githubusercontent.com/32d7d4ec51f41e36d6ff43f3cd991f0225db6caf7ab6b7cfd962fa2954386a28/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d67727576626f782d6461726b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-gruvbox-dark.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-gruvbox" rel="nofollow">hyperterm-gruvbox</a> - Theme based on gruvbox with dark, light styles and contrast options.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-gruvbox" rel="nofollow"><img src="https://camo.githubusercontent.com/0e1750038e116ce49efe05555b49983d9ad8fecddcd17cc0be16fce37fc2c876/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d67727576626f782e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-gruvbox.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-hipster" rel="nofollow">hyperterm-hipster</a> - A hipster theme based on the hipster-syntax theme for Atom.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-hipster" rel="nofollow"><img src="https://camo.githubusercontent.com/1583c3b1373a28f435f5a302ca4b7fa5327c8fe647ac7750e5f4d45ec8f02699/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d686970737465722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-hipster.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-horizon" rel="nofollow">hyperterm-horizon</a> - Unofficial port of the VSCode theme <a href="https://github.com/jolaleye/horizon-theme-vscode">Horizon</a> to Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-horizon" rel="nofollow"><img src="https://camo.githubusercontent.com/75708508629f2dfe2aef89dd4e0d9cc2144a052e8b12b218951d74e80ba0755a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d686f72697a6f6e2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-horizon.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-hybrid" rel="nofollow">hyperterm-hybrid</a> - Dark - Beautiful theme, based on <a href="https://github.com/w0ng/vim-hybrid">vim-hybrid</a>, that combines <a href="https://github.com/chriskempson/vim-tomorrow-theme">Tomorrow-Night</a>, <a href="https://www.codecademy.com/" rel="nofollow">Codecademy</a>, <a href="https://github.com/nanotech/jellybeans.vim">Jellybeans</a>, and <a href="https://github.com/altercation/vim-colors-solarized">Solarized</a> themes together.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-hybrid" rel="nofollow"><img src="https://camo.githubusercontent.com/b06951f7096d8287335f683dd21c27584b87ecc11a22c2f28a0be508f73ede61/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6879627269642e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-hybrid.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-light-drifter" rel="nofollow">hyperterm-light-drifter</a> - A (light) Hyper theme inspired by Heart Machine's Hyper Light Drifter.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-light-drifter" rel="nofollow"><img src="https://camo.githubusercontent.com/4b1c1678ba0ca28764f470e4502552ddd8760dce092d1626d83c0b0dedc35b0a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6c696768742d647269667465722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-light-drifter.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-material-spacegray" rel="nofollow">hyperterm-material-spacegray</a> - A port of the low-contrast Material Spacegray theme.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-material-spacegray" rel="nofollow"><img src="https://camo.githubusercontent.com/3c4b897ad3f051a84f6c38041ca0ef9b25a63bda7f6ea2740a1f156fe0266772/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6d6174657269616c2d7370616365677261792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-material-spacegray.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-material" rel="nofollow">hyperterm-material</a> - Dark - Brings the famous Material Design colors scheme in Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-material" rel="nofollow"><img src="https://camo.githubusercontent.com/703211856a8be7952ff913adbec90a4af78becbb732d80b9322dde83b1eba985/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6d6174657269616c2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-material.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-mild-dark" rel="nofollow">hyperterm-mild-dark</a> - A mild dark theme for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-mild-dark" rel="nofollow"><img src="https://camo.githubusercontent.com/139a849c679af4f023ec7a96441aaccbfdbf6d75c66690bb75a841a32af0dbb7/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6d696c642d6461726b2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-mild-dark.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-monokai" rel="nofollow">hyperterm-monokai</a> - Dark - A port of the popular monokai theme. The colors are warm, relaxing and pleasing to the eyes.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-monokai" rel="nofollow"><img src="https://camo.githubusercontent.com/d745e3145e21fa53d76b8d48a7c50cefeab764acec8651a3493e43493d1dc892/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6d6f6e6f6b61692e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-monokai.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-new-moon-theme" rel="nofollow">hyperterm-new-moon-theme</a> - 🌙 The optimized dark theme for web development. Theme based on the <a href="https://github.com/taniarascia/new-moon">New Moon Syntax Theme</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-new-moon-theme" rel="nofollow"><img src="https://camo.githubusercontent.com/f6fe6d1d0e4c5bb4dc1ccc003ec8bc8bec69339c7c0050379fc2cfbcb6518d2b/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6e65772d6d6f6f6e2d7468656d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-new-moon-theme.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-oceanic-next" rel="nofollow">hyperterm-oceanic-next</a> - Dark blue theme optimised for ES2015. Ported from <a href="https://github.com/voronianski/oceanic-next-color-scheme">Oceanic Next</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-oceanic-next" rel="nofollow"><img src="https://camo.githubusercontent.com/886fe687d41ba78fabe003646f91578c457bd99878b6672b7a034458044efad2/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d6f6365616e69632d6e6578742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-oceanic-next.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-panda" rel="nofollow">hyperterm-panda</a> — Panda syntax theme a superminimal, dark Syntax Theme — Hyper port.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-panda" rel="nofollow"><img src="https://camo.githubusercontent.com/337534d1d3fbd9780845af9d1a8c38b80ea85d75117f9fb4ea67cf0c085ef931/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d70616e64612e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-panda.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-retro" rel="nofollow">hyperterm-retro</a> - A retro Hyper theme inspired by the <a href="https://github.com/Swordfish90/cool-retro-term">cool-retro-term</a> terminal emulator.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-retro" rel="nofollow"><img src="https://camo.githubusercontent.com/fd434d1f411f29badae3e22dc0efa01ac4a1602aea1bcd8380c5ba8b8a21fa51/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d726574726f2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-retro.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-sourcerer" rel="nofollow">hyperterm-sourcerer</a> - A 16-bit dark theme based on <a href="https://github.com/xero/sourcerer">xero/sourcerer</a>.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-sourcerer" rel="nofollow"><img src="https://camo.githubusercontent.com/f847838bab9464b2e01124cf37019d88290e74592667c875a733639f28b53614/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d736f757263657265722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-sourcerer.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-spacegray" rel="nofollow">hyperterm-spacegray</a> - Port of the popular Spacegray theme, optimized for terminal usage.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-spacegray" rel="nofollow"><img src="https://camo.githubusercontent.com/1e44a618d3f37632c725ae3e33fcb78b7e4dfafcb76e7c76493e09dc7d7ab7a1/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d7370616365677261792e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-spacegray.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-tomorrow-night" rel="nofollow">hyperterm-tomorrow-night</a> - Dark - Port of the popular Tomorrow Night theme.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-tomorrow-night" rel="nofollow"><img src="https://camo.githubusercontent.com/1aed00364a233382674d4673162f0d6c23a0b486c6cd9897dc6aadd7c87ef145/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d746f6d6f72726f772d6e696768742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-tomorrow-night.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-ubuntu-theme" rel="nofollow">hyperterm-ubuntu-theme</a> - Ubuntu-style theme.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-ubuntu-theme" rel="nofollow"><img src="https://camo.githubusercontent.com/efc53fe05fef31ab52be5cc21cae9ddb7a3f406ebddc9ddf70c3c96a8b94da00/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d7562756e74752d7468656d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-ubuntu-theme.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-ultrasweet" rel="nofollow">hyperterm-ultrasweet</a> - A dark theme with nebula hues for Hyper.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-ultrasweet" rel="nofollow"><img src="https://camo.githubusercontent.com/088b12544eef9574f7777cb14e274dab741f8cb256bbf7027fd1c328c6ee1d99/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d756c74726173776565742e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-ultrasweet.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-unlease" rel="nofollow">hyperterm-unlease</a> - A fresh theme for Hyper that makes you feel like there's one of those pine tree car air fresheners hanging from your terminal.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-unlease" rel="nofollow"><img src="https://camo.githubusercontent.com/95aafec7bb0923aaef2c758f68dc4553e8b394af7b7ad20b4cce5ae10ebfe660/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d756e6c656173652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-unlease.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/hyperterm-wp-theme" rel="nofollow">hyperterm-wp-theme</a> - An adaptation of the popular JetBrains Darcula Theme with support for colored tabs.</td>
+<td><a href="https://www.npmjs.com/package/hyperterm-wp-theme" rel="nofollow"><img src="https://camo.githubusercontent.com/b34e7315bd96f529f38f51977254d1d2b96cc02cb9cb93d474ced636bb5dae10/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f68797065727465726d2d77702d7468656d652e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/hyperterm-wp-theme.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/shades-of-purple-hyper" rel="nofollow">shades-of-purple-hyper</a> - Professional Hyper™ theme with hand-picked &amp; bold shades of purple. Purple can be genius.</td>
+<td><a href="https://www.npmjs.com/package/shades-of-purple-hyper" rel="nofollow"><img src="https://camo.githubusercontent.com/0ee78b22cfc5750372135ccfd199d049e571445c3adf584c1c2a42aa946feac6/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f7368616465732d6f662d707572706c652d68797065722e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/shades-of-purple-hyper.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/verminal" rel="nofollow">verminal</a> - A dark Hyper theme with beautiful vibrancy.</td>
+<td><a href="https://www.npmjs.com/package/verminal" rel="nofollow"><img src="https://camo.githubusercontent.com/463fae1eee3bf71d6f79d1b0dacb3e6edf3593520b5a8dfbc7e131222be25912/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f7665726d696e616c2e7376673f6c6162656c3d444c" alt="npm" data-canonical-src="https://img.shields.io/npm/dm/verminal.svg?label=DL" style="max-width: 100%;"></a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Know of another really awesome theme? <a href="https://github.com/bnb/awesome-hyper/issues/new">Get it on awesome-hyper!</a></p>
+<p dir="auto"><a href="#contents">⬆ Back to top</a></p>
+<div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Resources</h1><a id="user-content-resources" class="anchor" aria-label="Permalink: Resources" href="#resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://hyper.is/" rel="nofollow">Official Hyper Website</a> - The official Hyper website.</li>
+<li><a href="https://www.npmjs.com/package/hyperzsh" rel="nofollow">hyperzsh</a> - Zsh for Hyper.</li>
+<li><a href="https://www.youtube.com/watch?v=q_O-VEermsk&amp;list=PL31ehRjJCA6Ez9Y_dZWymd_LDV7Ydc_0D&amp;index=2" rel="nofollow">Extending Hyper</a> - A talk by Matthew Conlen (<a href="https://github.com/mathisonian">@mathisonian</a>) at EmpireNode 2016.</li>
+<li><a href="https://hyperthemes.matthi.coffee" rel="nofollow">Hyper Themes screenshot browser</a> by <a href="https://github.com/MatthiasWinkelmann">@MatthiasWinkelmann</a> to visually browse screenshots of Hyper themes.</li>
+<li><a href="https://carbon.now.sh/" rel="nofollow">Carbon</a> is a tool to easily create Hyper-based screenshots.</li>
+<li>Know of another Hyper resource? <a href="https://github.com/bnb/awesome-hyper/issues/new">Share the love!</a></li>
+</ul>
+<p dir="auto"><a href="#contents">⬆ Back to top</a></p>
+</article></div>

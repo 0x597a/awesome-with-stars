@@ -1,0 +1,1021 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">GitHub Cheat Sheet <a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-github-cheat-sheet-" class="anchor" aria-label="Permalink: GitHub Cheat Sheet " href="#github-cheat-sheet-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">A collection of cool hidden and not so hidden features of Git and GitHub. This cheat sheet was inspired by <a href="https://github.com/holman">Zach Holman</a>'s <a href="http://confreaks.tv/videos/aloharuby2012-git-and-github-secrets" rel="nofollow">Git and GitHub Secrets</a> talk at Aloha Ruby Conference 2012 (<a href="https://speakerdeck.com/holman/git-and-github-secrets" rel="nofollow">slides</a>) and his <a href="https://vimeo.com/72955426" rel="nofollow">More Git and GitHub Secrets</a> talk at WDCNZ 2013 (<a href="https://speakerdeck.com/holman/more-git-and-github-secrets" rel="nofollow">slides</a>).</p>
+<p dir="auto"><em>Shortlink: <a href="http://git.io/sheet" rel="nofollow"><code>http://git.io/sheet</code></a></em></p>
+<p dir="auto"><em>Read this in other languages: <a href="README.md">English</a>, <a href="README.ko.md">한국어</a>, <a href="README.ja.md">日本語</a>, <a href="README.zh-cn.md">简体中文</a>, <a href="README.zh-tw.md">正體中文</a>.</em></p>
+<p dir="auto">GitHub Cheat Sheet is sponsored by <a href="https://www.snapshotapp.io/" rel="nofollow">Snapshot: create interactive professional-quality product photos using AI</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Table of Contents</h2><a id="user-content-table-of-contents" class="anchor" aria-label="Permalink: Table of Contents" href="#table-of-contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#github">GitHub</a>
+<ul dir="auto">
+<li><a href="#ignore-whitespace">Ignore Whitespace</a></li>
+<li><a href="#adjust-tab-space">Adjust Tab Space</a></li>
+<li><a href="#commit-history-by-author">Commit History by Author</a></li>
+<li><a href="#cloning-a-repository">Cloning a Repository</a></li>
+<li><a href="#branch">Branch</a>
+<ul dir="auto">
+<li><a href="#compare-all-branches-to-another-branch">Compare all Branches to Another Branch</a></li>
+<li><a href="#comparing-branches">Comparing Branches</a></li>
+<li><a href="#compare-branches-across-forked-repositories">Compare Branches across Forked Repositories</a></li>
+</ul>
+</li>
+<li><a href="#gists">Gists</a></li>
+<li><a href="#gitio">Git.io</a></li>
+<li><a href="#keyboard-shortcuts">Keyboard Shortcuts</a></li>
+<li><a href="#line-highlighting-in-repositories">Line Highlighting in Repositories</a></li>
+<li><a href="#closing-issues-via-commit-messages">Closing Issues via Commit Messages</a></li>
+<li><a href="#cross-link-issues">Cross-Link Issues</a></li>
+<li><a href="#locking-conversations">Locking Conversations</a></li>
+<li><a href="#ci-status-on-pull-requests">CI Status on Pull Requests</a></li>
+<li><a href="#filters">Filters</a></li>
+<li><a href="#syntax-highlighting-in-markdown-files">Syntax Highlighting in Markdown Files</a></li>
+<li><a href="#emojis">Emojis</a></li>
+<li><a href="#imagesgifs">Images/GIFs</a>
+<ul dir="auto">
+<li><a href="#embedding-images-in-github-wiki">Embedding Images in GitHub Wiki</a></li>
+</ul>
+</li>
+<li><a href="#quick-quoting">Quick Quoting</a></li>
+<li><a href="#pasting-clipboard-image-to-comments">Pasting Clipboard Image to Comments</a></li>
+<li><a href="#quick-licensing">Quick Licensing</a></li>
+<li><a href="#task-lists">Task Lists</a>
+<ul dir="auto">
+<li><a href="#task-lists-in-markdown-documents">Task Lists in Markdown Documents</a></li>
+</ul>
+</li>
+<li><a href="#relative-links">Relative Links</a></li>
+<li><a href="#metadata-and-plugin-support-for-github-pages">Metadata and Plugin Support for GitHub Pages</a></li>
+<li><a href="#viewing-yaml-metadata-in-your-documents">Viewing YAML Metadata in your Documents</a></li>
+<li><a href="#rendering-tabular-data">Rendering Tabular Data</a></li>
+<li><a href="#rendering-pdf">Rendering PDF</a></li>
+<li><a href="#revert-a-pull-request">Revert a Pull Request</a></li>
+<li><a href="#diffs">Diffs</a>
+<ul dir="auto">
+<li><a href="#rendered-prose-diffs">Rendered Prose Diffs</a></li>
+<li><a href="#diffable-maps">Diffable Maps</a></li>
+<li><a href="#expanding-context-in-diffs">Expanding Context in Diffs</a></li>
+<li><a href="#diff-or-patch-of-pull-request">Diff or Patch of Pull Request</a></li>
+<li><a href="#rendering-and-diffing-images">Rendering and diffing images</a></li>
+</ul>
+</li>
+<li><a href="#hub">Hub</a></li>
+<li><a href="#contribution-guidelines">Contribution Guidelines</a>
+<ul dir="auto">
+<li><a href="#contributing-file">CONTRIBUTING file</a></li>
+<li><a href="#issue_template-file">ISSUE_TEMPLATE file</a></li>
+<li><a href="#pull_request_template-file">PULL_REQUEST_TEMPLATE file</a></li>
+</ul>
+</li>
+<li><a href="#octicons">Octicons</a></li>
+<li><a href="#github-student-developer-pack">GitHub Student Developer Pack</a></li>
+<li><a href="#github-resources">GitHub Resources</a>
+<ul dir="auto">
+<li><a href="#github-talks">GitHub Talks</a></li>
+</ul>
+</li>
+<li><a href="#ssh-keys">SSH keys</a></li>
+<li><a href="#profile-image">Profile Image</a></li>
+<li><a href="#repository-templates">Repository Templates</a></li>
+</ul>
+</li>
+<li><a href="#git">Git</a>
+<ul dir="auto">
+<li><a href="#remove-all-deleted-files-from-the-working-tree">Remove All Deleted Files from the Working Tree</a></li>
+<li><a href="#previous-branch">Previous Branch</a></li>
+<li><a href="#stripspace">Stripspace</a></li>
+<li><a href="#checking-out-pull-requests">Checking out Pull Requests</a></li>
+<li><a href="#empty-commits">Empty Commits</a></li>
+<li><a href="#styled-git-status">Styled Git Status</a></li>
+<li><a href="#styled-git-log">Styled Git Log</a></li>
+<li><a href="#git-query">Git Query</a></li>
+<li><a href="#git-grep">Git Grep</a></li>
+<li><a href="#merged-branches">Merged Branches</a></li>
+<li><a href="#fixup-and-autosquash">Fixup and Autosquash</a></li>
+<li><a href="#web-server-for-browsing-local-repositories">Web Server for Browsing Local Repositories</a></li>
+<li><a href="#git-configurations">Git Configurations</a>
+<ul dir="auto">
+<li><a href="#aliases">Aliases</a></li>
+<li><a href="#auto-correct">Auto-Correct</a></li>
+<li><a href="#color">Color</a></li>
+</ul>
+</li>
+<li><a href="#git-resources">Git Resources</a>
+<ul dir="auto">
+<li><a href="#git-books">Git Books</a></li>
+<li><a href="#git-videos">Git Videos</a></li>
+<li><a href="#git-articles">Git Articles</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">GitHub</h2><a id="user-content-github" class="anchor" aria-label="Permalink: GitHub" href="#github"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Ignore Whitespace</h3><a id="user-content-ignore-whitespace" class="anchor" aria-label="Permalink: Ignore Whitespace" href="#ignore-whitespace"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Adding <code>?w=1</code> to any diff URL will remove any changes only in whitespace, enabling you to see only the code that has changed.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/797184940defadec00393e6559b835358a863eeb/68747470733a2f2f6769746875622d696d616765732e73332e616d617a6f6e6177732e636f6d2f626c6f672f323031312f736563726574732f776869746573706163652e706e67"><img src="https://camo.githubusercontent.com/797184940defadec00393e6559b835358a863eeb/68747470733a2f2f6769746875622d696d616765732e73332e616d617a6f6e6177732e636f6d2f626c6f672f323031312f736563726574732f776869746573706163652e706e67" alt="Diff without whitespace" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/967-github-secrets"><em>Read more about GitHub secrets.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Adjust Tab Space</h3><a id="user-content-adjust-tab-space" class="anchor" aria-label="Permalink: Adjust Tab Space" href="#adjust-tab-space"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Adding <code>?ts=4</code> to a diff or file URL will display tab characters as 4 spaces wide instead of the default 8. The number after <code>ts</code> can be adjusted to suit your preference. This does not work on Gists, or raw file views, but a <a href="https://chrome.google.com/webstore/detail/tab-size-on-github/ofjbgncegkdemndciafljngjbdpfmbkn" rel="nofollow">Chrome extension</a> can automate this.</p>
+<p dir="auto">Here is a Go source file before adding <code>?ts=4</code>:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/9b9a774d2682836f3228f0f7af15412402a3256db2f7b0f80482cf4ea5347b30/687474703a2f2f692e696d6775722e636f6d2f474954314672302e706e67"><img src="https://camo.githubusercontent.com/9b9a774d2682836f3228f0f7af15412402a3256db2f7b0f80482cf4ea5347b30/687474703a2f2f692e696d6775722e636f6d2f474954314672302e706e67" alt="Before, tab space example" data-canonical-src="http://i.imgur.com/GIT1Fr0.png" style="max-width: 100%;"></a></p>
+<p dir="auto">...and this is after adding <code>?ts=4</code>:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/e8737b02cb4936cba9135a753c420a227a5c6323956dd79fe99b895126c3f243/687474703a2f2f692e696d6775722e636f6d2f3730464c3448392e706e67"><img src="https://camo.githubusercontent.com/e8737b02cb4936cba9135a753c420a227a5c6323956dd79fe99b895126c3f243/687474703a2f2f692e696d6775722e636f6d2f3730464c3448392e706e67" alt="After, tab space example" data-canonical-src="http://i.imgur.com/70FL4H9.png" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Commit History by Author</h3><a id="user-content-commit-history-by-author" class="anchor" aria-label="Permalink: Commit History by Author" href="#commit-history-by-author"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">To view all commits on a repo by author add <code>?author={user}</code> to the URL.</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/rails/rails/commits/master?author=dhh"><pre class="notranslate"><code>https://github.com/rails/rails/commits/master?author=dhh
+</code></pre></div>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/af8c5e1bfb364a6cfb38243182cf2c84eb730f7abdc928a2c2ab98fc6919e843/687474703a2f2f692e696d6775722e636f6d2f533741453239622e706e67"><img src="https://camo.githubusercontent.com/af8c5e1bfb364a6cfb38243182cf2c84eb730f7abdc928a2c2ab98fc6919e843/687474703a2f2f692e696d6775722e636f6d2f533741453239622e706e67" alt="DHH commit history" data-canonical-src="http://i.imgur.com/S7AE29b.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://help.github.com/articles/differences-between-commit-views/"><em>Read more about the differences between commits views.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Cloning a Repository</h3><a id="user-content-cloning-a-repository" class="anchor" aria-label="Permalink: Cloning a Repository" href="#cloning-a-repository"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">When cloning a repository the <code>.git</code> can be left off the end.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git clone https://github.com/tiimgreen/github-cheat-sheet"><pre>$ git clone https://github.com/tiimgreen/github-cheat-sheet</pre></div>
+<p dir="auto"><a href="http://git-scm.com/docs/git-clone" rel="nofollow"><em>Read more about the Git <code>clone</code> command.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Branch</h3><a id="user-content-branch" class="anchor" aria-label="Permalink: Branch" href="#branch"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Compare all Branches to Another Branch</h4><a id="user-content-compare-all-branches-to-another-branch" class="anchor" aria-label="Permalink: Compare all Branches to Another Branch" href="#compare-all-branches-to-another-branch"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">If you go to the repo's <a href="https://github.com/tiimgreen/github-cheat-sheet/branches">Branches</a> page, next to the Commits button:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/{user}/{repo}/branches"><pre class="notranslate"><code>https://github.com/{user}/{repo}/branches
+</code></pre></div>
+<p dir="auto">... you would see a list of all branches which are not merged into the main branch.</p>
+<p dir="auto">From here you can access the compare page or delete a branch with a click of a button.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/61301793676a12af114d82ca067f9746c852b3eb653f98d9d01834a6dd6fed3b/687474703a2f2f692e696d6775722e636f6d2f3046456533307a2e706e67"><img src="https://camo.githubusercontent.com/61301793676a12af114d82ca067f9746c852b3eb653f98d9d01834a6dd6fed3b/687474703a2f2f692e696d6775722e636f6d2f3046456533307a2e706e67" alt="Compare branches not merged into master in rails/rails repo - https://github.com/rails/rails/branches" data-canonical-src="http://i.imgur.com/0FEe30z.png" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Comparing Branches</h4><a id="user-content-comparing-branches" class="anchor" aria-label="Permalink: Comparing Branches" href="#comparing-branches"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">To use GitHub to compare branches, change the URL to look like this:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/{user}/{repo}/compare/{range}"><pre class="notranslate"><code>https://github.com/{user}/{repo}/compare/{range}
+</code></pre></div>
+<p dir="auto">where <code>{range} = master...4-1-stable</code></p>
+<p dir="auto">For example:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/rails/rails/compare/master...4-1-stable"><pre class="notranslate"><code>https://github.com/rails/rails/compare/master...4-1-stable
+</code></pre></div>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/ed3a8ab69740d88daf19ab3770db666053a50da0f03c041950e8a28b18589002/687474703a2f2f692e696d6775722e636f6d2f744952434f734b2e706e67"><img src="https://camo.githubusercontent.com/ed3a8ab69740d88daf19ab3770db666053a50da0f03c041950e8a28b18589002/687474703a2f2f692e696d6775722e636f6d2f744952434f734b2e706e67" alt="Rails branch compare example" data-canonical-src="http://i.imgur.com/tIRCOsK.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><code>{range}</code> can be changed to things like:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/rails/rails/compare/master@{1.day.ago}...master
+https://github.com/rails/rails/compare/master@{2014-10-04}...master"><pre class="notranslate"><code>https://github.com/rails/rails/compare/master@{1.day.ago}...master
+https://github.com/rails/rails/compare/master@{2014-10-04}...master
+</code></pre></div>
+<p dir="auto"><em>Here, dates are in the format <code>YYYY-MM-DD</code></em></p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/65d0ce371e64552c3d55574e24c1c99736daaafd643a14e4ec1b9161e8694893/687474703a2f2f692e696d6775722e636f6d2f3564747a45537a2e706e67"><img src="https://camo.githubusercontent.com/65d0ce371e64552c3d55574e24c1c99736daaafd643a14e4ec1b9161e8694893/687474703a2f2f692e696d6775722e636f6d2f3564747a45537a2e706e67" alt="Another compare example" data-canonical-src="http://i.imgur.com/5dtzESz.png" style="max-width: 100%;"></a></p>
+<p dir="auto">Branches can also be compared in <code>diff</code> and <code>patch</code> views:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/rails/rails/compare/master...4-1-stable.diff
+https://github.com/rails/rails/compare/master...4-1-stable.patch"><pre class="notranslate"><code>https://github.com/rails/rails/compare/master...4-1-stable.diff
+https://github.com/rails/rails/compare/master...4-1-stable.patch
+</code></pre></div>
+<p dir="auto"><a href="https://help.github.com/articles/comparing-commits-across-time/"><em>Read more about comparing commits across time.</em></a></p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Compare Branches across Forked Repositories</h4><a id="user-content-compare-branches-across-forked-repositories" class="anchor" aria-label="Permalink: Compare Branches across Forked Repositories" href="#compare-branches-across-forked-repositories"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">To use GitHub to compare branches across forked repositories, change the URL to look like this:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/{user}/{repo}/compare/{foreign-user}:{branch}...{own-branch}"><pre class="notranslate"><code>https://github.com/{user}/{repo}/compare/{foreign-user}:{branch}...{own-branch}
+</code></pre></div>
+<p dir="auto">For example:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/rails/rails/compare/byroot:master...master"><pre class="notranslate"><code>https://github.com/rails/rails/compare/byroot:master...master
+</code></pre></div>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/e3bfeacac082a0444295c637b5fc62d44cf772099a03ac07c152c941e2ddb695/687474703a2f2f692e696d6775722e636f6d2f513157367163422e706e67"><img src="https://camo.githubusercontent.com/e3bfeacac082a0444295c637b5fc62d44cf772099a03ac07c152c941e2ddb695/687474703a2f2f692e696d6775722e636f6d2f513157367163422e706e67" alt="Forked branch compare" data-canonical-src="http://i.imgur.com/Q1W6qcB.png" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Gists</h3><a id="user-content-gists" class="anchor" aria-label="Permalink: Gists" href="#gists"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://gist.github.com/">Gists</a> are an easy way to work with small bits of code without creating a fully fledged repository.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/e0dbc5391cf2beb997456417707547a355755e137a9f42e445e53bcc2c74574b/687474703a2f2f692e696d6775722e636f6d2f566b4b49314c432e706e673f31"><img src="https://camo.githubusercontent.com/e0dbc5391cf2beb997456417707547a355755e137a9f42e445e53bcc2c74574b/687474703a2f2f692e696d6775722e636f6d2f566b4b49314c432e706e673f31" alt="Gist" data-canonical-src="http://i.imgur.com/VkKI1LC.png?1" style="max-width: 100%;"></a></p>
+<p dir="auto">Add <code>.pibb</code> to the end of any Gist URL (<a href="https://gist.github.com/tiimgreen/10545817.pibb">like this</a>) in order to get the <em>HTML-only</em> version suitable for embedding in any other site.</p>
+<p dir="auto">Gists can be treated as a repository so they can be cloned like any other:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git clone https://gist.github.com/tiimgreen/10545817"><pre>$ git clone https://gist.github.com/tiimgreen/10545817</pre></div>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/f4e50ca1ba56b72963dca972c2f4611662c9bb1003365c2a81d8b311816f7957/687474703a2f2f692e696d6775722e636f6d2f4263467a6162702e706e67"><img src="https://camo.githubusercontent.com/f4e50ca1ba56b72963dca972c2f4611662c9bb1003365c2a81d8b311816f7957/687474703a2f2f692e696d6775722e636f6d2f4263467a6162702e706e67" alt="Gists" data-canonical-src="http://i.imgur.com/BcFzabp.png" style="max-width: 100%;"></a></p>
+<p dir="auto">This means you also can modify and push updates to Gists:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git commit
+$ git push
+Username for 'https://gist.github.com':
+Password for 'https://tiimgreen@gist.github.com':"><pre>$ git commit
+$ git push
+Username <span class="pl-k">for</span> <span class="pl-s"><span class="pl-pds">'</span>https://gist.github.com<span class="pl-pds">'</span></span>:
+Password <span class="pl-k">for</span> <span class="pl-s"><span class="pl-pds">'</span>https://tiimgreen@gist.github.com<span class="pl-pds">'</span></span>:</pre></div>
+<p dir="auto">However, Gists do not support directories. All files need to be added to the repository root.
+<a href="https://help.github.com/articles/creating-gists/"><em>Read more about creating Gists.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Git.io</h3><a id="user-content-gitio" class="anchor" aria-label="Permalink: Git.io" href="#gitio"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="http://git.io" rel="nofollow">Git.io</a> is a simple URL shortener for GitHub.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/45c2ac6c644be3a28c843d6e676a2bb53bae3823d14897c6bc9e0c4a5b26e451/687474703a2f2f692e696d6775722e636f6d2f364a55666263472e706e673f31"><img src="https://camo.githubusercontent.com/45c2ac6c644be3a28c843d6e676a2bb53bae3823d14897c6bc9e0c4a5b26e451/687474703a2f2f692e696d6775722e636f6d2f364a55666263472e706e673f31" alt="Git.io" data-canonical-src="http://i.imgur.com/6JUfbcG.png?1" style="max-width: 100%;"></a></p>
+<p dir="auto">You can also use it via pure HTTP using Curl:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ curl -i http://git.io -F &quot;url=https://github.com/...&quot;
+HTTP/1.1 201 Created
+Location: http://git.io/abc123
+
+$ curl -i http://git.io/abc123
+HTTP/1.1 302 Found
+Location: https://github.com/..."><pre>$ curl -i http://git.io -F <span class="pl-s"><span class="pl-pds">"</span>url=https://github.com/...<span class="pl-pds">"</span></span>
+HTTP/1.1 201 Created
+Location: http://git.io/abc123
+
+$ curl -i http://git.io/abc123
+HTTP/1.1 302 Found
+Location: https://github.com/...</pre></div>
+<p dir="auto"><a href="https://github.com/blog/985-git-io-github-url-shortener"><em>Read more about Git.io.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Keyboard Shortcuts</h3><a id="user-content-keyboard-shortcuts" class="anchor" aria-label="Permalink: Keyboard Shortcuts" href="#keyboard-shortcuts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">When on a repository page, keyboard shortcuts allow you to navigate easily.</p>
+<ul dir="auto">
+<li>Pressing <code>t</code> will bring up a file explorer.</li>
+<li>Pressing <code>w</code> will bring up the branch selector.</li>
+<li>Pressing <code>s</code> will focus the search field for the current repository. Pressing ↓ to select the “All GitHub” option changes the field to search all of GitHub.</li>
+<li>Pressing <code>l</code> will edit labels on existing Issues.</li>
+<li>Pressing <code>y</code> <strong>when looking at a file</strong> (e.g., <code>https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.md</code>) will change your URL to one which, in effect, freezes the page you are looking at. If this code changes, you will still be able to see what you saw at that current time.</li>
+</ul>
+<p dir="auto">To see all of the shortcuts for the current page press <code>?</code>:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/a1ce479b65f9ef2ffdab75d136c751deedf7be57fff5d9867233a6e44d13535a/687474703a2f2f692e696d6775722e636f6d2f79355a664e456d2e706e67"><img src="https://camo.githubusercontent.com/a1ce479b65f9ef2ffdab75d136c751deedf7be57fff5d9867233a6e44d13535a/687474703a2f2f692e696d6775722e636f6d2f79355a664e456d2e706e67" alt="Keyboard shortcuts" data-canonical-src="http://i.imgur.com/y5ZfNEm.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://help.github.com/articles/search-syntax/">Read more about search syntax you can use.</a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Line Highlighting in Repositories</h3><a id="user-content-line-highlighting-in-repositories" class="anchor" aria-label="Permalink: Line Highlighting in Repositories" href="#line-highlighting-in-repositories"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Either adding, e.g., <code>#L52</code> to the end of a code file URL or simply clicking the line number will highlight that line number.</p>
+<p dir="auto">It also works with ranges, e.g., <code>#L53-L60</code>, to select ranges, hold <code>shift</code> and click two lines:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/rails/rails/blob/master/activemodel/lib/active_model.rb#L53-L60"><pre class="notranslate"><code>https://github.com/rails/rails/blob/master/activemodel/lib/active_model.rb#L53-L60
+</code></pre></div>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/1acca94b2dfbc52e0e03282b39cd7840fc8bb35958c1cecd755709130e3bae01/687474703a2f2f692e696d6775722e636f6d2f3841686a72437a2e706e67"><img src="https://camo.githubusercontent.com/1acca94b2dfbc52e0e03282b39cd7840fc8bb35958c1cecd755709130e3bae01/687474703a2f2f692e696d6775722e636f6d2f3841686a72437a2e706e67" alt="Line Highlighting" data-canonical-src="http://i.imgur.com/8AhjrCz.png" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Closing Issues via Commit Messages</h3><a id="user-content-closing-issues-via-commit-messages" class="anchor" aria-label="Permalink: Closing Issues via Commit Messages" href="#closing-issues-via-commit-messages"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">If a particular commit fixes an issue, any of the keywords <code>fix/fixes/fixed</code>, <code>close/closes/closed</code> or <code>resolve/resolves/resolved</code>, followed by the issue number, will close the issue once it is committed to the repository's default branch.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git commit -m &quot;Fix screwup, fixes #12&quot;"><pre>$ git commit -m <span class="pl-s"><span class="pl-pds">"</span>Fix screwup, fixes #12<span class="pl-pds">"</span></span></pre></div>
+<p dir="auto">This closes the issue and references the closing commit.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/bf710e1943030b44a21f9d263270e3483b3a3f75c5e0298439c91a9874a7cab9/687474703a2f2f692e696d6775722e636f6d2f556831675a64782e706e67"><img src="https://camo.githubusercontent.com/bf710e1943030b44a21f9d263270e3483b3a3f75c5e0298439c91a9874a7cab9/687474703a2f2f692e696d6775722e636f6d2f556831675a64782e706e67" alt="Closing Repo" data-canonical-src="http://i.imgur.com/Uh1gZdx.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://help.github.com/articles/closing-issues-via-commit-messages/"><em>Read more about closing Issues via commit messages.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Cross-Link Issues</h3><a id="user-content-cross-link-issues" class="anchor" aria-label="Permalink: Cross-Link Issues" href="#cross-link-issues"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">If you want to link to another issue in the same repository, simply type hash <code>#</code> then the issue number, and it will be auto-linked.</p>
+<p dir="auto">To link to an issue in another repository, <code>{user}/{repo}#ISSUE_NUMBER</code>, e.g., <code>tiimgreen/toc#12</code>.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/447e39ab8d96b553cadc8d31799100190df230a8/68747470733a2f2f6769746875622d696d616765732e73332e616d617a6f6e6177732e636f6d2f626c6f672f323031312f736563726574732f7265666572656e6365732e706e67"><img src="https://camo.githubusercontent.com/447e39ab8d96b553cadc8d31799100190df230a8/68747470733a2f2f6769746875622d696d616765732e73332e616d617a6f6e6177732e636f6d2f626c6f672f323031312f736563726574732f7265666572656e6365732e706e67" alt="Cross-Link Issues" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Locking Conversations</h3><a id="user-content-locking-conversations" class="anchor" aria-label="Permalink: Locking Conversations" href="#locking-conversations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Pull Requests and Issues can now be locked by owners or collaborators of the repo.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://cloud.githubusercontent.com/assets/2723/3221693/bf54dd44-f00d-11e3-8eb6-bb51e825bc2c.png"><img src="https://cloud.githubusercontent.com/assets/2723/3221693/bf54dd44-f00d-11e3-8eb6-bb51e825bc2c.png" alt="Lock conversation" style="max-width: 100%;"></a></p>
+<p dir="auto">This means that users who are not collaborators on the project will no longer be able to comment.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://cloud.githubusercontent.com/assets/2723/3221775/d6e513b0-f00e-11e3-9721-2131cb37c906.png"><img src="https://cloud.githubusercontent.com/assets/2723/3221775/d6e513b0-f00e-11e3-9721-2131cb37c906.png" alt="Comments locked" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/1847-locking-conversations"><em>Read more about locking conversations.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">CI Status on Pull Requests</h3><a id="user-content-ci-status-on-pull-requests" class="anchor" aria-label="Permalink: CI Status on Pull Requests" href="#ci-status-on-pull-requests"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">If set up correctly, every time you receive a Pull Request, <a href="https://travis-ci.org/" rel="nofollow">Travis CI</a> will build that Pull Request just like it would every time you make a new commit. Read more about how to <a href="http://docs.travis-ci.com/user/getting-started/" rel="nofollow">get started with Travis CI</a>.</p>
+<p dir="auto"><a href="https://github.com/octokit/octokit.rb/pull/452" data-hovercard-type="pull_request" data-hovercard-url="/octokit/octokit.rb/pull/452/hovercard"><img src="https://cloud.githubusercontent.com/assets/1687642/2700187/3a88838c-c410-11e3-9a46-e65e2a0458cd.png" alt="Travis CI status" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/1227-commit-status-api"><em>Read more about the commit status API.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Filters</h3><a id="user-content-filters" class="anchor" aria-label="Permalink: Filters" href="#filters"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Both issues and pull requests allow filtering in the user interface.</p>
+<p dir="auto">For the Rails repo: <a href="https://github.com/rails/rails/issues">https://github.com/rails/rails/issues</a>, the following filter is built by selecting the label "activerecord":</p>
+<p dir="auto"><code>is:issue label:activerecord</code></p>
+<p dir="auto">But, you can also find all issues that are NOT labeled activerecord:</p>
+<p dir="auto"><code>is:issue -label:activerecord</code></p>
+<p dir="auto">Additionally, this also works for pull requests:</p>
+<p dir="auto"><code>is:pr -label:activerecord</code></p>
+<p dir="auto">Github has tabs for displaying open or closed issues and pull requests but you
+can also see merged pull requests.  Just put the following in the filter:</p>
+<p dir="auto"><code>is:merged</code></p>
+<p dir="auto"><a href="https://help.github.com/articles/searching-issues/"><em>Read more about searching issues.</em></a></p>
+<p dir="auto">Finally, github now allows you to filter by the Status API's status.</p>
+<p dir="auto">Pull requests with only successful statuses:</p>
+<p dir="auto"><code>status:success</code></p>
+<p dir="auto"><a href="https://github.com/blog/2014-filter-pull-requests-by-status"><em>Read more about searching on the Status API.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Syntax Highlighting in Markdown Files</h3><a id="user-content-syntax-highlighting-in-markdown-files" class="anchor" aria-label="Permalink: Syntax Highlighting in Markdown Files" href="#syntax-highlighting-in-markdown-files"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">For example, to syntax highlight Ruby code in your Markdown files write:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="```ruby
+require 'tabbit'
+table = Tabbit.new('Name', 'Email')
+table.add_row('Tim Green', 'tiimgreen@gmail.com')
+puts table.to_s
+```"><pre class="notranslate"><code>```ruby
+require 'tabbit'
+table = Tabbit.new('Name', 'Email')
+table.add_row('Tim Green', 'tiimgreen@gmail.com')
+puts table.to_s
+```
+</code></pre></div>
+<p dir="auto">This will produce:</p>
+<div class="highlight highlight-source-ruby notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="require 'tabbit'
+table = Tabbit.new('Name', 'Email')
+table.add_row('Tim Green', 'tiimgreen@gmail.com')
+puts table.to_s"><pre><span class="pl-en">require</span> <span class="pl-s">'tabbit'</span>
+<span class="pl-s1">table</span> <span class="pl-c1">=</span> <span class="pl-v">Tabbit</span><span class="pl-kos">.</span><span class="pl-en">new</span><span class="pl-kos">(</span><span class="pl-s">'Name'</span><span class="pl-kos">,</span> <span class="pl-s">'Email'</span><span class="pl-kos">)</span>
+<span class="pl-s1">table</span><span class="pl-kos">.</span><span class="pl-en">add_row</span><span class="pl-kos">(</span><span class="pl-s">'Tim Green'</span><span class="pl-kos">,</span> <span class="pl-s">'tiimgreen@gmail.com'</span><span class="pl-kos">)</span>
+<span class="pl-en">puts</span> <span class="pl-s1">table</span><span class="pl-kos">.</span><span class="pl-en">to_s</span></pre></div>
+<p dir="auto">GitHub uses <a href="https://github.com/github/linguist">Linguist</a> to perform language detection and syntax highlighting. You can find out which keywords are valid by perusing the <a href="https://github.com/github/linguist/blob/master/lib/linguist/languages.yml">languages YAML file</a>.</p>
+<p dir="auto"><a href="https://help.github.com/articles/github-flavored-markdown/"><em>Read more about GitHub Flavored Markdown.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Emojis</h3><a id="user-content-emojis" class="anchor" aria-label="Permalink: Emojis" href="#emojis"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Emojis can be added to Pull Requests, Issues, commit messages, repository descriptions, etc. using <code>:name_of_emoji:</code>.</p>
+<p dir="auto">The full list of supported Emojis on GitHub can be found at <a href="http://www.emoji-cheat-sheet.com/" rel="nofollow">emoji-cheat-sheet.com</a> or <a href="https://github.com/scotch-io/All-Github-Emoji-Icons">scotch-io/All-Github-Emoji-Icons</a>.
+A handy emoji search engine can be found at <a href="http://emoji.muan.co/" rel="nofollow">emoji.muan.co</a>.</p>
+<p dir="auto">The top 5 used Emojis on GitHub are:</p>
+<ol dir="auto">
+<li><code>:shipit:</code></li>
+<li><code>:sparkles:</code></li>
+<li><code>:-1:</code></li>
+<li><code>:+1:</code></li>
+<li><code>:clap:</code></li>
+</ol>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Images/GIFs</h3><a id="user-content-imagesgifs" class="anchor" aria-label="Permalink: Images/GIFs" href="#imagesgifs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Images and GIFs can be added to comments, READMEs etc.:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="![Alt Text](http://www.sheawong.com/wp-content/uploads/2013/08/keephatin.gif)"><pre class="notranslate"><code>![Alt Text](http://www.sheawong.com/wp-content/uploads/2013/08/keephatin.gif)
+</code></pre></div>
+<p dir="auto">Raw images from the repo can be used by calling them directly.:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="![Alt Text](https://github.com/{user}/{repo}/raw/master/path/to/image.gif)"><pre class="notranslate"><code>![Alt Text](https://github.com/{user}/{repo}/raw/master/path/to/image.gif)
+</code></pre></div>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/f4ebb5975f9d5c31b113674a17895544b1006130a7f42bea93a27c9ef099c47b/687474703a2f2f7777772e73686561776f6e672e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031332f30382f6b656570686174696e2e676966"><img src="https://camo.githubusercontent.com/f4ebb5975f9d5c31b113674a17895544b1006130a7f42bea93a27c9ef099c47b/687474703a2f2f7777772e73686561776f6e672e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031332f30382f6b656570686174696e2e676966" alt="Peter don't care" data-animated-image="" data-canonical-src="http://www.sheawong.com/wp-content/uploads/2013/08/keephatin.gif" style="max-width: 100%;"></a></p>
+<p dir="auto">All images are cached on GitHub, so if your host goes down, the image will remain available.</p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Embedding Images in GitHub Wiki</h4><a id="user-content-embedding-images-in-github-wiki" class="anchor" aria-label="Permalink: Embedding Images in GitHub Wiki" href="#embedding-images-in-github-wiki"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">There are multiple ways of embedding images in Wiki pages. There's the standard Markdown syntax (shown above). But there's also a syntax that allows things like specifying the height or width of the image:</p>
+<div class="highlight highlight-text-md notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="[[ http://www.sheawong.com/wp-content/uploads/2013/08/keephatin.gif | height = 100px ]]"><pre><span class="pl-s">[[</span> <span class="pl-corl">http://www.sheawong.com/wp-content/uploads/2013/08/keephatin.gif</span> | height = 100px <span class="pl-s">]]</span></pre></div>
+<p dir="auto">Which produces:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/7a1a39e9b441f62df07fc522d23a00ccdff4e498120d48501882d9e481e4c362/687474703a2f2f692e696d6775722e636f6d2f4a35624d6637532e706e67"><img src="https://camo.githubusercontent.com/7a1a39e9b441f62df07fc522d23a00ccdff4e498120d48501882d9e481e4c362/687474703a2f2f692e696d6775722e636f6d2f4a35624d6637532e706e67" alt="Just a screenshot" data-canonical-src="http://i.imgur.com/J5bMf7S.png" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Quick Quoting</h3><a id="user-content-quick-quoting" class="anchor" aria-label="Permalink: Quick Quoting" href="#quick-quoting"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">When on a comment thread and you want to quote something someone previously said, highlight the text and press <code>r</code>, this will copy it into your text box in the block-quote format.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/67ebf8d0fdc40c973f2e4905d4203af3bbcb33d0e44427a5afb7cbb5185f1750/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f3239363433322f3132343438332f62306661363230342d366566302d313165322d383363332d3235366333376661376162632e676966"><img src="https://camo.githubusercontent.com/67ebf8d0fdc40c973f2e4905d4203af3bbcb33d0e44427a5afb7cbb5185f1750/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f3239363433322f3132343438332f62306661363230342d366566302d313165322d383363332d3235366333376661376162632e676966" alt="Quick Quote" data-animated-image="" data-canonical-src="https://f.cloud.github.com/assets/296432/124483/b0fa6204-6ef0-11e2-83c3-256c37fa7abc.gif" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/1399-quick-quotes"><em>Read more about quick quoting.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Pasting Clipboard Image to Comments</h3><a id="user-content-pasting-clipboard-image-to-comments" class="anchor" aria-label="Permalink: Pasting Clipboard Image to Comments" href="#pasting-clipboard-image-to-comments"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><em>(Works on Chrome browsers only)</em></p>
+<p dir="auto">After taking a screenshot and adding it to the clipboard (mac: <code>cmd-ctrl-shift-4</code>), you can simply paste (<code>cmd-v / ctrl-v</code>) the image into the comment section and it will be auto-uploaded to github.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://cloud.githubusercontent.com/assets/39191/5794265/39c9b65a-9f1b-11e4-9bc7-04e41f59ea5f.png"><img src="https://cloud.githubusercontent.com/assets/39191/5794265/39c9b65a-9f1b-11e4-9bc7-04e41f59ea5f.png" alt="Pasting Clipboard Image to Comments" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://help.github.com/articles/issue-attachments/"><em>Read more about issue attachments.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Quick Licensing</h3><a id="user-content-quick-licensing" class="anchor" aria-label="Permalink: Quick Licensing" href="#quick-licensing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">When creating a repository, GitHub gives you the option of adding in a pre-made license:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/6a717ab0bff1e0857b7a670f19471dbbb1ab8e9c65e74ae1d4823ec4f48f7a86/687474703a2f2f692e696d6775722e636f6d2f4368716a3446672e706e67"><img src="https://camo.githubusercontent.com/6a717ab0bff1e0857b7a670f19471dbbb1ab8e9c65e74ae1d4823ec4f48f7a86/687474703a2f2f692e696d6775722e636f6d2f4368716a3446672e706e67" alt="License" data-canonical-src="http://i.imgur.com/Chqj4Fg.png" style="max-width: 100%;"></a></p>
+<p dir="auto">You can also add them to existing repositories by creating a new file through the web interface. When the name <code>LICENSE</code> is typed in you will get an option to use a template:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/c72f4bb9435bab29a2ed7f5e026839b58a8d1c2c919a492eb58d40c2013b5bf1/687474703a2f2f692e696d6775722e636f6d2f66546a516963742e706e67"><img src="https://camo.githubusercontent.com/c72f4bb9435bab29a2ed7f5e026839b58a8d1c2c919a492eb58d40c2013b5bf1/687474703a2f2f692e696d6775722e636f6d2f66546a516963742e706e67" alt="License" data-canonical-src="http://i.imgur.com/fTjQict.png" style="max-width: 100%;"></a></p>
+<p dir="auto">Also works for <code>.gitignore</code>.</p>
+<p dir="auto"><a href="https://help.github.com/articles/open-source-licensing/"><em>Read more about open source licensing.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Task Lists</h3><a id="user-content-task-lists" class="anchor" aria-label="Permalink: Task Lists" href="#task-lists"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">In Issues and Pull requests check boxes can be added with the following syntax (notice the space):</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="- [ ] Be awesome
+- [ ] Prepare dinner
+  - [ ] Research recipe
+  - [ ] Buy ingredients
+  - [ ] Cook recipe
+- [ ] Sleep"><pre class="notranslate"><code>- [ ] Be awesome
+- [ ] Prepare dinner
+  - [ ] Research recipe
+  - [ ] Buy ingredients
+  - [ ] Cook recipe
+- [ ] Sleep
+</code></pre></div>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/4c35adf10b5ea299e6af6ec5b35cadf01ae2a6d7162ea26feaa4d0c8023ac5ad/687474703a2f2f692e696d6775722e636f6d2f6a4a42586873592e706e67"><img src="https://camo.githubusercontent.com/4c35adf10b5ea299e6af6ec5b35cadf01ae2a6d7162ea26feaa4d0c8023ac5ad/687474703a2f2f692e696d6775722e636f6d2f6a4a42586873592e706e67" alt="Task List" data-canonical-src="http://i.imgur.com/jJBXhsY.png" style="max-width: 100%;"></a></p>
+<p dir="auto">When they are clicked, they will be updated in the pure Markdown:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="- [x] Be awesome
+- [ ] Prepare dinner
+  - [x] Research recipe
+  - [x] Buy ingredients
+  - [ ] Cook recipe
+- [ ] Sleep"><pre class="notranslate"><code>- [x] Be awesome
+- [ ] Prepare dinner
+  - [x] Research recipe
+  - [x] Buy ingredients
+  - [ ] Cook recipe
+- [ ] Sleep
+</code></pre></div>
+<p dir="auto"><a href="https://help.github.com/articles/writing-on-github/#task-lists"><em>Read more about task lists.</em></a></p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Task Lists in Markdown Documents</h4><a id="user-content-task-lists-in-markdown-documents" class="anchor" aria-label="Permalink: Task Lists in Markdown Documents" href="#task-lists-in-markdown-documents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">In full Markdown documents <strong>read-only</strong> checklists can now be added using the following syntax:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="- [ ] Mercury
+- [x] Venus
+- [x] Earth
+  - [x] Moon
+- [x] Mars
+  - [ ] Deimos
+  - [ ] Phobos"><pre class="notranslate"><code>- [ ] Mercury
+- [x] Venus
+- [x] Earth
+  - [x] Moon
+- [x] Mars
+  - [ ] Deimos
+  - [ ] Phobos
+</code></pre></div>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> Mercury</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> Venus</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> Earth
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> Moon</li>
+</ul>
+</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Completed task" checked=""> Mars
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> Deimos</li>
+<li class="task-list-item"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" aria-label="Incomplete task"> Phobos</li>
+</ul>
+</li>
+</ul>
+<p dir="auto"><a href="https://github.com/blog/1825-task-lists-in-all-markdown-documents"><em>Read more about task lists in markdown documents.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Relative Links</h3><a id="user-content-relative-links" class="anchor" aria-label="Permalink: Relative Links" href="#relative-links"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Relative links are recommended in your Markdown files when linking to internal content.</p>
+<div class="highlight highlight-text-md notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="[Link to a header](#awesome-section)
+[Link to a file](docs/readme)"><pre><span class="pl-s">[</span>Link to a header<span class="pl-s">]</span><span class="pl-s">(</span><span class="pl-corl">#awesome-section</span><span class="pl-s">)</span>
+<span class="pl-s">[</span>Link to a file<span class="pl-s">]</span><span class="pl-s">(</span><span class="pl-corl">docs/readme</span><span class="pl-s">)</span></pre></div>
+<p dir="auto">Absolute links have to be updated whenever the URL changes (e.g., repository renamed, username changed, project forked). Using relative links makes your documentation easily stand on its own.</p>
+<p dir="auto"><a href="https://help.github.com/articles/relative-links-in-readmes/"><em>Read more about relative links.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Metadata and Plugin Support for GitHub Pages</h3><a id="user-content-metadata-and-plugin-support-for-github-pages" class="anchor" aria-label="Permalink: Metadata and Plugin Support for GitHub Pages" href="#metadata-and-plugin-support-for-github-pages"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Within Jekyll pages and posts, repository information is available within the <code>site.github</code> namespace, and can be displayed, for example, using <code>{{ site.github.project_title }}</code>.</p>
+<p dir="auto">The Jemoji and jekyll-mentions plugins enable <a href="#emojis">emoji</a> and <a href="https://github.com/blog/821">@mentions</a> in your Jekyll posts and pages to work just like you'd expect when interacting with a repository on GitHub.com.</p>
+<p dir="auto"><a href="https://github.com/blog/1797-repository-metadata-and-plugin-support-for-github-pages"><em>Read more about repository metadata and plugin support for GitHub Pages.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Viewing YAML Metadata in your Documents</h3><a id="user-content-viewing-yaml-metadata-in-your-documents" class="anchor" aria-label="Permalink: Viewing YAML Metadata in your Documents" href="#viewing-yaml-metadata-in-your-documents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Many blogging websites, like <a href="http://jekyllrb.com/" rel="nofollow">Jekyll</a> with <a href="https://pages.github.com">GitHub Pages</a>, depend on some YAML-formatted metadata at the beginning of your post. GitHub will render this metadata as a horizontal table, for easier reading</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/47245aa16728e242f74a9a324ce0d24c0b916075/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f36343035302f313232383236372f65303439643063362d323761302d313165332d396464382d6131636432323539393334342e706e67"><img src="https://camo.githubusercontent.com/47245aa16728e242f74a9a324ce0d24c0b916075/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f36343035302f313232383236372f65303439643063362d323761302d313165332d396464382d6131636432323539393334342e706e67" alt="YAML metadata" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/1647-viewing-yaml-metadata-in-your-documents"><em>Read more about viewing YAML metadata in your documents.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Rendering Tabular Data</h3><a id="user-content-rendering-tabular-data" class="anchor" aria-label="Permalink: Rendering Tabular Data" href="#rendering-tabular-data"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">GitHub supports rendering tabular data in the form of <code>.csv</code> (comma-separated) and <code>.tsv</code> (tab-separated) files.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/1b6dd0157ffb45d9939abf14233a0cb13b3b4dfe/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f3238323735392f3937363436322f33323038336463652d303638642d313165332d393262322d3566323863313061353035392e706e67"><img src="https://camo.githubusercontent.com/1b6dd0157ffb45d9939abf14233a0cb13b3b4dfe/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f3238323735392f3937363436322f33323038336463652d303638642d313165332d393262322d3566323863313061353035392e706e67" alt="Tabular data" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/1601-see-your-csvs"><em>Read more about rendering tabular data.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Rendering PDF</h3><a id="user-content-rendering-pdf" class="anchor" aria-label="Permalink: Rendering PDF" href="#rendering-pdf"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">GitHub supports rendering PDF:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://cloud.githubusercontent.com/assets/1000669/7492902/f8493160-f42e-11e4-8cea-1cb4f02757e7.png"><img src="https://cloud.githubusercontent.com/assets/1000669/7492902/f8493160-f42e-11e4-8cea-1cb4f02757e7.png" alt="PDF" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/1974-pdf-viewing"><em>Read more about rendering PDF.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Revert a Pull Request</h3><a id="user-content-revert-a-pull-request" class="anchor" aria-label="Permalink: Revert a Pull Request" href="#revert-a-pull-request"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">After a pull request is merged, you may find it does not help anything or it was a bad decision to merge the pull request.</p>
+<p dir="auto">You can revert it by clicking the <strong>Revert</strong> button on the right side of a commit in the pull request page to create a pull request with reverted changes to this specific pull request.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/0d3350caf2bb1cba53123ffeafc00ca702b1b164/68747470733a2f2f6769746875622d696d616765732e73332e616d617a6f6e6177732e636f6d2f68656c702f70756c6c5f72657175657374732f7265766572742d70756c6c2d726571756573742d6c696e6b2e706e67"><img src="https://camo.githubusercontent.com/0d3350caf2bb1cba53123ffeafc00ca702b1b164/68747470733a2f2f6769746875622d696d616765732e73332e616d617a6f6e6177732e636f6d2f68656c702f70756c6c5f72657175657374732f7265766572742d70756c6c2d726571756573742d6c696e6b2e706e67" alt="Revert button" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/1857-introducing-the-revert-button"><em>Read more about reverting pull requests</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Diffs</h3><a id="user-content-diffs" class="anchor" aria-label="Permalink: Diffs" href="#diffs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Rendered Prose Diffs</h4><a id="user-content-rendered-prose-diffs" class="anchor" aria-label="Permalink: Rendered Prose Diffs" href="#rendered-prose-diffs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Commits and pull requests, including rendered documents supported by GitHub (e.g., Markdown), feature <em>source</em> and <em>rendered</em> views.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/0d21c26eae210400ec346c46fcd18e30121e7d130dbde4d156d27a8b188f28b9/68747470733a2f2f6769746875622d696d616765732e73332e616d617a6f6e6177732e636f6d2f68656c702f7265706f7369746f72792f72656e64657265645f70726f73655f646966662e706e67"><img src="https://camo.githubusercontent.com/0d21c26eae210400ec346c46fcd18e30121e7d130dbde4d156d27a8b188f28b9/68747470733a2f2f6769746875622d696d616765732e73332e616d617a6f6e6177732e636f6d2f68656c702f7265706f7369746f72792f72656e64657265645f70726f73655f646966662e706e67" alt="Source / Rendered view" data-canonical-src="https://github-images.s3.amazonaws.com/help/repository/rendered_prose_diff.png" style="max-width: 100%;"></a></p>
+<p dir="auto">Click the "rendered" button to see the changes as they'll appear in the rendered document. Rendered prose view is handy when you're adding, removing, and editing text:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/4853f4a87a55d6b3011f5a379ab97ae14787bf0fc1555e9b176942a130f74073/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f31373731352f323030333035362f33393937656462342d383632622d313165332d393062652d3565393538366564656364372e706e67"><img src="https://camo.githubusercontent.com/4853f4a87a55d6b3011f5a379ab97ae14787bf0fc1555e9b176942a130f74073/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f31373731352f323030333035362f33393937656462342d383632622d313165332d393062652d3565393538366564656364372e706e67" alt="Rendered Prose Diffs" data-canonical-src="https://f.cloud.github.com/assets/17715/2003056/3997edb4-862b-11e3-90be-5e9586edecd7.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/1784-rendered-prose-diffs"><em>Read more about rendered prose diffs.</em></a></p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Diffable Maps</h4><a id="user-content-diffable-maps" class="anchor" aria-label="Permalink: Diffable Maps" href="#diffable-maps"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Any time you view a commit or pull request on GitHub that includes geodata, GitHub will render a visual representation of what was changed.</p>
+<p dir="auto"><a href="https://github.com/benbalter/congressional-districts/commit/2233c76ca5bb059582d796f053775d8859198ec5"><img src="https://camo.githubusercontent.com/8e20a780c2cf0fd570b0910706a28ae8d1714442afcf3a1eeeea495cfddcd2d2/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f3238323735392f323039303636302f36336632653435612d386539372d313165332d396438622d6434633830373862303034652e676966" alt="Diffable Maps" data-animated-image="" data-canonical-src="https://f.cloud.github.com/assets/282759/2090660/63f2e45a-8e97-11e3-9d8b-d4c8078b004e.gif" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/1772-diffable-more-customizable-maps"><em>Read more about diffable maps.</em></a></p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Expanding Context in Diffs</h4><a id="user-content-expanding-context-in-diffs" class="anchor" aria-label="Permalink: Expanding Context in Diffs" href="#expanding-context-in-diffs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Using the <em>unfold</em> button in the gutter of a diff, you can reveal additional lines of context with a click. You can keep clicking <em>unfold</em> until you've revealed the whole file, and the feature is available anywhere GitHub renders diffs.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/16ca94f4ab7697e702d6f461f4c9888587174a7a24007d9becd159e88834924d/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f32323633352f313631303533392f38363363316636342d353538342d313165332d383262662d3135316234303661323732662e676966"><img src="https://camo.githubusercontent.com/16ca94f4ab7697e702d6f461f4c9888587174a7a24007d9becd159e88834924d/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f32323633352f313631303533392f38363363316636342d353538342d313165332d383262662d3135316234303661323732662e676966" alt="Expanding Context in Diffs" data-animated-image="" data-canonical-src="https://f.cloud.github.com/assets/22635/1610539/863c1f64-5584-11e3-82bf-151b406a272f.gif" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/1705-expanding-context-in-diffs"><em>Read more about expanding context in diffs.</em></a></p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Diff or Patch of Pull Request</h4><a id="user-content-diff-or-patch-of-pull-request" class="anchor" aria-label="Permalink: Diff or Patch of Pull Request" href="#diff-or-patch-of-pull-request"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">You can get the diff of a Pull Request by adding a <code>.diff</code> or <code>.patch</code>
+extension to the end of the URL. For example:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/tiimgreen/github-cheat-sheet/pull/15
+https://github.com/tiimgreen/github-cheat-sheet/pull/15.diff
+https://github.com/tiimgreen/github-cheat-sheet/pull/15.patch"><pre class="notranslate"><code>https://github.com/tiimgreen/github-cheat-sheet/pull/15
+https://github.com/tiimgreen/github-cheat-sheet/pull/15.diff
+https://github.com/tiimgreen/github-cheat-sheet/pull/15.patch
+</code></pre></div>
+<p dir="auto">The <code>.diff</code> extension would give you this in plain text:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="diff --git a/README.md b/README.md
+index 88fcf69..8614873 100644
+--- a/README.md
++++ b/README.md
+@@ -28,6 +28,7 @@ All the hidden and not hidden features of Git and GitHub. This cheat sheet was i
+ - [Merged Branches](#merged-branches)
+ - [Quick Licensing](#quick-licensing)
+ - [TODO Lists](#todo-lists)
++- [Relative Links](#relative-links)
+ - [.gitconfig Recommendations](#gitconfig-recommendations)
+     - [Aliases](#aliases)
+     - [Auto-correct](#auto-correct)
+@@ -381,6 +382,19 @@ When they are clicked, they will be updated in the pure Markdown:
+ - [ ] Sleep
+
+(...)"><pre class="notranslate"><code>diff --git a/README.md b/README.md
+index 88fcf69..8614873 100644
+--- a/README.md
++++ b/README.md
+@@ -28,6 +28,7 @@ All the hidden and not hidden features of Git and GitHub. This cheat sheet was i
+ - [Merged Branches](#merged-branches)
+ - [Quick Licensing](#quick-licensing)
+ - [TODO Lists](#todo-lists)
++- [Relative Links](#relative-links)
+ - [.gitconfig Recommendations](#gitconfig-recommendations)
+     - [Aliases](#aliases)
+     - [Auto-correct](#auto-correct)
+@@ -381,6 +382,19 @@ When they are clicked, they will be updated in the pure Markdown:
+ - [ ] Sleep
+
+(...)
+</code></pre></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Rendering and diffing images</h4><a id="user-content-rendering-and-diffing-images" class="anchor" aria-label="Permalink: Rendering and diffing images" href="#rendering-and-diffing-images"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">GitHub can display several common image formats, including PNG, JPG, GIF, and PSD. In addition, there are several ways to compare differences between versions of those image formats.</p>
+<p dir="auto"><a href="https://github.com/blog/1845-psd-viewing-diffing"><img src="https://cloud.githubusercontent.com/assets/2546/3165594/55f2798a-eb56-11e3-92e7-b79ad791a697.gif" alt="Diffable PSD" data-animated-image="" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://help.github.com/articles/rendering-and-diffing-images/"><em>Read more about rendering and diffing images.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Hub</h3><a id="user-content-hub" class="anchor" aria-label="Permalink: Hub" href="#hub"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://github.com/github/hub">Hub</a> is a command line Git wrapper that gives you extra features and commands that make working with GitHub easier.</p>
+<p dir="auto">This allows you to do things like:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ hub clone tiimgreen/toc"><pre>$ hub clone tiimgreen/toc</pre></div>
+<p dir="auto"><a href="https://github.com/github/hub#commands"><em>Check out some more cool commands Hub has to offer.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Contribution Guidelines</h3><a id="user-content-contribution-guidelines" class="anchor" aria-label="Permalink: Contribution Guidelines" href="#contribution-guidelines"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">GitHub supports adding 3 different files which help users contribute to your project.
+These files can either be placed in the root of your repository or a <code>.github</code> directory under the root.</p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">CONTRIBUTING File</h4><a id="user-content-contributing-file" class="anchor" aria-label="Permalink: CONTRIBUTING File" href="#contributing-file"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Adding a <code>CONTRIBUTING</code> or <code>CONTRIBUTING.md</code> file to either the root of your repository or a <code>.github</code> directory will add a link to your file when a contributor creates an Issue or opens a Pull Request.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/71995d6b0e620a9ef1ded00a04498241c69dd1bf/68747470733a2f2f6769746875622d696d616765732e73332e616d617a6f6e6177732e636f6d2f736b697463682f6973737565732d32303132303931332d3136323533392e6a7067"><img src="https://camo.githubusercontent.com/71995d6b0e620a9ef1ded00a04498241c69dd1bf/68747470733a2f2f6769746875622d696d616765732e73332e616d617a6f6e6177732e636f6d2f736b697463682f6973737565732d32303132303931332d3136323533392e6a7067" alt="Contributing Guidelines" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.com/blog/1184-contributing-guidelines"><em>Read more about contributing guidelines.</em></a></p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">ISSUE_TEMPLATE file</h4><a id="user-content-issue_template-file" class="anchor" aria-label="Permalink: ISSUE_TEMPLATE file" href="#issue_template-file"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">You can define a template for all new issues opened in your project. The content of this file will pre-populate the new issue box when users create new issues. Add an <code>ISSUE_TEMPLATE</code> or <code>ISSUE_TEMPLATE.md</code> file to either the root of your repository or a <code>.github</code> directory.</p>
+<p dir="auto"><a href="https://github.com/blog/2111-issue-and-pull-request-templates"><em>Read more about issue templates.</em></a></p>
+<p dir="auto"><a href="https://www.talater.com/open-source-templates/" rel="nofollow">Issue template file generator</a></p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://cloud.githubusercontent.com/assets/25792/13120859/733479fe-d564-11e5-8a1f-a03f95072f7a.png"><img src="https://cloud.githubusercontent.com/assets/25792/13120859/733479fe-d564-11e5-8a1f-a03f95072f7a.png" alt="GitHub Issue template" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">PULL_REQUEST_TEMPLATE file</h4><a id="user-content-pull_request_template-file" class="anchor" aria-label="Permalink: PULL_REQUEST_TEMPLATE file" href="#pull_request_template-file"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">You can define a template for all new pull requests opened in your project. The content of this file will pre-populate the text area when users create pull requests. Add a <code>PULL_REQUEST_TEMPLATE</code> or <code>PULL_REQUEST_TEMPLATE.md</code> file to either the root of your repository or a <code>.github</code> directory.</p>
+<p dir="auto"><a href="https://github.com/blog/2111-issue-and-pull-request-templates"><em>Read more about pull request templates.</em></a></p>
+<p dir="auto"><a href="https://www.talater.com/open-source-templates/" rel="nofollow">Pull request template file generator</a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Octicons</h3><a id="user-content-octicons" class="anchor" aria-label="Permalink: Octicons" href="#octicons"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">GitHubs icons (Octicons) have now been open sourced.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/57f59c61e4cc92ccef486514c933727888f7c65e21783077726cf51b7bf93e1e/68747470733a2f2f6f672e6769746875622e636f6d2f6f637469636f6e732f6f637469636f6e734031323030783633302e706e67"><img src="https://camo.githubusercontent.com/57f59c61e4cc92ccef486514c933727888f7c65e21783077726cf51b7bf93e1e/68747470733a2f2f6f672e6769746875622e636f6d2f6f637469636f6e732f6f637469636f6e734031323030783633302e706e67" alt="Octicons" data-canonical-src="https://og.github.com/octicons/octicons@1200x630.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://octicons.github.com"><em>Read more about GitHub's Octicons</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">GitHub Student Developer Pack</h3><a id="user-content-github-student-developer-pack" class="anchor" aria-label="Permalink: GitHub Student Developer Pack" href="#github-student-developer-pack"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">If you are a student you will be eligible for the GitHub Student Developer Pack. This gives you free credit, free trials and early access to software that will help you when developing.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/c08446df0d533962d15fd1ff189cf114686884e3fef000dec0de6fc2f5019180/687474703a2f2f692e696d6775722e636f6d2f397275334b34332e706e67"><img src="https://camo.githubusercontent.com/c08446df0d533962d15fd1ff189cf114686884e3fef000dec0de6fc2f5019180/687474703a2f2f692e696d6775722e636f6d2f397275334b34332e706e67" alt="GitHub Student Developer Pack" data-canonical-src="http://i.imgur.com/9ru3K43.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://education.github.com/pack"><em>Read more about GitHub's Student Developer Pack</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">GitHub Resources</h3><a id="user-content-github-resources" class="anchor" aria-label="Permalink: GitHub Resources" href="#github-resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub Explore</td>
+<td><a href="https://github.com/explore">https://github.com/explore</a></td>
+</tr>
+<tr>
+<td>GitHub Blog</td>
+<td><a href="https://github.com/blog">https://github.com/blog</a></td>
+</tr>
+<tr>
+<td>GitHub Help</td>
+<td><a href="https://help.github.com/">https://help.github.com/</a></td>
+</tr>
+<tr>
+<td>GitHub Training</td>
+<td><a href="https://training.github.com/">https://training.github.com/</a></td>
+</tr>
+<tr>
+<td>GitHub Developer</td>
+<td><a href="https://developer.github.com/">https://developer.github.com/</a></td>
+</tr>
+<tr>
+<td>Github Education (Free Micro Account and other stuff for students)</td>
+<td><a href="https://education.github.com/">https://education.github.com/</a></td>
+</tr>
+<tr>
+<td>GitHub Best Practices</td>
+<td><a href="https://www.datree.io/resources/github-best-practices" rel="nofollow">Best Practices List</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">GitHub Talks</h4><a id="user-content-github-talks" class="anchor" aria-label="Permalink: GitHub Talks" href="#github-talks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How GitHub Uses GitHub to Build GitHub</td>
+<td><a href="https://www.youtube.com/watch?v=qyz3jkOBbQY" rel="nofollow">https://www.youtube.com/watch?v=qyz3jkOBbQY</a></td>
+</tr>
+<tr>
+<td>Introduction to Git with Scott Chacon of GitHub</td>
+<td><a href="https://www.youtube.com/watch?v=ZDR433b0HJY" rel="nofollow">https://www.youtube.com/watch?v=ZDR433b0HJY</a></td>
+</tr>
+<tr>
+<td>How GitHub No Longer Works</td>
+<td><a href="https://www.youtube.com/watch?v=gXD1ITW7iZI" rel="nofollow">https://www.youtube.com/watch?v=gXD1ITW7iZI</a></td>
+</tr>
+<tr>
+<td>Git and GitHub Secrets</td>
+<td><a href="https://www.youtube.com/watch?v=Foz9yvMkvlA" rel="nofollow">https://www.youtube.com/watch?v=Foz9yvMkvlA</a></td>
+</tr>
+<tr>
+<td>More Git and GitHub Secrets</td>
+<td><a href="https://www.youtube.com/watch?v=p50xsL-iVgU" rel="nofollow">https://www.youtube.com/watch?v=p50xsL-iVgU</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">SSH keys</h3><a id="user-content-ssh-keys" class="anchor" aria-label="Permalink: SSH keys" href="#ssh-keys"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">You can get a list of public ssh keys in plain text format by visiting:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/{user}.keys"><pre class="notranslate"><code>https://github.com/{user}.keys
+</code></pre></div>
+<p dir="auto">e.g. <a href="https://github.com/tiimgreen.keys">https://github.com/tiimgreen.keys</a></p>
+<p dir="auto"><a href="https://changelog.com/github-exposes-public-ssh-keys-for-its-users/" rel="nofollow"><em>Read more about accessing public ssh keys.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Profile Image</h3><a id="user-content-profile-image" class="anchor" aria-label="Permalink: Profile Image" href="#profile-image"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">You can get a user's profile image by visiting:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="https://github.com/{user}.png"><pre class="notranslate"><code>https://github.com/{user}.png
+</code></pre></div>
+<p dir="auto">e.g. <a href="https://github.com/tiimgreen.png">https://github.com/tiimgreen.png</a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Repository Templates</h3><a id="user-content-repository-templates" class="anchor" aria-label="Permalink: Repository Templates" href="#repository-templates"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">You can enable templating on your repository which allows anyone to copy the directory structure and files, allowing them to instantly use the files (e.g. for a tutorial or if writing boilerplate code). This can be enabled in the settings of your repository.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/f8ea2e6474dd3ba0d910e998db32255a064848f3c5a2675546cf5a4043f3d554/68747470733a2f2f692e706f7374696d672e63632f68474372566d39462f54656d706c6174652e676966"><img src="https://camo.githubusercontent.com/f8ea2e6474dd3ba0d910e998db32255a064848f3c5a2675546cf5a4043f3d554/68747470733a2f2f692e706f7374696d672e63632f68474372566d39462f54656d706c6174652e676966" alt="Convert" data-animated-image="" data-canonical-src="https://i.postimg.cc/hGCrVm9F/Template.gif" style="max-width: 100%;"></a></p>
+<p dir="auto">Changing to a template repository will give a new URL endpoint which can be shared and instantly allows users to use your repository as a template. Alternatively, they can go to your repository and click the 'Use as template' button.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/b3ccbf86e45cf0698b7fb92ad9090ddf6d69d7e70a72559115f52a718831c340/68747470733a2f2f692e706f7374696d672e63632f4c38504b434878302f4e65772d54656d706c6174652e676966"><img src="https://camo.githubusercontent.com/b3ccbf86e45cf0698b7fb92ad9090ddf6d69d7e70a72559115f52a718831c340/68747470733a2f2f692e706f7374696d672e63632f4c38504b434878302f4e65772d54656d706c6174652e676966" alt="Template" data-animated-image="" data-canonical-src="https://i.postimg.cc/L8PKCHx0/New-Template.gif" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://github.blog/2019-06-06-generate-new-repositories-with-repository-templates/" rel="nofollow"><em>Read more about using repositories as templates</em></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Git</h2><a id="user-content-git" class="anchor" aria-label="Permalink: Git" href="#git"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Remove All Deleted Files from the Working Tree</h3><a id="user-content-remove-all-deleted-files-from-the-working-tree" class="anchor" aria-label="Permalink: Remove All Deleted Files from the Working Tree" href="#remove-all-deleted-files-from-the-working-tree"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">When you delete a lot of files using <code>/bin/rm</code> you can use the following command to remove them from the working tree and from the index, eliminating the need to remove each one individually:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git rm $(git ls-files -d)"><pre>$ git rm <span class="pl-s"><span class="pl-pds">$(</span>git ls-files -d<span class="pl-pds">)</span></span></pre></div>
+<p dir="auto">For example:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git status
+On branch master
+Changes not staged for commit:
+	deleted:    a
+	deleted:    c
+
+$ git rm $(git ls-files -d)
+rm 'a'
+rm 'c'
+
+$ git status
+On branch master
+Changes to be committed:
+	deleted:    a
+	deleted:    c"><pre>$ git status
+On branch master
+Changes not staged <span class="pl-k">for</span> commit:
+	deleted:    a
+	deleted:    c
+
+$ git rm <span class="pl-s"><span class="pl-pds">$(</span>git ls-files -d<span class="pl-pds">)</span></span>
+rm <span class="pl-s"><span class="pl-pds">'</span>a<span class="pl-pds">'</span></span>
+rm <span class="pl-s"><span class="pl-pds">'</span>c<span class="pl-pds">'</span></span>
+
+$ git status
+On branch master
+Changes to be committed:
+	deleted:    a
+	deleted:    c</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Previous Branch</h3><a id="user-content-previous-branch" class="anchor" aria-label="Permalink: Previous Branch" href="#previous-branch"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">To move to the previous branch in Git:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git checkout -
+# Switched to branch 'master'
+
+$ git checkout -
+# Switched to branch 'next'
+
+$ git checkout -
+# Switched to branch 'master'"><pre>$ git checkout -
+<span class="pl-c"><span class="pl-c">#</span> Switched to branch 'master'</span>
+
+$ git checkout -
+<span class="pl-c"><span class="pl-c">#</span> Switched to branch 'next'</span>
+
+$ git checkout -
+<span class="pl-c"><span class="pl-c">#</span> Switched to branch 'master'</span></pre></div>
+<p dir="auto"><a href="http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging" rel="nofollow"><em>Read more about Git branching.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Stripspace</h3><a id="user-content-stripspace" class="anchor" aria-label="Permalink: Stripspace" href="#stripspace"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Git Stripspace:</p>
+<ul dir="auto">
+<li>Strips trailing whitespace</li>
+<li>Collapses newlines</li>
+<li>Adds newline to end of file</li>
+</ul>
+<p dir="auto">A file must be passed when calling the command, e.g.:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git stripspace &lt; README.md"><pre>$ git stripspace <span class="pl-k">&lt;</span> README.md</pre></div>
+<p dir="auto"><a href="http://git-scm.com/docs/git-stripspace" rel="nofollow"><em>Read more about the Git <code>stripspace</code> command.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Checking out Pull Requests</h3><a id="user-content-checking-out-pull-requests" class="anchor" aria-label="Permalink: Checking out Pull Requests" href="#checking-out-pull-requests"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Pull Requests are special branches on the GitHub repository which can be retrieved locally in several ways:</p>
+<p dir="auto">Retrieve a specific Pull Request and store it temporarily in <code>FETCH_HEAD</code> for quickly <code>diff</code>-ing or <code>merge</code>-ing:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git fetch origin refs/pull/[PR-Number]/head"><pre>$ git fetch origin refs/pull/[PR-Number]/head</pre></div>
+<p dir="auto">Acquire all Pull Request branches as local remote branches by refspec:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git fetch origin '+refs/pull/*/head:refs/remotes/origin/pr/*'"><pre>$ git fetch origin <span class="pl-s"><span class="pl-pds">'</span>+refs/pull/*/head:refs/remotes/origin/pr/*<span class="pl-pds">'</span></span></pre></div>
+<p dir="auto">Or setup the remote to fetch Pull Requests automatically by adding these corresponding lines in your repository's <code>.git/config</code>:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="[remote &quot;origin&quot;]
+    fetch = +refs/heads/*:refs/remotes/origin/*
+    url = git@github.com:tiimgreen/github-cheat-sheet.git"><pre class="notranslate"><code>[remote "origin"]
+    fetch = +refs/heads/*:refs/remotes/origin/*
+    url = git@github.com:tiimgreen/github-cheat-sheet.git
+</code></pre></div>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="[remote &quot;origin&quot;]
+    fetch = +refs/heads/*:refs/remotes/origin/*
+    url = git@github.com:tiimgreen/github-cheat-sheet.git
+    fetch = +refs/pull/*/head:refs/remotes/origin/pr/*"><pre class="notranslate"><code>[remote "origin"]
+    fetch = +refs/heads/*:refs/remotes/origin/*
+    url = git@github.com:tiimgreen/github-cheat-sheet.git
+    fetch = +refs/pull/*/head:refs/remotes/origin/pr/*
+</code></pre></div>
+<p dir="auto">For Fork-based Pull Request contributions, it's useful to <code>checkout</code> a remote branch representing the Pull Request and create a local branch from it:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git checkout pr/42 pr-42"><pre>$ git checkout pr/42 pr-42</pre></div>
+<p dir="auto">Or should you work on more repositories, you can globally configure fetching pull requests in the global git config instead.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="git config --global --add remote.origin.fetch &quot;+refs/pull/*/head:refs/remotes/origin/pr/*&quot;"><pre>git config --global --add remote.origin.fetch <span class="pl-s"><span class="pl-pds">"</span>+refs/pull/*/head:refs/remotes/origin/pr/*<span class="pl-pds">"</span></span></pre></div>
+<p dir="auto">This way, you can use the following short commands in all your repositories:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="git fetch origin"><pre>git fetch origin</pre></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="git checkout pr/42"><pre>git checkout pr/42</pre></div>
+<p dir="auto"><a href="https://help.github.com/articles/checking-out-pull-requests-locally/"><em>Read more about checking out pull requests locally.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Empty Commits</h3><a id="user-content-empty-commits" class="anchor" aria-label="Permalink: Empty Commits" href="#empty-commits"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Commits can be pushed with no code changes by adding <code>--allow-empty</code>:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git commit -m &quot;Big-ass commit&quot; --allow-empty"><pre>$ git commit -m <span class="pl-s"><span class="pl-pds">"</span>Big-ass commit<span class="pl-pds">"</span></span> --allow-empty</pre></div>
+<p dir="auto">Some use-cases for this (that make sense), include:</p>
+<ul dir="auto">
+<li>Annotating the start of a new bulk of work or a new feature.</li>
+<li>Documenting when you make changes to the project that aren't code related.</li>
+<li>Communicating with people using your repository.</li>
+<li>The first commit of a repository: <code>git commit -m "Initial commit" --allow-empty</code>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Styled Git Status</h3><a id="user-content-styled-git-status" class="anchor" aria-label="Permalink: Styled Git Status" href="#styled-git-status"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Running:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git status"><pre>$ git status</pre></div>
+<p dir="auto">produces:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/c78c6d70fb0375484a613b4ae8942b9870fe8ae59e76b7f2cbc89e14f28c3408/687474703a2f2f692e696d6775722e636f6d2f716a50797658622e706e67"><img src="https://camo.githubusercontent.com/c78c6d70fb0375484a613b4ae8942b9870fe8ae59e76b7f2cbc89e14f28c3408/687474703a2f2f692e696d6775722e636f6d2f716a50797658622e706e67" alt="git status" data-canonical-src="http://i.imgur.com/qjPyvXb.png" style="max-width: 100%;"></a></p>
+<p dir="auto">By adding <code>-sb</code>:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git status -sb"><pre>$ git status -sb</pre></div>
+<p dir="auto">this is produced:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/095c65f73ff8ab31e45f3a7084b6fa17b9219d19eee9da64e351ed7b4ff2edfa/687474703a2f2f692e696d6775722e636f6d2f4b304f59336e6d2e706e67"><img src="https://camo.githubusercontent.com/095c65f73ff8ab31e45f3a7084b6fa17b9219d19eee9da64e351ed7b4ff2edfa/687474703a2f2f692e696d6775722e636f6d2f4b304f59336e6d2e706e67" alt="git status -sb" data-canonical-src="http://i.imgur.com/K0OY3nm.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="http://git-scm.com/docs/git-status" rel="nofollow"><em>Read more about the Git <code>status</code> command.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Styled Git Log</h3><a id="user-content-styled-git-log" class="anchor" aria-label="Permalink: Styled Git Log" href="#styled-git-log"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Running:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git log --all --graph --pretty=format:'%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%cr) %C(bold blue)&lt;%an&gt;%Creset' --abbrev-commit --date=relative"><pre>$ git log --all --graph --pretty=format:<span class="pl-s"><span class="pl-pds">'</span>%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%cr) %C(bold blue)&lt;%an&gt;%Creset<span class="pl-pds">'</span></span> --abbrev-commit --date=relative</pre></div>
+<p dir="auto">produces:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/6cb8f4a0a64d6c75c76dbe4217773b8cdadb3f0867808172605a9e8d914b0b5d/687474703a2f2f692e696d6775722e636f6d2f3538654f746b572e706e67"><img src="https://camo.githubusercontent.com/6cb8f4a0a64d6c75c76dbe4217773b8cdadb3f0867808172605a9e8d914b0b5d/687474703a2f2f692e696d6775722e636f6d2f3538654f746b572e706e67" alt="git log --all --graph --pretty=format:'%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%cr) %C(bold blue)&lt;%an&gt;%Creset' --abbrev-commit --date=relative" data-canonical-src="http://i.imgur.com/58eOtkW.png" style="max-width: 100%;"></a></p>
+<p dir="auto">Credit to <a href="http://stackoverflow.com/users/88355/palesz" rel="nofollow">Palesz</a></p>
+<p dir="auto"><em>This can be aliased using the instructions found <a href="https://github.com/tiimgreen/github-cheat-sheet#aliases">here</a>.</em></p>
+<p dir="auto"><a href="http://git-scm.com/docs/git-log" rel="nofollow"><em>Read more about the Git <code>log</code> command.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Git Query</h3><a id="user-content-git-query" class="anchor" aria-label="Permalink: Git Query" href="#git-query"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">A Git query allows you to search all your previous commit messages and find the most recent one matching the query.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git show :/query"><pre>$ git show :/query</pre></div>
+<p dir="auto">where <code>query</code> (case-sensitive) is the term you want to search, this then finds the last one and gives details on the lines that were changed.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git show :/typo"><pre>$ git show :/typo</pre></div>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/44f330056cf301855441e2075ec0fc6bcdc7d8436288be1e3854a24c30d15169/687474703a2f2f692e696d6775722e636f6d2f69636147694e742e706e67"><img src="https://camo.githubusercontent.com/44f330056cf301855441e2075ec0fc6bcdc7d8436288be1e3854a24c30d15169/687474703a2f2f692e696d6775722e636f6d2f69636147694e742e706e67" alt="git show :/query" data-canonical-src="http://i.imgur.com/icaGiNt.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><em>Press <code>q</code> to quit.</em></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Git Grep</h3><a id="user-content-git-grep" class="anchor" aria-label="Permalink: Git Grep" href="#git-grep"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Git Grep will return a list of lines matching a pattern.</p>
+<p dir="auto">Running:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git grep aliases"><pre>$ git grep aliases</pre></div>
+<p dir="auto">will show all the files containing the string <em>aliases</em>.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/be4a31a0229cbd4289df7e78033592b20438931738c4463697fa2128545b1c2a/687474703a2f2f692e696d6775722e636f6d2f444c327a7051392e706e67"><img src="https://camo.githubusercontent.com/be4a31a0229cbd4289df7e78033592b20438931738c4463697fa2128545b1c2a/687474703a2f2f692e696d6775722e636f6d2f444c327a7051392e706e67" alt="git grep aliases" data-canonical-src="http://i.imgur.com/DL2zpQ9.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><em>Press <code>q</code> to quit.</em></p>
+<p dir="auto">You can also use multiple flags for more advanced search. For example:</p>
+<ul dir="auto">
+<li><code>-e</code> The next parameter is the pattern (e.g., regex)</li>
+<li><code>--and</code>, <code>--or</code> and <code>--not</code> Combine multiple patterns.</li>
+</ul>
+<p dir="auto">Use it like this:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content=" $ git grep -e pattern --and -e anotherpattern"><pre> $ git grep -e pattern --and -e anotherpattern</pre></div>
+<p dir="auto"><a href="http://git-scm.com/docs/git-grep" rel="nofollow"><em>Read more about the Git <code>grep</code> command.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Merged Branches</h3><a id="user-content-merged-branches" class="anchor" aria-label="Permalink: Merged Branches" href="#merged-branches"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Running:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git branch --merged"><pre>$ git branch --merged</pre></div>
+<p dir="auto">will give you a list of all branches that have been merged into your current branch.</p>
+<p dir="auto">Conversely:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git branch --no-merged"><pre>$ git branch --no-merged</pre></div>
+<p dir="auto">will give you a list of branches that have not been merged into your current branch.</p>
+<p dir="auto"><a href="http://git-scm.com/docs/git-branch" rel="nofollow"><em>Read more about the Git <code>branch</code> command.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Fixup and Autosquash</h3><a id="user-content-fixup-and-autosquash" class="anchor" aria-label="Permalink: Fixup and Autosquash" href="#fixup-and-autosquash"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">If there is something wrong with a previous commit (can be one or more from HEAD), for example <code>abcde</code>, run the following command after you've amended the problem:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git commit --fixup=abcde
+$ git rebase abcde^ --autosquash -i"><pre>$ git commit --fixup=abcde
+$ git rebase abcde^ --autosquash -i</pre></div>
+<p dir="auto"><a href="http://git-scm.com/docs/git-commit" rel="nofollow"><em>Read more about the Git <code>commit</code> command.</em></a>
+<a href="http://git-scm.com/docs/git-rebase" rel="nofollow"><em>Read more about the Git <code>rebase</code> command.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Web Server for Browsing Local Repositories</h3><a id="user-content-web-server-for-browsing-local-repositories" class="anchor" aria-label="Permalink: Web Server for Browsing Local Repositories" href="#web-server-for-browsing-local-repositories"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Use the Git <code>instaweb</code> command to instantly browse your working repository in <code>gitweb</code>. This command is a simple script to set up <code>gitweb</code> and a web server for browsing the local repository.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git instaweb"><pre>$ git instaweb</pre></div>
+<p dir="auto">opens:</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/551e5b3234c1eebd2ca06e3312cc002ce56ae1724a7f42b776d6a0d17504c307/687474703a2f2f692e696d6775722e636f6d2f4478656b6d71632e706e67"><img src="https://camo.githubusercontent.com/551e5b3234c1eebd2ca06e3312cc002ce56ae1724a7f42b776d6a0d17504c307/687474703a2f2f692e696d6775722e636f6d2f4478656b6d71632e706e67" alt="Git instaweb" data-canonical-src="http://i.imgur.com/Dxekmqc.png" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="http://git-scm.com/docs/git-instaweb" rel="nofollow"><em>Read more about the Git <code>instaweb</code> command.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Git Configurations</h3><a id="user-content-git-configurations" class="anchor" aria-label="Permalink: Git Configurations" href="#git-configurations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Your <code>.gitconfig</code> file contains all your Git configurations.</p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Aliases</h4><a id="user-content-aliases" class="anchor" aria-label="Permalink: Aliases" href="#aliases"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Aliases are helpers that let you define your own git calls. For example you could set <code>git a</code> to run <code>git add --all</code>.</p>
+<p dir="auto">To add an alias, either navigate to <code>~/.gitconfig</code> and fill it out in the following format:</p>
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="[alias]
+  co = checkout
+  cm = commit
+  p = push
+  # Show verbose output about tags, branches or remotes
+  tags = tag -l
+  branches = branch -a
+  remotes = remote -v"><pre class="notranslate"><code>[alias]
+  co = checkout
+  cm = commit
+  p = push
+  # Show verbose output about tags, branches or remotes
+  tags = tag -l
+  branches = branch -a
+  remotes = remote -v
+</code></pre></div>
+<p dir="auto">...or type in the command-line:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git config --global alias.new_alias git_function"><pre>$ git config --global alias.new_alias git_function</pre></div>
+<p dir="auto">For example:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git config --global alias.cm commit"><pre>$ git config --global alias.cm commit</pre></div>
+<p dir="auto">For an alias with multiple functions use quotes:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git config --global alias.ac 'add -A . &amp;&amp; commit'"><pre>$ git config --global alias.ac <span class="pl-s"><span class="pl-pds">'</span>add -A . &amp;&amp; commit<span class="pl-pds">'</span></span></pre></div>
+<p dir="auto">Some useful aliases include:</p>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Alias</th>
+<th>Command</th>
+<th>What to Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>git cm</code></td>
+<td><code>git commit</code></td>
+<td><code>git config --global alias.cm commit</code></td>
+</tr>
+<tr>
+<td><code>git co</code></td>
+<td><code>git checkout</code></td>
+<td><code>git config --global alias.co checkout</code></td>
+</tr>
+<tr>
+<td><code>git ac</code></td>
+<td><code>git add . -A</code> <code>git commit</code></td>
+<td><code>git config --global alias.ac '!git add -A &amp;&amp; git commit'</code></td>
+</tr>
+<tr>
+<td><code>git st</code></td>
+<td><code>git status -sb</code></td>
+<td><code>git config --global alias.st 'status -sb'</code></td>
+</tr>
+<tr>
+<td><code>git tags</code></td>
+<td><code>git tag -l</code></td>
+<td><code>git config --global alias.tags 'tag -l'</code></td>
+</tr>
+<tr>
+<td><code>git branches</code></td>
+<td><code>git branch -a</code></td>
+<td><code>git config --global alias.branches 'branch -a'</code></td>
+</tr>
+<tr>
+<td><code>git cleanup</code></td>
+<td><code>git branch --merged | grep -v '*' | xargs git branch -d</code></td>
+<td><code>git config --global alias.cleanup "!git branch --merged | grep -v '*' | xargs git branch -d"</code></td>
+</tr>
+<tr>
+<td><code>git remotes</code></td>
+<td><code>git remote -v</code></td>
+<td><code>git config --global alias.remotes 'remote -v'</code></td>
+</tr>
+<tr>
+<td><code>git lg</code></td>
+<td><code>git log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)&lt;%an&gt;%Creset' --abbrev-commit --</code></td>
+<td><code>git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)&lt;%an&gt;%Creset' --abbrev-commit --"</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><em>Some Aliases are taken from <a href="https://github.com/mathiasbynens">@mathiasbynens</a> dotfiles: <a href="https://github.com/mathiasbynens/dotfiles/blob/master/.gitconfig">https://github.com/mathiasbynens/dotfiles/blob/master/.gitconfig</a></em></p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Auto-Correct</h4><a id="user-content-auto-correct" class="anchor" aria-label="Permalink: Auto-Correct" href="#auto-correct"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Git gives suggestions for misspelled commands and if auto-correct is enabled the command can be fixed and executed automatically. Auto-correct is enabled by specifying an integer which is the delay in tenths of a second before git will run the corrected command. Zero is the default value where no correcting will take place, and a negative value will run the corrected command with no delay.</p>
+<p dir="auto">For example, if you type <code>git comit</code> you will get this:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git comit -m &quot;Message&quot;
+# git: 'comit' is not a git command. See 'git --help'.
+
+# Did you mean this?
+#   commit"><pre>$ git comit -m <span class="pl-s"><span class="pl-pds">"</span>Message<span class="pl-pds">"</span></span>
+<span class="pl-c"><span class="pl-c">#</span> git: 'comit' is not a git command. See 'git --help'.</span>
+
+<span class="pl-c"><span class="pl-c">#</span> Did you mean this?</span>
+<span class="pl-c"><span class="pl-c">#</span>   commit</span></pre></div>
+<p dir="auto">Auto-correct can be enabled like this (with a 1.5 second delay):</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git config --global help.autocorrect 15"><pre>$ git config --global help.autocorrect 15</pre></div>
+<p dir="auto">So now the command <code>git comit</code> will be auto-corrected to <code>git commit</code> like this:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git comit -m &quot;Message&quot;
+# WARNING: You called a Git command named 'comit', which does not exist.
+# Continuing under the assumption that you meant 'commit'
+# in 1.5 seconds automatically..."><pre>$ git comit -m <span class="pl-s"><span class="pl-pds">"</span>Message<span class="pl-pds">"</span></span>
+<span class="pl-c"><span class="pl-c">#</span> WARNING: You called a Git command named 'comit', which does not exist.</span>
+<span class="pl-c"><span class="pl-c">#</span> Continuing under the assumption that you meant 'commit'</span>
+<span class="pl-c"><span class="pl-c">#</span> in 1.5 seconds automatically...</span></pre></div>
+<p dir="auto">The delay before git will rerun the command is so the user has time to abort.</p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Color</h4><a id="user-content-color" class="anchor" aria-label="Permalink: Color" href="#color"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">To add more color to your Git output:</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="$ git config --global color.ui 1"><pre>$ git config --global color.ui 1</pre></div>
+<p dir="auto"><a href="http://git-scm.com/docs/git-config" rel="nofollow"><em>Read more about the Git <code>config</code> command.</em></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Git Resources</h3><a id="user-content-git-resources" class="anchor" aria-label="Permalink: Git Resources" href="#git-resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Official Git Site</td>
+<td><a href="http://git-scm.com/" rel="nofollow">http://git-scm.com/</a></td>
+</tr>
+<tr>
+<td>Official Git Video Tutorials</td>
+<td><a href="http://git-scm.com/videos" rel="nofollow">http://git-scm.com/videos</a></td>
+</tr>
+<tr>
+<td>Code School Try Git</td>
+<td><a href="http://try.github.com/">http://try.github.com/</a></td>
+</tr>
+<tr>
+<td>Introductory Reference &amp; Tutorial for Git</td>
+<td><a href="http://gitref.org/" rel="nofollow">http://gitref.org/</a></td>
+</tr>
+<tr>
+<td>Official Git Tutorial</td>
+<td><a href="http://git-scm.com/docs/gittutorial" rel="nofollow">http://git-scm.com/docs/gittutorial</a></td>
+</tr>
+<tr>
+<td>Everyday Git</td>
+<td><a href="http://git-scm.com/docs/everyday" rel="nofollow">http://git-scm.com/docs/everyday</a></td>
+</tr>
+<tr>
+<td>Git Immersion</td>
+<td><a href="http://gitimmersion.com/" rel="nofollow">http://gitimmersion.com/</a></td>
+</tr>
+<tr>
+<td>Git God</td>
+<td><a href="https://github.com/gorosgobe/git-god">https://github.com/gorosgobe/git-god</a></td>
+</tr>
+<tr>
+<td>Git for Computer Scientists</td>
+<td><a href="http://eagain.net/articles/git-for-computer-scientists/" rel="nofollow">http://eagain.net/articles/git-for-computer-scientists/</a></td>
+</tr>
+<tr>
+<td>Git Magic</td>
+<td><a href="http://www-cs-students.stanford.edu/~blynn/gitmagic/" rel="nofollow">http://www-cs-students.stanford.edu/~blynn/gitmagic/</a></td>
+</tr>
+<tr>
+<td>Git Visualization Playground</td>
+<td><a href="http://onlywei.github.io/explain-git-with-d3/#freeplay" rel="nofollow">http://onlywei.github.io/explain-git-with-d3/#freeplay</a></td>
+</tr>
+<tr>
+<td>Learn Git Branching</td>
+<td><a href="http://pcottle.github.io/learnGitBranching/" rel="nofollow">http://pcottle.github.io/learnGitBranching/</a></td>
+</tr>
+<tr>
+<td>A collection of useful .gitignore templates</td>
+<td><a href="https://github.com/github/gitignore">https://github.com/github/gitignore</a></td>
+</tr>
+<tr>
+<td>Unixorn's git-extra-commands collection of git scripts</td>
+<td><a href="https://github.com/unixorn/git-extra-commands">https://github.com/unixorn/git-extra-commands</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Git Books</h4><a id="user-content-git-books" class="anchor" aria-label="Permalink: Git Books" href="#git-books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pragmatic Version Control Using Git</td>
+<td><a href="https://pragprog.com/titles/tsgit/pragmatic-version-control-using-git" rel="nofollow">https://pragprog.com/titles/tsgit/pragmatic-version-control-using-git</a></td>
+</tr>
+<tr>
+<td>Pro Git</td>
+<td><a href="http://git-scm.com/book" rel="nofollow">http://git-scm.com/book</a></td>
+</tr>
+<tr>
+<td>Git Internals PluralSight</td>
+<td><a href="https://github.com/pluralsight/git-internals-pdf">https://github.com/pluralsight/git-internals-pdf</a></td>
+</tr>
+<tr>
+<td>Git in the Trenches</td>
+<td><a href="http://cbx33.github.io/gitt/" rel="nofollow">http://cbx33.github.io/gitt/</a></td>
+</tr>
+<tr>
+<td>Version Control with Git</td>
+<td><a href="http://www.amazon.com/Version-Control-Git-collaborative-development/dp/1449316387" rel="nofollow">http://www.amazon.com/Version-Control-Git-collaborative-development/dp/1449316387</a></td>
+</tr>
+<tr>
+<td>Pragmatic Guide to Git</td>
+<td><a href="https://pragprog.com/titles/pg_git/pragmatic-guide-to-git" rel="nofollow">https://pragprog.com/titles/pg_git/pragmatic-guide-to-git</a></td>
+</tr>
+<tr>
+<td>Git: Version Control for Everyone</td>
+<td><a href="https://www.packtpub.com/application-development/git-version-control-everyone" rel="nofollow">https://www.packtpub.com/application-development/git-version-control-everyone</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Git Videos</h4><a id="user-content-git-videos" class="anchor" aria-label="Permalink: Git Videos" href="#git-videos"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Linus Torvalds on Git</td>
+<td><a href="https://www.youtube.com/watch?v=4XpnKHJAok8" rel="nofollow">https://www.youtube.com/watch?v=4XpnKHJAok8</a></td>
+</tr>
+<tr>
+<td>Introduction to Git with Scott Chacon</td>
+<td><a href="https://www.youtube.com/watch?v=ZDR433b0HJY" rel="nofollow">https://www.youtube.com/watch?v=ZDR433b0HJY</a></td>
+</tr>
+<tr>
+<td>Git From the Bits Up</td>
+<td><a href="https://www.youtube.com/watch?v=MYP56QJpDr4" rel="nofollow">https://www.youtube.com/watch?v=MYP56QJpDr4</a></td>
+</tr>
+<tr>
+<td>Graphs, Hashes, and Compression, Oh My!</td>
+<td><a href="https://www.youtube.com/watch?v=ig5E8CcdM9g" rel="nofollow">https://www.youtube.com/watch?v=ig5E8CcdM9g</a></td>
+</tr>
+<tr>
+<td>GitHub Training &amp; Guides</td>
+<td><a href="https://www.youtube.com/watch?list=PLg7s6cbtAD15G8lNyoaYDuKZSKyJrgwB-&amp;v=FyfwLX4HAxM" rel="nofollow">https://www.youtube.com/watch?list=PLg7s6cbtAD15G8lNyoaYDuKZSKyJrgwB-&amp;v=FyfwLX4HAxM</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Git Articles</h4><a id="user-content-git-articles" class="anchor" aria-label="Permalink: Git Articles" href="#git-articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<markdown-accessiblity-table><table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub Flow</td>
+<td><a href="http://scottchacon.com/2011/08/31/github-flow.html" rel="nofollow">http://scottchacon.com/2011/08/31/github-flow.html</a></td>
+</tr>
+<tr>
+<td>Migrating to Git Large File Storate (Git LFS)</td>
+<td><a href="http://vooban.com/en/tips-articles-geek-stuff/migrating-to-git-lfs-for-developing-deep-learning-applications-with-large-files/" rel="nofollow">http://vooban.com/en/tips-articles-geek-stuff/migrating-to-git-lfs-for-developing-deep-learning-applications-with-large-files/</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+</article></div>

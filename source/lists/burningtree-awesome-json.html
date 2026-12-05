@@ -1,0 +1,540 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome JSON <a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/2fd7fd677d603549f49cc56c1f9cf251ffcb921576c7396a5d2e738aa5384e26/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f73696e647265736f726875732f617765736f6d6540643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-json-" class="anchor" aria-label="Permalink: Awesome JSON " href="#awesome-json-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">A curated list of awesome JSON libraries and resources.</p>
+<p dir="auto">Inspired by the <a href="https://github.com/sindresorhus/awesome">awesome</a> list.</p>
+<p dir="auto"><a href="https://github.com/burningtree/awesome-json/actions/workflows/links.yml"><img src="https://github.com/burningtree/awesome-json/actions/workflows/links.yml/badge.svg" alt="Links" style="max-width: 100%;"></a></p>
+<hr>
+<ul dir="auto">
+<li><a href="#awesome-json">Awesome JSON</a>
+<ul dir="auto">
+<li><a href="#applications">Applications</a></li>
+<li><a href="#binary-serialization">Binary Serialization</a></li>
+<li><a href="#browser-extensions">Browser Extensions</a></li>
+<li><a href="#command-line-tools">Command-line tools</a></li>
+<li><a href="#databases">Databases</a></li>
+<li><a href="#datasets">Datasets</a></li>
+<li><a href="#data-modeling">Data modeling</a></li>
+<li><a href="#data-generation">Data generation</a></li>
+<li><a href="#differencing">Differencing</a></li>
+<li><a href="#editors">Editors</a></li>
+<li><a href="#format-extensions">Format Extensions</a></li>
+<li><a href="#frontend-components">Frontend components</a></li>
+<li><a href="#libraries">Libraries</a></li>
+<li><a href="#linters">Linters</a></li>
+<li><a href="#online-tools">Online tools</a></li>
+<li><a href="#schema-specifications">Schema Specifications</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#supersets">Supersets</a></li>
+<li><a href="#related-formats">Related formats</a></li>
+<li><a href="#resources">Resources</a></li>
+<li><a href="#templates">Templates</a></li>
+<li><a href="#testing">Testing</a></li>
+<li><a href="#text-editor-plugins">Text Editor Plugins</a></li>
+<li><a href="#transformations">Transformations</a></li>
+<li><a href="#tutorials">Tutorials</a></li>
+<li><a href="#queries">Queries</a></li>
+<li><a href="#json-schema-frontend-components">JSON Schema Frontend components</a></li>
+<li><a href="#json-schema-tools">JSON Schema Tools</a></li>
+<li><a href="#json-schema-resources">JSON Schema Resources</a></li>
+<li><a href="#json-schema-validators">JSON Schema Validators</a></li>
+<li><a href="#contribute">Contribute</a></li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Applications</h2><a id="user-content-applications" class="anchor" aria-label="Permalink: Applications" href="#applications"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://dadroit.com" rel="nofollow">Dadroit JSON Viewer</a> - Very fast JSON Viewer, supporting huge (multi gigabytes) files, JSON log (JSON-Lines and ndjson).</li>
+</ul>
+<p dir="auto"><strong>OS X</strong></p>
+<ul dir="auto">
+<li><a href="https://stevespringett.com/free-tools/json-design-studio/" rel="nofollow">JSON Design Studio</a> - Professional schema authoring environment.</li>
+<li><a href="https://github.com/youknowone/VisualJSON">Visual JSON</a> - simple JSON pretty-viewer for Mac OS X. (inactive)</li>
+<li><a href="https://github.com/Ahmed-Ali/JSONExport">JSONExport</a> - convert a object to a class of one of the currently supported languages.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Binary Serialization</h2><a id="user-content-binary-serialization" class="anchor" aria-label="Permalink: Binary Serialization" href="#binary-serialization"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://bsonspec.org/" rel="nofollow">BSON</a> - Binary JSON.</li>
+<li><a href="https://msgpack.org/" rel="nofollow">MessagePack</a> - An extremely efficient object serialization library.</li>
+<li><a href="https://ubjson.org/" rel="nofollow">UBJSON</a> - The universally compatible format specification for binary JSON.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7049" rel="nofollow">CBOR</a> - Concise Binary Object Representation.</li>
+<li><a href="https://github.com/dcodeIO/PSON">PSON</a> - Protocol JSON, super efficient binary serialization format.</li>
+<li><a href="https://www.jsonbinpack.org" rel="nofollow">JSON BinPack</a> - Space-efficient binary JSON serialization format based on JSON Schema.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Browser Extensions</h2><a id="user-content-browser-extensions" class="anchor" aria-label="Permalink: Browser Extensions" href="#browser-extensions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>Chrome</strong></p>
+<ul dir="auto">
+<li><a href="https://chromewebstore.google.com/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa" rel="nofollow">JSON Formatter</a> (<a href="https://github.com/callumlocke/json-formatter">github</a>) - Makes JSON easy to read. Open source.</li>
+<li><a href="https://chromewebstore.google.com/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh" rel="nofollow">JSON Viewer</a> (<a href="https://github.com/tulios/json-viewer">github</a>) - It is a Chrome extension for printing JSON and JSONP.</li>
+<li><a href="https://chromewebstore.google.com/detail/json-finder/flhdcaebggmmpnnaljiajhihdfconkbj" rel="nofollow">JSON Finder</a> (<a href="https://github.com/rapee/jsonfinder">github</a>) - Browse like you do it in Finder.</li>
+<li><a href="https://chromewebstore.google.com/detail/json-viewer-pro/eifflpmocdbdmepbjaopkkhbfmdgijcc" rel="nofollow">JSON Viewer Pro</a> (<a href="https://github.com/rbrahul/Awesome-JSON-Viewer">github</a> - An open source Chrome extension for browsing JSON with syntax highlighting and folding, or as a visual graph.</li>
+<li><a href="https://chromewebstore.google.com/detail/json-manipulator-json-to/pcakbljjigdafljigcpbmjllkbhlncjg" rel="nofollow">Discoverable JSON</a> (<a href="https://github.com/noitcudni/discoverable-json">github</a>) - Gron inspired Extension. Convert a JSON document into javascript expressions. Comes with filter, remove, find-and-replace capabilities.</li>
+</ul>
+<p dir="auto"><strong>Firefox</strong></p>
+<ul dir="auto">
+<li><a href="https://addons.mozilla.org/en-US/firefox/addon/jsonview/" rel="nofollow">JSONView</a> (<a href="https://github.com/bhollis/jsonview">github</a>) - View JSON documents in the browser.</li>
+</ul>
+<p dir="auto"><strong>Safari</strong></p>
+<ul dir="auto">
+<li><a href="https://apps.apple.com/us/story/id1377753262?id=com.acrogenesis.jsonace-56Q494QF3LL" rel="nofollow">JSONAce</a> (<a href="https://github.com/acrogenesis/JSONAce">github</a>) - Formats &amp; syntax highlights JSON viewed inside of the web browser using the ACE editor.</li>
+<li><a href="https://apps.apple.com/us/story/id1377753262?id=com.acrogenesis.jsonview-56Q494QF3L" rel="nofollow">JSONView</a> (<a href="https://github.com/acrogenesis/jsonview-safari">github</a>) - A port of the JSONView Firefox extension that formats and syntax highlights JSON viewed inside of the browser</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Command-line tools</h2><a id="user-content-command-line-tools" class="anchor" aria-label="Permalink: Command-line tools" href="#command-line-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/multiprocessio/dsq">dsq</a> - Tool for running SQL queries against JSON, CSV, Excel, Parquet, and more.</li>
+<li><a href="https://github.com/antonmedv/fx">fx</a> - A interactive terminal tool.</li>
+<li><a href="https://github.com/jpmens/jo">jo</a> - A small utility to create JSON objects</li>
+<li><a href="https://github.com/pantuza/jsoncat">jsoncat</a> - Pretty-print Json in terminal with colors and adjusting tabs size.</li>
+<li><a href="https://github.com/jqlang/jq">jq</a> - A lightweight and flexible command-line JSON processor.
+<ul dir="auto">
+<li><a href="https://github.com/01mf02/jaq">jaq</a> - A jq clone focussed on correctness, speed, and simplicity. Written in Rust.</li>
+<li><a href="https://github.com/itchyny/gojq">gojq</a> - Pure Go implementation of jq. A bit faster and more portable.</li>
+</ul>
+</li>
+<li><a href="https://github.com/vesper-astrena/jsonkit">JSONKit</a> - Swiss Army knife: format, validate, query via dot-notation, diff, flatten, convert to CSV, and stats. Zero dependencies, Python 3.10+.</li>
+<li><a href="https://github.com/kunalsin9h/livejq">livejq</a> - An alternative <code>jq</code> implementation in rust for continuous parsing without crashing on invalid JSON</li>
+<li><a href="http://trentm.com/json/" rel="nofollow">json</a> - A "json" command for massaging JSON on your Unix command line.</li>
+<li><a href="https://github.com/cosmo-ray/json-search">json-search</a> - A small tool to search for objects/values in json files.</li>
+<li><a href="https://web.archive.org/web/20240206155217/http://kmkeen.com/jshon/" rel="nofollow">jshon</a> - A parser designed for maximum convenience within the shell.</li>
+<li><a href="http://jdp.github.io/jarg/" rel="nofollow">jarg</a> - Shorthand JSON and form encoding syntax in the shell.</li>
+<li><a href="https://github.com/micha/jsawk">jsawk</a> - Like awk, but for JSON.</li>
+<li><a href="https://github.com/decryptus/json-dotenv">json-dotenv</a> - Manipulate and extract envfiles in json format.</li>
+<li><a href="https://github.com/tomnomnom/gron">gron</a> - Convert a JSON file into discrete assignments that are greppable.</li>
+<li><a href="https://github.com/simeji/jid">jid</a> - Incremental Digger. Drill down JSON interactively by using filtering queries like jq.</li>
+<li><a href="https://github.com/fiatjaf/jiq">jiq</a> - It's <code>jid</code> with <code>jq</code>. You can drill down interactively by using <code>jq</code> filtering queries.</li>
+<li><a href="https://github.com/maxzender/jv">jv</a> - jv (for jsonviewer) helps you view your JSON.</li>
+<li><a href="https://github.com/chrisdone/jl">jl</a> - Functional sed for JSON.</li>
+<li><a href="https://github.com/ohler55/ojg">oj</a> - A fast and flexible command line JSON processor.</li>
+<li><a href="https://github.com/ShellShoccar-jpn/Parsrs">Parsrs</a> - CSV, XML, and data text parsers and generators written in pure POSIX shellscript. Includes <code>parsrj.sh</code> and <code>makrj.sh</code>.</li>
+<li><a href="https://github.com/saulpw/visidata">visidata</a> - A terminal spreadsheet-like tool for interactively exploring data.</li>
+<li><a href="https://github.com/kellyjonbrazil/jc">jc</a> - Converts the output of many CLI tools, file-types, and common strings into JSON</li>
+<li><a href="https://github.com/logdyhq/logdy-core">logdy</a> - jq, tail, less, grep and awk merged together and available in a clean web UI.</li>
+<li><a href="https://github.com/rxzzh/jsonskim">jsonskim</a> - Extract structure by collapsing arrays and truncating strings. LLM-ready output.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Databases</h2><a id="user-content-databases" class="anchor" aria-label="Permalink: Databases" href="#databases"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.mongodb.com/" rel="nofollow">MongoDB</a> - an open-source document database, and the leading NoSQL database.</li>
+<li><a href="https://rethinkdb.com/" rel="nofollow">RethinkDB</a> - An open-source distributed document database with a pleasant and powerful query language.</li>
+<li><a href="https://github.com/Softmotions/ejdb">EJDB</a> - Embedded JSON Database engine published under MIT license. (C)</li>
+<li><a href="https://github.com/typicode/lowdb">lowdb</a> - Flat file database built on lodash API. (Javascript)</li>
+<li><a href="https://github.com/brianleroux/lawnchair">Lawnchair</a> - A lightweight clientside document store. (Javascript)</li>
+<li><a href="https://github.com/konsultaner/jsonOdm">JSON ODM</a> - Object document mapper for JavaScript to use on the server or in the browser. (Javascript)</li>
+<li><a href="https://github.com/typicode/json-server">JSON Server</a> - Get a full fake REST API with zero coding in less than 30 seconds.</li>
+<li><a href="https://github.com/Kinto/kinto">Kinto</a> - A lightweight JSON storage service with synchronisation and sharing abilities.</li>
+<li><a href="https://couchdb.apache.org/" rel="nofollow">CouchDB</a> - Seamless multi-master sync, that scales from Big Data to Mobile, with an Intuitive HTTP/JSON API and designed for Reliability.</li>
+<li><a href="https://github.com/pubkey/rxdb">RxDB</a> - Event-driven JSON-Database with JSON-Schema, mango-Query and CouchDB-sync. (Javascript)</li>
+<li><a href="https://github.com/nodesocket/jsonlite">JSONlite</a> - A simple, self-contained, serverless, zero-configuration, json document store. (Bash)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Datasets</h2><a id="user-content-datasets" class="anchor" aria-label="Permalink: Datasets" href="#datasets"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://country.io/data/" rel="nofollow">country.io</a> - Various country related datasets, as JSON inc currency, country codes, names and more</li>
+<li><a href="https://github.com/mledoze/countries">countries</a> - World countries.</li>
+<li><a href="https://mtgjson.com/" rel="nofollow">MTG JSON</a> - Up to date Magic the Gathering card data.</li>
+<li><a href="https://hearthstonejson.com/" rel="nofollow">Heartstone JSON</a> - Up to date Hearthstone card data.</li>
+<li><a href="https://peric.github.io/GetCountries/" rel="nofollow">getCountries()</a> - Generator for custom Countries data.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Data modeling</h2><a id="user-content-data-modeling" class="anchor" aria-label="Permalink: Data modeling" href="#data-modeling"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/jsonmodel/jsonmodel">JSONModel</a> - Magical Data Modelling Framework. (Objective-C)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Data generation</h2><a id="user-content-data-generation" class="anchor" aria-label="Permalink: Data generation" href="#data-generation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/cameronhunter/jsonymize">jsonymize</a> - Reads data from standard input, anonymizes, then writes to standard output.</li>
+<li><a href="https://github.com/webpro/dyson">dyson</a> - Server for dynamic, fake JSON. (node.js)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Differencing</h2><a id="user-content-differencing" class="anchor" aria-label="Permalink: Differencing" href="#differencing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://jsonpatch.com/" rel="nofollow">JSONPatch</a> - A format for describing changes to a document.</li>
+<li><a href="https://github.com/Starcounter-Jack/JSON-Patch">JSON-Patch</a> - Lean and mean Javascript implementation of the JSON-Patch standard (RFC 6902). (Javascript)</li>
+<li><a href="https://github.com/cujojs/jiff">jiff</a> - JSON Patch and diff based on rfc6902. (Javascript)</li>
+<li><a href="https://github.com/mikemccabe/json-patch-php">json-patch-php</a> - implementation of JSON-patch (IETF RFC 6902) (PHP)</li>
+<li><a href="https://github.com/paldepind/dffptch">dffptch</a> - A micro library for diffing and patching using a compact diff format. (Javascript)</li>
+<li><a href="https://github.com/benjamine/jsondiffpatch">jsondiffpatch</a> - Diff &amp; patch for JavaScript objects. (Javascript)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Editors</h2><a id="user-content-editors" class="anchor" aria-label="Permalink: Editors" href="#editors"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://frontaid.io/" rel="nofollow">FrontAid CMS</a> - Content Management System that supports arbitrary data model structures.</li>
+<li><a href="https://jsontable.app/" rel="nofollow">JSON table editor</a> - Display JSON array as table, provides search, filtering and edition features. It supports large files of multiple gigabytes. (Rust).</li>
+<li><a href="http://mb21.github.io/JSONedit/" rel="nofollow">JSONEdit</a> - User friendly, visual editor built as an AngularJS directive.</li>
+<li><a href="https://jsoncrack.com/" rel="nofollow">JSON Crack</a> - Display your JSON as a graph</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Format Extensions</h2><a id="user-content-format-extensions" class="anchor" aria-label="Permalink: Format Extensions" href="#format-extensions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://geojson.org/" rel="nofollow">GeoJSON</a> - A geospatial data interchange format.</li>
+<li><a href="https://json-ld.org/" rel="nofollow">JSON-LD</a> - A lightweight Linked Data format.</li>
+<li><a href="https://www.jsonrpc.org/" rel="nofollow">JSON-RPC</a> - A stateless, light-weight remote procedure call (RPC) protocol.</li>
+<li><a href="https://en.wikipedia.org/wiki/JSONP" rel="nofollow">JSONP</a> - Safer cross-domain Ajax with JSON-P/JSONP.</li>
+<li><a href="http://www.jsonml.org/" rel="nofollow">JsonML</a> - A compact format for transporting XML-based markup as JSON which allows it to be losslessly converted back to its original form.</li>
+<li><a href="https://json5.org/" rel="nofollow">JSON5</a> - a extension that aims to make it easier for humans to write and maintain by hand.</li>
+<li><a href="https://github.com/d3x0r/json6">JSON6</a> - JSON for Humans (ES6).</li>
+<li><a href="https://json-next.github.io/" rel="nofollow">JSON 1.1/JSONX</a> - An evolved version 1.1 with format extension for humans incl. comments, unquoted and multi-line strings, optional and trailing commas and more.</li>
+<li><a href="https://jsonresume.org/" rel="nofollow">JSON Resume</a> - The open source initiative to create standard for resumes.</li>
+<li><a href="https://jwt.io/" rel="nofollow">JSON Web Tokens</a> - A compact URL-safe means of representing claims to be transferred between two parties.</li>
+<li><a href="https://jsonapi.org/" rel="nofollow">JSON API</a> - A standard for building APIs.</li>
+<li><a href="https://activitystrea.ms/" rel="nofollow">JSON Activity Streams</a> - A format for syndicating social activities around the web.</li>
+<li><a href="https://github.com/jsonstat/jsonstat">JSON-stat</a> - Simple lightweight format for data dissemination.</li>
+<li><a href="https://www.contributejson.org/" rel="nofollow">/contribute.json</a> - Making open source contribution information easier to access, across projects.</li>
+<li><a href="https://github.com/ndjson/ndjson-spec">NDJSON</a> (Newline delimited JSON) - a standard for delimiting JSON in stream protocols.</li>
+<li><a href="https://surveyjs.io/form-library" rel="nofollow">survey.js</a> - JSON based survey library.</li>
+<li><a href="https://jmap.io/" rel="nofollow">JSON Meta Application Protocol (JMAP)</a> - A protocol for synchronising JSON-based data objects efficiently, with support for push and out-of-band binary data upload/download.</li>
+<li><a href="https://github.com/rosehgal/jackson">J<sub>ack</sub>SON: JSON secret keeper</a> - JSONic way of storing secrets in config file.</li>
+<li><a href="https://github.com/soundio/music-json/">Sequence JSON</a> - A proposal for a standard way of creating music sequence data in JSON.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Frontend components</h2><a id="user-content-frontend-components" class="anchor" aria-label="Permalink: Frontend components" href="#frontend-components"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://github.com/DavidDurman/FlexiJsonEditor">JSON editor jQuery plugin</a> - component for you web apps/pages. (jQuery)</p>
+</li>
+<li>
+<p dir="auto"><a href="http://mbraak.github.io/jqTree/" rel="nofollow">jqTree</a> - Widget for displaying a tree structure in html. (jQuery)</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.jstree.com/docs/json/" rel="nofollow">jsTree</a> - jquery plugin, that provides interactive trees. (jQuery)</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/alfajango/jquery-dynatable">Dynatable.js</a> - A funner, semantic, HTML5+JSON, interactive table plugin. (jQuery)</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/mohsen1/json-formatter">JSON Formatter</a> - Angular directive for collapsible JSON in HTML. (AngularJS)</p>
+</li>
+<li>
+<p dir="auto"><a href="https://rjsf-team.github.io/react-jsonschema-form/" rel="nofollow">react-jsonschema-form</a> - A React component for building Web forms from JSON Schema. (React)</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/TexteaInc/json-viewer">@textea/json-viewer</a> - A React component for JSON viewer. (React)</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/ngx-formly/ngx-formly">ngx-formly</a> - JSON powered / Dynamic forms for Angular</p>
+</li>
+<li>
+<p dir="auto"><a href="https://smarkform.bitifet.net" rel="nofollow">SmarkForm</a> - Enhance HTML forms to import/export any possible data, including arrays and subforms to any depth.</p>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Libraries</h2><a id="user-content-libraries" class="anchor" aria-label="Permalink: Libraries" href="#libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>C</strong></p>
+<ul dir="auto">
+<li><a href="https://codableslib.com/" rel="nofollow">codables</a> - Declarative, type-rich (de)serializer able to handle almost any data type.</li>
+<li><a href="https://github.com/akheron/jansson">Jansson</a> - A C library for encoding, decoding and manipulating data.</li>
+<li><a href="https://zserge.com/jsmn.html" rel="nofollow">jsmn</a> - A minimalistic parser in C. It can be easily integrated into the resource-limited projects or embedded systems.</li>
+<li><a href="https://github.com/lcsmuller/json-build">json-build</a> - A minimalistic serializer in C. It can be easily integrated into the resource-limited projects or embedded systems.</li>
+<li><a href="https://github.com/ohler55/ojc">ojc</a> - A fast JSON parser.</li>
+</ul>
+<p dir="auto"><strong>C++</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/bblanchon/ArduinoJson">ArduinoJson</a> - An efficient library for embedded systems.</li>
+<li><a href="https://github.com/tunnuz/json">JSON++</a> - A self contained Flex/Bison parser for C++11.</li>
+<li><a href="https://github.com/dropbox/json11">json11</a> - A tiny library for C++11.</li>
+<li><a href="https://github.com/nlohmann/json">Nlohmann JSON</a> - A C++11 header-only class.</li>
+<li><a href="https://github.com/qinyonghang/json">qjson</a> - A fast library for C++17 that is header-only.</li>
+<li><a href="https://github.com/Tencent/rapidjson">RapidJSON</a> - A fast JSON parser/generator for C++ with both SAX/DOM style API</li>
+<li><a href="https://github.com/simdjson/simdjson">simdjson</a> - Parsing gigabytes of JSON per second.</li>
+</ul>
+<p dir="auto"><strong>Clojure</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/clojure/data.json">data.json</a> - parser/generator to/from Clojure data structures.</li>
+</ul>
+<p dir="auto"><strong>Fortran</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/jacobwilliams/json-fortran">JSON-Fortran</a> - A Fortran library for writing, reading, and manipulating JSON files and data structures.</li>
+</ul>
+<p dir="auto"><strong>Go</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/ohler55/ojg">ojg</a> - A collection of high performance JSON processing and generating tool.</li>
+</ul>
+<p dir="auto"><strong>Haskell</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/sol/aeson-qq">aeson-qq</a> - JSON quasiquoter for Haskell.</li>
+<li><a href="http://hackage.haskell.org/package/json-schema" rel="nofollow">json-schema</a> - JSON Schema library for Haskell</li>
+<li><a href="http://hackage.haskell.org/package/hjsonschema" rel="nofollow">hjsonschema</a> - JSON Schema Draft 4 library for Haskell</li>
+</ul>
+<p dir="auto"><strong>Java</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/stleary/JSON-java">JSON-java</a> - A reference implementation.</li>
+<li><a href="https://github.com/alibaba/fastjson">Fast JSON Processor</a></li>
+<li><a href="https://github.com/google/gson">Gson</a> - A Java library to convert JSON to Java objects and vice-versa.</li>
+<li><a href="https://github.com/FasterXML/jackson">Jackson</a> - A multi-purpose Java library for processing JSON data format.</li>
+<li><a href="https://github.com/square/moshi">moshi</a> - A modern JSON library for Android and Java.</li>
+<li><a href="https://github.com/arkanovicz/essential-json">essential-json</a> - A lightweight Java library for serialization, parsing and manipulation with a clean and precise API.</li>
+<li><a href="https://github.com/ngs-doo/dsl-json">dsl-json</a> - A very fast streaming JSON library. Operates on byte arrays.</li>
+<li><a href="https://github.com/bolerio/mjson">mjson</a> - Lean JSON Library for Java, with a compact, elegant API.</li>
+</ul>
+<p dir="auto"><strong>Javascript</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/douglascrockford/JSON-js">JSON-js</a> - JSON in JavaScript.</li>
+<li><a href="https://bestiejs.github.io/json3/" rel="nofollow">JSON 3</a> - A modern implementation.</li>
+<li><a href="https://github.com/jimhigson/oboe.js">oboe.js</a> - A streaming approach, speeds up web applications by providing parsed objects before the response completes.</li>
+<li><a href="https://www.npmjs.com/package/fracturedjsonjs" rel="nofollow">FracturedJsonJs</a> - A JSON formatter that produces human-readable but fairly compact output.</li>
+<li><a href="https://github.com/xtao-org/jsonhilo">JsonHilo</a> - Minimal lossless parse event streaming, akin to SAX.</li>
+</ul>
+<p dir="auto"><strong>Objective-C</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/johnezang/JSONKit">JSONKit</a> - Objective-C library.</li>
+<li><a href="https://github.com/SBJson/SBJson">SBJson</a> - Parse one or more chunks of data.</li>
+</ul>
+<p dir="auto"><strong>Perl</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/daoswald/JSON-Tiny">JSON::Tiny</a> - Perl module for encoding and decoding JSON in a minimalistic way.</li>
+</ul>
+<p dir="auto"><strong>PL/SQL</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/pljson/pljson">PL/JSON</a> - A generic JSON object written in PL/SQL.</li>
+</ul>
+<p dir="auto"><strong>PHP</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/manojrammurthy/toon-php-lite">TOON PHP Lite</a> - Lightweight TOON encoder/decoder for human-readable, LLM-friendly structured data. (PHP).</li>
+<li><a href="https://github.com/webmozart/json">Webmozart JSON</a> - A robust decoder/encoder with support for schema validation.</li>
+</ul>
+<p dir="auto"><strong>Python</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/simplejson/simplejson">simplejson</a> - A simple, fast, extensible encoder/decoder</li>
+<li><a href="http://jsonpickle.github.io/" rel="nofollow">jsonpickle</a> - Library for serializing any arbitrary object graph.</li>
+<li><a href="https://pypi.org/project/metamagic.json/" rel="nofollow">metamagic.json</a> - An ultra-fast Python 3 implementation of a JSON encoder.</li>
+</ul>
+<p dir="auto"><strong>Ruby</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/ohler55/oj">oj</a> - A fast JSON parser and Object marshaller as a Ruby gem.</li>
+<li><a href="https://github.com/intridea/multi_json">MultiJSON</a> - A generic swappable back-end for JSON handling.</li>
+</ul>
+<p dir="auto"><strong>React</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/txgruppi/json2react">json2react</a> - Use JSON to create React Stateless Components.</li>
+</ul>
+<p dir="auto"><strong>.NET</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/jsonfx/jsonfx">jsonfx</a> - serialization framework for .NET.</li>
+<li><a href="https://github.com/OKTAYKIR/jsonapi-consumer">jsonapi-consumer</a> - Client framework for consuming JSONAPI based APIs on the <a href="https://jsonapi.org" rel="nofollow">JSON API standard</a>.</li>
+</ul>
+<p dir="auto"><strong>Scala</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/spray/spray-json">spray-json</a> - A lightweight, clean and simple implementation in Scala.</li>
+<li><a href="https://github.com/circe/circe">circe</a> - Yet another JSON library for Scala.</li>
+<li><a href="https://github.com/scala-jsonapi/scala-jsonapi">scala-jsonapi</a> - Support library for integrating the JSON:API spec with Play, Spray and/or Circe backends.</li>
+<li><a href="https://github.com/plokhotnyuk/jsoniter-scala">jsoniter-scala</a> - Scala macros for compile-time generation of ultra-fast JSON codecs.</li>
+</ul>
+<p dir="auto"><strong>Shell</strong></p>
+<ul dir="auto">
+<li><a href="https://openwrt.org/docs/guide-developer/jshn" rel="nofollow">jshn</a> - JSON parsing and generation library in for shell scripts (Ash/Bash)</li>
+</ul>
+<p dir="auto"><strong>Swift</strong></p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://github.com/SwiftyJSON/SwiftyJSON">SwiftyJSON</a> - The better way to deal with data in Swift.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/ibireme/yyjson">yyjson</a> - High performance parser and serializer in C.</p>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Linters</h2><a id="user-content-linters" class="anchor" aria-label="Permalink: Linters" href="#linters"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/zaach/jsonlint">jsonlint</a> - Parser and validator with a CLI. (Javascript)</li>
+<li><a href="https://github.com/Seldaek/jsonlint">JSON Lint</a> - PHP linter. (PHP)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Online tools</h2><a id="user-content-online-tools" class="anchor" aria-label="Permalink: Online tools" href="#online-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://dadroit.com/vweb/" rel="nofollow">Dadroit V Web</a> - In-browser viewer for large files with tree view, RegEx search, and URL loading with auth. Fully client-side.</li>
+<li><a href="https://dataformatterpro.com/" rel="nofollow">DataFormatter Pro</a> - Browser-based formatter, validator, diff, and converter with a tree view.</li>
+<li><a href="https://jsonblob.com/" rel="nofollow">JSON Blob</a> - An online tool to view, edit, format, and share data. Also has an API for making requests against stored blobs.</li>
+<li><a href="https://jsonviewertool.com/" rel="nofollow">JSON Viewer Tool</a> - Online tool to view, format, validate, minify, and convert data in the browser.</li>
+<li><a href="https://jsonlint.com/" rel="nofollow">JSONLint</a> - The JSON Validator.</li>
+<li><a href="https://jsoncompare.com/" rel="nofollow">JSONCompare</a> - The Advanced Version of the JSON Linter.</li>
+<li><a href="https://jsonmaster.com/" rel="nofollow">JSONMaster</a> - Free online validator, formatter, minifier and viewer.</li>
+<li><a href="https://www.jsonmate.com/" rel="nofollow">JSONMate</a> - JSON editor, inspector and beautifier.</li>
+<li><a href="https://jsoneditoronline.org/" rel="nofollow">JSON Editor online</a> - A web-based tool to view, edit and format.</li>
+<li><a href="http://www.bodurov.com/JsonFormatter/" rel="nofollow">Collapsible JSON Formatter</a> - Formatter and Colorer of Raw Code.</li>
+<li><a href="https://jsonformatter.curiousconcept.com/" rel="nofollow">JSON Formatter and Validator</a> - Formatter to help with debugging.</li>
+<li><a href="https://json-generator.com/" rel="nofollow">JSON Generator</a> - Tool for generating random data.</li>
+<li><a href="https://fakejson.com/" rel="nofollow">FakeJSON</a> - Web API to quickly generate fake data for your application.</li>
+<li><a href="https://konklone.io/json/" rel="nofollow">JSON to CSV</a> - A free, in-browser JSON to CSV converter.</li>
+<li><a href="https://alef.website/tools/csv-to-json" rel="nofollow">CSV to JSON</a> - Easy, privacy-friendly and offline-first online csv to json converter</li>
+<li><a href="https://json2csharp.com/" rel="nofollow">json2csharp</a> - Generate c# classes from a json string or url.</li>
+<li><a href="http://jsonutils.com/" rel="nofollow">JSON Utils</a> - Site for generating C#, VB.Net, and Javascript classes from JSON.</li>
+<li><a href="https://geojson.io/" rel="nofollow">geojson.io</a> - Simply edit GeoJSON map data.</li>
+<li><a href="https://jqplay.org/" rel="nofollow">jq play</a> - A playground for jq.</li>
+<li><a href="https://www.json2yaml.com/" rel="nofollow">json2yaml</a> - Convert JSON to YAML online.</li>
+<li><a href="http://jsonselector.com/" rel="nofollow">JSON Selector Generator</a> - A simple GUI for generating the selectors to access.</li>
+<li><a href="https://www.json.fr/" rel="nofollow">JSON.fr</a> - Fully client-side validator and formatter.</li>
+<li><a href="https://www.jsontapose.com/" rel="nofollow">JSONtapose</a> - Intuitive, beautiful and secure client-side comparison and visualization tool.</li>
+<li><a href="https://jsontosdk.vercel.app" rel="nofollow">jsontosdk</a> - Paste a data sample to get typed TypeScript interfaces and a Zod schema with LLM-named types. No signup.</li>
+<li><a href="https://www.objgen.com/json" rel="nofollow">ObjGen</a> - Online live JSON generator.</li>
+<li><a href="https://jsonplaceholder.typicode.com/" rel="nofollow">JSONPlaceholder</a> - Fake Online REST API for Testing and Prototyping.</li>
+<li><a href="https://extendsclass.com/json-diff.html" rel="nofollow">Extends Class</a> - Diff tool to compare two files.</li>
+<li><a href="https://assertible.com/json-schema-validation" rel="nofollow">JSON Schema Validate API</a> - A simple and free JSON Schema Validation API.</li>
+<li><a href="https://jsonperf.com" rel="nofollow">JSONPerf</a> - A Visual, Unbiased and Up-to-Date JSON Performance Benchmark.</li>
+<li><a href="https://j-brooke.github.io/FracturedJson/" rel="nofollow">FracturedJson</a> - Formatter that produces human-readable but fairly compact output.</li>
+<li><a href="https://softwium.com/fake-api/" rel="nofollow">Softwium</a> - Fake and dummy REST API for testing.</li>
+<li><a href="https://jsoning.com/" rel="nofollow">JSONing</a> - A toolset including a formatter, comparer, JSONPath tester, patch generator, and data generator.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Schema Specifications</h2><a id="user-content-schema-specifications" class="anchor" aria-label="Permalink: Schema Specifications" href="#schema-specifications"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/clairey-zx81/json-model">JSON Model</a> - A lightweight featureful DSL for data modeling.</li>
+<li><a href="https://json-schema.org/" rel="nofollow">JSON Schema</a> - a JSON based format for defining the structure of JSON data.</li>
+<li><a href="https://code.google.com/archive/p/itemscript/" rel="nofollow">Itemscript</a> - Language for validating and specifying values.</li>
+<li><a href="https://github.com/kvs/kwalify">Kwalify</a> - A parser, schema validator, and data binding tool</li>
+<li><a href="https://rx.codesimply.com/" rel="nofollow">Rx</a> - Simple, Extensible Schemata.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Services</h2><a id="user-content-services" class="anchor" aria-label="Permalink: Services" href="#services"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.exchangerate-api.com" rel="nofollow">Exchange Rate API</a> - A simple and free API for currency exchange rate data.</li>
+<li><a href="https://ipinfo.io" rel="nofollow">ipinfo.io</a> - JSON IP and GeoIP REST API.</li>
+<li><a href="https://github.com/afeld/jsonp">JSONProxy</a> - Simple HTTP proxy that enables cross-domain requests to any JSON API.</li>
+<li><a href="https://www.telize.com/" rel="nofollow">Telize</a> - JSON IP and GeoIP REST API.</li>
+<li><a href="https://jsonpad.io/" rel="nofollow">jsonpad</a> - a simple JSON storage platform.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Supersets</h2><a id="user-content-supersets" class="anchor" aria-label="Permalink: Supersets" href="#supersets"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://yaml.org" rel="nofollow">YAML</a> - A human friendly data serialization standard for all programming languages.</li>
+<li><a href="https://github.com/timjansen/hanson">HanSON</a> - JSON for Humans - with unquoted identifiers, multi-line strings and comments.</li>
+<li><a href="https://github.com/burningtree/uson">μson</a> (uson) - a shorthand for JSON.</li>
+<li><a href="https://github.com/lightbend/config/blob/master/HOCON.md">HOCON</a> - Human-Optimized Config Object Notation.</li>
+<li><a href="https://github.com/sadmac7000/libason">ASON</a> - A semantically complete superset of JSON (draft).</li>
+<li><a href="https://github.com/toml-lang/toml">TOML</a> - A minimal configuration file format that's easy to read due to obvious semantics.</li>
+<li><a href="https://github.com/hashicorp/hcl">HCL</a> - A structured configuration language that is both human and machine friendly.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tutorials</h2><a id="user-content-tutorials" class="anchor" aria-label="Permalink: Tutorials" href="#tutorials"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://json.org/" rel="nofollow">Introducing JSON</a></li>
+<li><a href="https://www.w3resource.com/JSON/introduction.php" rel="nofollow">JSON Tutorial</a> - An introductory tutorial on JavaScript Object Notation (JSON).</li>
+<li><a href="https://rosettacode.org/wiki/JSON" rel="nofollow">JSON - Rosetta Code</a> - Basic operations in different languages (57 languages in this moment).</li>
+<li><a href="https://ilovecoding.org/lessons/json-what-is-json-and-how-to-use-it" rel="nofollow">What is JSON and how to use it</a> - Video tutorial for beginners.</li>
+<li><a href="https://andrew.gibiansky.com/" rel="nofollow">jq Primer: Munging JSON Data</a> - How jq can be used to process JSON files just as effectively as traditional Unix tools.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Related formats</h2><a id="user-content-related-formats" class="anchor" aria-label="Permalink: Related formats" href="#related-formats"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/intellimath/pyaxon">AXON</a> - A simple text based format for interchanging of objects, documents and data. It tries to combine the best of JSON, XML and YAML.</li>
+<li><a href="https://github.com/bevry/cson">CSON</a> - CoffeeScript-Object-Notation. JSON for CoffeeScript objects.</li>
+<li><a href="https://github.com/apiaryio/mson">MSON</a> - Markdown syntax compatible with describing JSON and JSON Schema.</li>
+<li><a href="http://archieml.org/" rel="nofollow">ArchieML</a> - Structured text format optimized for human writability.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Resources</h2><a id="user-content-resources" class="anchor" aria-label="Permalink: Resources" href="#resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/stereobooster/type-o-rama">Type-o-rama</a> - JS type systems interportability, comparison of different JS type systems and conversion between them.</li>
+<li><a href="https://github.com/fiatjaf/awesome-jq">Awesome jq</a> - A curated list of awesome jq tools and resources.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Templates</h2><a id="user-content-templates" class="anchor" aria-label="Permalink: Templates" href="#templates"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://jsonnet.org/" rel="nofollow">Jsonnet</a> - A domain specific configuration language that helps you define JSON data.</li>
+<li><a href="https://github.com/nesquena/rabl">rabl</a> - General ruby templating with json, bson, xml, plist and msgpack support. (Ruby)</li>
+<li><a href="http://json2html.com/" rel="nofollow">json2html</a> - HTML templating library with wrappers for both jQuery and Node.js. (Javascript)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Testing</h2><a id="user-content-testing" class="anchor" aria-label="Permalink: Testing" href="#testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.jsontest.com/" rel="nofollow">JSON Test</a> - Testing platform for services utilizing JavaScript Object Notation (JSON).</li>
+<li><a href="https://github.com/skyscreamer/JSONassert">JSONassert</a> - Write JSON unit tests in less code. Great for testing REST interfaces. (Java)</li>
+<li><a href="https://github.com/lukas-krecan/JsonUnit">JsonUnit</a> - A library that simplifies JSON comparison in unit tests. It's strongly inspired by XmlUnit.</li>
+<li><a href="https://github.com/nst/JSONTestSuite">JSON Parsing Test Suite</a> - A very complete test suite and validation framework.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Text Editor Plugins</h2><a id="user-content-text-editor-plugins" class="anchor" aria-label="Permalink: Text Editor Plugins" href="#text-editor-plugins"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>Emacs</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/gongo/json-reformat">JSON Reformat</a> - Reformat tool.</li>
+</ul>
+<p dir="auto"><strong>Vim</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/elzr/vim-json">vim-json</a> - A better JSON for Vim: distinct highlighting of keywords vs values, JSON-specific (non-JS) warnings, quote concealing. Pathogen-friendly.</li>
+</ul>
+<p dir="auto"><strong>Visual Studio Code</strong></p>
+<p dir="auto"><strong>Neovim</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/gennaro-tedesco/nvim-jqx">nvim-jqx</a> - Browse and query json files in neovim from the quickfix window. (Lua)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Transformations</h2><a id="user-content-transformations" class="anchor" aria-label="Permalink: Transformations" href="#transformations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/globocom/json-sharp">json-sharp</a> - Javascript tool to process operations on pure JSON objects. (Javascript)</li>
+<li><a href="https://github.com/joelvh/json2json">json2json</a> - Transform (reformat) structures from one to another. (Javascript)</li>
+<li><a href="https://github.com/gabesoft/trans">trans</a> - The ultimate object transformer. (Javascript)</li>
+<li><a href="https://github.com/tyrasd/osmtogeojson">osmtogeojson</a> - Converts OSM data to GeoJSON. (Javascript)</li>
+<li><a href="https://github.com/NaturalIntelligence/fast-xml-parser">fast-xml-parser</a> - Fast XML to JSON and vice versa javascript/JSON conversion.</li>
+<li><a href="https://github.com/abdolence/x2js">x2js</a> - XML to JSON and vice versa javascript conversion functions. (Javascript)</li>
+<li><a href="https://github.com/tcorral/JSONC">JSONC</a> - JSON compressor and decompressor. (Javascript)</li>
+<li><a href="https://github.com/cweiske/jsonmapper">JsonMapper</a> - Map nested structures onto PHP classes (PHP)</li>
+<li><a href="https://github.com/KittyGiraudel/SassyJSON">SassyJSON</a> - Sass-powered API. (Sass)</li>
+<li><a href="http://marianoguerra.github.io/json.human.js/" rel="nofollow">json.human.js</a> - A small library to convert a JSON object into a human readable HTML representation that is easy to style for different purposes.</li>
+<li><a href="https://github.com/liip/fanci">fanci</a> - Extract, rename and transform JSON based on a template. (node.js)</li>
+<li><a href="https://www.npmjs.com/package/deepjson/" rel="nofollow">deepjson</a> - A better way to load big json config files. (node.js)</li>
+<li><a href="https://github.com/DoublePrecisionSoftware/jsontl">jsontl</a> - allow transformation using a JSON-based transformation language. (node.js)</li>
+<li><a href="https://github.com/ColinEberhardt/json-transforms">json-transforms</a> - A recursive, pattern-matching, approach to transforming JSON structures.</li>
+<li><a href="https://github.com/paularmstrong/normalizr">normalizr</a> - Normalizes nested JSON according to a schema. (Javascript)</li>
+<li><a href="https://github.com/eiriklv/json-populate">JSON-populate</a> - Tool for populating JSON data with infinitely recursive circular references. Sort of like Falcor, but for plain JSON.</li>
+<li><a href="https://github.com/WebReflection/circular-json">CircularJSON</a> - JSON does not handle circular references. Now it does.</li>
+<li><a href="https://github.com/logzio/sawmill">Sawmill</a> - JSON transformation library (Java)</li>
+<li><a href="https://github.com/NaturalIntelligence/nimnjs">nimnjs</a> - JSON to nimn bidirectional converter.</li>
+<li><a href="https://github.com/cruel-intentions/stylops">stylops</a> - CSS subset to JSON conversion. (node.js)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Queries</h2><a id="user-content-queries" class="anchor" aria-label="Permalink: Queries" href="#queries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/tomwright/dasel">dasel</a> - Query and update data structures using selectors from the command line. Comparable to <a href="https://github.com/jqlang/jq">jq</a> / <a href="https://github.com/kislyuk/yq">yq</a> but supports JSON, YAML, TOML and XML with zero runtime dependencies.</li>
+<li><a href="https://jmespath.org/" rel="nofollow">JMESPath</a> - A query language for JSON.</li>
+<li><a href="https://github.com/nemtsov/json-mask">JSON Mask</a> - Tiny language and engine for selecting specific parts of a JS object, hiding the rest. (Javascript)</li>
+<li><a href="https://www.jsoniq.org/" rel="nofollow">JSONiq</a> - The JSON Query Language.</li>
+<li><a href="https://objectpath.org/" rel="nofollow">ObjectPath</a> - The agile query language for semi-structured data. (Python)</li>
+<li><a href="https://www.defiantjs.com/" rel="nofollow">DefiantJS</a> - Lightning-fast searches using XPath expressions, and transform using XSL. (Javascript)</li>
+<li><a href="https://github.com/lloyd/JSONSelect">JSONSelect</a> - CSS-like selectors. (Javascript)</li>
+<li><a href="https://goessner.net/articles/JsonPath/" rel="nofollow">JSONPath</a> - XPath implementation. (Javascript/PHP)</li>
+<li><a href="https://github.com/deitch/searchjs">searchjs</a> - A library for filtering based on a json SQL-like language.</li>
+<li><a href="https://github.com/slurmulon/json-where">json-rel</a> - Transparent references in JSON.</li>
+<li><a href="https://jsonata.org/" rel="nofollow">JSONata</a> - Query and transformation language used in Node-RED, supports function expressions.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">JSON Schema Frontend components</h2><a id="user-content-json-schema-frontend-components" class="anchor" aria-label="Permalink: JSON Schema Frontend components" href="#json-schema-frontend-components"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/jdorn/json-editor">JSON Editor</a> - JSON Schema Based Editor. (jQuery)</li>
+<li><a href="https://github.com/json-schema-form/angular-schema-form">angular-schema-form</a> - Generate forms. (AngularJS)</li>
+<li><a href="https://github.com/mohsen1/json-schema-view">JSON Schema View</a> - An AngularJS directive for rendering JSON Schema in HTML (AngularJS)</li>
+<li><a href="https://github.com/mohsen1/angular-json-schema-form">Angular JSON Schema Form</a> - Angular directive for making forms out of JSON Schema. (AngularJS)</li>
+<li><a href="http://www.alpacajs.org" rel="nofollow">AlpacaJS</a> - Generates JSON Schema driven forms on top of Bootstrap, jQuery Mobile, jQuery UI and HTML (jQuery)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">JSON Schema Tools</h2><a id="user-content-json-schema-tools" class="anchor" aria-label="Permalink: JSON Schema Tools" href="#json-schema-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/intelligence-ai/jsonschema">JSON Schema CLI</a> - Command-line interface for formatting, linting, testing, bundling, and validating schema files for local development and CI/CD pipelines.</li>
+<li><a href="https://github.com/interagent/prmd">prmd</a> - Tools and doc generation for HTTP APIs.</li>
+<li><a href="https://github.com/Nijikokun/generate-schema">generate-schema</a> - Effortlessly convert your JSON Object to JSON Schema, Mongoose Schema, or a Generic template for quick documentation / upstart.</li>
+<li><a href="https://github.com/lbovet/docson">Docson</a> - Documentation for your types.</li>
+<li><a href="https://github.com/lloyd/orderly">Orderly JSON</a> - A textual format for describing JSON compiled into JSONSchema.</li>
+<li><a href="https://github.com/joelittlejohn/jsonschema2pojo">jsonschema2pojo</a> - Generates Java types and annotates those types for data-binding with Jackson 1.x or 2.x, Gson, etc.</li>
+<li><a href="https://github.com/mattyod/matic">Matic</a> - Build tool for generating HTML documentation.</li>
+<li><a href="https://github.com/json-schema-faker/json-schema-faker">JSON Schema + Faker</a> - Fake your schemas.</li>
+<li><a href="https://github.com/moll/js-ddl">DLL.js</a> - Gets you a JSON Schema from PostgreSQL or SQLite3.</li>
+<li><a href="https://github.com/molnarg/js-schema">js-schema</a> - A new way of describing object schemas in JavaScript. It has a clean and simple syntax, and it is capable of serializing to/from the popular JSON Schema format.</li>
+<li><a href="https://github.com/APIDevTools/json-schema-ref-parser">JSON Schema $Ref Parser</a> - Parse, resolve, and dereference JSON Schema $ref pointers</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">JSON Schema Resources</h2><a id="user-content-json-schema-resources" class="anchor" aria-label="Permalink: JSON Schema Resources" href="#json-schema-resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.learnjsonschema.com" rel="nofollow">Learn JSON Schema</a> - Open-source reference documentation for the schema specification.</li>
+<li><a href="https://spacetelescope.github.io/understanding-json-schema/" rel="nofollow">Understanding JSON Schema</a> - A website aiming to provide more accessible documentation for JSON schema.</li>
+<li><a href="http://usingjsonschema.com/" rel="nofollow">Using JSON Schema</a> - a Book and GitHub project, showing how JSON Schema can be used for a variety of tasks and in different programming contexts.</li>
+<li><a href="https://github.com/sourcemeta/awesome-jsonschema">Awesome JSON Schema</a> - A curated list of awesome JSON Schema resources, tutorials, tools, and more.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">JSON Schema Validators</h2><a id="user-content-json-schema-validators" class="anchor" aria-label="Permalink: JSON Schema Validators" href="#json-schema-validators"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><strong>Javascript and Node.js</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/ebdrup/json-schema-benchmark">json-schema-benchmark</a> - Performance benchmark for Node.js validators.</li>
+<li><a href="https://github.com/mafintosh/is-my-json-valid">is-my-json-valid</a> - A validator that uses code generation to be extremely fast.</li>
+<li><a href="https://github.com/bugventure/jsen">jsen</a> - A validator built for speed.</li>
+<li><a href="https://github.com/playlyfe/themis">themis</a> - A blazing fast validator.</li>
+<li><a href="https://github.com/pandastrike/jsck">jsck</a> - JSON Schema Compiled checK.</li>
+<li><a href="https://github.com/zaggino/z-schema">z-schema</a> - validator written in JavaScript for NodeJS and Browsers.</li>
+<li><a href="https://github.com/acornejo/jjv">jjv</a> - Javascript Library for Schema Validation.</li>
+<li><a href="https://github.com/bugventure/request-validator">request-validator</a> - Flexible request validator middleware for express and connect.</li>
+<li><a href="https://github.com/geraintluff/tv4">tv4</a> - Tiny Validator.</li>
+<li><a href="https://github.com/ajv-validator/ajv">ajv</a> - The fastest schema validator. Supports draft-04/06/07/2019-09/2020-12.</li>
+</ul>
+<p dir="auto"><strong>Java and Kotlin</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/worldturner/medeia-validator">Medeia Validator</a> - Compliant (draft-04/06/07) and fast streaming validator written in Kotlin</li>
+</ul>
+<p dir="auto"><strong>PHP</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/justinrainbow/json-schema">JSON Schema for PHP</a> - PHP implementation of JSON schema.</li>
+<li><a href="https://json-guard.thephpleague.com" rel="nofollow">JSON Guard</a> - A validator for JSON Schema Draft 4.</li>
+</ul>
+<p dir="auto"><strong>Python</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/python-jsonschema/jsonschema">jsonschema</a> - Python implementation of jsonschema.</li>
+<li><a href="https://github.com/petrounias/json-schema-toolkit">JSON Schema Toolkit</a> - Programmatic building of JSON schemas (recursive field mappings) with validation, a Django JSON Field, and native PostgreSQL JSON type constraints.</li>
+</ul>
+<p dir="auto"><strong>Ruby</strong></p>
+<ul dir="auto">
+<li><a href="https://github.com/voxpupuli/json-schema">Ruby JSON Schema Validator</a> - validating against a JSON schema conforming to JSON Schema Draft 4.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contribute</h2><a id="user-content-contribute" class="anchor" aria-label="Permalink: Contribute" href="#contribute"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Contributions welcome! Read the <a href="CONTRIBUTING.md">contribution guidelines</a> first.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow"><img src="https://camo.githubusercontent.com/09dd3a00e719f37e836a42bef682198da4f6439a3928da57bb3d83f09c0addcd/68747470733a2f2f6c6963656e7365627574746f6e732e6e65742f702f7a65726f2f312e302f38387833312e706e67" alt="CC0" data-canonical-src="https://licensebuttons.net/p/zero/1.0/88x31.png" style="max-width: 100%;"></a></p>
+</article></div>

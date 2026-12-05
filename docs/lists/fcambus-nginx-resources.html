@@ -1,229 +1,173 @@
-<!DOCTYPE html>
-<html lang="en-US">
-  <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fcambus/nginx-resources</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
 
-<!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Nginx Resources | Awesome Lists with GitHub stars</title>
-<meta name="generator" content="Jekyll v3.10.0">
-<meta property="og:title" content="Nginx Resources">
-<meta property="og:locale" content="en_US">
-<link rel="canonical" href="https://awesome.imyz.dev/lists/fcambus-nginx-resources.html">
-<meta property="og:url" content="https://awesome.imyz.dev/lists/fcambus-nginx-resources.html">
-<meta property="og:site_name" content="Awesome Lists with GitHub stars">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Nginx Resources">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","headline":"Nginx Resources","url":"https://awesome.imyz.dev/lists/fcambus-nginx-resources.html"}</script>
-<!-- End Jekyll SEO tag -->
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
-    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
-
-<!-- Setup Google Analytics -->
-
-
-
-<!-- You can set your favicon here -->
-<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
-
-<!-- end custom head snippets -->
-
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      
-      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
-      
-
-      <h1 id="nginx-resources-">Nginx Resources <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer"></a>
-</h1>
-
-<p>A collection of resources covering Nginx, Nginx + Lua, OpenResty and Tengine.</p>
-
-<p>This list is maintained by <a href="https://www.cambus.net">Frederic Cambus</a>. For updates, follow me on X: <a href="https://x.com/fcambus">@fcambus</a></p>
-
-<h2 id="understanding-nginx">Understanding Nginx</h2>
-
-<ul>
-  <li><a href="https://www.f5.com/company/blog/nginx/nginx-1-18-1-19-released">Understanding Nginx versioning</a></li>
-  <li><a href="https://web.archive.org/web/20180614224054/http://mindend.com/interview-with-the-creator-of-nginx/">Interview with the creator of Nginx</a></li>
-  <li><a href="https://freesoftwaremagazine.com/articles/interview_igor_sysoev_author_apaches_competitor_nginx/">Interview with Igor Sysoev, author of Apache’s competitor NGINX</a></li>
-  <li><a href="https://www.cambus.net/the-case-for-nginx-in-front-of-application-servers/">The case for Nginx in front of application servers</a></li>
-  <li><a href="https://fv.gs/nginx-optimization-understanding-sendfile-tcp-nodelay-and-tcp-nopush-c55cdd276765">Nginx Optimization: understanding sendfile, tcp_nodelay and tcp_nopush</a></li>
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto"><a id="nginx-resources-" class="anchor" aria-label="Permalink: Nginx Resources " href="#nginx-resources-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Nginx Resources <a href="https://awesome.re" rel="nofollow"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1></div>
+<p dir="auto">A collection of resources covering Nginx, Nginx + Lua, OpenResty and Tengine.</p>
+<p dir="auto">This list is maintained by <a href="https://www.cambus.net" rel="nofollow">Frederic Cambus</a>. For updates, follow me on X: <a href="https://x.com/fcambus" rel="nofollow">@fcambus</a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="understanding-nginx" class="anchor" aria-label="Permalink: Understanding Nginx" href="#understanding-nginx"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Understanding Nginx</h2></div>
+<ul dir="auto">
+<li><a href="https://www.f5.com/company/blog/nginx/nginx-1-18-1-19-released" rel="nofollow">Understanding Nginx versioning</a></li>
+<li><a href="https://web.archive.org/web/20180614224054/http://mindend.com/interview-with-the-creator-of-nginx/" rel="nofollow">Interview with the creator of Nginx</a></li>
+<li><a href="https://freesoftwaremagazine.com/articles/interview_igor_sysoev_author_apaches_competitor_nginx/" rel="nofollow">Interview with Igor Sysoev, author of Apache's competitor NGINX</a></li>
+<li><a href="https://www.cambus.net/the-case-for-nginx-in-front-of-application-servers/" rel="nofollow">The case for Nginx in front of application servers</a></li>
+<li><a href="https://fv.gs/nginx-optimization-understanding-sendfile-tcp-nodelay-and-tcp-nopush-c55cdd276765" rel="nofollow">Nginx Optimization: understanding sendfile, tcp_nodelay and tcp_nopush</a></li>
 </ul>
-
-<h2 id="architecture">Architecture</h2>
-
-<ul>
-  <li><a href="https://aosabook.org/en/nginx.html">The Architecture of Open Source Applications (Volume 2): nginx</a></li>
-  <li><a href="https://web.archive.org/web/20220202145919/http://www.nginxguts.com/category/nginx/">Nginx Guts - Shedding light on Nginx internals</a></li>
-  <li><a href="https://www.nginx-discovery.com/">Nginx discovery journey</a></li>
-  <li><a href="https://www.slideshare.net/slideshow/nginx-internals/2028238">Nginx Internals</a></li>
-  <li><a href="https://blog.nginx.org/blog/inside-nginx-how-we-designed-for-performance-scale">Inside NGINX: How We Designed for Performance &amp; Scale</a></li>
-  <li><a href="https://www.f5.com/company/blog/nginx/thread-pools-boost-performance-9x">Thread Pools in NGINX</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="architecture" class="anchor" aria-label="Permalink: Architecture" href="#architecture"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Architecture</h2></div>
+<ul dir="auto">
+<li><a href="https://aosabook.org/en/nginx.html" rel="nofollow">The Architecture of Open Source Applications (Volume 2): nginx</a></li>
+<li><a href="https://web.archive.org/web/20220202145919/http://www.nginxguts.com/category/nginx/" rel="nofollow">Nginx Guts - Shedding light on Nginx internals</a></li>
+<li><a href="https://www.nginx-discovery.com/" rel="nofollow">Nginx discovery journey</a></li>
+<li><a href="https://www.slideshare.net/slideshow/nginx-internals/2028238" rel="nofollow">Nginx Internals</a></li>
+<li><a href="https://blog.nginx.org/blog/inside-nginx-how-we-designed-for-performance-scale" rel="nofollow">Inside NGINX: How We Designed for Performance &amp; Scale</a></li>
+<li><a href="https://www.f5.com/company/blog/nginx/thread-pools-boost-performance-9x" rel="nofollow">Thread Pools in NGINX</a></li>
 </ul>
-
-<h2 id="configuration">Configuration</h2>
-
-<ul>
-  <li><a href="https://nginx.org/en/docs/beginners_guide.html">Beginner’s Guide</a></li>
-  <li><a href="https://nginx.org/en/docs/varindex.html">Alphabetical index of variables</a></li>
-  <li><a href="https://www.engineyard.com/blog/useful-rewrites-for-nginx/">Useful Rewrites for Nginx</a></li>
-  <li><a href="https://blog.martinfjordvald.com/nginx-primer/">Nginx Configuration Primer</a></li>
-  <li><a href="https://blog.martinfjordvald.com/nginx-primer-2-from-apache-to-nginx/">Nginx Primer 2: From Apache to Nginx</a></li>
-  <li><a href="https://blog.martinfjordvald.com/understanding-the-nginx-configuration-inheritance-model/">Understanding the Nginx Configuration Inheritance Model</a></li>
-  <li><a href="https://github.com/h5bp/server-configs-nginx">Nginx HTTP server boilerplate configs <img src="https://img.shields.io/github/stars/h5bp/server-configs-nginx" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/h5bp/server-configs-nginx" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-  <li><a href="https://github.com/nginx-boilerplate/nginx-boilerplate">Nginx Boilerplate - Configuration template and a set of handy must-have snippets <img src="https://img.shields.io/github/stars/nginx-boilerplate/nginx-boilerplate" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nginx-boilerplate/nginx-boilerplate" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-  <li><a href="https://sslmate.com/blog/post/ocsp_stapling_in_apache_and_nginx">How to Configure OCSP Stapling in Apache and Nginx</a></li>
-  <li><a href="https://www.digitalocean.com/community/tools/nginx">NGINX Config - Online nginx configuration generator</a></li>
-  <li><a href="https://alex.dzyoba.com/blog/nginx-features-for-developers/">Nice nginx features for developers</a></li>
-  <li><a href="https://alex.dzyoba.com/blog/nginx-features-for-operators/">Nice nginx features for operators</a></li>
-  <li><a href="https://www.f5.com/company/blog/nginx/avoiding-top-10-nginx-configuration-mistakes">Avoiding the Top 10 NGINX Configuration Mistakes</a></li>
-  <li>
-<a href="https://github.com/yandex/gixy">Gixy - Nginx configuration static analyzer <img src="https://img.shields.io/github/stars/yandex/gixy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/yandex/gixy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Maintained forks: <a href="https://github.com/dvershinin/gixy">gixy-ng <img src="https://img.shields.io/github/stars/dvershinin/gixy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dvershinin/gixy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, <a href="https://github.com/MegaManSec/Gixy-Next">gixy-next <img src="https://img.shields.io/github/stars/MegaManSec/Gixy-Next" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/MegaManSec/Gixy-Next" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>
-</li>
-  <li><a href="https://github.com/tldr-devops/nginx-common-configuration">Nginx common configuration - Universal config and snippets <img src="https://img.shields.io/github/stars/tldr-devops/nginx-common-configuration" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tldr-devops/nginx-common-configuration" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="configuration" class="anchor" aria-label="Permalink: Configuration" href="#configuration"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Configuration</h2></div>
+<ul dir="auto">
+<li><a href="https://nginx.org/en/docs/beginners_guide.html" rel="nofollow">Beginner's Guide</a></li>
+<li><a href="https://nginx.org/en/docs/varindex.html" rel="nofollow">Alphabetical index of variables</a></li>
+<li><a href="https://www.engineyard.com/blog/useful-rewrites-for-nginx/" rel="nofollow">Useful Rewrites for Nginx</a></li>
+<li><a href="https://blog.martinfjordvald.com/nginx-primer/" rel="nofollow">Nginx Configuration Primer</a></li>
+<li><a href="https://blog.martinfjordvald.com/nginx-primer-2-from-apache-to-nginx/" rel="nofollow">Nginx Primer 2: From Apache to Nginx</a></li>
+<li><a href="https://blog.martinfjordvald.com/understanding-the-nginx-configuration-inheritance-model/" rel="nofollow">Understanding the Nginx Configuration Inheritance Model</a></li>
+<li><a href="https://github.com/h5bp/server-configs-nginx">Nginx HTTP server boilerplate configs <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/h5bp/server-configs-nginx"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/h5bp/server-configs-nginx"></a></li>
+<li><a href="https://github.com/nginx-boilerplate/nginx-boilerplate">Nginx Boilerplate - Configuration template and a set of handy must-have snippets <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nginx-boilerplate/nginx-boilerplate"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nginx-boilerplate/nginx-boilerplate"></a></li>
+<li><a href="https://sslmate.com/blog/post/ocsp_stapling_in_apache_and_nginx" rel="nofollow">How to Configure OCSP Stapling in Apache and Nginx</a></li>
+<li><a href="https://www.digitalocean.com/community/tools/nginx" rel="nofollow">NGINX Config - Online nginx configuration generator</a></li>
+<li><a href="https://alex.dzyoba.com/blog/nginx-features-for-developers/" rel="nofollow">Nice nginx features for developers</a></li>
+<li><a href="https://alex.dzyoba.com/blog/nginx-features-for-operators/" rel="nofollow">Nice nginx features for operators</a></li>
+<li><a href="https://www.f5.com/company/blog/nginx/avoiding-top-10-nginx-configuration-mistakes" rel="nofollow">Avoiding the Top 10 NGINX Configuration Mistakes</a></li>
+<li><a href="https://github.com/yandex/gixy">Gixy - Nginx configuration static analyzer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/yandex/gixy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/yandex/gixy"></a> - Maintained forks: <a href="https://github.com/dvershinin/gixy">gixy-ng <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dvershinin/gixy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dvershinin/gixy"></a>, <a href="https://github.com/MegaManSec/Gixy-Next">gixy-next <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/MegaManSec/Gixy-Next"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MegaManSec/Gixy-Next"></a></li>
+<li><a href="https://github.com/tldr-devops/nginx-common-configuration">Nginx common configuration - Universal config and snippets <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tldr-devops/nginx-common-configuration"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tldr-devops/nginx-common-configuration"></a></li>
 </ul>
-
-<h2 id="security">Security</h2>
-
-<ul>
-  <li><a href="https://www.bunkerweb.io">BunkerWeb - Next-generation, open-source Web Application Firewall (WAF) based on Nginx</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="security" class="anchor" aria-label="Permalink: Security" href="#security"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Security</h2></div>
+<ul dir="auto">
+<li><a href="https://www.bunkerweb.io" rel="nofollow">BunkerWeb - Next-generation, open-source Web Application Firewall (WAF) based on Nginx</a></li>
 </ul>
-
-<h2 id="tutorials">Tutorials</h2>
-
-<ul>
-  <li><a href="https://docs.nginx.com/nginx/admin-guide/">NGINX and NGINX Plus Admin Guide</a></li>
-  <li>
-<a href="https://openresty.org/download/agentzh-nginx-tutorials-en.html">agentzh’s Nginx Tutorials</a> (<a href="https://github.com/openresty/nginx-tutorials">Source <img src="https://img.shields.io/github/stars/openresty/nginx-tutorials" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/openresty/nginx-tutorials" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>)</li>
-  <li><a href="https://agentzh.org/misc/slides/nginx-conf-scripting/nginx-conf-scripting.html">Introduction to nginx.conf scripting</a></li>
-  <li>
-<a href="https://www.f5.com/company/blog/nginx/load-balancing-with-nginx-plus">Load Balancing with NGINX and NGINX Plus</a> (<a href="https://www.f5.com/company/blog/nginx/load-balancing-with-nginx-plus-part-2">Part 2</a>)</li>
-  <li><a href="https://blog.martinfjordvald.com/optimizing-nginx-for-high-traffic-loads/">Optimizing Nginx for High Traffic Loads</a></li>
-  <li><a href="https://www.f5.com/company/blog/nginx/websocket-nginx">NGINX as a WebSockets Proxy</a></li>
-  <li><a href="https://www.f5.com/company/blog/nginx/http-keepalives-and-web-performance">HTTP Keepalive Connections and Web Performance</a></li>
-  <li><a href="https://enable-cors.org/server_nginx.html">CORS on Nginx</a></li>
-  <li><a href="https://www.cambus.net/serving-precompressed-content-with-nginx-and-zopfli/">Serving precompressed content with Nginx and Zopfli</a></li>
-  <li><a href="https://www.cambus.net/nginx-on-freebsd/">Nginx on FreeBSD</a></li>
-  <li><a href="https://www.f5.com/company/blog/nginx/performing-a-b-testing-nginx-plus">Performing A/B Testing with NGINX and NGINX Plus</a></li>
-  <li><a href="https://www.f5.com/company/blog/nginx/improving-nginx-performance-with-kernel-tls">Improving NGINX Performance with Kernel TLS and SSL_sendfile()</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="tutorials" class="anchor" aria-label="Permalink: Tutorials" href="#tutorials"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Tutorials</h2></div>
+<ul dir="auto">
+<li><a href="https://docs.nginx.com/nginx/admin-guide/" rel="nofollow">NGINX and NGINX Plus Admin Guide</a></li>
+<li><a href="https://openresty.org/download/agentzh-nginx-tutorials-en.html" rel="nofollow">agentzh's Nginx Tutorials</a> (<a href="https://github.com/openresty/nginx-tutorials">Source <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/openresty/nginx-tutorials"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/openresty/nginx-tutorials"></a>)</li>
+<li><a href="https://agentzh.org/misc/slides/nginx-conf-scripting/nginx-conf-scripting.html" rel="nofollow">Introduction to nginx.conf scripting</a></li>
+<li><a href="https://www.f5.com/company/blog/nginx/load-balancing-with-nginx-plus" rel="nofollow">Load Balancing with NGINX and NGINX Plus</a> (<a href="https://www.f5.com/company/blog/nginx/load-balancing-with-nginx-plus-part-2" rel="nofollow">Part 2</a>)</li>
+<li><a href="https://blog.martinfjordvald.com/optimizing-nginx-for-high-traffic-loads/" rel="nofollow">Optimizing Nginx for High Traffic Loads</a></li>
+<li><a href="https://www.f5.com/company/blog/nginx/websocket-nginx" rel="nofollow">NGINX as a WebSockets Proxy</a></li>
+<li><a href="https://www.f5.com/company/blog/nginx/http-keepalives-and-web-performance" rel="nofollow">HTTP Keepalive Connections and Web Performance</a></li>
+<li><a href="https://enable-cors.org/server_nginx.html" rel="nofollow">CORS on Nginx</a></li>
+<li><a href="https://www.cambus.net/serving-precompressed-content-with-nginx-and-zopfli/" rel="nofollow">Serving precompressed content with Nginx and Zopfli</a></li>
+<li><a href="https://www.cambus.net/nginx-on-freebsd/" rel="nofollow">Nginx on FreeBSD</a></li>
+<li><a href="https://www.f5.com/company/blog/nginx/performing-a-b-testing-nginx-plus" rel="nofollow">Performing A/B Testing with NGINX and NGINX Plus</a></li>
+<li><a href="https://www.f5.com/company/blog/nginx/improving-nginx-performance-with-kernel-tls" rel="nofollow">Improving NGINX Performance with Kernel TLS and SSL_sendfile()</a></li>
 </ul>
-
-<h2 id="module-development">Module development</h2>
-
-<ul>
-  <li><a href="https://nginx.org/en/docs/dev/development_guide.html">Official Development Guide</a></li>
-  <li><a href="https://www.evanmiller.org/nginx-modules-guide.html">Guide to Nginx Module Development</a></li>
-  <li><a href="https://www.evanmiller.org/nginx-modules-guide-advanced.html">Advanced Topics In Nginx Module Development</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="module-development" class="anchor" aria-label="Permalink: Module development" href="#module-development"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Module development</h2></div>
+<ul dir="auto">
+<li><a href="https://nginx.org/en/docs/dev/development_guide.html" rel="nofollow">Official Development Guide</a></li>
+<li><a href="https://www.evanmiller.org/nginx-modules-guide.html" rel="nofollow">Guide to Nginx Module Development</a></li>
+<li><a href="https://www.evanmiller.org/nginx-modules-guide-advanced.html" rel="nofollow">Advanced Topics In Nginx Module Development</a></li>
 </ul>
-
-<h2 id="apis">APIs</h2>
-
-<ul>
-  <li><a href="https://www.telize.com">Telize - JSON IP and GeoIP REST API (IP Geolocation) built on Nginx and Lua</a></li>
-  <li><a href="https://gin.io/">GIN - JSON-API framework</a></li>
-  <li><a href="https://github.com/kong/kong">Kong - Management Layer for Microservices and APIs <img src="https://img.shields.io/github/stars/kong/kong" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/kong/kong" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="apis" class="anchor" aria-label="Permalink: APIs" href="#apis"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>APIs</h2></div>
+<ul dir="auto">
+<li><a href="https://www.telize.com" rel="nofollow">Telize - JSON IP and GeoIP REST API (IP Geolocation) built on Nginx and Lua</a></li>
+<li><a href="https://gin.io/" rel="nofollow">GIN - JSON-API framework</a></li>
+<li><a href="https://github.com/kong/kong">Kong - Management Layer for Microservices and APIs <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/kong/kong"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/kong/kong"></a></li>
 </ul>
-
-<h2 id="hacks">Hacks</h2>
-
-<ul>
-  <li><a href="https://web.archive.org/web/20140921162448/http://www.gabrielweinberg.com/blog/2011/07/nginx-json-hacks.html">Nginx JSON hacks</a></li>
-  <li><a href="https://web.archive.org/web/20170712003702/https://docs.apitools.com/blog/2014/07/02/using-environment-variables-in-nginx-conf.html">Using Environment Variables In Nginx.conf</a></li>
-  <li><a href="https://www.cambus.net/log-rotation-directly-within-nginx-configuration-file/">Log rotation directly within Nginx configuration file</a></li>
-  <li><a href="https://benwilber.github.io/nginx/redis/syslog/pixel-tracking/2013/09/13/realtime-pixel-tracking-with-nginx-syslog-ng-and-redis.html">Realtime pixel tracking with Nginx, syslog-ng, and Redis</a></li>
-  <li><a href="https://benwilber.github.io/nginx/syslog/logging/2015/08/26/dynamic-log-formats-in-nginx.html">Dynamic log formats in Nginx</a></li>
-  <li><a href="https://github.com/p0pr0ck5/lua-resty-tarpit">Capture and delay unwanted requests <img src="https://img.shields.io/github/stars/p0pr0ck5/lua-resty-tarpit" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/p0pr0ck5/lua-resty-tarpit" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-  <li><a href="https://charlesleifer.com/blog/nginx-a-caching-thumbnailing-reverse-proxying-image-server-/">Nginx: a caching, thumbnailing, reverse proxying image server?</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="hacks" class="anchor" aria-label="Permalink: Hacks" href="#hacks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Hacks</h2></div>
+<ul dir="auto">
+<li><a href="https://web.archive.org/web/20140921162448/http://www.gabrielweinberg.com/blog/2011/07/nginx-json-hacks.html" rel="nofollow">Nginx JSON hacks</a></li>
+<li><a href="https://web.archive.org/web/20170712003702/https://docs.apitools.com/blog/2014/07/02/using-environment-variables-in-nginx-conf.html" rel="nofollow">Using Environment Variables In Nginx.conf</a></li>
+<li><a href="https://www.cambus.net/log-rotation-directly-within-nginx-configuration-file/" rel="nofollow">Log rotation directly within Nginx configuration file</a></li>
+<li><a href="https://benwilber.github.io/nginx/redis/syslog/pixel-tracking/2013/09/13/realtime-pixel-tracking-with-nginx-syslog-ng-and-redis.html" rel="nofollow">Realtime pixel tracking with Nginx, syslog-ng, and Redis</a></li>
+<li><a href="https://benwilber.github.io/nginx/syslog/logging/2015/08/26/dynamic-log-formats-in-nginx.html" rel="nofollow">Dynamic log formats in Nginx</a></li>
+<li><a href="https://github.com/p0pr0ck5/lua-resty-tarpit">Capture and delay unwanted requests <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/p0pr0ck5/lua-resty-tarpit"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/p0pr0ck5/lua-resty-tarpit"></a></li>
+<li><a href="https://charlesleifer.com/blog/nginx-a-caching-thumbnailing-reverse-proxying-image-server-/" rel="nofollow">Nginx: a caching, thumbnailing, reverse proxying image server?</a></li>
 </ul>
-
-<h2 id="tips">Tips</h2>
-
-<ul>
-  <li><a href="https://www.slideshare.net/slideshow/5-things-you-didnt-know-nginx-could-do/35181267">Things you didn’t know Nginx could do</a></li>
-  <li><a href="https://mjanja.ch/2015/03/finding-the-nginx-gzip_comp_level-sweet-spot/">Finding the nginx gzip_comp_level sweet spot</a></li>
-  <li><a href="https://alex.dzyoba.com/blog/nginx-mirror/">nginx mirroring tips and tricks</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="tips" class="anchor" aria-label="Permalink: Tips" href="#tips"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Tips</h2></div>
+<ul dir="auto">
+<li><a href="https://www.slideshare.net/slideshow/5-things-you-didnt-know-nginx-could-do/35181267" rel="nofollow">Things you didn't know Nginx could do</a></li>
+<li><a href="https://mjanja.ch/2015/03/finding-the-nginx-gzip_comp_level-sweet-spot/" rel="nofollow">Finding the nginx gzip_comp_level sweet spot</a></li>
+<li><a href="https://alex.dzyoba.com/blog/nginx-mirror/" rel="nofollow">nginx mirroring tips and tricks</a></li>
 </ul>
-
-<h2 id="nginx--lua">Nginx + Lua</h2>
-
-<ul>
-  <li><a href="https://agentzh.org/misc/slides/nginx-lua-and-beyond.pdf">Nginx, Lua, and beyond</a></li>
-  <li><a href="https://blog.cloudflare.com/pushing-nginx-to-its-limit-with-lua/">Pushing Nginx to its limit with Lua</a></li>
-  <li><a href="https://chairnerd.seatgeek.com/oauth-support-for-nginx-with-lua/">Adding OAuth Support to Nginx via Lua</a></li>
-  <li><a href="https://agentzh.org/misc/slides/libdrizzle-lua-nginx.pdf">Scripting libdrizzle with Lua inside Nginx</a></li>
-  <li><a href="https://web.archive.org/web/20141223070856/http://devblog.mixlr.com/2012/09/01/nginx-lua/">Nginx and Lua</a></li>
-  <li><a href="https://www.stavros.io/posts/writing-an-nginx-authentication-module-in-lua/">Writing an Nginx authentication module in Lua</a></li>
-  <li><a href="https://www.textrazor.com/blog/2013/03/scaling-textrazor-in-the-cloud-with-nginx-and-lua.html">Scaling TextRazor in the Cloud with Nginx and Lua</a></li>
-  <li><a href="https://github.com/pirogoeth/lsso">LSSO - Lua + Nginx SSO System with an OAuth Backend <img src="https://img.shields.io/github/stars/pirogoeth/lsso" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/pirogoeth/lsso" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-  <li><a href="https://charlesleifer.com/blog/measuring-nginx-cache-performance-using-lua-and-redis/">Measuring Nginx Cache Performance using Lua and Redis</a></li>
-  <li><a href="https://github.com/fabiocicerchia/nginx-lua">nginx-lua - Nginx 1.19+ with LUA support based on Alpine Linux, Amazon Linux, CentOS, Debian, Fedora and Ubuntu. <img src="https://img.shields.io/github/stars/fabiocicerchia/nginx-lua" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/fabiocicerchia/nginx-lua" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="nginx--lua" class="anchor" aria-label="Permalink: Nginx + Lua" href="#nginx--lua"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Nginx + Lua</h2></div>
+<ul dir="auto">
+<li><a href="https://agentzh.org/misc/slides/nginx-lua-and-beyond.pdf" rel="nofollow">Nginx, Lua, and beyond</a></li>
+<li><a href="https://blog.cloudflare.com/pushing-nginx-to-its-limit-with-lua/" rel="nofollow">Pushing Nginx to its limit with Lua</a></li>
+<li><a href="https://chairnerd.seatgeek.com/oauth-support-for-nginx-with-lua/" rel="nofollow">Adding OAuth Support to Nginx via Lua</a></li>
+<li><a href="https://agentzh.org/misc/slides/libdrizzle-lua-nginx.pdf" rel="nofollow">Scripting libdrizzle with Lua inside Nginx</a></li>
+<li><a href="https://web.archive.org/web/20141223070856/http://devblog.mixlr.com/2012/09/01/nginx-lua/" rel="nofollow">Nginx and Lua</a></li>
+<li><a href="https://www.stavros.io/posts/writing-an-nginx-authentication-module-in-lua/" rel="nofollow">Writing an Nginx authentication module in Lua</a></li>
+<li><a href="https://www.textrazor.com/blog/2013/03/scaling-textrazor-in-the-cloud-with-nginx-and-lua.html" rel="nofollow">Scaling TextRazor in the Cloud with Nginx and Lua</a></li>
+<li><a href="https://github.com/pirogoeth/lsso">LSSO - Lua + Nginx SSO System with an OAuth Backend <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/pirogoeth/lsso"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/pirogoeth/lsso"></a></li>
+<li><a href="https://charlesleifer.com/blog/measuring-nginx-cache-performance-using-lua-and-redis/" rel="nofollow">Measuring Nginx Cache Performance using Lua and Redis</a></li>
+<li><a href="https://github.com/fabiocicerchia/nginx-lua">nginx-lua - Nginx 1.19+ with LUA support based on Alpine Linux, Amazon Linux, CentOS, Debian, Fedora and Ubuntu. <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fabiocicerchia/nginx-lua"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fabiocicerchia/nginx-lua"></a></li>
 </ul>
-
-<h2 id="nginx--njs">Nginx + njs</h2>
-
-<ul>
-  <li><a href="https://nginx.org/en/docs/njs/">njs scripting language reference and examples</a></li>
-  <li><a href="https://github.com/f5devcentral/nginx-njs-usecases">Collection of njs use cases <img src="https://img.shields.io/github/stars/f5devcentral/nginx-njs-usecases" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/f5devcentral/nginx-njs-usecases" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-  <li><a href="https://www.bluedoa.com/javascript-embedded-on-nginx-getting-started-with-njs/">JavaScript embedded on NGINX - Getting started with njs</a></li>
-  <li><a href="https://dev.to/metal3d/create-nginx-extensions-in-javascript-3310">Create Nginx extensions in JavaScript</a></li>
-  <li><a href="https://www.f5.com/company/blog/nginx/make-nginx-config-even-more-modular-reusable-njs-0-7-7">Make your nginx config even more modular and reusable with njs 0.7.7</a></li>
-  <li><a href="https://www.f5.com/company/blog/nginx/diagnostic-logging-nginx-javascript-module">Diagnostic logging with the NGINX JavaScript module</a></li>
-  <li><a href="https://wildwolf.name/how-to-log-request-headers-with-nginx-and-njs/">How to log request headers with NGINX and njs</a></li>
-  <li><a href="https://blog.nginx.org/blog/using-nginx-as-object-storage-gateway">Using NGINX as an Object Storage Gateway via njs</a></li>
-  <li><a href="https://steinkamp.us/posts/2023-08-10_easy-https-with-nginx">Easy HTTPS with NGINX and ACME via njs</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="nginx--njs" class="anchor" aria-label="Permalink: Nginx + njs" href="#nginx--njs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Nginx + njs</h2></div>
+<ul dir="auto">
+<li><a href="https://nginx.org/en/docs/njs/" rel="nofollow">njs scripting language reference and examples</a></li>
+<li><a href="https://github.com/f5devcentral/nginx-njs-usecases">Collection of njs use cases <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/f5devcentral/nginx-njs-usecases"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/f5devcentral/nginx-njs-usecases"></a></li>
+<li><a href="https://www.bluedoa.com/javascript-embedded-on-nginx-getting-started-with-njs/" rel="nofollow">JavaScript embedded on NGINX - Getting started with njs</a></li>
+<li><a href="https://dev.to/metal3d/create-nginx-extensions-in-javascript-3310" rel="nofollow">Create Nginx extensions in JavaScript</a></li>
+<li><a href="https://www.f5.com/company/blog/nginx/make-nginx-config-even-more-modular-reusable-njs-0-7-7" rel="nofollow">Make your nginx config even more modular and reusable with njs 0.7.7</a></li>
+<li><a href="https://www.f5.com/company/blog/nginx/diagnostic-logging-nginx-javascript-module" rel="nofollow">Diagnostic logging with the NGINX JavaScript module</a></li>
+<li><a href="https://wildwolf.name/how-to-log-request-headers-with-nginx-and-njs/" rel="nofollow">How to log request headers with NGINX and njs</a></li>
+<li><a href="https://blog.nginx.org/blog/using-nginx-as-object-storage-gateway" rel="nofollow">Using NGINX as an Object Storage Gateway via njs</a></li>
+<li><a href="https://steinkamp.us/posts/2023-08-10_easy-https-with-nginx" rel="nofollow">Easy HTTPS with NGINX and ACME via njs</a></li>
 </ul>
-
-<h2 id="openresty">OpenResty</h2>
-
-<ul>
-  <li><a href="https://openresty.org/en/">OpenResty - Fast web app server by extending Nginx</a></li>
-  <li><a href="https://leafo.net/lapis/">Lapis - A web framework for Lua or MoonScript powered by OpenResty</a></li>
-  <li><a href="https://leafo.net/posts/creating_an_image_server.html">Nginx image processing server with OpenResty and Lua</a></li>
-  <li><a href="https://github.com/cagerton/dropthat/">Building an OpenResty events server <img src="https://img.shields.io/github/stars/cagerton/dropthat" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cagerton/dropthat" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-  <li>
-<a href="https://sysadvent.blogspot.com/2014/12/day-22-largely-unappreciated.html">SysAdvent 2014 - OpenResty, Nginx and Lua</a> (<a href="https://github.com/lusis/sysadvent-2014">Source <img src="https://img.shields.io/github/stars/lusis/sysadvent-2014" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/lusis/sysadvent-2014" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>)</li>
-  <li><a href="https://www.sourcelair.com/blog/articles/75/ceryx-dynamic-nginx/">Ceryx - A dynamic reverse proxy</a></li>
-  <li><a href="https://www.openmymind.net/An-Introduction-To-OpenResty-Nginx-Lua/">An Introduction To OpenResty</a></li>
-  <li><a href="https://openresty.gitbooks.io/programming-openresty/content/">Programming OpenResty (written by the OpenResty creator)</a></li>
-  <li><a href="https://github.com/alexazhou/VeryNginx">VeryNginx - Nginx distribution which provides WAF, Control Panel, and Dashboards <img src="https://img.shields.io/github/stars/alexazhou/VeryNginx" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/alexazhou/VeryNginx" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="openresty" class="anchor" aria-label="Permalink: OpenResty" href="#openresty"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>OpenResty</h2></div>
+<ul dir="auto">
+<li><a href="https://openresty.org/en/" rel="nofollow">OpenResty - Fast web app server by extending Nginx</a></li>
+<li><a href="https://leafo.net/lapis/" rel="nofollow">Lapis - A web framework for Lua or MoonScript powered by OpenResty</a></li>
+<li><a href="https://leafo.net/posts/creating_an_image_server.html" rel="nofollow">Nginx image processing server with OpenResty and Lua</a></li>
+<li><a href="https://github.com/cagerton/dropthat/">Building an OpenResty events server <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cagerton/dropthat"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cagerton/dropthat"></a></li>
+<li><a href="https://sysadvent.blogspot.com/2014/12/day-22-largely-unappreciated.html" rel="nofollow">SysAdvent 2014 - OpenResty, Nginx and Lua</a> (<a href="https://github.com/lusis/sysadvent-2014">Source <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/lusis/sysadvent-2014"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/lusis/sysadvent-2014"></a>)</li>
+<li><a href="https://www.sourcelair.com/blog/articles/75/ceryx-dynamic-nginx/" rel="nofollow">Ceryx - A dynamic reverse proxy</a></li>
+<li><a href="https://www.openmymind.net/An-Introduction-To-OpenResty-Nginx-Lua/" rel="nofollow">An Introduction To OpenResty</a></li>
+<li><a href="https://openresty.gitbooks.io/programming-openresty/content/" rel="nofollow">Programming OpenResty (written by the OpenResty creator)</a></li>
+<li><a href="https://github.com/alexazhou/VeryNginx">VeryNginx - Nginx distribution which provides WAF, Control Panel, and Dashboards <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/alexazhou/VeryNginx"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/alexazhou/VeryNginx"></a></li>
 </ul>
-
-<h2 id="tengine">Tengine</h2>
-
-<ul>
-  <li><a href="https://tengine.taobao.org">Tengine Web Server</a></li>
-  <li><a href="https://github.com/openresty/openresty/issues/54">Difference between OpenResty and Tengine <img src="https://img.shields.io/github/stars/openresty/openresty" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/openresty/openresty" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="tengine" class="anchor" aria-label="Permalink: Tengine" href="#tengine"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Tengine</h2></div>
+<ul dir="auto">
+<li><a href="https://tengine.taobao.org" rel="nofollow">Tengine Web Server</a></li>
+<li><a href="https://github.com/openresty/openresty/issues/54" data-hovercard-type="issue" data-hovercard-url="/openresty/openresty/issues/54/hovercard">Difference between OpenResty and Tengine <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/openresty/openresty"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/openresty/openresty"></a></li>
 </ul>
-
-<h2 id="talks">Talks</h2>
-
-<ul>
-  <li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXflDvBv642YFqT0UTqQGFsH">NGINX Conference 2019 Videos</a></li>
-  <li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXe_Vc708VKvr5KJ4gnf1WxS">NGINX Conference 2018 Videos</a></li>
-  <li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXeT-z_rcZ9yF0kV5SENZ-yt">NGINX Conference 2017 Videos</a></li>
-  <li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXcOsB_dT26iu0BvbSxWYG1g">NGINX Conference 2016 Videos</a></li>
-  <li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXdED9BR6GQ61A6d3fBzjpbn">NGINX Conference 2015 Videos</a></li>
-  <li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXewvc6tjIGGFZ6DBKHEld3k">NGINX Conference 2014 Videos</a></li>
-  <li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXfTnRnI6Xl0LMhAKoTVVZv8">NGINX User Summit 2014 - Lightning talks</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="talks" class="anchor" aria-label="Permalink: Talks" href="#talks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Talks</h2></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXflDvBv642YFqT0UTqQGFsH" rel="nofollow">NGINX Conference 2019 Videos</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXe_Vc708VKvr5KJ4gnf1WxS" rel="nofollow">NGINX Conference 2018 Videos</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXeT-z_rcZ9yF0kV5SENZ-yt" rel="nofollow">NGINX Conference 2017 Videos</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXcOsB_dT26iu0BvbSxWYG1g" rel="nofollow">NGINX Conference 2016 Videos</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXdED9BR6GQ61A6d3fBzjpbn" rel="nofollow">NGINX Conference 2015 Videos</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXewvc6tjIGGFZ6DBKHEld3k" rel="nofollow">NGINX Conference 2014 Videos</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PLGz_X9w9raXfTnRnI6Xl0LMhAKoTVVZv8" rel="nofollow">NGINX User Summit 2014 - Lightning talks</a></li>
 </ul>
-
-<h2 id="license">License</h2>
-
-<p><a href="https://creativecommons.org/publicdomain/zero/1.0/"><img src="https://licensebuttons.net/p/zero/1.0/88x31.png" alt="CC0" loading="lazy" referrerpolicy="no-referrer"></a></p>
-
-<p>To the extent possible under law, <a href="https://www.cambus.net">Frederic Cambus</a> has waived all copyright and related or neighboring rights to this work.</p>
-
-
-      
-    </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
-    <script>anchors.add();</script>
-  </body>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>License</h2></div>
+<p dir="auto"><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/09dd3a00e719f37e836a42bef682198da4f6439a3928da57bb3d83f09c0addcd/68747470733a2f2f6c6963656e7365627574746f6e732e6e65742f702f7a65726f2f312e302f38387833312e706e67" alt="CC0" data-canonical-src="https://licensebuttons.net/p/zero/1.0/88x31.png" style="max-width: 100%;"></a></p>
+<p dir="auto">To the extent possible under law, <a href="https://www.cambus.net" rel="nofollow">Frederic Cambus</a> has waived all copyright and related or neighboring rights to this work.</p>
+</article></div>
+</body>
 </html>

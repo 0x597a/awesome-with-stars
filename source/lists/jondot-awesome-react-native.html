@@ -1,0 +1,376 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><br>
+<p align="center" dir="auto">
+    <a target="_blank" rel="noopener noreferrer" href="arn.svg"><img alt="awesome react native" src="arn.svg" width="480" style="max-width: 100%;"></a>
+</p>
+<p align="center" dir="auto">
+  <a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a>
+</p>
+<p dir="auto">Awesome React Native is a curated list of the best libraries, tools, and learning resources for building React Native apps today. Every entry is checked for maintenance and relevance — if it's here, it works with modern React Native. PRs are welcome, see <a href="CONTRIBUTING.md">contributing</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#getting-started">Getting Started</a></li>
+<li><a href="#ai-assisted-development">AI-Assisted Development</a>
+<ul dir="auto">
+<li><a href="#agents--skills">Agents &amp; Skills</a></li>
+<li><a href="#mcp-servers">MCP Servers</a></li>
+<li><a href="#on-device-ai">On-Device AI</a></li>
+<li><a href="#ai-app-builders">AI App Builders</a></li>
+</ul>
+</li>
+<li><a href="#components">Components</a>
+<ul dir="auto">
+<li><a href="#ui">UI</a></li>
+<li><a href="#lists">Lists</a></li>
+<li><a href="#navigation">Navigation</a></li>
+<li><a href="#sheets-menus--toasts">Sheets, Menus &amp; Toasts</a></li>
+<li><a href="#forms--keyboard">Forms &amp; Keyboard</a></li>
+<li><a href="#text--rich-content">Text &amp; Rich Content</a></li>
+<li><a href="#image--camera">Image &amp; Camera</a></li>
+<li><a href="#video--audio">Video &amp; Audio</a></li>
+<li><a href="#maps--location">Maps &amp; Location</a></li>
+<li><a href="#charts">Charts</a></li>
+<li><a href="#animation--gestures">Animation &amp; Gestures</a></li>
+<li><a href="#styling--design-systems">Styling &amp; Design Systems</a></li>
+<li><a href="#internationalization">Internationalization</a></li>
+<li><a href="#system--device">System &amp; Device</a></li>
+<li><a href="#notifications">Notifications</a></li>
+<li><a href="#web--webviews">Web &amp; WebViews</a></li>
+<li><a href="#other-platforms">Other Platforms</a></li>
+</ul>
+</li>
+<li><a href="#data">Data</a>
+<ul dir="auto">
+<li><a href="#state-management">State Management</a></li>
+<li><a href="#storage--databases">Storage &amp; Databases</a></li>
+<li><a href="#networking">Networking</a></li>
+</ul>
+</li>
+<li><a href="#services--integrations">Services &amp; Integrations</a></li>
+<li><a href="#payments--monetization">Payments &amp; Monetization</a></li>
+<li><a href="#development-tools">Development Tools</a>
+<ul dir="auto">
+<li><a href="#tooling--ide">Tooling &amp; IDE</a></li>
+<li><a href="#debugging">Debugging</a></li>
+<li><a href="#testing">Testing</a></li>
+<li><a href="#builds-deployment--ota-updates">Builds, Deployment &amp; OTA Updates</a></li>
+<li><a href="#building-libraries">Building Libraries</a></li>
+</ul>
+</li>
+<li><a href="#starters--boilerplates">Starters &amp; Boilerplates</a></li>
+<li><a href="#open-source-apps">Open Source Apps</a></li>
+<li><a href="#learning">Learning</a></li>
+<li><a href="#staying-up-to-date">Staying Up to Date</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Getting Started</h2><a id="user-content-getting-started" class="anchor" aria-label="Permalink: Getting Started" href="#getting-started"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://reactnative.dev" rel="nofollow">React Native</a> - Official documentation, including environment setup, guides, and API reference.</li>
+<li><a href="https://expo.dev" rel="nofollow">Expo</a> - The recommended framework for building React Native apps: file-based routing, native modules, builds, and updates out of the box.</li>
+<li><a href="https://reactnative.directory" rel="nofollow">React Native Directory</a> - Searchable, filterable directory of React Native libraries with maintenance and New Architecture compatibility signals.</li>
+<li><a href="https://github.com/react-native-community/upgrade-helper">Upgrade Helper</a> - Web tool that shows the exact diff between two React Native versions for painless upgrades.</li>
+<li><a href="https://github.com/react-native-community/rn-diff-purge">rn-diff-purge</a> - The raw version-to-version diffs powering Upgrade Helper.</li>
+<li><a href="https://github.com/expo/examples">Expo Examples</a> - Example projects demonstrating Expo APIs and integrations.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">AI-Assisted Development</h2><a id="user-content-ai-assisted-development" class="anchor" aria-label="Permalink: AI-Assisted Development" href="#ai-assisted-development"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Tools for building React Native apps with AI agents, and for putting AI inside your apps.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Agents &amp; Skills</h3><a id="user-content-agents--skills" class="anchor" aria-label="Permalink: Agents &amp; Skills" href="#agents--skills"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://docs.expo.dev/agents/" rel="nofollow">Expo AI Agents Guide</a> - Expo's official documentation for AI-native development: agent setup, llms.txt, and best practices.</li>
+<li><a href="https://docs.expo.dev/agents/claude/" rel="nofollow">Claude Code + Expo</a> - Official guide for building, debugging, and deploying Expo apps with Claude Code.</li>
+<li><a href="https://github.com/expo/skills">Expo Skills</a> - Agent skills that give coding agents Expo-specific knowledge and best practices.</li>
+<li><a href="https://github.com/anthropics/skills">Agent Skills</a> - Anthropic's public repository of agent skills, usable with Claude Code and other agents.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">MCP Servers</h3><a id="user-content-mcp-servers" class="anchor" aria-label="Permalink: MCP Servers" href="#mcp-servers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://docs.expo.dev/mcp/" rel="nofollow">Expo MCP</a> - Expo-hosted MCP server: EAS logs, documentation search, and deployment workflows from any MCP-capable agent.</li>
+<li><a href="https://github.com/mobile-next/mobile-mcp">mobile-mcp</a> - MCP server for mobile automation on iOS, Android, emulators, simulators, and real devices.</li>
+<li><a href="https://github.com/joshuayoes/ios-simulator-mcp">ios-simulator-mcp</a> - MCP server for driving the iOS simulator: interact with UI, take screenshots, inspect the view hierarchy.</li>
+<li><a href="https://maestro.dev" rel="nofollow">Maestro</a> - E2E testing framework with a built-in MCP server, letting agents run flows and control devices.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">On-Device AI</h3><a id="user-content-on-device-ai" class="anchor" aria-label="Permalink: On-Device AI" href="#on-device-ai"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/software-mansion/react-native-executorch">react-native-executorch</a> - Declarative on-device AI inference powered by ExecuTorch, from Software Mansion.</li>
+<li><a href="https://github.com/mybigday/llama.rn">llama.rn</a> - React Native binding of llama.cpp for running LLMs on device.</li>
+<li><a href="https://github.com/mrousavy/react-native-fast-tflite">react-native-fast-tflite</a> - High-performance TensorFlow Lite inference with GPU acceleration.</li>
+<li><a href="https://github.com/vercel/ai">AI SDK</a> - The AI toolkit for TypeScript; works in Expo and React Native apps for chat, streaming, and tool use.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">AI App Builders</h3><a id="user-content-ai-app-builders" class="anchor" aria-label="Permalink: AI App Builders" href="#ai-app-builders"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://a0.dev" rel="nofollow">a0.dev</a> - Generates complete React Native apps from a prompt and ships them to the app stores.</li>
+<li><a href="https://rork.com" rel="nofollow">Rork</a> - AI app builder that generates Expo/React Native projects compiling to native iOS, Android, and web.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Components</h2><a id="user-content-components" class="anchor" aria-label="Permalink: Components" href="#components"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">UI</h3><a id="user-content-ui" class="anchor" aria-label="Permalink: UI" href="#ui"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/callstack/react-native-paper">react-native-paper</a> - Material Design components for Android and iOS.</li>
+<li><a href="https://github.com/react-native-elements/react-native-elements">React Native Elements</a> - Cross-platform UI toolkit with themed, composable components.</li>
+<li><a href="https://github.com/tamagui/tamagui">Tamagui</a> - Universal UI kit and style system with an optimizing compiler, 100% parity between React Native and web.</li>
+<li><a href="https://github.com/gluestack/gluestack-ui">gluestack-ui</a> - Copy-paste components and patterns built on Tailwind-style utility classes.</li>
+<li><a href="https://github.com/akveo/react-native-ui-kitten">react-native-ui-kitten</a> - UI library based on the Eva Design System with theming support.</li>
+<li><a href="https://github.com/GeekyAnts/NativeBase">NativeBase</a> - Mobile-first, accessible component library for React Native and web.</li>
+<li><a href="https://github.com/shoutem/ui">Shoutem UI</a> - Customizable set of styled components for React Native.</li>
+<li><a href="https://github.com/oblador/react-native-vector-icons">react-native-vector-icons</a> - Customizable icon sets with support for styling and image sources.</li>
+<li><a href="https://github.com/lottie-react-native/lottie-react-native">lottie-react-native</a> - Render After Effects animations natively.</li>
+<li><a href="https://github.com/software-mansion/react-native-svg">react-native-svg</a> - SVG rendering for React Native and web.</li>
+<li><a href="https://github.com/kristerkari/react-native-svg-transformer">react-native-svg-transformer</a> - Import SVG files as components, like on the web.</li>
+<li><a href="https://github.com/react-native-modal/react-native-modal">react-native-modal</a> - Enhanced, animated, customizable modal.</li>
+<li><a href="https://github.com/margelo/react-native-blur">react-native-blur</a> - Native blur view component.</li>
+<li><a href="https://github.com/mrousavy/react-native-blurhash">react-native-blurhash</a> - Colorful blurry placeholders while content loads.</li>
+<li><a href="https://github.com/wix/react-native-calendars">react-native-calendars</a> - Feature-rich calendar components.</li>
+<li><a href="https://github.com/henninghall/react-native-date-picker">react-native-date-picker</a> - Native date and time picker for Android and iOS.</li>
+<li><a href="https://github.com/dohooo/react-native-reanimated-carousel">react-native-reanimated-carousel</a> - Swiper/carousel built entirely on Reanimated, the successor to snap-carousel.</li>
+<li><a href="https://github.com/callstack/react-native-pager-view">react-native-pager-view</a> - Native ViewPager and UIPageViewController wrapper.</li>
+<li><a href="https://github.com/mohebifar/react-native-copilot">react-native-copilot</a> - Step-by-step walkthrough tooltips for onboarding.</li>
+<li><a href="https://github.com/saleel/react-native-super-grid">react-native-super-grid</a> - Responsive grid view.</li>
+<li><a href="https://github.com/bartgryszko/react-native-circular-progress">react-native-circular-progress</a> - Animated circular progress indicators.</li>
+<li><a href="https://github.com/colbymillerdev/react-native-progress-steps">react-native-progress-steps</a> - Customizable progress stepper.</li>
+<li><a href="https://github.com/retyui/react-native-confirmation-code-field">react-native-confirmation-code-field</a> - OTP/confirmation code input for iOS, Android, and web.</li>
+<li><a href="https://github.com/Expensify/react-native-qrcode-svg">react-native-qrcode-svg</a> - QR code generator based on react-native-svg.</li>
+<li><a href="https://github.com/xcarpentier/react-native-country-picker-modal">react-native-country-picker-modal</a> - Country picker with flags, search, and localization.</li>
+<li><a href="https://github.com/ibitcy/react-native-hole-view">react-native-hole-view</a> - Cut touch-through holes anywhere, perfect for onboarding highlights.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Lists</h3><a id="user-content-lists" class="anchor" aria-label="Permalink: Lists" href="#lists"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Shopify/flash-list">FlashList</a> - Shopify's fast and performant list, a drop-in replacement for FlatList.</li>
+<li><a href="https://github.com/LegendApp/legend-list">Legend List</a> - High-performance list in pure JS, built for the New Architecture.</li>
+<li><a href="https://github.com/Flipkart/recyclerlistview">recyclerlistview</a> - The recycling listview that pioneered high-performance lists in React Native.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Navigation</h3><a id="user-content-navigation" class="anchor" aria-label="Permalink: Navigation" href="#navigation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/react-navigation/react-navigation">React Navigation</a> - The standard routing and navigation library for React Native.</li>
+<li><a href="https://docs.expo.dev/router/introduction/" rel="nofollow">Expo Router</a> - File-based routing for universal React Native apps, built on React Navigation.</li>
+<li><a href="https://github.com/wix/react-native-navigation">react-native-navigation</a> - Wix's fully native navigation solution.</li>
+<li><a href="https://github.com/software-mansion/react-native-screens">react-native-screens</a> - Native navigation primitives that back React Navigation's native stack.</li>
+<li><a href="https://github.com/callstack/react-native-bottom-tabs">react-native-bottom-tabs</a> - Truly native bottom tab bars (SwiftUI and Material) for React Native.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Sheets, Menus &amp; Toasts</h3><a id="user-content-sheets-menus--toasts" class="anchor" aria-label="Permalink: Sheets, Menus &amp; Toasts" href="#sheets-menus--toasts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/gorhom/react-native-bottom-sheet">react-native-bottom-sheet</a> - Performant, interactive bottom sheet with configurable gestures.</li>
+<li><a href="https://github.com/lodev09/react-native-true-sheet">react-native-true-sheet</a> - The true native bottom sheet experience.</li>
+<li><a href="https://github.com/ammarahm-ed/react-native-actions-sheet">react-native-actions-sheet</a> - Cross-platform ActionSheet with a flexible API.</li>
+<li><a href="https://github.com/nandorojo/zeego">Zeego</a> - Menus for React Native done right — truly native dropdown and context menus.</li>
+<li><a href="https://github.com/nandorojo/burnt">Burnt</a> - Native toasts and alerts for iOS and Android.</li>
+<li><a href="https://github.com/magicismight/react-native-root-toast">react-native-root-toast</a> - Pure JavaScript toast solution.</li>
+<li><a href="https://github.com/lucasferreira/react-native-flash-message">react-native-flash-message</a> - Flashbar and top-notification alerts.</li>
+<li><a href="https://github.com/seniv/react-native-notifier">react-native-notifier</a> - Fast and simple in-app notifications.</li>
+<li><a href="https://github.com/instea/react-native-popup-menu">react-native-popup-menu</a> - Extensible popup menu component.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Forms &amp; Keyboard</h3><a id="user-content-forms--keyboard" class="anchor" aria-label="Permalink: Forms &amp; Keyboard" href="#forms--keyboard"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/react-hook-form/react-hook-form">React Hook Form</a> - Performant form state management and validation for React and React Native.</li>
+<li><a href="https://github.com/jaredpalmer/formik">Formik</a> - Build forms without the tears.</li>
+<li><a href="https://github.com/kirillzyusko/react-native-keyboard-controller">react-native-keyboard-controller</a> - Keyboard manager that works identically on iOS and Android.</li>
+<li><a href="https://github.com/lawnstarter/react-native-picker-select">react-native-picker-select</a> - Picker emulating the native select interface.</li>
+<li><a href="https://github.com/byteburgers/react-native-autocomplete-input">react-native-autocomplete-input</a> - Pure JavaScript autocomplete input.</li>
+<li><a href="https://github.com/bhrott/react-native-masked-text">react-native-masked-text</a> - Masked text and input components.</li>
+<li><a href="https://github.com/sbycrosz/react-native-credit-card-input">react-native-credit-card-input</a> - Cross-platform credit card input.</li>
+<li><a href="https://github.com/toystars/react-native-multiple-select">react-native-multiple-select</a> - Simple multi-select component.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Text &amp; Rich Content</h3><a id="user-content-text--rich-content" class="anchor" aria-label="Permalink: Text &amp; Rich Content" href="#text--rich-content"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Expensify/react-native-live-markdown">react-native-live-markdown</a> - Drop-in TextInput replacement with live Markdown formatting, by Expensify.</li>
+<li><a href="https://github.com/iamacup/react-native-markdown-display">react-native-markdown-display</a> - 100% CommonMark-compatible Markdown renderer.</li>
+<li><a href="https://github.com/obipawan/react-native-hyperlink">react-native-hyperlink</a> - Make URLs, emails, and fuzzy links clickable.</li>
+<li><a href="https://github.com/christopherdro/react-native-html-to-pdf">react-native-html-to-pdf</a> - Convert HTML strings to PDF documents.</li>
+<li><a href="https://github.com/heyman333/react-native-responsive-fontsize">react-native-responsive-fontsize</a> - Responsive font sizes based on device screen size.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Image &amp; Camera</h3><a id="user-content-image--camera" class="anchor" aria-label="Permalink: Image &amp; Camera" href="#image--camera"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/mrousavy/react-native-vision-camera">react-native-vision-camera</a> - Powerful, high-performance camera library with frame processors.</li>
+<li><a href="https://docs.expo.dev/versions/latest/sdk/image/" rel="nofollow">expo-image</a> - Fast, modern image component with caching and blurhash support.</li>
+<li><a href="https://github.com/react-native-image-picker/react-native-image-picker">react-native-image-picker</a> - Native UI for selecting photos and videos.</li>
+<li><a href="https://github.com/ivpusic/react-native-image-crop-picker">react-native-image-crop-picker</a> - Image picker with camera, cropping, and compression.</li>
+<li><a href="https://github.com/teslamotors/react-native-camera-kit">react-native-camera-kit</a> - High-performance camera library with barcode scanning, by Tesla.</li>
+<li><a href="https://github.com/bamlab/react-native-image-resizer">react-native-image-resizer</a> - Resize local images natively.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Video &amp; Audio</h3><a id="user-content-video--audio" class="anchor" aria-label="Permalink: Video &amp; Audio" href="#video--audio"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/TheWidlarzGroup/react-native-video">react-native-video</a> - The Video component for React Native.</li>
+<li><a href="https://docs.expo.dev/versions/latest/sdk/video/" rel="nofollow">expo-video</a> - Modern video playback built for Expo and the New Architecture.</li>
+<li><a href="https://github.com/doublesymmetry/react-native-track-player">react-native-track-player</a> - Full-featured audio player: background playback, Android Auto, CarPlay, lock-screen controls.</li>
+<li><a href="https://github.com/software-mansion/react-native-audio-api">react-native-audio-api</a> - High-performance audio engine implementing the Web Audio API.</li>
+<li><a href="https://github.com/zmxv/react-native-sound">react-native-sound</a> - Play sound clips natively.</li>
+<li><a href="https://github.com/react-native-webrtc/react-native-webrtc">react-native-webrtc</a> - WebRTC for React Native.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Maps &amp; Location</h3><a id="user-content-maps--location" class="anchor" aria-label="Permalink: Maps &amp; Location" href="#maps--location"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/react-native-maps/react-native-maps">react-native-maps</a> - MapView components for iOS and Android.</li>
+<li><a href="https://github.com/rnmapbox/maps">rnmapbox/maps</a> - Mapbox maps for custom map experiences.</li>
+<li><a href="https://github.com/transistorsoft/react-native-background-geolocation">react-native-background-geolocation</a> - Battery-conscious background location with motion detection.</li>
+<li><a href="https://github.com/tschoffelen/react-native-map-link">react-native-map-link</a> - Open the user's preferred maps app.</li>
+<li><a href="https://github.com/FaridSafi/react-native-google-places-autocomplete">react-native-google-places-autocomplete</a> - Customizable Google Places autocomplete.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Charts</h3><a id="user-content-charts" class="anchor" aria-label="Permalink: Charts" href="#charts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/FormidableLabs/victory-native-xl">victory-native-xl</a> - Charting built on Skia and Reanimated with a focus on performance.</li>
+<li><a href="https://github.com/margelo/react-native-graph">react-native-graph</a> - Beautiful, high-performance line graphs built with Skia.</li>
+<li><a href="https://github.com/Abhinandan-Kushwaha/react-native-gifted-charts">react-native-gifted-charts</a> - Bar, line, area, pie, donut, and stacked charts.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Animation &amp; Gestures</h3><a id="user-content-animation--gestures" class="anchor" aria-label="Permalink: Animation &amp; Gestures" href="#animation--gestures"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/software-mansion/react-native-reanimated">react-native-reanimated</a> - The standard for performant animations, running on the UI thread.</li>
+<li><a href="https://github.com/software-mansion/react-native-gesture-handler">react-native-gesture-handler</a> - Declarative, native-driven gesture system.</li>
+<li><a href="https://github.com/Shopify/react-native-skia">react-native-skia</a> - High-performance 2D graphics with the Skia rendering engine.</li>
+<li><a href="https://github.com/nandorojo/moti">Moti</a> - Universal animation library powered by Reanimated, with a Framer Motion-like API.</li>
+<li><a href="https://github.com/oblador/react-native-animatable">react-native-animatable</a> - Declarative transitions and standard animations.</li>
+<li><a href="https://github.com/software-mansion/TypeGPU">TypeGPU</a> - Type-safe WebGPU toolkit for advanced GPU work.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Styling &amp; Design Systems</h3><a id="user-content-styling--design-systems" class="anchor" aria-label="Permalink: Styling &amp; Design Systems" href="#styling--design-systems"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/nativewind/nativewind">NativeWind</a> - Tailwind CSS for React Native.</li>
+<li><a href="https://github.com/jpudysz/react-native-unistyles">Unistyles</a> - C++-powered StyleSheet superset with themes and breakpoints, built for the New Architecture.</li>
+<li><a href="https://github.com/styled-components/styled-components">styled-components</a> - CSS-in-JS styling that also targets React Native.</li>
+<li><a href="https://github.com/emotion-js/emotion">Emotion</a> - High-performance CSS-in-JS style composition.</li>
+<li><a href="https://github.com/hectahertz/react-native-typography">react-native-typography</a> - Pixel-perfect, native-looking typographic styles.</li>
+<li><a href="https://github.com/grapp-dev/stacks">Stacks</a> - Layout primitives for building consistent UIs.</li>
+<li><a href="https://github.com/zoontek/react-native-edge-to-edge">react-native-edge-to-edge</a> - Effortless edge-to-edge display on Android.</li>
+<li><a href="https://github.com/AppAndFlow/react-native-safe-area-context">react-native-safe-area-context</a> - Flexible safe area inset handling.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Internationalization</h3><a id="user-content-internationalization" class="anchor" aria-label="Permalink: Internationalization" href="#internationalization"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/zoontek/react-native-localize">react-native-localize</a> - Toolbox for app localization: locales, timezones, currencies.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">System &amp; Device</h3><a id="user-content-system--device" class="anchor" aria-label="Permalink: System &amp; Device" href="#system--device"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/react-native-device-info/react-native-device-info">react-native-device-info</a> - Device information for iOS and Android.</li>
+<li><a href="https://github.com/zoontek/react-native-permissions">react-native-permissions</a> - Unified permissions API.</li>
+<li><a href="https://github.com/oblador/react-native-keychain">react-native-keychain</a> - Secure keychain and keystore access.</li>
+<li><a href="https://github.com/react-native-config/react-native-config">react-native-config</a> - Expose environment config to your JS and native code.</li>
+<li><a href="https://github.com/morenoh149/react-native-contacts">react-native-contacts</a> - Native contacts access.</li>
+<li><a href="https://github.com/wmcmahan/react-native-calendar-events">react-native-calendar-events</a> - Calendar event access for iOS and Android.</li>
+<li><a href="https://github.com/react-native-share/react-native-share">react-native-share</a> - Native share sheet and social sharing.</li>
+<li><a href="https://github.com/mkuczera/react-native-haptic-feedback">react-native-haptic-feedback</a> - Haptics that feel right, including Core Haptics patterns.</li>
+<li><a href="https://github.com/react-native-sensors/react-native-sensors">react-native-sensors</a> - Developer-friendly access to device sensors.</li>
+<li><a href="https://github.com/transistorsoft/react-native-background-fetch">react-native-background-fetch</a> - Periodic background callbacks on iOS and Android.</li>
+<li><a href="https://github.com/kesha-antonov/react-native-background-downloader">react-native-background-downloader</a> - Download and upload large files, even when the app is backgrounded.</li>
+<li><a href="https://github.com/react-native-documents/document-picker">document-picker</a> - Document picker and viewer.</li>
+<li><a href="https://github.com/EvanBacon/expo-quick-actions">expo-quick-actions</a> - Home screen quick actions and custom app icons.</li>
+<li><a href="https://github.com/MaxToyberman/react-native-ssl-pinning">react-native-ssl-pinning</a> - SSL pinning and cookie handling.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Notifications</h3><a id="user-content-notifications" class="anchor" aria-label="Permalink: Notifications" href="#notifications"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://docs.expo.dev/versions/latest/sdk/notifications/" rel="nofollow">Expo Notifications</a> - Push and local notifications for Expo apps.</li>
+<li><a href="https://github.com/invertase/react-native-firebase">react-native-firebase</a> - Includes FCM messaging alongside the full Firebase suite.</li>
+<li><a href="https://github.com/wix/react-native-notifications">react-native-notifications</a> - Wix's notification handling library.</li>
+<li><a href="https://github.com/OneSignal/react-native-onesignal">react-native-onesignal</a> - OneSignal push notification SDK.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Web &amp; WebViews</h3><a id="user-content-web--webviews" class="anchor" aria-label="Permalink: Web &amp; WebViews" href="#web--webviews"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/react-native-webview/react-native-webview">react-native-webview</a> - The community WebView component.</li>
+<li><a href="https://github.com/proyecto26/react-native-inappbrowser">react-native-inappbrowser</a> - In-app browser using Chrome Custom Tabs and SFSafariViewController.</li>
+<li><a href="https://github.com/necolas/react-native-web">react-native-web</a> - Run React Native components and APIs on the web.</li>
+<li><a href="https://github.com/nandorojo/solito">Solito</a> - React Native + Next.js, unified navigation for universal apps.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Other Platforms</h3><a id="user-content-other-platforms" class="anchor" aria-label="Permalink: Other Platforms" href="#other-platforms"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/microsoft/react-native-windows">react-native-windows</a> - Build native Windows apps with React.</li>
+<li><a href="https://github.com/microsoft/react-native-macos">react-native-macos</a> - Build native macOS apps with React.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Data</h2><a id="user-content-data" class="anchor" aria-label="Permalink: Data" href="#data"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">State Management</h3><a id="user-content-state-management" class="anchor" aria-label="Permalink: State Management" href="#state-management"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/pmndrs/zustand">Zustand</a> - Bear necessities for state management.</li>
+<li><a href="https://github.com/pmndrs/jotai">Jotai</a> - Primitive and flexible atomic state.</li>
+<li><a href="https://github.com/reduxjs/redux-toolkit">Redux Toolkit</a> - The official, batteries-included Redux toolset.</li>
+<li><a href="https://github.com/LegendApp/legend-state">Legend State</a> - Super fast state with fine-grained reactivity and built-in sync.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Storage &amp; Databases</h3><a id="user-content-storage--databases" class="anchor" aria-label="Permalink: Storage &amp; Databases" href="#storage--databases"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/mrousavy/react-native-mmkv">react-native-mmkv</a> - The fastest key/value storage for React Native, ~30x faster than AsyncStorage.</li>
+<li><a href="https://github.com/react-native-async-storage/async-storage">AsyncStorage</a> - Simple, asynchronous, persistent key-value storage.</li>
+<li><a href="https://github.com/OP-Engineering/op-sqlite">op-sqlite</a> - The fastest SQLite library for React Native.</li>
+<li><a href="https://docs.expo.dev/versions/latest/sdk/sqlite/" rel="nofollow">expo-sqlite</a> - SQLite database access in Expo, with support for Drizzle ORM.</li>
+<li><a href="https://github.com/drizzle-team/drizzle-orm">Drizzle ORM</a> - TypeScript ORM with first-class Expo/React Native SQLite support.</li>
+<li><a href="https://github.com/Nozbe/WatermelonDB">WatermelonDB</a> - Reactive and asynchronous database for powerful apps that scale.</li>
+<li><a href="https://github.com/pubkey/rxdb">RxDB</a> - Local-first, reactive database that replicates with your backend.</li>
+<li><a href="https://github.com/realm/realm-js">Realm</a> - Mobile object database, an alternative to SQLite.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Networking</h3><a id="user-content-networking" class="anchor" aria-label="Permalink: Networking" href="#networking"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/TanStack/query">TanStack Query</a> - Powerful async state management and data fetching.</li>
+<li><a href="https://github.com/infinitered/apisauce">apisauce</a> - Axios with standardized errors and request/response transforms.</li>
+<li><a href="https://github.com/react-native-netinfo/react-native-netinfo">react-native-netinfo</a> - Network state and connectivity info.</li>
+<li><a href="https://github.com/alexbrazier/react-native-network-logger">react-native-network-logger</a> - In-app HTTP request monitor.</li>
+<li><a href="https://github.com/margelo/react-native-quick-crypto">react-native-quick-crypto</a> - Fast native implementation of Node's crypto module.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Services &amp; Integrations</h2><a id="user-content-services--integrations" class="anchor" aria-label="Permalink: Services &amp; Integrations" href="#services--integrations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/invertase/react-native-firebase">react-native-firebase</a> - Well-tested, feature-rich modular Firebase implementation.</li>
+<li><a href="https://github.com/getsentry/sentry-react-native">sentry-react-native</a> - Official Sentry SDK for crash reporting and performance monitoring.</li>
+<li><a href="https://github.com/FormidableLabs/react-native-app-auth">react-native-app-auth</a> - PKCE-compliant OAuth2 client based on AppAuth.</li>
+<li><a href="https://github.com/react-native-google-signin/google-signin">google-signin</a> - Google Sign-In for React Native.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Payments &amp; Monetization</h2><a id="user-content-payments--monetization" class="anchor" aria-label="Permalink: Payments &amp; Monetization" href="#payments--monetization"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/stripe/stripe-react-native">stripe-react-native</a> - Official Stripe SDK for payments in React Native.</li>
+<li><a href="https://github.com/RevenueCat/react-native-purchases">react-native-purchases</a> - RevenueCat SDK for in-app purchases and subscriptions.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Development Tools</h2><a id="user-content-development-tools" class="anchor" aria-label="Permalink: Development Tools" href="#development-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Tooling &amp; IDE</h3><a id="user-content-tooling--ide" class="anchor" aria-label="Permalink: Tooling &amp; IDE" href="#tooling--ide"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/software-mansion/radon-ide">Radon IDE</a> - VSCode/Cursor extension that turns your editor into a full-featured React Native IDE with an embedded simulator.</li>
+<li><a href="https://github.com/expo/eas-cli">EAS CLI</a> - Build, submit, and update iOS and Android apps from the command line.</li>
+<li><a href="https://github.com/junedomingo/react-native-rename">react-native-rename</a> - Rename a React Native app with one command.</li>
+<li><a href="https://github.com/callstack/react-native-bundle-visualizer">react-native-bundle-visualizer</a> - See which packages inflate your bundle size.</li>
+<li><a href="https://github.com/callstack/repack">Re.Pack</a> - Webpack/Rspack-based toolkit with code splitting and Module Federation for React Native.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Debugging</h3><a id="user-content-debugging" class="anchor" aria-label="Permalink: Debugging" href="#debugging"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/infinitered/reactotron">Reactotron</a> - Desktop app for inspecting React Native apps: state, API requests, performance.</li>
+<li><a href="https://github.com/Buoy-gg/buoy">Buoy</a> - Devtools that live in your app — and answer to your AI agent.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Testing</h3><a id="user-content-testing" class="anchor" aria-label="Permalink: Testing" href="#testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/mobile-dev-inc/Maestro">Maestro</a> - Painless declarative E2E automation for mobile.</li>
+<li><a href="https://github.com/wix/Detox">Detox</a> - Gray-box end-to-end testing and automation framework.</li>
+<li><a href="https://github.com/callstack/react-native-testing-library">React Native Testing Library</a> - Testing utilities that encourage good practices.</li>
+<li><a href="https://github.com/oblador/loki">Loki</a> - Visual regression testing for Storybook.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Builds, Deployment &amp; OTA Updates</h3><a id="user-content-builds-deployment--ota-updates" class="anchor" aria-label="Permalink: Builds, Deployment &amp; OTA Updates" href="#builds-deployment--ota-updates"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://expo.dev/eas" rel="nofollow">EAS</a> - Expo Application Services: cloud builds, app store submission, and OTA updates.</li>
+<li><a href="https://github.com/gronxb/hot-updater">hot-updater</a> - Self-hostable OTA update solution, a CodePush alternative.</li>
+<li><a href="https://fastlane.tools" rel="nofollow">Fastlane</a> - Automate building, screenshots, and releasing for iOS and Android.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Building Libraries</h3><a id="user-content-building-libraries" class="anchor" aria-label="Permalink: Building Libraries" href="#building-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/callstack/react-native-builder-bob">create-react-native-library</a> - Scaffold and build React Native libraries for distribution.</li>
+<li><a href="https://github.com/mrousavy/nitro">Nitro Modules</a> - Insanely fast native C++, Swift, or Kotlin modules with statically compiled bindings.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Starters &amp; Boilerplates</h2><a id="user-content-starters--boilerplates" class="anchor" aria-label="Permalink: Starters &amp; Boilerplates" href="#starters--boilerplates"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/infinitered/ignite">Ignite</a> - Infinite Red's battle-tested boilerplate with CLI and generators.</li>
+<li><a href="https://github.com/thecodingmachine/react-native-boilerplate">react-native-boilerplate</a> - TheCodingMachine's template for solid, scalable applications.</li>
+<li><a href="https://docs.expo.dev/more/create-expo/" rel="nofollow">Expo Templates</a> - Official Expo templates, from blank to tabs to full navigation setups.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Open Source Apps</h2><a id="user-content-open-source-apps" class="anchor" aria-label="Permalink: Open Source Apps" href="#open-source-apps"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Production apps you can learn from.</p>
+<ul dir="auto">
+<li><a href="https://github.com/bluesky-social/social-app">Bluesky</a> - The Bluesky social app for web, iOS, and Android.</li>
+<li><a href="https://github.com/Expensify/App">Expensify</a> - New Expensify: financial collaboration, chat-centered.</li>
+<li><a href="https://github.com/laurent22/joplin">Joplin</a> - Privacy-focused note-taking app with sync, on every platform.</li>
+<li><a href="https://github.com/mattermost/mattermost-mobile">Mattermost</a> - Mattermost's mobile apps.</li>
+<li><a href="https://github.com/RocketChat/Rocket.Chat.ReactNative">Rocket.Chat</a> - Rocket.Chat's mobile client.</li>
+<li><a href="https://github.com/artsy/eigen">Artsy</a> - The art world in your pocket.</li>
+<li><a href="https://github.com/JetBrains/youtrack-mobile">YouTrack Mobile</a> - JetBrains' YouTrack client for iOS and Android.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Learning</h2><a id="user-content-learning" class="anchor" aria-label="Permalink: Learning" href="#learning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://reactnative.dev/docs/getting-started" rel="nofollow">React Native Docs</a> - The official guides, always the right place to start.</li>
+<li><a href="https://docs.expo.dev/tutorial/introduction/" rel="nofollow">Expo Tutorial</a> - Official hands-on tutorial building a universal app.</li>
+<li><a href="https://www.reactnative.express" rel="nofollow">React Native Express</a> - Guided walkthrough of the React Native ecosystem.</li>
+<li><a href="https://start-react-native.dev" rel="nofollow">Start React Native</a> - William Candillon's in-depth course on gestures and animations.</li>
+<li><a href="https://www.youtube.com/@wcandillon" rel="nofollow">Can it be done in React Native?</a> - William Candillon's YouTube series rebuilding famous UIs.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Staying Up to Date</h2><a id="user-content-staying-up-to-date" class="anchor" aria-label="Permalink: Staying Up to Date" href="#staying-up-to-date"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://thisweekinreact.com" rel="nofollow">This Week In React</a> - Weekly newsletter covering React and React Native.</li>
+<li><a href="https://reactnativenewsletter.com" rel="nofollow">React Native Newsletter</a> - Occasional newsletter of React Native news and articles.</li>
+<li><a href="https://reactnativeradio.com" rel="nofollow">React Native Radio</a> - The long-running React Native podcast, by Infinite Red.</li>
+<li><a href="https://chainreactconf.com" rel="nofollow">Chain React</a> - The US React Native conference, Portland, OR.</li>
+<li><a href="https://appjs.co" rel="nofollow">App.js Conf</a> - Expo and React Native conference, Kraków, Poland.</li>
+<li><a href="https://www.reactuniverseconf.com" rel="nofollow">React Universe Conf</a> - Callstack's conference (formerly React Native EU), Wrocław, Poland.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contributing</h2><a id="user-content-contributing" class="anchor" aria-label="Permalink: Contributing" href="#contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Contributions are welcome! Please read the <a href="CONTRIBUTING.md">contribution guidelines</a> first: entries should be actively maintained, work with current React Native, and be genuinely useful to most developers.</p>
+<p dir="auto">Many thanks to everyone on the <a href="https://github.com/jondot/awesome-react-native/graphs/contributors">contributor list</a> :)</p>
+</article></div>

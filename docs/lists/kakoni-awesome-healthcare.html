@@ -1,648 +1,370 @@
-<!DOCTYPE html>
-<html lang="en-US">
-  <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kakoni/awesome-healthcare</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
 
-<!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Awesome Health | Awesome Lists with GitHub stars</title>
-<meta name="generator" content="Jekyll v3.10.0">
-<meta property="og:title" content="Awesome Health">
-<meta property="og:locale" content="en_US">
-<link rel="canonical" href="https://awesome.imyz.dev/lists/kakoni-awesome-healthcare.html">
-<meta property="og:url" content="https://awesome.imyz.dev/lists/kakoni-awesome-healthcare.html">
-<meta property="og:site_name" content="Awesome Lists with GitHub stars">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Awesome Health">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","headline":"Awesome Health","url":"https://awesome.imyz.dev/lists/kakoni-awesome-healthcare.html"}</script>
-<!-- End Jekyll SEO tag -->
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
-    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
-
-<!-- Setup Google Analytics -->
-
-
-
-<!-- You can set your favicon here -->
-<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
-
-<!-- end custom head snippets -->
-
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      
-      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
-      
-
-      <h1 id="awesome-health-">Awesome Health <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer"></a>
-</h1>
-
-<p>Curated list of awesome open source healthcare software, libraries, tools and resources. Each link has been vetted to ensure the project is active and provides value to healthcare facilities, providers, developers, policy experts, and/or research scientists.</p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#ehr">EHR</a></li>
-  <li><a href="#scribe">Scribe</a></li>
-  <li><a href="#specifications">Specifications</a></li>
-  <li><a href="#nursing">Nursing</a></li>
-  <li><a href="#imaging">Imaging</a></li>
-  <li><a href="#dental">Dental</a></li>
-  <li><a href="#laboratory">Laboratory</a></li>
-  <li><a href="#libraries">Libraries</a></li>
-  <li><a href="#frameworks">Frameworks</a></li>
-  <li><a href="#applications">Applications</a></li>
-  <li><a href="#phr">Personal Health Record</a></li>
-  <li><a href="#telemedicine">Telemedicine</a></li>
-  <li><a href="#integration">Integration</a></li>
-  <li><a href="#research">Research</a></li>
-  <li><a href="#hardware">Hardware</a></li>
-  <li><a href="#bioinformatics">Bioinformatics</a></li>
-  <li><a href="#books">Books</a></li>
-  <li><a href="#data">Data</a></li>
-  <li><a href="#datasets">Datasets</a></li>
-  <li><a href="#design">Design</a></li>
-  <li><a href="#empi">Enterprise Master Patient Index</a></li>
-  <li><a href="#machine-learning">Machine Learning</a></li>
-  <li><a href="#compliance">Compliance</a></li>
-  <li><a href="#asset-management">Asset Management</a></li>
-  <li><a href="#logistics">Logistics</a></li>
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto"><a id="awesome-health-" class="anchor" aria-label="Permalink: Awesome Health " href="#awesome-health-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Awesome Health <a href="https://github.com/sindresorhus/awesome"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/2fd7fd677d603549f49cc56c1f9cf251ffcb921576c7396a5d2e738aa5384e26/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f73696e647265736f726875732f617765736f6d6540643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a></h1></div>
+<p dir="auto">Curated list of awesome open source healthcare software, libraries, tools and resources. Each link has been vetted to ensure the project is active and provides value to healthcare facilities, providers, developers, policy experts, and/or research scientists.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Contents</h2></div>
+<ul dir="auto">
+<li><a href="#ehr">EHR</a></li>
+<li><a href="#scribe">Scribe</a></li>
+<li><a href="#specifications">Specifications</a></li>
+<li><a href="#nursing">Nursing</a></li>
+<li><a href="#imaging">Imaging</a></li>
+<li><a href="#dental">Dental</a></li>
+<li><a href="#laboratory">Laboratory</a></li>
+<li><a href="#libraries">Libraries</a></li>
+<li><a href="#frameworks">Frameworks</a></li>
+<li><a href="#applications">Applications</a></li>
+<li><a href="#phr">Personal Health Record</a></li>
+<li><a href="#telemedicine">Telemedicine</a></li>
+<li><a href="#integration">Integration</a></li>
+<li><a href="#research">Research</a></li>
+<li><a href="#hardware">Hardware</a></li>
+<li><a href="#bioinformatics">Bioinformatics</a></li>
+<li><a href="#books">Books</a></li>
+<li><a href="#data">Data</a></li>
+<li><a href="#datasets">Datasets</a></li>
+<li><a href="#design">Design</a></li>
+<li><a href="#empi">Enterprise Master Patient Index</a></li>
+<li><a href="#machine-learning">Machine Learning</a></li>
+<li><a href="#compliance">Compliance</a></li>
+<li><a href="#asset-management">Asset Management</a></li>
+<li><a href="#logistics">Logistics</a></li>
 </ul>
-
-<h3 id="ehr">EHR</h3>
-<ul>
-  <li>
-<a href="https://github.com/akello-io/akello">Akello <img src="https://img.shields.io/github/stars/akello-io/akello" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/akello-io/akello" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Integrated Mental Health Infrastructure</li>
-  <li>
-<a href="https://www.bahmni.org">Bahmni</a> - Electronic Medical Record and hospital system.</li>
-  <li>
-<a href="https://github.com/beda-software/fhir-emr">Beda EMR <img src="https://img.shields.io/github/stars/beda-software/fhir-emr" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/beda-software/fhir-emr" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - EMR built natively on FHIR.</li>
-  <li>
-<a href="https://github.com/third-culture-software/bhima">BHIMA <img src="https://img.shields.io/github/stars/third-culture-software/bhima" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/third-culture-software/bhima" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Hospital information and accounting system for rural hospitals.</li>
-  <li>
-<a href="https://github.com/ohcnetwork/care">CARE <img src="https://img.shields.io/github/stars/ohcnetwork/care" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ohcnetwork/care" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Digital public good for hospital administration and decentralized patient care.</li>
-  <li>
-<a href="https://cottagemed.org/p/26/Download-Cottage-Med">Cottage Med</a> - Electronic Medical Record software designed by physicians.</li>
-  <li>
-<a href="https://ehrbase.org">EHRBase</a> OpenEHR Clinical Data Repository.</li>
-  <li>
-<a href="https://github.com/ppazos/cabolabs-ehrserver">EHRServer <img src="https://img.shields.io/github/stars/ppazos/cabolabs-ehrserver" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ppazos/cabolabs-ehrserver" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - CaboLabs EHRServer.</li>
-  <li>
-<a href="https://github.com/frappe/erpnext">ERPNext <img src="https://img.shields.io/github/stars/frappe/erpnext" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/frappe/erpnext" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Modules that help manage patients, appointments, consultations, lab tests, and billing.</li>
-  <li>
-<a href="https://github.com/FerroHEALTH/FerroEHR">FerroEHR <img src="https://img.shields.io/github/stars/FerroHEALTH/FerroEHR" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/FerroHEALTH/FerroEHR" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - openEHR Clinical Data Repository written in Rust, with ITS-REST and AQL support on PostgreSQL.</li>
-  <li>
-<a href="https://freemedforms.com/fr/start">FreeMedForms EMR</a> - Electronic Medical Record software.</li>
-  <li>
-<a href="https://github.com/gitehr/gitehr">GitEHR <img src="https://img.shields.io/github/stars/gitehr/gitehr" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/gitehr/gitehr" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Patient-owned, self-hostable EHR stored as plain-text files in a Git repository. Append-only journal, immutable documents, offline-first, no database.</li>
-  <li>
-<a href="https://www.gnuhealth.org">GNU Health</a> - Electronic Health Record, Hospital Management, and Health Information System.</li>
-  <li>
-<a href="https://www.gnumed.de/documentation/">GNUmed</a> - Electronic Medical Record software.</li>
-  <li>
-<a href="https://github.com/HasteHealth/HasteHealth">HasteHealth <img src="https://img.shields.io/github/stars/HasteHealth/HasteHealth" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/HasteHealth/HasteHealth" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Scalable FHIR server and clinical data repository.</li>
-  <li>
-<a href="https://hospitalrun.io">HospitalRun</a> - Helps provide the most modern Hospital Information System possible to the least resourced environments.</li>
-  <li>
-<a href="https://hosxp.net/wordpress/">HOSxP</a> - Thai Hospital Information System that aims to ease the healthcare workflow of health centers and central hospitals.</li>
-  <li>
-<a href="https://github.com/ictinnovations/ICTHospital">ICTHospital <img src="https://img.shields.io/github/stars/ictinnovations/ICTHospital" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ictinnovations/ICTHospital" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Hospital management software with built-in unified communications, built on Laravel.</li>
-  <li>
-<a href="https://librehealth.io/projects/lh-ehr/">LibreHealth EHR</a> - Clinically-focused Electronic Health Record System.</li>
-  <li>
-<a href="https://github.com/earthians/marley">Marley <img src="https://img.shields.io/github/stars/earthians/marley" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/earthians/marley" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Health information system built on the Frappe framework.</li>
-  <li>
-<a href="https://github.com/medplum/medplum">Medplum <img src="https://img.shields.io/github/stars/medplum/medplum" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/medplum/medplum" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Developer platform that enables flexible and rapid development of healthcare apps.</li>
-  <li>
-<a href="https://github.com/OCA/vertical-medical">Odoo Medical <img src="https://img.shields.io/github/stars/OCA/vertical-medical" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/OCA/vertical-medical" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Universal Health and Hospital Information System.</li>
-  <li>
-<a href="https://github.com/informatici/openhospital">Open Hospital <img src="https://img.shields.io/github/stars/informatici/openhospital" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/informatici/openhospital" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Electronic Medical Record software for underprivileged rural hospitals.</li>
-  <li>
-<a href="https://github.com/jact/openclinic">OpenClinic <img src="https://img.shields.io/github/stars/jact/openclinic" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jact/openclinic" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Medical Records System.</li>
-  <li>
-<a href="https://github.com/IMS-MAXIMS/openMAXIMS">openMAXIMS <img src="https://img.shields.io/github/stars/IMS-MAXIMS/openMAXIMS" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/IMS-MAXIMS/openMAXIMS" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Full Patient Administration System designed for the NHS.</li>
-  <li>
-<a href="https://www.open-emr.org">OpenEMR</a> - Electronic Health Records and Medical Practice Management application.</li>
-  <li>
-<a href="https://openeyes.apperta.org">OpenEyes</a> - Electronic Medical Record application for ophthalmology.</li>
-  <li>
-<a href="https://openmrs.org">OpenMRS</a> - Enterprise Electronic Medical Record System platform.</li>
-  <li>
-<a href="https://bitbucket.org/oscaremr/oscar">OSCAR EMR</a> - OSCAR McMaster Project.</li>
-  <li>
-<a href="https://github.com/masslight/ottehr">Ottehr <img src="https://img.shields.io/github/stars/masslight/ottehr" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/masslight/ottehr" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Modular, Production-Ready, Open-Source EHR</li>
-  <li>
-<a href="https://www.ozone-his.com">Ozone HIS</a> - The entreprise-grade integrated health information system built with OpenMRS 3</li>
-  <li>
-<a href="https://www.ripple.foundation">Ripple</a> -  NHS-funded, community led initiative working towards an integrated Digital Care Record Platform.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="ehr" class="anchor" aria-label="Permalink: EHR" href="#ehr"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>EHR</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/akello-io/akello">Akello <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/akello-io/akello"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/akello-io/akello"></a> - Integrated Mental Health Infrastructure</li>
+<li><a href="https://www.bahmni.org" rel="nofollow">Bahmni</a> - Electronic Medical Record and hospital system.</li>
+<li><a href="https://github.com/beda-software/fhir-emr">Beda EMR <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/beda-software/fhir-emr"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/beda-software/fhir-emr"></a> - EMR built natively on FHIR.</li>
+<li><a href="https://github.com/third-culture-software/bhima">BHIMA <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/third-culture-software/bhima"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/third-culture-software/bhima"></a> - Hospital information and accounting system for rural hospitals.</li>
+<li><a href="https://github.com/ohcnetwork/care">CARE <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ohcnetwork/care"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ohcnetwork/care"></a> - Digital public good for hospital administration and decentralized patient care.</li>
+<li><a href="https://cottagemed.org/p/26/Download-Cottage-Med" rel="nofollow">Cottage Med</a> - Electronic Medical Record software designed by physicians.</li>
+<li><a href="https://ehrbase.org" rel="nofollow">EHRBase</a> OpenEHR Clinical Data Repository.</li>
+<li><a href="https://github.com/ppazos/cabolabs-ehrserver">EHRServer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ppazos/cabolabs-ehrserver"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ppazos/cabolabs-ehrserver"></a> - CaboLabs EHRServer.</li>
+<li><a href="https://github.com/frappe/erpnext">ERPNext <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/frappe/erpnext"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/frappe/erpnext"></a> - Modules that help manage patients, appointments, consultations, lab tests, and billing.</li>
+<li><a href="https://github.com/FerroHEALTH/FerroEHR">FerroEHR <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/FerroHEALTH/FerroEHR"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/FerroHEALTH/FerroEHR"></a> - openEHR Clinical Data Repository written in Rust, with ITS-REST and AQL support on PostgreSQL.</li>
+<li><a href="https://freemedforms.com/fr/start" rel="nofollow">FreeMedForms EMR</a> - Electronic Medical Record software.</li>
+<li><a href="https://github.com/gitehr/gitehr">GitEHR <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/gitehr/gitehr"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/gitehr/gitehr"></a> - Patient-owned, self-hostable EHR stored as plain-text files in a Git repository. Append-only journal, immutable documents, offline-first, no database.</li>
+<li><a href="https://www.gnuhealth.org" rel="nofollow">GNU Health</a> - Electronic Health Record, Hospital Management, and Health Information System.</li>
+<li><a href="https://www.gnumed.de/documentation/" rel="nofollow">GNUmed</a> - Electronic Medical Record software.</li>
+<li><a href="https://github.com/HasteHealth/HasteHealth">HasteHealth <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/HasteHealth/HasteHealth"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/HasteHealth/HasteHealth"></a> - Scalable FHIR server and clinical data repository.</li>
+<li><a href="https://hospitalrun.io" rel="nofollow">HospitalRun</a> - Helps provide the most modern Hospital Information System possible to the least resourced environments.</li>
+<li><a href="https://hosxp.net/wordpress/" rel="nofollow">HOSxP</a> - Thai Hospital Information System that aims to ease the healthcare workflow of health centers and central hospitals.</li>
+<li><a href="https://github.com/ictinnovations/ICTHospital">ICTHospital <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ictinnovations/ICTHospital"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ictinnovations/ICTHospital"></a> - Hospital management software with built-in unified communications, built on Laravel.</li>
+<li><a href="https://librehealth.io/projects/lh-ehr/" rel="nofollow">LibreHealth EHR</a> - Clinically-focused Electronic Health Record System.</li>
+<li><a href="https://github.com/earthians/marley">Marley <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/earthians/marley"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/earthians/marley"></a> - Health information system built on the Frappe framework.</li>
+<li><a href="https://github.com/medplum/medplum">Medplum <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/medplum/medplum"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/medplum/medplum"></a> - Developer platform that enables flexible and rapid development of healthcare apps.</li>
+<li><a href="https://github.com/OCA/vertical-medical">Odoo Medical <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/OCA/vertical-medical"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/OCA/vertical-medical"></a> - Universal Health and Hospital Information System.</li>
+<li><a href="https://github.com/informatici/openhospital">Open Hospital <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/informatici/openhospital"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/informatici/openhospital"></a> - Electronic Medical Record software for underprivileged rural hospitals.</li>
+<li><a href="https://github.com/jact/openclinic">OpenClinic <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jact/openclinic"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jact/openclinic"></a> - Medical Records System.</li>
+<li><a href="https://github.com/IMS-MAXIMS/openMAXIMS">openMAXIMS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/IMS-MAXIMS/openMAXIMS"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/IMS-MAXIMS/openMAXIMS"></a> - Full Patient Administration System designed for the NHS.</li>
+<li><a href="https://www.open-emr.org" rel="nofollow">OpenEMR</a> - Electronic Health Records and Medical Practice Management application.</li>
+<li><a href="https://openeyes.apperta.org" rel="nofollow">OpenEyes</a> - Electronic Medical Record application for ophthalmology.</li>
+<li><a href="https://openmrs.org" rel="nofollow">OpenMRS</a> - Enterprise Electronic Medical Record System platform.</li>
+<li><a href="https://bitbucket.org/oscaremr/oscar" rel="nofollow">OSCAR EMR</a> - OSCAR McMaster Project.</li>
+<li><a href="https://github.com/masslight/ottehr">Ottehr <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/masslight/ottehr"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/masslight/ottehr"></a> - Modular, Production-Ready, Open-Source EHR</li>
+<li><a href="https://www.ozone-his.com" rel="nofollow">Ozone HIS</a> - The entreprise-grade integrated health information system built with OpenMRS 3</li>
+<li><a href="https://www.ripple.foundation" rel="nofollow">Ripple</a> -  NHS-funded, community led initiative working towards an integrated Digital Care Record Platform.</li>
 </ul>
-
-<h3 id="scribe">Scribe</h3>
-<ul>
-  <li>
-<a href="https://github.com/sammargolis/OpenScribe">OpenScribe <img src="https://img.shields.io/github/stars/sammargolis/OpenScribe" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sammargolis/OpenScribe" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open source, local-first medical scribe platform for recording clinical encounters, transcribing audio, and generating structured draft clinical notes.</li>
-  <li>
-<a href="https://github.com/bloodworks-io/phlox">Phlox <img src="https://img.shields.io/github/stars/bloodworks-io/phlox" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bloodworks-io/phlox" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open source (MIT), self-hosted AI medical scribe with realtime note drafting, RAG, and MCP-extensible agents; runs as a desktop app or Docker image.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="scribe" class="anchor" aria-label="Permalink: Scribe" href="#scribe"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Scribe</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/sammargolis/OpenScribe">OpenScribe <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sammargolis/OpenScribe"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sammargolis/OpenScribe"></a> - Open source, local-first medical scribe platform for recording clinical encounters, transcribing audio, and generating structured draft clinical notes.</li>
+<li><a href="https://github.com/bloodworks-io/phlox">Phlox <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bloodworks-io/phlox"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bloodworks-io/phlox"></a> - Open source (MIT), self-hosted AI medical scribe with realtime note drafting, RAG, and MCP-extensible agents; runs as a desktop app or Docker image.</li>
 </ul>
-
-<h3 id="specifications">Specifications</h3>
-<ul>
-  <li>
-<a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=7">Continuity of Care Document</a> - Continuity of Care Document specifications</li>
-  <li>
-<a href="https://dicom.innolitics.com/ciods">DICOM Standards Browser</a> - Provides an effective way to learn the DICOM standard and inspect DICOM attributes.</li>
-  <li>
-<a href="https://www.hl7.org/fhir/">FHIR</a> - Fast Health Interoperability Resources.</li>
-  <li>
-<a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185">HL7 Version 2</a> - Specifications for all versions of HL7v2</li>
-  <li>
-<a href="https://www.ohdsi.org/data-standardization/">OHDSI OMOP Common Data Model</a> - Standardized data model for many healthcare concepts, awesome Github presence including scripts for many major relational databases.</li>
-  <li>
-<a href="https://www.openehr.org">OpenEHR</a> - Open specification upon which software can be built.</li>
-  <li>
-<a href="https://www.openmhealth.org">Open mHealth</a> - Open Standard For Mobile Health Data.</li>
-  <li>
-<a href="https://docs.smarthealthit.org/">SMART on FHIR</a> - Open standards based technology platform.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="specifications" class="anchor" aria-label="Permalink: Specifications" href="#specifications"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Specifications</h3></div>
+<ul dir="auto">
+<li><a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=7" rel="nofollow">Continuity of Care Document</a> - Continuity of Care Document specifications</li>
+<li><a href="https://dicom.innolitics.com/ciods" rel="nofollow">DICOM Standards Browser</a> - Provides an effective way to learn the DICOM standard and inspect DICOM attributes.</li>
+<li><a href="https://www.hl7.org/fhir/" rel="nofollow">FHIR</a> - Fast Health Interoperability Resources.</li>
+<li><a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" rel="nofollow">HL7 Version 2</a> - Specifications for all versions of HL7v2</li>
+<li><a href="https://www.ohdsi.org/data-standardization/" rel="nofollow">OHDSI OMOP Common Data Model</a> - Standardized data model for many healthcare concepts, awesome Github presence including scripts for many major relational databases.</li>
+<li><a href="https://www.openehr.org" rel="nofollow">OpenEHR</a> - Open specification upon which software can be built.</li>
+<li><a href="https://www.openmhealth.org" rel="nofollow">Open mHealth</a> - Open Standard For Mobile Health Data.</li>
+<li><a href="https://docs.smarthealthit.org/" rel="nofollow">SMART on FHIR</a> - Open standards based technology platform.</li>
 </ul>
-
-<h3 id="nursing">Nursing</h3>
-<ul>
-  <li>
-<a href="https://openeobs.github.io/">open-eObs</a> - Observation and clinical assessment platform that offers a real-time view of all patients across a ward.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="nursing" class="anchor" aria-label="Permalink: Nursing" href="#nursing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Nursing</h3></div>
+<ul dir="auto">
+<li><a href="https://openeobs.github.io/" rel="nofollow">open-eObs</a> - Observation and clinical assessment platform that offers a real-time view of all patients across a ward.</li>
 </ul>
-
-<h3 id="imaging">Imaging</h3>
-<ul>
-  <li>
-<a href="https://www.slicer.org">3D Slicer</a> - Cross-platform application for analyzing, visualizing and understanding medical image data.</li>
-  <li>
-<a href="https://github.com/cornerstonejs/cornerstone3D">Cornerstone3D <img src="https://img.shields.io/github/stars/cornerstonejs/cornerstone3D" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cornerstonejs/cornerstone3D" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - JavaScript libraries for building web-based medical imaging platforms.</li>
-  <li>
-<a href="https://github.com/rordenlab/dcm2niix">dcm2niix <img src="https://img.shields.io/github/stars/rordenlab/dcm2niix" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/rordenlab/dcm2niix" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - DICOM to NIfTI converter.</li>
-  <li>
-<a href="https://www.dcm4che.org/">dcm4che</a> - Clinical Image and Object Management.</li>
-  <li>
-<a href="https://github.com/dicoogle/dicoogle">Dicoogle <img src="https://img.shields.io/github/stars/dicoogle/dicoogle" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dicoogle/dicoogle" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Dicoogle is an extensible, platform-independent and open-source PACS</li>
-  <li>
-<a href="https://github.com/nci/drishti/wiki">Drishti <img src="https://img.shields.io/github/stars/nci/drishti" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nci/drishti" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Tomography and electron-microscopy data visualizer for both scientists and lay people.</li>
-  <li>
-<a href="https://github.com/DICOMcloud/DICOMcloud">DICOMcloud <img src="https://img.shields.io/github/stars/DICOMcloud/DICOMcloud" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/DICOMcloud/DICOMcloud" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A standalone DICOMweb server with RESTful implementation of the DICOMweb/WADO services.</li>
-  <li>
-<a href="https://github.com/microsoft/dicom-server">DICOM Server <img src="https://img.shields.io/github/stars/microsoft/dicom-server" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/microsoft/dicom-server" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - OSS Implementation of DICOMweb standard.</li>
-  <li>
-<a href="https://ivmartel.github.io/dwv/">DICOM Web Viewer</a> - JavaScript/HTML5-based DICOM viewer with standard tools and a focus on supporting various screen sizes.</li>
-  <li>
-<a href="https://imagej.net/software/fiji/">Fiji</a> - Open-source platform for biological-image analysis.</li>
-  <li>
-<a href="https://github.com/ImagingDataCommons/highdicom">highdicom <img src="https://img.shields.io/github/stars/ImagingDataCommons/highdicom" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ImagingDataCommons/highdicom" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-level DICOM abstractions for Python, including segmentations, structured reports and annotations.</li>
-  <li>
-<a href="https://github.com/horosproject/horos">Horos <img src="https://img.shields.io/github/stars/horosproject/horos" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/horosproject/horos" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Medical image viewer.</li>
-  <li>
-<a href="https://invesalius.github.io">InVesalius</a> - Open source software for reconstruction of computed tomography and magnetic ressonance images.</li>
-  <li>
-<a href="https://itk.org/">ITK</a> - Toolkit used for the development of image segmentation and image registration programs with leading-edge algorithms in 2 and 3 dimensions.</li>
-  <li>
-<a href="http://www.itksnap.org/pmwiki/pmwiki.php">ITK-SNAP</a> - Interactive software for 3 dimensional image navigation, annotation, and automatic segmentation with an emphasis on user-friendliness.</li>
-  <li>
-<a href="https://librehealth.io/projects/lh-radiology/">LibreHealth Radiology</a> - Customized version of LibreHealth Toolkit with additional tools for radiology and imaging professionals.</li>
-  <li>
-<a href="https://github.com/kaapana/kaapana">Kaapana <img src="https://img.shields.io/github/stars/kaapana/kaapana" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/kaapana/kaapana" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open source toolkit for state of the art platform provisioning in the field of medical data analysis.</li>
-  <li>
-<a href="https://kheops.online">Kheops</a> - Open source platform for sharing medical images</li>
-  <li>
-<a href="https://github.com/loli/medpy">MedPy <img src="https://img.shields.io/github/stars/loli/medpy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/loli/medpy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Python library for medical image processing, supporting DICOM and NIfTI formats with tools for segmentation, filtering, and feature extraction.</li>
-  <li>
-<a href="https://github.com/mercure-imaging/mercure">mercure <img src="https://img.shields.io/github/stars/mercure-imaging/mercure" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mercure-imaging/mercure" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - DICOM orchestrator for routing and processing imaging studies.</li>
-  <li>
-<a href="https://github.com/Project-MONAI/MONAILabel">MONAI Label <img src="https://img.shields.io/github/stars/Project-MONAI/MONAILabel" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Project-MONAI/MONAILabel" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - AI-assisted image labeling tool that works with 3D Slicer and OHIF.</li>
-  <li>
-<a href="https://github.com/OHIF/Viewers">OHIF <img src="https://img.shields.io/github/stars/OHIF/Viewers" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/OHIF/Viewers" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - OHIF zero-footprint DICOM viewer and oncology specific Lesion Tracker.</li>
-  <li>
-<a href="https://github.com/ome/openmicroscopy">Omero <img src="https://img.shields.io/github/stars/ome/openmicroscopy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ome/openmicroscopy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - open source client/server system written in Java for visualizing, managing, and annotating microscope images and metadata</li>
-  <li>
-<a href="https://openrem.org/">OpenREM</a> - Radiation Exposure Monitoring for physicists.</li>
-  <li>
-<a href="https://github.com/openslide/openslide">OpenSlide <img src="https://img.shields.io/github/stars/openslide/openslide" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/openslide/openslide" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - is a C library for reading whole slide image files.</li>
-  <li>
-<a href="https://www.orthanc-server.com">Orthanc</a> - Lightweight DICOM server for healthcare and medical research.</li>
-  <li>
-<a href="https://github.com/rii-mango/Papaya">Papaya <img src="https://img.shields.io/github/stars/rii-mango/Papaya" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/rii-mango/Papaya" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Pure JavaScript medical research image viewer.</li>
-  <li>
-<a href="https://github.com/pymedphys/pymedphys">PyMedPhys <img src="https://img.shields.io/github/stars/pymedphys/pymedphys" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/pymedphys/pymedphys" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Community library for medical physics.</li>
-  <li>
-<a href="https://github.com/qupath/qupath">QuPath <img src="https://img.shields.io/github/stars/qupath/qupath" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/qupath/qupath" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Bioimage analysis and whole slide image analysis for digital pathology.</li>
-  <li>
-<a href="https://github.com/SlicerDMRI/SlicerDMRI">SlicerDMRI <img src="https://img.shields.io/github/stars/SlicerDMRI/SlicerDMRI" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/SlicerDMRI/SlicerDMRI" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Extension for 3D Slicer focused on diffusion MRI analysis and visualization, supporting neuroscience research.</li>
-  <li>
-<a href="https://github.com/ImagingDataCommons/slim">Slim <img src="https://img.shields.io/github/stars/ImagingDataCommons/slim" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ImagingDataCommons/slim" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Interoperable web viewer and annotation tool for computational pathology.</li>
-  <li>
-<a href="https://github.com/hms-dbmi/viv">Viv <img src="https://img.shields.io/github/stars/hms-dbmi/viv" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hms-dbmi/viv" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - multiscale visualization of high-resolution multiplexed bioimaging data on the web.</li>
-  <li>
-<a href="https://vtk.org">VTK</a> - 3 dimensional visualization toolkit supporting a variety of algorithms and modeling techniques.</li>
-  <li>
-<a href="https://github.com/nroduit/Weasis">Weasis <img src="https://img.shields.io/github/stars/nroduit/Weasis" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nroduit/Weasis" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Standalone and web-based DICOM viewer.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="imaging" class="anchor" aria-label="Permalink: Imaging" href="#imaging"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Imaging</h3></div>
+<ul dir="auto">
+<li><a href="https://www.slicer.org" rel="nofollow">3D Slicer</a> - Cross-platform application for analyzing, visualizing and understanding medical image data.</li>
+<li><a href="https://github.com/cornerstonejs/cornerstone3D">Cornerstone3D <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cornerstonejs/cornerstone3D"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cornerstonejs/cornerstone3D"></a> - JavaScript libraries for building web-based medical imaging platforms.</li>
+<li><a href="https://github.com/rordenlab/dcm2niix">dcm2niix <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/rordenlab/dcm2niix"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/rordenlab/dcm2niix"></a> - DICOM to NIfTI converter.</li>
+<li><a href="https://www.dcm4che.org/" rel="nofollow">dcm4che</a> - Clinical Image and Object Management.</li>
+<li><a href="https://github.com/dicoogle/dicoogle">Dicoogle <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dicoogle/dicoogle"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dicoogle/dicoogle"></a> - Dicoogle is an extensible, platform-independent and open-source PACS</li>
+<li><a href="https://github.com/nci/drishti/wiki">Drishti <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nci/drishti"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nci/drishti"></a> - Tomography and electron-microscopy data visualizer for both scientists and lay people.</li>
+<li><a href="https://github.com/DICOMcloud/DICOMcloud">DICOMcloud <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/DICOMcloud/DICOMcloud"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/DICOMcloud/DICOMcloud"></a> - A standalone DICOMweb server with RESTful implementation of the DICOMweb/WADO services.</li>
+<li><a href="https://github.com/microsoft/dicom-server">DICOM Server <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/microsoft/dicom-server"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/microsoft/dicom-server"></a> - OSS Implementation of DICOMweb standard.</li>
+<li><a href="https://ivmartel.github.io/dwv/" rel="nofollow">DICOM Web Viewer</a> - JavaScript/HTML5-based DICOM viewer with standard tools and a focus on supporting various screen sizes.</li>
+<li><a href="https://imagej.net/software/fiji/" rel="nofollow">Fiji</a> - Open-source platform for biological-image analysis.</li>
+<li><a href="https://github.com/ImagingDataCommons/highdicom">highdicom <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ImagingDataCommons/highdicom"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ImagingDataCommons/highdicom"></a> - High-level DICOM abstractions for Python, including segmentations, structured reports and annotations.</li>
+<li><a href="https://github.com/horosproject/horos">Horos <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/horosproject/horos"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/horosproject/horos"></a> - Medical image viewer.</li>
+<li><a href="https://invesalius.github.io" rel="nofollow">InVesalius</a> - Open source software for reconstruction of computed tomography and magnetic ressonance images.</li>
+<li><a href="https://itk.org/" rel="nofollow">ITK</a> - Toolkit used for the development of image segmentation and image registration programs with leading-edge algorithms in 2 and 3 dimensions.</li>
+<li><a href="http://www.itksnap.org/pmwiki/pmwiki.php" rel="nofollow">ITK-SNAP</a> - Interactive software for 3 dimensional image navigation, annotation, and automatic segmentation with an emphasis on user-friendliness.</li>
+<li><a href="https://librehealth.io/projects/lh-radiology/" rel="nofollow">LibreHealth Radiology</a> - Customized version of LibreHealth Toolkit with additional tools for radiology and imaging professionals.</li>
+<li><a href="https://github.com/kaapana/kaapana">Kaapana <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/kaapana/kaapana"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/kaapana/kaapana"></a> - Open source toolkit for state of the art platform provisioning in the field of medical data analysis.</li>
+<li><a href="https://kheops.online" rel="nofollow">Kheops</a> - Open source platform for sharing medical images</li>
+<li><a href="https://github.com/loli/medpy">MedPy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/loli/medpy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/loli/medpy"></a> - Python library for medical image processing, supporting DICOM and NIfTI formats with tools for segmentation, filtering, and feature extraction.</li>
+<li><a href="https://github.com/mercure-imaging/mercure">mercure <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mercure-imaging/mercure"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mercure-imaging/mercure"></a> - DICOM orchestrator for routing and processing imaging studies.</li>
+<li><a href="https://github.com/Project-MONAI/MONAILabel">MONAI Label <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Project-MONAI/MONAILabel"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Project-MONAI/MONAILabel"></a> - AI-assisted image labeling tool that works with 3D Slicer and OHIF.</li>
+<li><a href="https://github.com/OHIF/Viewers">OHIF <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/OHIF/Viewers"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/OHIF/Viewers"></a> - OHIF zero-footprint DICOM viewer and oncology specific Lesion Tracker.</li>
+<li><a href="https://github.com/ome/openmicroscopy">Omero <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ome/openmicroscopy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ome/openmicroscopy"></a> - open source client/server system written in Java for visualizing, managing, and annotating microscope images and metadata</li>
+<li><a href="https://openrem.org/" rel="nofollow">OpenREM</a> - Radiation Exposure Monitoring for physicists.</li>
+<li><a href="https://github.com/openslide/openslide">OpenSlide <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/openslide/openslide"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/openslide/openslide"></a> - is a C library for reading whole slide image files.</li>
+<li><a href="https://www.orthanc-server.com" rel="nofollow">Orthanc</a> - Lightweight DICOM server for healthcare and medical research.</li>
+<li><a href="https://github.com/rii-mango/Papaya">Papaya <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/rii-mango/Papaya"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/rii-mango/Papaya"></a> - Pure JavaScript medical research image viewer.</li>
+<li><a href="https://github.com/pymedphys/pymedphys">PyMedPhys <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/pymedphys/pymedphys"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/pymedphys/pymedphys"></a> - Community library for medical physics.</li>
+<li><a href="https://github.com/qupath/qupath">QuPath <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/qupath/qupath"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/qupath/qupath"></a> - Bioimage analysis and whole slide image analysis for digital pathology.</li>
+<li><a href="https://github.com/SlicerDMRI/SlicerDMRI">SlicerDMRI <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/SlicerDMRI/SlicerDMRI"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/SlicerDMRI/SlicerDMRI"></a> - Extension for 3D Slicer focused on diffusion MRI analysis and visualization, supporting neuroscience research.</li>
+<li><a href="https://github.com/ImagingDataCommons/slim">Slim <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ImagingDataCommons/slim"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ImagingDataCommons/slim"></a> - Interoperable web viewer and annotation tool for computational pathology.</li>
+<li><a href="https://github.com/hms-dbmi/viv">Viv <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hms-dbmi/viv"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hms-dbmi/viv"></a> - multiscale visualization of high-resolution multiplexed bioimaging data on the web.</li>
+<li><a href="https://vtk.org" rel="nofollow">VTK</a> - 3 dimensional visualization toolkit supporting a variety of algorithms and modeling techniques.</li>
+<li><a href="https://github.com/nroduit/Weasis">Weasis <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nroduit/Weasis"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nroduit/Weasis"></a> - Standalone and web-based DICOM viewer.</li>
 </ul>
-
-<h3 id="dental">Dental</h3>
-<ul>
-  <li>
-<a href="https://github.com/martinezsalmeron/dentalpin">DentalPin <img src="https://img.shields.io/github/stars/martinezsalmeron/dentalpin" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/martinezsalmeron/dentalpin" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Dental practice management with an AI agent that runs real operations.</li>
-  <li>
-<a href="https://www.opendental.com">Open Dental</a> - Dental Practice Management Software.</li>
-  <li>
-<a href="https://openmolar.com/">OpenMolar</a> - Dental Practice Management Software.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="dental" class="anchor" aria-label="Permalink: Dental" href="#dental"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Dental</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/martinezsalmeron/dentalpin">DentalPin <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/martinezsalmeron/dentalpin"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/martinezsalmeron/dentalpin"></a> - Dental practice management with an AI agent that runs real operations.</li>
+<li><a href="https://www.opendental.com" rel="nofollow">Open Dental</a> - Dental Practice Management Software.</li>
+<li><a href="https://openmolar.com/" rel="nofollow">OpenMolar</a> - Dental Practice Management Software.</li>
 </ul>
-
-<h3 id="laboratory">Laboratory</h3>
-<ul>
-  <li>
-<a href="https://github.com/miso-lims/miso-lims">MISO <img src="https://img.shields.io/github/stars/miso-lims/miso-lims" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/miso-lims/miso-lims" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Laboratory information management system for NGS sequencing centres.</li>
-  <li>
-<a href="https://openelis-global.org">OpenELIS</a> - Laboratory Information System for Global Health.</li>
-  <li>
-<a href="https://www.senaite.com">SENAITE</a> - Laboratory Information Management System.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="laboratory" class="anchor" aria-label="Permalink: Laboratory" href="#laboratory"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Laboratory</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/miso-lims/miso-lims">MISO <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/miso-lims/miso-lims"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/miso-lims/miso-lims"></a> - Laboratory information management system for NGS sequencing centres.</li>
+<li><a href="https://openelis-global.org" rel="nofollow">OpenELIS</a> - Laboratory Information System for Global Health.</li>
+<li><a href="https://www.senaite.com" rel="nofollow">SENAITE</a> - Laboratory Information Management System.</li>
 </ul>
-
-<h3 id="frameworks">Frameworks</h3>
-<ul>
-  <li>
-<a href="https://github.com/smart-on-fhir/api-server">API Server <img src="https://img.shields.io/github/stars/smart-on-fhir/api-server" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/smart-on-fhir/api-server" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - FHIR Server to support patient- and clinician-facing apps.</li>
-  <li>
-<a href="https://github.com/samply/blaze">Blaze <img src="https://img.shields.io/github/stars/samply/blaze" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/samply/blaze" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A FHIR Store with internal, fast CQL Evaluation Engine</li>
-  <li>
-<a href="https://github.com/carekit-apple/CareKit/">CareKit <img src="https://img.shields.io/github/stars/carekit-apple/CareKit" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/carekit-apple/CareKit" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open source software framework for creating apps that help people better understand and manage their health.</li>
-  <li>
-<a href="https://communityhealthtoolkit.org/">CHT</a> - Community Health Toolkit - set of Open Source tools that support community healthcare</li>
-  <li>
-<a href="https://github.com/clinical-meteor">Clinical Meteor project</a> - Meteor for FDA, HIPAA, and HL7 compliant applications.</li>
-  <li>
-<a href="https://github.com/cqframework/clinical_quality_language">Clinical Quality Language <img src="https://img.shields.io/github/stars/cqframework/clinical_quality_language" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cqframework/clinical_quality_language" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Clinical Quality Language is a HL7 standard for the expression of clinical knowledge.</li>
-  <li>
-<a href="https://github.com/VectorInstitute/cyclops">CyclOps <img src="https://img.shields.io/github/stars/VectorInstitute/cyclops" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/VectorInstitute/cyclops" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Framework for healthcare ML implementation.</li>
-  <li>
-<a href="https://fhirbase.github.io">FHIRBase</a> - Storage based on the FHIR Standard.</li>
-  <li>
-<a href="https://github.com/microsoft/fhir-proxy">FHIR Proxy <img src="https://img.shields.io/github/stars/microsoft/fhir-proxy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/microsoft/fhir-proxy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - secure application that acts as an intermediary in the transfer of FHIR data to and from Azure API.</li>
-  <li>
-<a href="https://github.com/awslabs/fhir-works-on-aws-deployment">FHIR Works on AWS <img src="https://img.shields.io/github/stars/awslabs/fhir-works-on-aws-deployment" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/awslabs/fhir-works-on-aws-deployment" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - FHIR Works on AWS deployment.</li>
-  <li>
-<a href="https://github.com/Microsoft/fhir-server">FHIR Server for Azure <img src="https://img.shields.io/github/stars/Microsoft/fhir-server" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Microsoft/fhir-server" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A .NET Core implementation of the FHIR standard.</li>
-  <li>
-<a href="https://github.com/hapifhir/hapi-fhir-jpaserver-starter">HAPI FHIR JPA Server Starter <img src="https://img.shields.io/github/stars/hapifhir/hapi-fhir-jpaserver-starter" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hapifhir/hapi-fhir-jpaserver-starter" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Ready-to-deploy FHIR server built on HAPI FHIR.</li>
-  <li>
-<a href="https://github.com/HeliosSoftware/hfs">Helios FHIR Server <img src="https://img.shields.io/github/stars/HeliosSoftware/hfs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/HeliosSoftware/hfs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - FHIR server written in Rust, optimized for clinical analytics workloads.</li>
-  <li>
-<a href="https://inferno-framework.github.io">Inferno</a> - providing testing tools for the FHIR</li>
-  <li>
-<a href="https://github.com/intervention-engine/fhir">Intervention Engine FHIR Server <img src="https://img.shields.io/github/stars/intervention-engine/fhir" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/intervention-engine/fhir" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Generic FHIR server implementation in GoLang.</li>
-  <li>
-<a href="https://github.com/LinuxForHealth/FHIR">LinuxForHealth FHIR Server <img src="https://img.shields.io/github/stars/LinuxForHealth/FHIR" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/LinuxForHealth/FHIR" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Modular Java implementation of version 4 of the HL7 FHIR specification.</li>
-  <li>
-<a href="https://github.com/medblocks/medblocks-ui">Medblocks UI <img src="https://img.shields.io/github/stars/medblocks/medblocks-ui" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/medblocks/medblocks-ui" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Web Components for rapid development of openEHR and FHIR systems.</li>
-  <li>
-<a href="https://github.com/openhealthcare/opal">Opal <img src="https://img.shields.io/github/stars/openhealthcare/opal" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/openhealthcare/opal" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Framework for building clinical applications.</li>
-  <li>
-<a href="https://github.com/ResearchKit/ResearchKit">ResearchKit <img src="https://img.shields.io/github/stars/ResearchKit/ResearchKit" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ResearchKit/ResearchKit" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Software framework that makes it easy to create apps for medical research or for other research projects.</li>
-  <li>
-<a href="https://github.com/FirelyTeam/spark">Spark <img src="https://img.shields.io/github/stars/FirelyTeam/spark" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/FirelyTeam/spark" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Public domain FHIR server developed in C#.</li>
-  <li>
-<a href="https://github.com/StanfordSpezi/Spezi">Spezi <img src="https://img.shields.io/github/stars/StanfordSpezi/Spezi" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/StanfordSpezi/Spezi" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Stanford framework for building interoperable digital health apps on Apple platforms.</li>
-  <li>
-<a href="https://github.com/FHIR/sushi">Sushi <img src="https://img.shields.io/github/stars/FHIR/sushi" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/FHIR/sushi" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - a reference implementation command-line interpreter/compiler for FHIR</li>
-  <li>
-<a href="https://github.com/smart-on-fhir/Swift-SMART">Swift-SMART <img src="https://img.shields.io/github/stars/smart-on-fhir/Swift-SMART" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/smart-on-fhir/Swift-SMART" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Swift SMART on FHIR framework for iOS and OS X.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="frameworks" class="anchor" aria-label="Permalink: Frameworks" href="#frameworks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Frameworks</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/smart-on-fhir/api-server">API Server <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/smart-on-fhir/api-server"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/smart-on-fhir/api-server"></a> - FHIR Server to support patient- and clinician-facing apps.</li>
+<li><a href="https://github.com/samply/blaze">Blaze <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/samply/blaze"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/samply/blaze"></a> - A FHIR Store with internal, fast CQL Evaluation Engine</li>
+<li><a href="https://github.com/carekit-apple/CareKit/">CareKit <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/carekit-apple/CareKit"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/carekit-apple/CareKit"></a> - Open source software framework for creating apps that help people better understand and manage their health.</li>
+<li><a href="https://communityhealthtoolkit.org/" rel="nofollow">CHT</a> - Community Health Toolkit - set of Open Source tools that support community healthcare</li>
+<li><a href="https://github.com/clinical-meteor">Clinical Meteor project</a> - Meteor for FDA, HIPAA, and HL7 compliant applications.</li>
+<li><a href="https://github.com/cqframework/clinical_quality_language">Clinical Quality Language <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cqframework/clinical_quality_language"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cqframework/clinical_quality_language"></a> - Clinical Quality Language is a HL7 standard for the expression of clinical knowledge.</li>
+<li><a href="https://github.com/VectorInstitute/cyclops">CyclOps <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/VectorInstitute/cyclops"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/VectorInstitute/cyclops"></a> - Framework for healthcare ML implementation.</li>
+<li><a href="https://fhirbase.github.io" rel="nofollow">FHIRBase</a> - Storage based on the FHIR Standard.</li>
+<li><a href="https://github.com/microsoft/fhir-proxy">FHIR Proxy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/microsoft/fhir-proxy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/microsoft/fhir-proxy"></a> - secure application that acts as an intermediary in the transfer of FHIR data to and from Azure API.</li>
+<li><a href="https://github.com/awslabs/fhir-works-on-aws-deployment">FHIR Works on AWS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/awslabs/fhir-works-on-aws-deployment"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/awslabs/fhir-works-on-aws-deployment"></a> - FHIR Works on AWS deployment.</li>
+<li><a href="https://github.com/Microsoft/fhir-server">FHIR Server for Azure <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Microsoft/fhir-server"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Microsoft/fhir-server"></a> - A .NET Core implementation of the FHIR standard.</li>
+<li><a href="https://github.com/hapifhir/hapi-fhir-jpaserver-starter">HAPI FHIR JPA Server Starter <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hapifhir/hapi-fhir-jpaserver-starter"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hapifhir/hapi-fhir-jpaserver-starter"></a> - Ready-to-deploy FHIR server built on HAPI FHIR.</li>
+<li><a href="https://github.com/HeliosSoftware/hfs">Helios FHIR Server <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/HeliosSoftware/hfs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/HeliosSoftware/hfs"></a> - FHIR server written in Rust, optimized for clinical analytics workloads.</li>
+<li><a href="https://inferno-framework.github.io" rel="nofollow">Inferno</a> - providing testing tools for the FHIR</li>
+<li><a href="https://github.com/intervention-engine/fhir">Intervention Engine FHIR Server <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/intervention-engine/fhir"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/intervention-engine/fhir"></a> - Generic FHIR server implementation in GoLang.</li>
+<li><a href="https://github.com/LinuxForHealth/FHIR">LinuxForHealth FHIR Server <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/LinuxForHealth/FHIR"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/LinuxForHealth/FHIR"></a> - Modular Java implementation of version 4 of the HL7 FHIR specification.</li>
+<li><a href="https://github.com/medblocks/medblocks-ui">Medblocks UI <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/medblocks/medblocks-ui"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/medblocks/medblocks-ui"></a> - Web Components for rapid development of openEHR and FHIR systems.</li>
+<li><a href="https://github.com/openhealthcare/opal">Opal <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/openhealthcare/opal"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/openhealthcare/opal"></a> - Framework for building clinical applications.</li>
+<li><a href="https://github.com/ResearchKit/ResearchKit">ResearchKit <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ResearchKit/ResearchKit"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ResearchKit/ResearchKit"></a> - Software framework that makes it easy to create apps for medical research or for other research projects.</li>
+<li><a href="https://github.com/FirelyTeam/spark">Spark <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/FirelyTeam/spark"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/FirelyTeam/spark"></a> - Public domain FHIR server developed in C#.</li>
+<li><a href="https://github.com/StanfordSpezi/Spezi">Spezi <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/StanfordSpezi/Spezi"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/StanfordSpezi/Spezi"></a> - Stanford framework for building interoperable digital health apps on Apple platforms.</li>
+<li><a href="https://github.com/FHIR/sushi">Sushi <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/FHIR/sushi"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/FHIR/sushi"></a> - a reference implementation command-line interpreter/compiler for FHIR</li>
+<li><a href="https://github.com/smart-on-fhir/Swift-SMART">Swift-SMART <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/smart-on-fhir/Swift-SMART"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/smart-on-fhir/Swift-SMART"></a> - Swift SMART on FHIR framework for iOS and OS X.</li>
 </ul>
-
-<h3 id="libraries">Libraries</h3>
-<ul>
-  <li>
-<a href="https://github.com/google/android-fhir">Android FHIR SDK <img src="https://img.shields.io/github/stars/google/android-fhir" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/google/android-fhir" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - The Android FHIR SDK</li>
-  <li>
-<a href="https://github.com/openehr/archie">Archie <img src="https://img.shields.io/github/stars/openehr/archie" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/openehr/archie" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - OpenEHR Library written in Java.</li>
-  <li>
-<a href="https://github.com/bluehalo/node-fhir-server-core">Asymmetrik FHIR API Server <img src="https://img.shields.io/github/stars/bluehalo/node-fhir-server-core" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bluehalo/node-fhir-server-core" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A secure REST implementation for the HL7 FHIR Specification.</li>
-  <li>
-<a href="https://github.com/datamol-io/datamol">Datamol <img src="https://img.shields.io/github/stars/datamol-io/datamol" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/datamol-io/datamol" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Molecular Manipulation Made Easy. A light Python wrapper build on top of RDKit.</li>
-  <li>
-<a href="https://github.com/dcmjs-org/dcmjs">dcmjs <img src="https://img.shields.io/github/stars/dcmjs-org/dcmjs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dcmjs-org/dcmjs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - JavaScript implementation of DICOM manipulation.</li>
-  <li>
-<a href="https://dicom.offis.de/dcmtk.php.en">DCMTK</a> - DICOM Toolkit.</li>
-  <li>
-<a href="https://github.com/pydicom/deid">deid <img src="https://img.shields.io/github/stars/pydicom/deid" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/pydicom/deid" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - De-identification of DICOM images in Python.</li>
-  <li>
-<a href="https://github.com/suyashkumar/dicom">dicom <img src="https://img.shields.io/github/stars/suyashkumar/dicom" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/suyashkumar/dicom" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High Performance DICOM Medical Image Parser in GoLang.</li>
-  <li>
-<a href="https://github.com/Enet4/dicom-rs">dicom-rs <img src="https://img.shields.io/github/stars/Enet4/dicom-rs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Enet4/dicom-rs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Rust implementation of the DICOM standard.</li>
-  <li>
-<a href="https://github.com/theislab/ehrapy/">ehrapy <img src="https://img.shields.io/github/stars/theislab/ehrapy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/theislab/ehrapy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Electronic Health Record analysis in Python.</li>
-  <li>
-<a href="https://github.com/rexcardan/Evil-DICOM">Evil-DICOM <img src="https://img.shields.io/github/stars/rexcardan/Evil-DICOM" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/rexcardan/Evil-DICOM" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - C# DICOM Library.</li>
-  <li>
-<a href="https://github.com/fo-dicom/fo-dicom">Fellow Oak DICOM <img src="https://img.shields.io/github/stars/fo-dicom/fo-dicom" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/fo-dicom/fo-dicom" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - DICOM for .NET, .NET Core, Universal Windows, Android, iOS, Mono, and Unity.</li>
-  <li>
-<a href="https://github.com/Vermonster/fhir-kit-client">FHIRKit Client <img src="https://img.shields.io/github/stars/Vermonster/fhir-kit-client" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Vermonster/fhir-kit-client" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Node FHIR client library.</li>
-  <li>
-<a href="https://github.com/apple/FHIRModels">FHIRModels <img src="https://img.shields.io/github/stars/apple/FHIRModels" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/apple/FHIRModels" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - FHIRModels is a Swift library for FHIR resource data models.</li>
-  <li>
-<a href="https://github.com/FirelyTeam/firely-net-sdk">FHIR .NET API <img src="https://img.shields.io/github/stars/FirelyTeam/firely-net-sdk" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/FirelyTeam/firely-net-sdk" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - The official .NET API for HL7 FHIR.</li>
-  <li>
-<a href="https://github.com/FHIR/fhir.js">fhir.js <img src="https://img.shields.io/github/stars/FHIR/fhir.js" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/FHIR/fhir.js" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - JavaScript client for FHIR.</li>
-  <li>
-<a href="https://github.com/nazrulworld/fhir.resources">fhir.resources <img src="https://img.shields.io/github/stars/nazrulworld/fhir.resources" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nazrulworld/fhir.resources" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Pydantic-based FHIR resource models for Python.</li>
-  <li>
-<a href="https://github.com/beda-software/fhir-py">fhir-py <img src="https://img.shields.io/github/stars/beda-software/fhir-py" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/beda-software/fhir-py" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Async and sync FHIR client for Python.</li>
-  <li>
-<a href="https://github.com/google/fhir">FHIR protocol buffers <img src="https://img.shields.io/github/stars/google/fhir" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/google/fhir" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A Google implementation of protocol buffers for FHIR.</li>
-  <li>
-<a href="https://github.com/microsoft/graphir">Graphir <img src="https://img.shields.io/github/stars/microsoft/graphir" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/microsoft/graphir" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - GraphQL interface over FHIR API</li>
-  <li>
-<a href="https://github.com/hapifhir/hapi-fhir">HAPI FHIR <img src="https://img.shields.io/github/stars/hapifhir/hapi-fhir" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hapifhir/hapi-fhir" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Java API for HL7 FHIR Clients and Servers.</li>
-  <li>
-<a href="https://github.com/jembi/hearth">Hearth <img src="https://img.shields.io/github/stars/jembi/hearth" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jembi/hearth" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A fast FHIR-compliant server focused on longitudinal data stores.</li>
-  <li>
-<a href="https://github.com/projectcypress/health-data-standards">Health data standards <img src="https://img.shields.io/github/stars/projectcypress/health-data-standards" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/projectcypress/health-data-standards" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Ruby library for generating and consuming various healthcare related formats. These include HITSP C32, QRDA Category I, and QRDA Category III.</li>
-  <li>
-<a href="https://github.com/healthchainai/HealthChain">HealthChain <img src="https://img.shields.io/github/stars/healthchainai/HealthChain" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/healthchainai/HealthChain" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Python SDK for building healthcare AI applications with FHIR tools and real-time EHR connectivity.</li>
-  <li>
-<a href="https://github.com/wardle/hermes">Hermes <img src="https://img.shields.io/github/stars/wardle/hermes" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/wardle/hermes" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - a SNOMED CT terminology server.</li>
-  <li>
-<a href="https://github.com/metriport/metriport">Metriport <img src="https://img.shields.io/github/stars/metriport/metriport" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/metriport/metriport" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open-source universal API for healthcare data.</li>
-  <li>
-<a href="https://www.mitk.org/">MITK</a> - The Medical Imaging Interaction Toolkit.</li>
-  <li>
-<a href="https://github.com/nHapiNET/nHapi">nHapi <img src="https://img.shields.io/github/stars/nHapiNET/nHapi" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nHapiNET/nHapi" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - .NET port of the HAPI HL7 v2 library.</li>
-  <li>
-<a href="https://github.com/wardle/nhs-number">nhs-number <img src="https://img.shields.io/github/stars/wardle/nhs-number" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/wardle/nhs-number" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A Clojure/Script library providing validation, formatting and generation of UK NHS Numbers</li>
-  <li>
-<a href="https://github.com/uk-fci/nhs-number">nhs-number <img src="https://img.shields.io/github/stars/uk-fci/nhs-number" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/uk-fci/nhs-number" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Python package to provide utilities for NHS Numbers, including validity checks, normalisation, and generation.</li>
-  <li>
-<a href="https://github.com/MatthewVita/node-hl7-complete">Node HL7 <img src="https://img.shields.io/github/stars/MatthewVita/node-hl7-complete" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/MatthewVita/node-hl7-complete" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Node module that is bridged with the Java Hapi HL7 library.</li>
-  <li>
-<a href="https://github.com/RedoxEngine/redox-hl7-v2">Node-hl7-parser <img src="https://img.shields.io/github/stars/RedoxEngine/redox-hl7-v2" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/RedoxEngine/redox-hl7-v2" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open source version of Redox’s HL7 v2 to schema-fied JSON parser.</li>
-  <li>
-<a href="https://github.com/dcarbone/php-fhir">php-fhir <img src="https://img.shields.io/github/stars/dcarbone/php-fhir" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dcarbone/php-fhir" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Tools for creating PHP classes from the HL7 FHIR Specification.</li>
-  <li>
-<a href="https://github.com/pydicom/pydicom">Pydicom <img src="https://img.shields.io/github/stars/pydicom/pydicom" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/pydicom/pydicom" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Pure Python package for working with DICOM files, enabling reading, writing, and manipulation of medical imaging data.</li>
-  <li>
-<a href="https://github.com/pydicom/pynetdicom">pynetdicom <img src="https://img.shields.io/github/stars/pydicom/pynetdicom" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/pydicom/pynetdicom" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A Python implementation of the DICOM networking protocol.</li>
-  <li>
-<a href="https://github.com/johnpaulett/python-hl7">Python HL7 <img src="https://img.shields.io/github/stars/johnpaulett/python-hl7" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/johnpaulett/python-hl7" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Simple library for parsing messages of HL7 version 2.x into Python objects.</li>
-  <li>
-<a href="https://github.com/smart-on-fhir/client-py">Python SMART on FHIR client <img src="https://img.shields.io/github/stars/smart-on-fhir/client-py" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/smart-on-fhir/client-py" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Flexible Python client for FHIR servers supporting the SMART on FHIR protocol.</li>
-  <li>
-<a href="https://github.com/keironstoddart/edi-835-parser">Python 835 Parser <img src="https://img.shields.io/github/stars/keironstoddart/edi-835-parser" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/keironstoddart/edi-835-parser" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A simple-to-use Python interface to EDI 835 Health Care Claim Payment and Remittance Advice files.</li>
-  <li>
-<a href="https://github.com/fhir-crucible/fhir_client">Ruby FHIR <img src="https://img.shields.io/github/stars/fhir-crucible/fhir_client" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/fhir-crucible/fhir_client" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - FHIR client implementation in Ruby.</li>
-  <li>
-<a href="https://github.com/segfault/ruby-hl7">Ruby HL7 <img src="https://img.shields.io/github/stars/segfault/ruby-hl7" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/segfault/ruby-hl7" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Ruby HL7 library.</li>
-  <li>
-<a href="https://github.com/itsbalamurali/rust-fhir">Rust FHIR <img src="https://img.shields.io/github/stars/itsbalamurali/rust-fhir" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/itsbalamurali/rust-fhir" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Rust SDK for HL7 FHIR</li>
-  <li>
-<a href="https://github.com/pacharanero/sct">sct <img src="https://img.shields.io/github/stars/pacharanero/sct" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/pacharanero/sct" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - File-based SNOMED-CT toolset built in Rust.</li>
-  <li>
-<a href="https://scanpy.readthedocs.io/">Scanpy</a> - Single-cell RNA-seq analysis library in Python.</li>
-  <li>
-<a href="https://github.com/smart-on-fhir/client-js">SMART on FHIR JavaScript client <img src="https://img.shields.io/github/stars/smart-on-fhir/client-js" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/smart-on-fhir/client-js" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - JavaScript client for SMART on FHIR apps.</li>
-  <li>
-<a href="https://github.com/mlmed/torchxrayvision">TorchXRayVision <img src="https://img.shields.io/github/stars/mlmed/torchxrayvision" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mlmed/torchxrayvision" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A library for chest X-ray datasets and models. Including pre-trained models.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="libraries" class="anchor" aria-label="Permalink: Libraries" href="#libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Libraries</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/google/android-fhir">Android FHIR SDK <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/google/android-fhir"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/google/android-fhir"></a> - The Android FHIR SDK</li>
+<li><a href="https://github.com/openehr/archie">Archie <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/openehr/archie"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/openehr/archie"></a> - OpenEHR Library written in Java.</li>
+<li><a href="https://github.com/bluehalo/node-fhir-server-core">Asymmetrik FHIR API Server <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bluehalo/node-fhir-server-core"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bluehalo/node-fhir-server-core"></a> - A secure REST implementation for the HL7 FHIR Specification.</li>
+<li><a href="https://github.com/datamol-io/datamol">Datamol <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/datamol-io/datamol"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/datamol-io/datamol"></a> - Molecular Manipulation Made Easy. A light Python wrapper build on top of RDKit.</li>
+<li><a href="https://github.com/dcmjs-org/dcmjs">dcmjs <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dcmjs-org/dcmjs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dcmjs-org/dcmjs"></a> - JavaScript implementation of DICOM manipulation.</li>
+<li><a href="https://dicom.offis.de/dcmtk.php.en" rel="nofollow">DCMTK</a> - DICOM Toolkit.</li>
+<li><a href="https://github.com/pydicom/deid">deid <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/pydicom/deid"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/pydicom/deid"></a> - De-identification of DICOM images in Python.</li>
+<li><a href="https://github.com/suyashkumar/dicom">dicom <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/suyashkumar/dicom"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/suyashkumar/dicom"></a> - High Performance DICOM Medical Image Parser in GoLang.</li>
+<li><a href="https://github.com/Enet4/dicom-rs">dicom-rs <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Enet4/dicom-rs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Enet4/dicom-rs"></a> - Rust implementation of the DICOM standard.</li>
+<li><a href="https://github.com/theislab/ehrapy/">ehrapy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/theislab/ehrapy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/theislab/ehrapy"></a> - Electronic Health Record analysis in Python.</li>
+<li><a href="https://github.com/rexcardan/Evil-DICOM">Evil-DICOM <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/rexcardan/Evil-DICOM"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/rexcardan/Evil-DICOM"></a> - C# DICOM Library.</li>
+<li><a href="https://github.com/fo-dicom/fo-dicom">Fellow Oak DICOM <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fo-dicom/fo-dicom"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fo-dicom/fo-dicom"></a> - DICOM for .NET, .NET Core, Universal Windows, Android, iOS, Mono, and Unity.</li>
+<li><a href="https://github.com/Vermonster/fhir-kit-client">FHIRKit Client <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Vermonster/fhir-kit-client"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Vermonster/fhir-kit-client"></a> - Node FHIR client library.</li>
+<li><a href="https://github.com/apple/FHIRModels">FHIRModels <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/apple/FHIRModels"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/apple/FHIRModels"></a> - FHIRModels is a Swift library for FHIR resource data models.</li>
+<li><a href="https://github.com/FirelyTeam/firely-net-sdk">FHIR .NET API <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/FirelyTeam/firely-net-sdk"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/FirelyTeam/firely-net-sdk"></a> - The official .NET API for HL7 FHIR.</li>
+<li><a href="https://github.com/FHIR/fhir.js">fhir.js <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/FHIR/fhir.js"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/FHIR/fhir.js"></a> - JavaScript client for FHIR.</li>
+<li><a href="https://github.com/nazrulworld/fhir.resources">fhir.resources <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nazrulworld/fhir.resources"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nazrulworld/fhir.resources"></a> - Pydantic-based FHIR resource models for Python.</li>
+<li><a href="https://github.com/beda-software/fhir-py">fhir-py <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/beda-software/fhir-py"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/beda-software/fhir-py"></a> - Async and sync FHIR client for Python.</li>
+<li><a href="https://github.com/google/fhir">FHIR protocol buffers <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/google/fhir"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/google/fhir"></a> - A Google implementation of protocol buffers for FHIR.</li>
+<li><a href="https://github.com/microsoft/graphir">Graphir <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/microsoft/graphir"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/microsoft/graphir"></a> - GraphQL interface over FHIR API</li>
+<li><a href="https://github.com/hapifhir/hapi-fhir">HAPI FHIR <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hapifhir/hapi-fhir"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hapifhir/hapi-fhir"></a> - Java API for HL7 FHIR Clients and Servers.</li>
+<li><a href="https://github.com/jembi/hearth">Hearth <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jembi/hearth"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jembi/hearth"></a> - A fast FHIR-compliant server focused on longitudinal data stores.</li>
+<li><a href="https://github.com/projectcypress/health-data-standards">Health data standards <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/projectcypress/health-data-standards"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/projectcypress/health-data-standards"></a> - Ruby library for generating and consuming various healthcare related formats. These include HITSP C32, QRDA Category I, and QRDA Category III.</li>
+<li><a href="https://github.com/healthchainai/HealthChain">HealthChain <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/healthchainai/HealthChain"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/healthchainai/HealthChain"></a> - Python SDK for building healthcare AI applications with FHIR tools and real-time EHR connectivity.</li>
+<li><a href="https://github.com/wardle/hermes">Hermes <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/wardle/hermes"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/wardle/hermes"></a> - a SNOMED CT terminology server.</li>
+<li><a href="https://github.com/metriport/metriport">Metriport <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/metriport/metriport"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/metriport/metriport"></a> - Open-source universal API for healthcare data.</li>
+<li><a href="https://www.mitk.org/" rel="nofollow">MITK</a> - The Medical Imaging Interaction Toolkit.</li>
+<li><a href="https://github.com/nHapiNET/nHapi">nHapi <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nHapiNET/nHapi"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nHapiNET/nHapi"></a> - .NET port of the HAPI HL7 v2 library.</li>
+<li><a href="https://github.com/wardle/nhs-number">nhs-number <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/wardle/nhs-number"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/wardle/nhs-number"></a> - A Clojure/Script library providing validation, formatting and generation of UK NHS Numbers</li>
+<li><a href="https://github.com/uk-fci/nhs-number">nhs-number <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/uk-fci/nhs-number"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/uk-fci/nhs-number"></a> - Python package to provide utilities for NHS Numbers, including validity checks, normalisation, and generation.</li>
+<li><a href="https://github.com/MatthewVita/node-hl7-complete">Node HL7 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/MatthewVita/node-hl7-complete"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MatthewVita/node-hl7-complete"></a> - Node module that is bridged with the Java Hapi HL7 library.</li>
+<li><a href="https://github.com/RedoxEngine/redox-hl7-v2">Node-hl7-parser <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/RedoxEngine/redox-hl7-v2"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/RedoxEngine/redox-hl7-v2"></a> - Open source version of Redox's HL7 v2 to schema-fied JSON parser.</li>
+<li><a href="https://github.com/dcarbone/php-fhir">php-fhir <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dcarbone/php-fhir"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dcarbone/php-fhir"></a> - Tools for creating PHP classes from the HL7 FHIR Specification.</li>
+<li><a href="https://github.com/pydicom/pydicom">Pydicom <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/pydicom/pydicom"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/pydicom/pydicom"></a> - Pure Python package for working with DICOM files, enabling reading, writing, and manipulation of medical imaging data.</li>
+<li><a href="https://github.com/pydicom/pynetdicom">pynetdicom <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/pydicom/pynetdicom"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/pydicom/pynetdicom"></a> - A Python implementation of the DICOM networking protocol.</li>
+<li><a href="https://github.com/johnpaulett/python-hl7">Python HL7 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/johnpaulett/python-hl7"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/johnpaulett/python-hl7"></a> - Simple library for parsing messages of HL7 version 2.x into Python objects.</li>
+<li><a href="https://github.com/smart-on-fhir/client-py">Python SMART on FHIR client <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/smart-on-fhir/client-py"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/smart-on-fhir/client-py"></a> - Flexible Python client for FHIR servers supporting the SMART on FHIR protocol.</li>
+<li><a href="https://github.com/keironstoddart/edi-835-parser">Python 835 Parser <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/keironstoddart/edi-835-parser"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/keironstoddart/edi-835-parser"></a> - A simple-to-use Python interface to EDI 835 Health Care Claim Payment and Remittance Advice files.</li>
+<li><a href="https://github.com/fhir-crucible/fhir_client">Ruby FHIR <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fhir-crucible/fhir_client"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fhir-crucible/fhir_client"></a> - FHIR client implementation in Ruby.</li>
+<li><a href="https://github.com/segfault/ruby-hl7">Ruby HL7 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/segfault/ruby-hl7"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/segfault/ruby-hl7"></a> - Ruby HL7 library.</li>
+<li><a href="https://github.com/itsbalamurali/rust-fhir">Rust FHIR <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/itsbalamurali/rust-fhir"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/itsbalamurali/rust-fhir"></a> - Rust SDK for HL7 FHIR</li>
+<li><a href="https://github.com/pacharanero/sct">sct <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/pacharanero/sct"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/pacharanero/sct"></a> - File-based SNOMED-CT toolset built in Rust.</li>
+<li><a href="https://scanpy.readthedocs.io/" rel="nofollow">Scanpy</a> - Single-cell RNA-seq analysis library in Python.</li>
+<li><a href="https://github.com/smart-on-fhir/client-js">SMART on FHIR JavaScript client <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/smart-on-fhir/client-js"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/smart-on-fhir/client-js"></a> - JavaScript client for SMART on FHIR apps.</li>
+<li><a href="https://github.com/mlmed/torchxrayvision">TorchXRayVision <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mlmed/torchxrayvision"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mlmed/torchxrayvision"></a> - A library for chest X-ray datasets and models. Including pre-trained models.</li>
 </ul>
-
-<h3 id="applications">Applications</h3>
-<ul>
-  <li>
-<a href="https://github.com/airwaylab-app/airwaylab">AirwayLab <img src="https://img.shields.io/github/stars/airwaylab-app/airwaylab" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/airwaylab-app/airwaylab" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Browser-based airway analysis dashboard for PAP therapy users with flow limitation scoring, breathing pattern analysis, and oximetry metrics.</li>
-  <li>
-<a href="https://github.com/dimagi/commcare-hq">CommCare HQ <img src="https://img.shields.io/github/stars/dimagi/commcare-hq" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dimagi/commcare-hq" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Server for CommCare, a mobile data collection platform for frontline health workers.</li>
-  <li>
-<a href="https://github.com/intervention-engine/ie">Intervention Engine <img src="https://img.shields.io/github/stars/intervention-engine/ie" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/intervention-engine/ie" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Provides a web-application for data-driven team huddles.</li>
-  <li>
-<a href="https://github.com/Futsch1/medTimer">MedTimer <img src="https://img.shields.io/github/stars/Futsch1/medTimer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Futsch1/medTimer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Medication reminder and tracking app for Android.</li>
-  <li>
-<a href="https://github.com/opensrp/fhircore">OpenSRP FHIR Core <img src="https://img.shields.io/github/stars/opensrp/fhircore" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/opensrp/fhircore" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Offline-capable Android app for community health workers, built on the Android FHIR SDK.</li>
-  <li>
-<a href="https://growth.rcpch.ac.uk">RCPCH Digital Growth Charts</a> - Open source Digital Growth Charts platform with API, CLI, Python package, React chart components.</li>
-  <li>
-<a href="https://github.com/smart-on-fhir/growth-chart-app">SMART Pediatric Growth Chart <img src="https://img.shields.io/github/stars/smart-on-fhir/growth-chart-app" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/smart-on-fhir/growth-chart-app" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Pediatric growth charts.</li>
-  <li>
-<a href="https://github.com/simpledotorg/">Simple</a> - For clinicians to track patients with high blood pressure.</li>
-  <li>
-<a href="https://github.com/SORMAS-Foundation/SORMAS-Project">SORMAS <img src="https://img.shields.io/github/stars/SORMAS-Foundation/SORMAS-Project" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/SORMAS-Foundation/SORMAS-Project" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Surveillance, outbreak response management and analysis system.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="applications" class="anchor" aria-label="Permalink: Applications" href="#applications"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Applications</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/airwaylab-app/airwaylab">AirwayLab <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/airwaylab-app/airwaylab"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/airwaylab-app/airwaylab"></a> - Browser-based airway analysis dashboard for PAP therapy users with flow limitation scoring, breathing pattern analysis, and oximetry metrics.</li>
+<li><a href="https://github.com/dimagi/commcare-hq">CommCare HQ <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dimagi/commcare-hq"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dimagi/commcare-hq"></a> - Server for CommCare, a mobile data collection platform for frontline health workers.</li>
+<li><a href="https://github.com/intervention-engine/ie">Intervention Engine <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/intervention-engine/ie"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/intervention-engine/ie"></a> - Provides a web-application for data-driven team huddles.</li>
+<li><a href="https://github.com/Futsch1/medTimer">MedTimer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Futsch1/medTimer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Futsch1/medTimer"></a> - Medication reminder and tracking app for Android.</li>
+<li><a href="https://github.com/opensrp/fhircore">OpenSRP FHIR Core <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/opensrp/fhircore"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/opensrp/fhircore"></a> - Offline-capable Android app for community health workers, built on the Android FHIR SDK.</li>
+<li><a href="https://growth.rcpch.ac.uk" rel="nofollow">RCPCH Digital Growth Charts</a> - Open source Digital Growth Charts platform with API, CLI, Python package, React chart components.</li>
+<li><a href="https://github.com/smart-on-fhir/growth-chart-app">SMART Pediatric Growth Chart <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/smart-on-fhir/growth-chart-app"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/smart-on-fhir/growth-chart-app"></a> - Pediatric growth charts.</li>
+<li><a href="https://github.com/simpledotorg/">Simple</a> - For clinicians to track patients with high blood pressure.</li>
+<li><a href="https://github.com/SORMAS-Foundation/SORMAS-Project">SORMAS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/SORMAS-Foundation/SORMAS-Project"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/SORMAS-Foundation/SORMAS-Project"></a> - Surveillance, outbreak response management and analysis system.</li>
 </ul>
-
-<h3 id="phr">PHR</h3>
-<ul>
-  <li>
-<a href="https://github.com/nightscout/AndroidAPS">AndroidAPS <img src="https://img.shields.io/github/stars/nightscout/AndroidAPS" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nightscout/AndroidAPS" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open source automated insulin delivery system for Android.</li>
-  <li>
-<a href="https://github.com/healthlocker/healthlocker">HealthLocker <img src="https://img.shields.io/github/stars/healthlocker/healthlocker" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/healthlocker/healthlocker" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Elixir-based personal health record.</li>
-  <li>
-<a href="https://github.com/LoopKit/Loop">Loop <img src="https://img.shields.io/github/stars/LoopKit/Loop" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/LoopKit/Loop" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Automated insulin delivery app for iOS.</li>
-  <li>
-<a href="https://github.com/nightscout/cgm-remote-monitor">Nightscout <img src="https://img.shields.io/github/stars/nightscout/cgm-remote-monitor" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nightscout/cgm-remote-monitor" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Web monitor for continuous glucose monitor data.</li>
-  <li>
-<a href="https://github.com/OpenHealthForAll/open-health">OpenHealth <img src="https://img.shields.io/github/stars/OpenHealthForAll/open-health" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/OpenHealthForAll/open-health" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Privacy-first AI health assistant that interprets personal health data (blood tests, checkups, family history, symptoms) with local LLM support via Ollama.</li>
-  <li>
-<a href="https://github.com/tidepool-org">Tidepool</a> - Data platform to reduce the burden of Type 1 Diabetes.</li>
-  <li>
-<a href="https://github.com/nightscout/Trio">Trio <img src="https://img.shields.io/github/stars/nightscout/Trio" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nightscout/Trio" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Automated insulin delivery system for iOS based on the OpenAPS algorithm.</li>
-  <li>
-<a href="https://github.com/NightscoutFoundation/xDrip">xDrip+ <img src="https://img.shields.io/github/stars/NightscoutFoundation/xDrip" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/NightscoutFoundation/xDrip" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Android app for collecting and displaying continuous glucose monitor data.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="phr" class="anchor" aria-label="Permalink: PHR" href="#phr"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>PHR</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/nightscout/AndroidAPS">AndroidAPS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nightscout/AndroidAPS"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nightscout/AndroidAPS"></a> - Open source automated insulin delivery system for Android.</li>
+<li><a href="https://github.com/healthlocker/healthlocker">HealthLocker <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/healthlocker/healthlocker"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/healthlocker/healthlocker"></a> - Elixir-based personal health record.</li>
+<li><a href="https://github.com/LoopKit/Loop">Loop <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/LoopKit/Loop"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/LoopKit/Loop"></a> - Automated insulin delivery app for iOS.</li>
+<li><a href="https://github.com/nightscout/cgm-remote-monitor">Nightscout <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nightscout/cgm-remote-monitor"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nightscout/cgm-remote-monitor"></a> - Web monitor for continuous glucose monitor data.</li>
+<li><a href="https://github.com/OpenHealthForAll/open-health">OpenHealth <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/OpenHealthForAll/open-health"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/OpenHealthForAll/open-health"></a> - Privacy-first AI health assistant that interprets personal health data (blood tests, checkups, family history, symptoms) with local LLM support via Ollama.</li>
+<li><a href="https://github.com/tidepool-org">Tidepool</a> - Data platform to reduce the burden of Type 1 Diabetes.</li>
+<li><a href="https://github.com/nightscout/Trio">Trio <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nightscout/Trio"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nightscout/Trio"></a> - Automated insulin delivery system for iOS based on the OpenAPS algorithm.</li>
+<li><a href="https://github.com/NightscoutFoundation/xDrip">xDrip+ <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/NightscoutFoundation/xDrip"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/NightscoutFoundation/xDrip"></a> - Android app for collecting and displaying continuous glucose monitor data.</li>
 </ul>
-
-<h3 id="telemedicine">Telemedicine</h3>
-<ul>
-  <li>
-<a href="https://hcw-at-home.com">Healthcare worker at home</a> - ​ Open Source Telehealth software</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="telemedicine" class="anchor" aria-label="Permalink: Telemedicine" href="#telemedicine"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Telemedicine</h3></div>
+<ul dir="auto">
+<li><a href="https://hcw-at-home.com" rel="nofollow">Healthcare worker at home</a> - ​ Open Source Telehealth software</li>
 </ul>
-
-<h3 id="research">Research</h3>
-<ul>
-  <li>
-<a href="https://github.com/pharmaverse/admiral">admiral <img src="https://img.shields.io/github/stars/pharmaverse/admiral" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/pharmaverse/admiral" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - R package from pharmaverse for creating ADaM clinical trial datasets.</li>
-  <li>
-<a href="https://www.i2b2.org">i2b2</a> - Research data warehouse.</li>
-  <li>
-<a href="https://www.labkey.com/products-services/labkey-server/">LabKey Server</a> - Platform for Translational Research.</li>
-  <li>
-<a href="https://github.com/reliatec-gmbh/LibreClinica">LibreClinica <img src="https://img.shields.io/github/stars/reliatec-gmbh/LibreClinica" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/reliatec-gmbh/LibreClinica" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Electronic data capture for clinical trials, community successor of OpenClinica.</li>
-  <li>
-<a href="https://github.com/OHDSI/Atlas">OHDSI ATLAS <img src="https://img.shields.io/github/stars/OHDSI/Atlas" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/OHDSI/Atlas" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Web tool for observational research on OMOP CDM data.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="research" class="anchor" aria-label="Permalink: Research" href="#research"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Research</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/pharmaverse/admiral">admiral <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/pharmaverse/admiral"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/pharmaverse/admiral"></a> - R package from pharmaverse for creating ADaM clinical trial datasets.</li>
+<li><a href="https://www.i2b2.org" rel="nofollow">i2b2</a> - Research data warehouse.</li>
+<li><a href="https://www.labkey.com/products-services/labkey-server/" rel="nofollow">LabKey Server</a> - Platform for Translational Research.</li>
+<li><a href="https://github.com/reliatec-gmbh/LibreClinica">LibreClinica <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/reliatec-gmbh/LibreClinica"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/reliatec-gmbh/LibreClinica"></a> - Electronic data capture for clinical trials, community successor of OpenClinica.</li>
+<li><a href="https://github.com/OHDSI/Atlas">OHDSI ATLAS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/OHDSI/Atlas"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/OHDSI/Atlas"></a> - Web tool for observational research on OMOP CDM data.</li>
 </ul>
-
-<h3 id="integration">Integration</h3>
-<ul>
-  <li>
-<a href="https://github.com/microsoft/FHIR-Converter">FHIR Converter <img src="https://img.shields.io/github/stars/microsoft/FHIR-Converter" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/microsoft/FHIR-Converter" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - an open source project that enables conversion of health data from legacy formats to FHIR.</li>
-  <li>
-<a href="https://github.com/GoogleCloudPlatform/healthcare-data-harmonization">Google HCLS Data Harmonization <img src="https://img.shields.io/github/stars/GoogleCloudPlatform/healthcare-data-harmonization" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/GoogleCloudPlatform/healthcare-data-harmonization" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - an engine that converts data of one structure to another</li>
-  <li>
-<a href="https://github.com/LinuxForHealth/hl7v2-fhir-converter">LinuxForHealth HL7v2-FHIR Converter <img src="https://img.shields.io/github/stars/LinuxForHealth/hl7v2-fhir-converter" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/LinuxForHealth/hl7v2-fhir-converter" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Converts HL7 v2 messages to FHIR resources.</li>
-  <li>
-<a href="https://github.com/SagaHealthcareIT/mirthsync">mirthSync <img src="https://img.shields.io/github/stars/SagaHealthcareIT/mirthsync" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/SagaHealthcareIT/mirthsync" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - CLI for putting Mirth Connect and Open Integration Engine configuration under version control.</li>
-  <li>
-<a href="https://github.com/nextgenhealthcare/connect">NextGen Connect Integration Engine <img src="https://img.shields.io/github/stars/nextgenhealthcare/connect" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nextgenhealthcare/connect" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - The swiss army knife of healthcare integration.</li>
-  <li>
-<a href="https://github.com/oehf/ipf">Open eHealth Integration Platform <img src="https://img.shields.io/github/stars/oehf/ipf" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/oehf/ipf" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - An extension of the Apache Camel routing and mediation engine</li>
-  <li>
-<a href="https://github.com/OpenIntegrationEngine/engine">Open Integration Engine <img src="https://img.shields.io/github/stars/OpenIntegrationEngine/engine" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/OpenIntegrationEngine/engine" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Community open source fork of Mirth Connect.</li>
-  <li>
-<a href="http://openhim.org/">OpenHIM</a> - Health information mediator.</li>
-  <li>
-<a href="https://github.com/the-momentum/open-wearables">OpenWearables <img src="https://img.shields.io/github/stars/the-momentum/open-wearables" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/the-momentum/open-wearables" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Self-hosted platform to unify wearable health data through one AI-ready API.</li>
-  <li>
-<a href="https://zato.io/en/industry/healthcare/index.html">Zato</a> - A Python-based ESB and integration platform for healthcare interoperability, automation and orchestration.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="integration" class="anchor" aria-label="Permalink: Integration" href="#integration"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Integration</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/microsoft/FHIR-Converter">FHIR Converter <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/microsoft/FHIR-Converter"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/microsoft/FHIR-Converter"></a> - an open source project that enables conversion of health data from legacy formats to FHIR.</li>
+<li><a href="https://github.com/GoogleCloudPlatform/healthcare-data-harmonization">Google HCLS Data Harmonization <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/GoogleCloudPlatform/healthcare-data-harmonization"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/GoogleCloudPlatform/healthcare-data-harmonization"></a> - an engine that converts data of one structure to another</li>
+<li><a href="https://github.com/LinuxForHealth/hl7v2-fhir-converter">LinuxForHealth HL7v2-FHIR Converter <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/LinuxForHealth/hl7v2-fhir-converter"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/LinuxForHealth/hl7v2-fhir-converter"></a> - Converts HL7 v2 messages to FHIR resources.</li>
+<li><a href="https://github.com/SagaHealthcareIT/mirthsync">mirthSync <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/SagaHealthcareIT/mirthsync"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/SagaHealthcareIT/mirthsync"></a> - CLI for putting Mirth Connect and Open Integration Engine configuration under version control.</li>
+<li><a href="https://github.com/nextgenhealthcare/connect">NextGen Connect Integration Engine <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nextgenhealthcare/connect"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nextgenhealthcare/connect"></a> - The swiss army knife of healthcare integration.</li>
+<li><a href="https://github.com/oehf/ipf">Open eHealth Integration Platform <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/oehf/ipf"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/oehf/ipf"></a> - An extension of the Apache Camel routing and mediation engine</li>
+<li><a href="https://github.com/OpenIntegrationEngine/engine">Open Integration Engine <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/OpenIntegrationEngine/engine"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/OpenIntegrationEngine/engine"></a> - Community open source fork of Mirth Connect.</li>
+<li><a href="http://openhim.org/" rel="nofollow">OpenHIM</a> - Health information mediator.</li>
+<li><a href="https://github.com/the-momentum/open-wearables">OpenWearables <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/the-momentum/open-wearables"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/the-momentum/open-wearables"></a> - Self-hosted platform to unify wearable health data through one AI-ready API.</li>
+<li><a href="https://zato.io/en/industry/healthcare/index.html" rel="nofollow">Zato</a> - A Python-based ESB and integration platform for healthcare interoperability, automation and orchestration.</li>
 </ul>
-
-<h3 id="hardware">Hardware</h3>
-<ul>
-  <li>
-<a href="https://github.com/nebulabio/gluco">Gluco <img src="https://img.shields.io/github/stars/nebulabio/gluco" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nebulabio/gluco" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Glucometer.</li>
-  <li>
-<a href="https://hackaday.io/project/9281-murgen-open-source-ultrasound-imaging">Murgen</a> - Ultrasound imaging development kit.</li>
-  <li>
-<a href="https://openaps.org/">OpenAPS</a> - The Open Artificial Pancreas System project is an open and transparent effort to make safe and effective basic Artificial Pancreas System.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="hardware" class="anchor" aria-label="Permalink: Hardware" href="#hardware"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Hardware</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/nebulabio/gluco">Gluco <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nebulabio/gluco"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nebulabio/gluco"></a> - Glucometer.</li>
+<li><a href="https://hackaday.io/project/9281-murgen-open-source-ultrasound-imaging" rel="nofollow">Murgen</a> - Ultrasound imaging development kit.</li>
+<li><a href="https://openaps.org/" rel="nofollow">OpenAPS</a> - The Open Artificial Pancreas System project is an open and transparent effort to make safe and effective basic Artificial Pancreas System.</li>
 </ul>
-
-<h3 id="bioinformatics">Bioinformatics</h3>
-<ul>
-  <li>
-<a href="https://github.com/bigdatagenomics/adam">ADAM <img src="https://img.shields.io/github/stars/bigdatagenomics/adam" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bigdatagenomics/adam" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Genomics analysis platform.</li>
-  <li>
-<a href="https://github.com/bcbio/bcbio-nextgen">Bcbio <img src="https://img.shields.io/github/stars/bcbio/bcbio-nextgen" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bcbio/bcbio-nextgen" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Validated, scalable, community developed variant calling, RNA-seq and small RNA analysis.</li>
-  <li>
-<a href="https://github.com/cBioPortal/cbioportal">cBioPortal <img src="https://img.shields.io/github/stars/cBioPortal/cbioportal" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cBioPortal/cbioportal" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Platform for exploring and visualizing cancer genomics data.</li>
-  <li>
-<a href="https://github.com/cafferychen777/flashdeconv">FlashDeconv <img src="https://img.shields.io/github/stars/cafferychen777/flashdeconv" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cafferychen777/flashdeconv" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-performance spatial transcriptomics deconvolution for cell type mapping in tissue samples.</li>
-  <li>
-<a href="https://galaxyproject.org/">Galaxy</a> - Open web-based platform for data intensive biomedical research.</li>
-  <li>
-<a href="https://github.com/broadinstitute/gatk">GATK <img src="https://img.shields.io/github/stars/broadinstitute/gatk" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/broadinstitute/gatk" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Broad Institute toolkit for variant discovery in high-throughput sequencing data.</li>
-  <li>
-<a href="https://github.com/hail-is/hail">Hail <img src="https://img.shields.io/github/stars/hail-is/hail" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hail-is/hail" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Scalable genomic data analysis.</li>
-  <li>
-<a href="https://github.com/nf-core/sarek">nf-core/sarek <img src="https://img.shields.io/github/stars/nf-core/sarek" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nf-core/sarek" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Pipeline to detect germline and somatic variants from sequencing data.</li>
-  <li>
-<a href="https://github.com/scikit-bio/scikit-bio">scikit-bio <img src="https://img.shields.io/github/stars/scikit-bio/scikit-bio" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/scikit-bio/scikit-bio" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Python library for bioinformatics, providing tools for sequence analysis, microbiome studies, and statistical analysis of biological data.</li>
-  <li>
-<a href="https://ehubio.ehu.eus/wregex/">Wregex</a> - Amino acid motif searching software with optional Position-Specific Scoring Matrix.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="bioinformatics" class="anchor" aria-label="Permalink: Bioinformatics" href="#bioinformatics"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Bioinformatics</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/bigdatagenomics/adam">ADAM <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bigdatagenomics/adam"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bigdatagenomics/adam"></a> - Genomics analysis platform.</li>
+<li><a href="https://github.com/bcbio/bcbio-nextgen">Bcbio <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bcbio/bcbio-nextgen"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bcbio/bcbio-nextgen"></a> - Validated, scalable, community developed variant calling, RNA-seq and small RNA analysis.</li>
+<li><a href="https://github.com/cBioPortal/cbioportal">cBioPortal <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cBioPortal/cbioportal"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cBioPortal/cbioportal"></a> - Platform for exploring and visualizing cancer genomics data.</li>
+<li><a href="https://github.com/cafferychen777/flashdeconv">FlashDeconv <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cafferychen777/flashdeconv"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cafferychen777/flashdeconv"></a> - High-performance spatial transcriptomics deconvolution for cell type mapping in tissue samples.</li>
+<li><a href="https://galaxyproject.org/" rel="nofollow">Galaxy</a> - Open web-based platform for data intensive biomedical research.</li>
+<li><a href="https://github.com/broadinstitute/gatk">GATK <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/broadinstitute/gatk"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/broadinstitute/gatk"></a> - Broad Institute toolkit for variant discovery in high-throughput sequencing data.</li>
+<li><a href="https://github.com/hail-is/hail">Hail <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hail-is/hail"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hail-is/hail"></a> - Scalable genomic data analysis.</li>
+<li><a href="https://github.com/nf-core/sarek">nf-core/sarek <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nf-core/sarek"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nf-core/sarek"></a> - Pipeline to detect germline and somatic variants from sequencing data.</li>
+<li><a href="https://github.com/scikit-bio/scikit-bio">scikit-bio <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/scikit-bio/scikit-bio"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/scikit-bio/scikit-bio"></a> - Python library for bioinformatics, providing tools for sequence analysis, microbiome studies, and statistical analysis of biological data.</li>
+<li><a href="https://ehubio.ehu.eus/wregex/" rel="nofollow">Wregex</a> - Amino acid motif searching software with optional Position-Specific Scoring Matrix.</li>
 </ul>
-
-<h3 id="books">Books</h3>
-<ul>
-  <li>
-<a href="https://github.com/goinvo/EHR">Inspired EHRs <img src="https://img.shields.io/github/stars/goinvo/EHR" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/goinvo/EHR" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Ideas, designs, and techniques for designing an Electronic Health Record (EHR).</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Books</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/goinvo/EHR">Inspired EHRs <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/goinvo/EHR"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/goinvo/EHR"></a> - Ideas, designs, and techniques for designing an Electronic Health Record (EHR).</li>
 </ul>
-
-<h3 id="data">Data</h3>
-<ul>
-  <li>
-<a href="https://github.com/atlas-bi/Library">Atlas BI Library <img src="https://img.shields.io/github/stars/atlas-bi/Library" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/atlas-bi/Library" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> The unified report library.</li>
-  <li>
-<a href="https://github.com/mitre/cedar">Cedar <img src="https://img.shields.io/github/stars/mitre/cedar" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mitre/cedar" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open source tool for testing the strength of Electronic Clinical Quality Measure.</li>
-  <li>
-<a href="https://ctakes.apache.org/">cTAKES</a> - Natural Language Processing System for extraction of information from Electronic Medical Record clinical free-text.</li>
-  <li>
-<a href="https://github.com/dhis2/dhis2-core">DHIS2 <img src="https://img.shields.io/github/stars/dhis2/dhis2-core" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dhis2/dhis2-core" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Health information management platform used by national health systems.</li>
-  <li>
-<a href="https://github.com/aphp/edsnlp">EDS_NLP <img src="https://img.shields.io/github/stars/aphp/edsnlp" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/aphp/edsnlp" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - provides a set of spaCy components to extract information from clinical notes written in French</li>
-  <li>
-<a href="https://github.com/aphp/eds-scikit">eds-scikit <img src="https://img.shields.io/github/stars/aphp/eds-scikit" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/aphp/eds-scikit" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - a tool to assist data scientists working on the AP-HP’s Clinical Data Warehouse. It is specifically targeted for OMOP-standardized data.</li>
-  <li>
-<a href="https://www.ihris.org/toolkit-new/">IHRIS</a> - Health Information System for management of human resources for health.</li>
-  <li>
-<a href="https://github.com/medspacy/medspacy">medspaCy <img src="https://img.shields.io/github/stars/medspacy/medspacy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/medspacy/medspacy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Library for clinical NLP with spaCy.</li>
-  <li>
-<a href="https://github.com/google/fhir-data-pipes">OpenMRS FHIR Analytics <img src="https://img.shields.io/github/stars/google/fhir-data-pipes" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/google/fhir-data-pipes" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Pipeline tools for transforming OpenMRS data to FHIR-based analytics using Apache Beam.</li>
-  <li>
-<a href="https://www.opensafely.org">OpenSAFELY</a> - Secure analytics platform for Electronic Health Records in the NHS.</li>
-  <li>
-<a href="https://github.com/aehrc/pathling">Pathling <img src="https://img.shields.io/github/stars/aehrc/pathling" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/aehrc/pathling" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - FHIR and clinical terminology analytics on Apache Spark.</li>
-  <li>
-<a href="https://github.com/b2ihealthcare/snow-owl">Snow Owl <img src="https://img.shields.io/github/stars/b2ihealthcare/snow-owl" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/b2ihealthcare/snow-owl" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Highly scalable, open source terminology server with revision-control capabilities and collaborative authoring platform features.</li>
-  <li>
-<a href="https://github.com/IHTSDO/snowstorm">Snowstorm <img src="https://img.shields.io/github/stars/IHTSDO/snowstorm" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/IHTSDO/snowstorm" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - SNOMED International’s SNOMED CT terminology server.</li>
-  <li>
-<a href="https://github.com/synthetichealth/synthea">Synthea Patient Generator <img src="https://img.shields.io/github/stars/synthetichealth/synthea" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/synthetichealth/synthea" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Synthetic patient generator that models the medical history of synthetic patients.</li>
-  <li>
-<a href="https://github.com/tuva-health/tuva-core">Tuva <img src="https://img.shields.io/github/stars/tuva-health/tuva-core" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tuva-health/tuva-core" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open source data model, data marts and data quality tests for claims and clinical data.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="data" class="anchor" aria-label="Permalink: Data" href="#data"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Data</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/atlas-bi/Library">Atlas BI Library <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/atlas-bi/Library"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/atlas-bi/Library"></a> The unified report library.</li>
+<li><a href="https://github.com/mitre/cedar">Cedar <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mitre/cedar"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mitre/cedar"></a> - Open source tool for testing the strength of Electronic Clinical Quality Measure.</li>
+<li><a href="https://ctakes.apache.org/" rel="nofollow">cTAKES</a> - Natural Language Processing System for extraction of information from Electronic Medical Record clinical free-text.</li>
+<li><a href="https://github.com/dhis2/dhis2-core">DHIS2 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dhis2/dhis2-core"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dhis2/dhis2-core"></a> - Health information management platform used by national health systems.</li>
+<li><a href="https://github.com/aphp/edsnlp">EDS_NLP <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/aphp/edsnlp"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/aphp/edsnlp"></a> - provides a set of spaCy components to extract information from clinical notes written in French</li>
+<li><a href="https://github.com/aphp/eds-scikit">eds-scikit <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/aphp/eds-scikit"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/aphp/eds-scikit"></a> - a tool to assist data scientists working on the AP-HP's Clinical Data Warehouse. It is specifically targeted for OMOP-standardized data.</li>
+<li><a href="https://www.ihris.org/toolkit-new/" rel="nofollow">IHRIS</a> - Health Information System for management of human resources for health.</li>
+<li><a href="https://github.com/medspacy/medspacy">medspaCy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/medspacy/medspacy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/medspacy/medspacy"></a> - Library for clinical NLP with spaCy.</li>
+<li><a href="https://github.com/google/fhir-data-pipes">OpenMRS FHIR Analytics <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/google/fhir-data-pipes"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/google/fhir-data-pipes"></a> - Pipeline tools for transforming OpenMRS data to FHIR-based analytics using Apache Beam.</li>
+<li><a href="https://www.opensafely.org" rel="nofollow">OpenSAFELY</a> - Secure analytics platform for Electronic Health Records in the NHS.</li>
+<li><a href="https://github.com/aehrc/pathling">Pathling <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/aehrc/pathling"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/aehrc/pathling"></a> - FHIR and clinical terminology analytics on Apache Spark.</li>
+<li><a href="https://github.com/b2ihealthcare/snow-owl">Snow Owl <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/b2ihealthcare/snow-owl"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/b2ihealthcare/snow-owl"></a> - Highly scalable, open source terminology server with revision-control capabilities and collaborative authoring platform features.</li>
+<li><a href="https://github.com/IHTSDO/snowstorm">Snowstorm <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/IHTSDO/snowstorm"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/IHTSDO/snowstorm"></a> - SNOMED International's SNOMED CT terminology server.</li>
+<li><a href="https://github.com/synthetichealth/synthea">Synthea Patient Generator <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/synthetichealth/synthea"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/synthetichealth/synthea"></a> - Synthetic patient generator that models the medical history of synthetic patients.</li>
+<li><a href="https://github.com/tuva-health/tuva-core">Tuva <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tuva-health/tuva-core"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tuva-health/tuva-core"></a> - Open source data model, data marts and data quality tests for claims and clinical data.</li>
 </ul>
-
-<h3 id="datasets">Datasets</h3>
-<ul>
-  <li>
-<a href="https://github.com/beamandrew/medical-data">Medical Data for Machine Learning <img src="https://img.shields.io/github/stars/beamandrew/medical-data" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/beamandrew/medical-data" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Curated list of medical data for machine learning.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="datasets" class="anchor" aria-label="Permalink: Datasets" href="#datasets"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Datasets</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/beamandrew/medical-data">Medical Data for Machine Learning <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/beamandrew/medical-data"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/beamandrew/medical-data"></a> - Curated list of medical data for machine learning.</li>
 </ul>
-
-<h3 id="design">Design</h3>
-<ul>
-  <li>
-<a href="https://github.com/goinvo/HealthDeterminants">Determinants of Health <img src="https://img.shields.io/github/stars/goinvo/HealthDeterminants" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/goinvo/HealthDeterminants" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Determinants of Health Visualization.</li>
-  <li>
-<a href="https://github.com/resolvetosavelives/healthicons">Health Icons <img src="https://img.shields.io/github/stars/resolvetosavelives/healthicons" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/resolvetosavelives/healthicons" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A collection of open source icons for public health projects.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="design" class="anchor" aria-label="Permalink: Design" href="#design"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Design</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/goinvo/HealthDeterminants">Determinants of Health <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/goinvo/HealthDeterminants"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/goinvo/HealthDeterminants"></a> - Determinants of Health Visualization.</li>
+<li><a href="https://github.com/resolvetosavelives/healthicons">Health Icons <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/resolvetosavelives/healthicons"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/resolvetosavelives/healthicons"></a> - A collection of open source icons for public health projects.</li>
 </ul>
-
-<h3 id="empi">EMPI</h3>
-<ul>
-  <li>
-<a href="https://github.com/MohawkMEDIC/client-registry">MEDIC Client Registry RI <img src="https://img.shields.io/github/stars/MohawkMEDIC/client-registry" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/MohawkMEDIC/client-registry" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - The Mohawk College MARC-HI/MEDIC Client Registry EMPI Implementation.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="empi" class="anchor" aria-label="Permalink: EMPI" href="#empi"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>EMPI</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/MohawkMEDIC/client-registry">MEDIC Client Registry RI <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/MohawkMEDIC/client-registry"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MohawkMEDIC/client-registry"></a> - The Mohawk College MARC-HI/MEDIC Client Registry EMPI Implementation.</li>
 </ul>
-
-<h3 id="machine-learning">Machine learning</h3>
-<ul>
-  <li>
-<a href="https://github.com/shibing624/MedicalGPT/blob/main/README_EN.md">MedicalGPT <img src="https://img.shields.io/github/stars/shibing624/MedicalGPT" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/shibing624/MedicalGPT" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Training Your Own Medical GPT Model with ChatGPT Training Pipeline.</li>
-  <li>
-<a href="https://github.com/Project-MONAI/MONAI">MONAI <img src="https://img.shields.io/github/stars/Project-MONAI/MONAI" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Project-MONAI/MONAI" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - AI Toolkit for Healthcare Imaging.</li>
-  <li>
-<a href="https://github.com/MIC-DKFZ/nnUNet">nnU-Net <img src="https://img.shields.io/github/stars/MIC-DKFZ/nnUNet" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/MIC-DKFZ/nnUNet" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Self-configuring deep learning framework for biomedical image segmentation.</li>
-  <li>
-<a href="https://github.com/VectorInstitute/odyssey">Odyssey <img src="https://img.shields.io/github/stars/VectorInstitute/odyssey" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/VectorInstitute/odyssey" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Interpretable foundation model of the patient clinical timeline for event forecasting and time-to-event prediction.</li>
-  <li>
-<a href="https://github.com/maziyarpanahi/openmed">OpenMed <img src="https://img.shields.io/github/stars/maziyarpanahi/openmed" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/maziyarpanahi/openmed" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Local clinical named-entity recognition and PHI de-identification models.</li>
-  <li>
-<a href="https://github.com/Dana-Farber-AIOS/PathML">PathML <img src="https://img.shields.io/github/stars/Dana-Farber-AIOS/PathML" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Dana-Farber-AIOS/PathML" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Python library for digital pathology image analysis, providing tools for preprocessing, model training, and analysis of histological slides.</li>
-  <li>
-<a href="https://github.com/sunlabuiuc/PyHealth">PyHealth <img src="https://img.shields.io/github/stars/sunlabuiuc/PyHealth" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sunlabuiuc/PyHealth" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A Deep Learning Python Toolkit for Healthcare Application.</li>
-  <li>
-<a href="https://github.com/epic-open-source/seismometer">seismometer <img src="https://img.shields.io/github/stars/epic-open-source/seismometer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/epic-open-source/seismometer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Epic’s framework for evaluating AI models in healthcare.</li>
-  <li>
-<a href="https://github.com/TorchIO-project/torchio">TorchIO <img src="https://img.shields.io/github/stars/TorchIO-project/torchio" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/TorchIO-project/torchio" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Medical image preprocessing and augmentation for deep learning.</li>
-  <li>
-<a href="https://github.com/wasserth/TotalSegmentator">TotalSegmentator <img src="https://img.shields.io/github/stars/wasserth/TotalSegmentator" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/wasserth/TotalSegmentator" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Segmentation of more than 100 anatomical structures in CT and MR images.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="machine-learning" class="anchor" aria-label="Permalink: Machine learning" href="#machine-learning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Machine learning</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/shibing624/MedicalGPT/blob/main/README_EN.md">MedicalGPT <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/shibing624/MedicalGPT"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/shibing624/MedicalGPT"></a> - Training Your Own Medical GPT Model with ChatGPT Training Pipeline.</li>
+<li><a href="https://github.com/Project-MONAI/MONAI">MONAI <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Project-MONAI/MONAI"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Project-MONAI/MONAI"></a> - AI Toolkit for Healthcare Imaging.</li>
+<li><a href="https://github.com/MIC-DKFZ/nnUNet">nnU-Net <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/MIC-DKFZ/nnUNet"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MIC-DKFZ/nnUNet"></a> - Self-configuring deep learning framework for biomedical image segmentation.</li>
+<li><a href="https://github.com/VectorInstitute/odyssey">Odyssey <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/VectorInstitute/odyssey"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/VectorInstitute/odyssey"></a> - Interpretable foundation model of the patient clinical timeline for event forecasting and time-to-event prediction.</li>
+<li><a href="https://github.com/maziyarpanahi/openmed">OpenMed <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/maziyarpanahi/openmed"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/maziyarpanahi/openmed"></a> - Local clinical named-entity recognition and PHI de-identification models.</li>
+<li><a href="https://github.com/Dana-Farber-AIOS/PathML">PathML <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Dana-Farber-AIOS/PathML"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Dana-Farber-AIOS/PathML"></a> - Python library for digital pathology image analysis, providing tools for preprocessing, model training, and analysis of histological slides.</li>
+<li><a href="https://github.com/sunlabuiuc/PyHealth">PyHealth <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sunlabuiuc/PyHealth"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sunlabuiuc/PyHealth"></a> - A Deep Learning Python Toolkit for Healthcare Application.</li>
+<li><a href="https://github.com/epic-open-source/seismometer">seismometer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/epic-open-source/seismometer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/epic-open-source/seismometer"></a> - Epic's framework for evaluating AI models in healthcare.</li>
+<li><a href="https://github.com/TorchIO-project/torchio">TorchIO <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/TorchIO-project/torchio"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/TorchIO-project/torchio"></a> - Medical image preprocessing and augmentation for deep learning.</li>
+<li><a href="https://github.com/wasserth/TotalSegmentator">TotalSegmentator <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/wasserth/TotalSegmentator"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/wasserth/TotalSegmentator"></a> - Segmentation of more than 100 anatomical structures in CT and MR images.</li>
 </ul>
-
-<h3 id="compliance">Compliance</h3>
-<ul>
-  <li>
-<a href="https://github.com/the-momentum/healthstack">HealthStack <img src="https://img.shields.io/github/stars/the-momentum/healthstack" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/the-momentum/healthstack" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Terraform modules for secure and compliant healthcare infrastructure on AWS.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="compliance" class="anchor" aria-label="Permalink: Compliance" href="#compliance"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Compliance</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/the-momentum/healthstack">HealthStack <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/the-momentum/healthstack"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/the-momentum/healthstack"></a> - Terraform modules for secure and compliant healthcare infrastructure on AWS.</li>
 </ul>
-
-<h3 id="asset-management">Asset Management</h3>
-<ul>
-  <li>
-<a href="https://github.com/virtalabs/tapirx">Tapirx <img src="https://img.shields.io/github/stars/virtalabs/tapirx" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/virtalabs/tapirx" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Networked medical device discovery and identification.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="asset-management" class="anchor" aria-label="Permalink: Asset Management" href="#asset-management"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Asset Management</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/virtalabs/tapirx">Tapirx <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/virtalabs/tapirx"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/virtalabs/tapirx"></a> - Networked medical device discovery and identification.</li>
 </ul>
-
-<h3 id="logistics">Logistics</h3>
-<ul>
-  <li>
-<a href="https://github.com/seattleflu/id3c">ID3C <img src="https://img.shields.io/github/stars/seattleflu/id3c" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/seattleflu/id3c" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Data logistics system enabling real-time genomic epidemiology.</li>
-  <li>
-<a href="https://github.com/openboxes/openboxes">OpenBoxes <img src="https://img.shields.io/github/stars/openboxes/openboxes" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/openboxes/openboxes" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - an Open Source Inventory and Supply Chain Management System.</li>
-  <li>
-<a href="https://openlmis.org">OpenLMIS</a> - Open source, web-based, electronic logistics management information system (LMIS) software, purpose-built to manage health commodity supply chains.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="logistics" class="anchor" aria-label="Permalink: Logistics" href="#logistics"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Logistics</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/seattleflu/id3c">ID3C <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/seattleflu/id3c"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/seattleflu/id3c"></a> - Data logistics system enabling real-time genomic epidemiology.</li>
+<li><a href="https://github.com/openboxes/openboxes">OpenBoxes <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/openboxes/openboxes"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/openboxes/openboxes"></a> - an Open Source Inventory and Supply Chain Management System.</li>
+<li><a href="https://openlmis.org" rel="nofollow">OpenLMIS</a> - Open source, web-based, electronic logistics management information system (LMIS) software, purpose-built to manage health commodity supply chains.</li>
 </ul>
-
-
-      
-    </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
-    <script>anchors.add();</script>
-  </body>
+</article></div>
+</body>
 </html>

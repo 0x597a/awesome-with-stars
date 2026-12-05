@@ -1,271 +1,133 @@
-<!DOCTYPE html>
-<html lang="en-US">
-  <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Richienb/awesome-ponyfills</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
 
-<!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Awesome Lists with GitHub stars</title>
-<meta name="generator" content="Jekyll v3.10.0">
-<meta property="og:title" content="Awesome Lists with GitHub stars">
-<meta property="og:locale" content="en_US">
-<link rel="canonical" href="https://awesome.imyz.dev/lists/Richienb-awesome-ponyfills.html">
-<meta property="og:url" content="https://awesome.imyz.dev/lists/Richienb-awesome-ponyfills.html">
-<meta property="og:site_name" content="Awesome Lists with GitHub stars">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Awesome Lists with GitHub stars">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","headline":"Awesome Lists with GitHub stars","url":"https://awesome.imyz.dev/lists/Richienb-awesome-ponyfills.html"}</script>
-<!-- End Jekyll SEO tag -->
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
-    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
-
-<!-- Setup Google Analytics -->
-
-
-
-<!-- You can set your favicon here -->
-<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
-
-<!-- end custom head snippets -->
-
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      
-      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
-      
-
-      <div align="center">
-  <img src="https://github.com/Richienb/awesome-ponyfills/raw/HEAD/media/Title.svg" loading="lazy" referrerpolicy="no-referrer">
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div align="center" dir="auto">
+  <a target="_blank" rel="noopener noreferrer" href="media/Title.svg"><img loading="lazy" referrerpolicy="no-referrer" src="https://github.com/Richienb/awesome-ponyfills/raw/HEAD/media/Title.svg" style="max-width: 100%;"></a>
   <br>
-  <a href="https://awesome.re">
-	  <img src="https://awesome.re/badge-flat.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer">
+  <a href="https://awesome.re" rel="nofollow">
+	  <img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/a81d5fa9d356b195b24fd4c8399db01964e2c675f29194fd7d7db4ee2bc2083e/68747470733a2f2f617765736f6d652e72652f62616467652d666c61742e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge-flat.svg" style="max-width: 100%;">
   </a>
-    <p><a href="https://ponyfill.com">Ponyfills</a> are like polyfills but without overriding native APIs. Polyfills patch a piece of functionality so that older environments can support newer features whilst Ponyfills, on the other hand, provide functionality as standalone modules.</p>
+    <p dir="auto"><a href="https://ponyfill.com" rel="nofollow">Ponyfills</a> are like polyfills but without overriding native APIs. Polyfills patch a piece of functionality so that older environments can support newer features whilst Ponyfills, on the other hand, provide functionality as standalone modules.</p>
 </div>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#articles">Articles</a></li>
-  <li><a href="#main">Main</a></li>
-  <li><a href="#uncategorised">Uncategorised</a></li>
-  <li><a href="#numbers">Numbers</a></li>
-  <li><a href="#strings">Strings</a></li>
-  <li><a href="#objects">Objects</a></li>
-  <li><a href="#arrays">Arrays</a></li>
-  <li><a href="#browser-features">Browser Features</a></li>
-  <li><a href="#nodejs-features">Node.js Features</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Contents</h2></div>
+<ul dir="auto">
+<li><a href="#articles">Articles</a></li>
+<li><a href="#main">Main</a></li>
+<li><a href="#uncategorised">Uncategorised</a></li>
+<li><a href="#numbers">Numbers</a></li>
+<li><a href="#strings">Strings</a></li>
+<li><a href="#objects">Objects</a></li>
+<li><a href="#arrays">Arrays</a></li>
+<li><a href="#browser-features">Browser Features</a></li>
+<li><a href="#nodejs-features">Node.js Features</a></li>
 </ul>
-
-<h2 id="articles">Articles</h2>
-
-<ul>
-  <li><a href="https://ponyfoo.com/articles/polyfills-or-ponyfills">Polyfills or Ponyfills?</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="articles" class="anchor" aria-label="Permalink: Articles" href="#articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Articles</h2></div>
+<ul dir="auto">
+<li><a href="https://ponyfoo.com/articles/polyfills-or-ponyfills" rel="nofollow">Polyfills or Ponyfills?</a></li>
 </ul>
-
-<h2 id="main">Main</h2>
-
-<ul>
-  <li>⭐️ <a href="https://github.com/zloirock/core-js">core-js-pure <img src="https://img.shields.io/github/stars/zloirock/core-js" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/zloirock/core-js" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - The entire standard library.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="main" class="anchor" aria-label="Permalink: Main" href="#main"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Main</h2></div>
+<ul dir="auto">
+<li>⭐️ <a href="https://github.com/zloirock/core-js">core-js-pure <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/zloirock/core-js"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/zloirock/core-js"></a> - The entire standard library.</li>
 </ul>
-
-<h2 id="uncategorised">Uncategorised</h2>
-
-<ul>
-  <li>
-<a href="https://github.com/stefanpenner/es6-promise">es6-promise <img src="https://img.shields.io/github/stars/stefanpenner/es6-promise" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/stefanpenner/es6-promise" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><code class="language-plaintext highlighter-rouge">Promise</code></a>
-</li>
-  <li>
-<a href="https://github.com/medikoo/es6-map">es6-map <img src="https://img.shields.io/github/stars/medikoo/es6-map" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/medikoo/es6-map" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"><code class="language-plaintext highlighter-rouge">Map</code></a>
-</li>
-  <li>
-<a href="https://github.com/medikoo/es6-weak-map">es6-weak-map <img src="https://img.shields.io/github/stars/medikoo/es6-weak-map" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/medikoo/es6-weak-map" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap"><code class="language-plaintext highlighter-rouge">WeakMap</code></a>
-</li>
-  <li>
-<a href="https://github.com/medikoo/es6-set">es6-set <img src="https://img.shields.io/github/stars/medikoo/es6-set" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/medikoo/es6-set" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code class="language-plaintext highlighter-rouge">Set</code></a>
-</li>
-  <li>
-<a href="https://github.com/medikoo/es6-symbol">es6-symbol <img src="https://img.shields.io/github/stars/medikoo/es6-symbol" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/medikoo/es6-symbol" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol"><code class="language-plaintext highlighter-rouge">Symbol</code></a>
-</li>
-  <li>
-<a href="https://github.com/commenthol/named-regexp-groups">named-regexp-groups <img src="https://img.shields.io/github/stars/commenthol/named-regexp-groups" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/commenthol/named-regexp-groups" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp"><code class="language-plaintext highlighter-rouge">RegExp</code></a>
-</li>
-  <li>
-<a href="https://github.com/ljharb/System.global">globalthis <img src="https://img.shields.io/github/stars/ljharb/System.global" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ljharb/System.global" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis"><code class="language-plaintext highlighter-rouge">globalThis</code></a>
-</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="uncategorised" class="anchor" aria-label="Permalink: Uncategorised" href="#uncategorised"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Uncategorised</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/stefanpenner/es6-promise">es6-promise <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/stefanpenner/es6-promise"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/stefanpenner/es6-promise"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise" rel="nofollow"><code>Promise</code></a></li>
+<li><a href="https://github.com/medikoo/es6-map">es6-map <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/medikoo/es6-map"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/medikoo/es6-map"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map" rel="nofollow"><code>Map</code></a></li>
+<li><a href="https://github.com/medikoo/es6-weak-map">es6-weak-map <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/medikoo/es6-weak-map"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/medikoo/es6-weak-map"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap" rel="nofollow"><code>WeakMap</code></a></li>
+<li><a href="https://github.com/medikoo/es6-set">es6-set <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/medikoo/es6-set"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/medikoo/es6-set"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set" rel="nofollow"><code>Set</code></a></li>
+<li><a href="https://github.com/medikoo/es6-symbol">es6-symbol <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/medikoo/es6-symbol"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/medikoo/es6-symbol"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol" rel="nofollow"><code>Symbol</code></a></li>
+<li><a href="https://github.com/commenthol/named-regexp-groups">named-regexp-groups <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/commenthol/named-regexp-groups"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/commenthol/named-regexp-groups"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp" rel="nofollow"><code>RegExp</code></a></li>
+<li><a href="https://github.com/ljharb/System.global">globalthis <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ljharb/System.global"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ljharb/System.global"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis" rel="nofollow"><code>globalThis</code></a></li>
 </ul>
-
-<h2 id="numbers">Numbers</h2>
-
-<ul>
-  <li>
-<a href="https://github.com/MikeMcl/bignumber.js">bignumber.js <img src="https://img.shields.io/github/stars/MikeMcl/bignumber.js" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/MikeMcl/bignumber.js" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt"><code class="language-plaintext highlighter-rouge">BigInt</code></a>
-</li>
-  <li>
-<a href="https://github.com/sindresorhus/number-is-nan">number-is-nan <img src="https://img.shields.io/github/stars/sindresorhus/number-is-nan" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sindresorhus/number-is-nan" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isNaN"><code class="language-plaintext highlighter-rouge">Number.isNaN</code></a>
-</li>
-  <li>
-<a href="https://github.com/sindresorhus/is-finite">is-finite <img src="https://img.shields.io/github/stars/sindresorhus/is-finite" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sindresorhus/is-finite" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isFinite"><code class="language-plaintext highlighter-rouge">Number.isFinite</code></a>
-</li>
-  <li>
-<a href="https://github.com/parshap/js-is-integer">is-integer <img src="https://img.shields.io/github/stars/parshap/js-is-integer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/parshap/js-is-integer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isInteger"><code class="language-plaintext highlighter-rouge">Number.isInteger</code></a>
-</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="numbers" class="anchor" aria-label="Permalink: Numbers" href="#numbers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Numbers</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/MikeMcl/bignumber.js">bignumber.js <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/MikeMcl/bignumber.js"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MikeMcl/bignumber.js"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt" rel="nofollow"><code>BigInt</code></a></li>
+<li><a href="https://github.com/sindresorhus/number-is-nan">number-is-nan <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sindresorhus/number-is-nan"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sindresorhus/number-is-nan"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isNaN" rel="nofollow"><code>Number.isNaN</code></a></li>
+<li><a href="https://github.com/sindresorhus/is-finite">is-finite <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sindresorhus/is-finite"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sindresorhus/is-finite"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isFinite" rel="nofollow"><code>Number.isFinite</code></a></li>
+<li><a href="https://github.com/parshap/js-is-integer">is-integer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/parshap/js-is-integer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/parshap/js-is-integer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isInteger" rel="nofollow"><code>Number.isInteger</code></a></li>
 </ul>
-
-<h2 id="strings">Strings</h2>
-
-<ul>
-  <li>
-<a href="https://github.com/component/indexof">indexof <img src="https://img.shields.io/github/stars/component/indexof" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/component/indexof" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/indexOf"><code class="language-plaintext highlighter-rouge">String.prototype.indexOf</code></a>
-</li>
-  <li>
-<a href="https://github.com/es-shims/String.prototype.trim">string.prototype.trim <img src="https://img.shields.io/github/stars/es-shims/String.prototype.trim" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/String.prototype.trim" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim"><code class="language-plaintext highlighter-rouge">String.prototype.trim</code></a>
-</li>
-  <li>
-<a href="https://github.com/es-shims/String.prototype.trimleft">string.prototype.trimleft <img src="https://img.shields.io/github/stars/es-shims/String.prototype.trimleft" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/String.prototype.trimleft" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/TrimStart"><code class="language-plaintext highlighter-rouge">String.prototype.trimStart</code></a>
-</li>
-  <li>
-<a href="https://github.com/es-shims/String.prototype.trimright">string.prototype.trimright <img src="https://img.shields.io/github/stars/es-shims/String.prototype.trimright" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/String.prototype.trimright" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/TrimEnd"><code class="language-plaintext highlighter-rouge">String.prototype.trimEnd</code></a>
-</li>
-  <li>
-<a href="https://github.com/es-shims/String.prototype.replaceAll">string.prototype.replaceall <img src="https://img.shields.io/github/stars/es-shims/String.prototype.replaceAll" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/String.prototype.replaceAll" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://github.com/tc39/proposal-string-replaceall"><code class="language-plaintext highlighter-rouge">String.prototype.replaceAll</code> <img src="https://img.shields.io/github/stars/tc39/proposal-string-replaceall" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-string-replaceall" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>
-</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="strings" class="anchor" aria-label="Permalink: Strings" href="#strings"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Strings</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/component/indexof">indexof <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/component/indexof"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/component/indexof"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/indexOf" rel="nofollow"><code>String.prototype.indexOf</code></a></li>
+<li><a href="https://github.com/es-shims/String.prototype.trim">string.prototype.trim <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/String.prototype.trim"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/String.prototype.trim"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim" rel="nofollow"><code>String.prototype.trim</code></a></li>
+<li><a href="https://github.com/es-shims/String.prototype.trimleft">string.prototype.trimleft <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/String.prototype.trimleft"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/String.prototype.trimleft"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/TrimStart" rel="nofollow"><code>String.prototype.trimStart</code></a></li>
+<li><a href="https://github.com/es-shims/String.prototype.trimright">string.prototype.trimright <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/String.prototype.trimright"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/String.prototype.trimright"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/TrimEnd" rel="nofollow"><code>String.prototype.trimEnd</code></a></li>
+<li><a href="https://github.com/es-shims/String.prototype.replaceAll">string.prototype.replaceall <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/String.prototype.replaceAll"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/String.prototype.replaceAll"></a> - <a href="https://github.com/tc39/proposal-string-replaceall"><code>String.prototype.replaceAll</code> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-string-replaceall"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-string-replaceall"></a></li>
 </ul>
-
-<h2 id="objects">Objects</h2>
-
-<ul>
-  <li>
-<a href="https://github.com/es-shims/Object.fromEntries">object.fromentries <img src="https://img.shields.io/github/stars/es-shims/Object.fromEntries" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/Object.fromEntries" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/fromEntries"><code class="language-plaintext highlighter-rouge">Object.fromEntries</code></a>
-</li>
-  <li>
-<a href="https://github.com/es-shims/Object.entries">object.entries <img src="https://img.shields.io/github/stars/es-shims/Object.entries" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/Object.entries" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/entries"><code class="language-plaintext highlighter-rouge">Object.entries</code></a>
-</li>
-  <li>
-<a href="https://github.com/ljharb/object-keys">object-keys <img src="https://img.shields.io/github/stars/ljharb/object-keys" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ljharb/object-keys" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys"><code class="language-plaintext highlighter-rouge">Object.keys</code></a>
-</li>
-  <li>
-<a href="https://github.com/es-shims/Object.values">object.values <img src="https://img.shields.io/github/stars/es-shims/Object.values" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/Object.values" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/values"><code class="language-plaintext highlighter-rouge">Object.values</code></a>
-</li>
-  <li>
-<a href="https://github.com/sindresorhus/object-assign">object-assign <img src="https://img.shields.io/github/stars/sindresorhus/object-assign" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sindresorhus/object-assign" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign"><code class="language-plaintext highlighter-rouge">Object.assign</code></a>
-</li>
-  <li>
-<a href="https://github.com/es-shims/object-is">object-is <img src="https://img.shields.io/github/stars/es-shims/object-is" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/object-is" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is"><code class="language-plaintext highlighter-rouge">Object.is</code></a>
-</li>
-  <li>
-<a href="https://github.com/bestiejs/json3">json3 <img src="https://img.shields.io/github/stars/bestiejs/json3" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bestiejs/json3" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON"><code class="language-plaintext highlighter-rouge">JSON</code></a>
-</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="objects" class="anchor" aria-label="Permalink: Objects" href="#objects"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Objects</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/es-shims/Object.fromEntries">object.fromentries <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/Object.fromEntries"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/Object.fromEntries"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/fromEntries" rel="nofollow"><code>Object.fromEntries</code></a></li>
+<li><a href="https://github.com/es-shims/Object.entries">object.entries <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/Object.entries"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/Object.entries"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/entries" rel="nofollow"><code>Object.entries</code></a></li>
+<li><a href="https://github.com/ljharb/object-keys">object-keys <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ljharb/object-keys"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ljharb/object-keys"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys" rel="nofollow"><code>Object.keys</code></a></li>
+<li><a href="https://github.com/es-shims/Object.values">object.values <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/Object.values"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/Object.values"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/values" rel="nofollow"><code>Object.values</code></a></li>
+<li><a href="https://github.com/sindresorhus/object-assign">object-assign <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sindresorhus/object-assign"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sindresorhus/object-assign"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign" rel="nofollow"><code>Object.assign</code></a></li>
+<li><a href="https://github.com/es-shims/object-is">object-is <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/object-is"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/object-is"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is" rel="nofollow"><code>Object.is</code></a></li>
+<li><a href="https://github.com/bestiejs/json3">json3 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bestiejs/json3"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bestiejs/json3"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON" rel="nofollow"><code>JSON</code></a></li>
 </ul>
-
-<h2 id="arrays">Arrays</h2>
-
-<ul>
-  <li>
-<a href="https://github.com/studio-b12/array-from">array-from <img src="https://img.shields.io/github/stars/studio-b12/array-from" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/studio-b12/array-from" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from"><code class="language-plaintext highlighter-rouge">Array.from</code></a>
-</li>
-  <li>
-<a href="https://github.com/es-shims/Array.prototype.every">array.prototype.every <img src="https://img.shields.io/github/stars/es-shims/Array.prototype.every" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/Array.prototype.every" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every"><code class="language-plaintext highlighter-rouge">Array.prototype.every</code></a>
-</li>
-  <li>
-<a href="https://github.com/paulmillr/Array.prototype.find">array.prototype.find <img src="https://img.shields.io/github/stars/paulmillr/Array.prototype.find" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/paulmillr/Array.prototype.find" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find"><code class="language-plaintext highlighter-rouge">Array.prototype.find</code></a>
-</li>
-  <li>
-<a href="https://github.com/es-shims/Array.prototype.some">array.prototype.some <img src="https://img.shields.io/github/stars/es-shims/Array.prototype.some" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/Array.prototype.some" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some"><code class="language-plaintext highlighter-rouge">Array.prototype.some</code></a>
-</li>
-  <li>
-<a href="https://github.com/es-shims/Array.prototype.flatMap">array.prototype.flatmap <img src="https://img.shields.io/github/stars/es-shims/Array.prototype.flatMap" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/Array.prototype.flatMap" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap"><code class="language-plaintext highlighter-rouge">Array.prototype.flatMap</code></a>
-</li>
-  <li>
-<a href="https://github.com/substack/array-map">array-map <img src="https://img.shields.io/github/stars/substack/array-map" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/substack/array-map" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"><code class="language-plaintext highlighter-rouge">Array.prototype.map</code></a>
-</li>
-  <li>
-<a href="https://github.com/twada/array-foreach">array-foreach <img src="https://img.shields.io/github/stars/twada/array-foreach" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/twada/array-foreach" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach"><code class="language-plaintext highlighter-rouge">Array.prototype.forEach</code></a>
-</li>
-  <li>
-<a href="https://github.com/es-shims/array-includes">array-includes <img src="https://img.shields.io/github/stars/es-shims/array-includes" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/es-shims/array-includes" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes"><code class="language-plaintext highlighter-rouge">Array.prototype.includes</code></a>
-</li>
-  <li>
-<a href="https://github.com/component/indexof">indexof <img src="https://img.shields.io/github/stars/component/indexof" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/component/indexof" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf"><code class="language-plaintext highlighter-rouge">Array.prototype.indexOf</code></a>.</li>
-  <li>
-<a href="https://github.com/juliangruber/isarray">isarray <img src="https://img.shields.io/github/stars/juliangruber/isarray" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/juliangruber/isarray" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray"><code class="language-plaintext highlighter-rouge">Array.isArray</code></a>
-</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="arrays" class="anchor" aria-label="Permalink: Arrays" href="#arrays"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Arrays</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/studio-b12/array-from">array-from <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/studio-b12/array-from"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/studio-b12/array-from"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from" rel="nofollow"><code>Array.from</code></a></li>
+<li><a href="https://github.com/es-shims/Array.prototype.every">array.prototype.every <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/Array.prototype.every"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/Array.prototype.every"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every" rel="nofollow"><code>Array.prototype.every</code></a></li>
+<li><a href="https://github.com/paulmillr/Array.prototype.find">array.prototype.find <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/paulmillr/Array.prototype.find"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/paulmillr/Array.prototype.find"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find" rel="nofollow"><code>Array.prototype.find</code></a></li>
+<li><a href="https://github.com/es-shims/Array.prototype.some">array.prototype.some <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/Array.prototype.some"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/Array.prototype.some"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some" rel="nofollow"><code>Array.prototype.some</code></a></li>
+<li><a href="https://github.com/es-shims/Array.prototype.flatMap">array.prototype.flatmap <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/Array.prototype.flatMap"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/Array.prototype.flatMap"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap" rel="nofollow"><code>Array.prototype.flatMap</code></a></li>
+<li><a href="https://github.com/substack/array-map">array-map <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/substack/array-map"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/substack/array-map"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map" rel="nofollow"><code>Array.prototype.map</code></a></li>
+<li><a href="https://github.com/twada/array-foreach">array-foreach <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/twada/array-foreach"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/twada/array-foreach"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach" rel="nofollow"><code>Array.prototype.forEach</code></a></li>
+<li><a href="https://github.com/es-shims/array-includes">array-includes <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/es-shims/array-includes"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/es-shims/array-includes"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes" rel="nofollow"><code>Array.prototype.includes</code></a></li>
+<li><a href="https://github.com/component/indexof">indexof <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/component/indexof"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/component/indexof"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf" rel="nofollow"><code>Array.prototype.indexOf</code></a>.</li>
+<li><a href="https://github.com/juliangruber/isarray">isarray <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/juliangruber/isarray"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/juliangruber/isarray"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray" rel="nofollow"><code>Array.isArray</code></a></li>
 </ul>
-
-<h2 id="browser-features">Browser Features</h2>
-
-<ul>
-  <li>
-<a href="https://github.com/lquixada/cross-fetch">cross-fetch <img src="https://img.shields.io/github/stars/lquixada/cross-fetch" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/lquixada/cross-fetch" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API"><code class="language-plaintext highlighter-rouge">fetch</code></a>
-</li>
-  <li>
-<a href="https://github.com/Richienb/cross-blob">cross-blob <img src="https://img.shields.io/github/stars/Richienb/cross-blob" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Richienb/cross-blob" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Blob"><code class="language-plaintext highlighter-rouge">Blob</code></a>
-</li>
-  <li>
-<a href="https://github.com/Richienb/cross-formdata">cross-formdata <img src="https://img.shields.io/github/stars/Richienb/cross-formdata" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Richienb/cross-formdata" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/FormData"><code class="language-plaintext highlighter-rouge">FormData</code></a>
-</li>
-  <li>
-<a href="https://github.com/mo/abortcontroller-polyfill">abortcontroller-polyfill <img src="https://img.shields.io/github/stars/mo/abortcontroller-polyfill" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mo/abortcontroller-polyfill" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/AbortController"><code class="language-plaintext highlighter-rouge">AbortController</code></a>
-</li>
-  <li>
-<a href="https://github.com/fastly/performance-observer-polyfill">@fastly/performance-observer-polyfill <img src="https://img.shields.io/github/stars/fastly/performance-observer-polyfill" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/fastly/performance-observer-polyfill" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/PerformanceObserver"><code class="language-plaintext highlighter-rouge">PerformanceObserver</code></a>
-</li>
-  <li>
-<a href="https://github.com/braveg1rl/performance-now">performance-now <img src="https://img.shields.io/github/stars/braveg1rl/performance-now" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/braveg1rl/performance-now" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Performance/now"><code class="language-plaintext highlighter-rouge">performance.now</code></a>
-</li>
-  <li>
-<a href="https://github.com/bahmutov/console.table">console.table <img src="https://img.shields.io/github/stars/bahmutov/console.table" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bahmutov/console.table" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Console/table"><code class="language-plaintext highlighter-rouge">console.table</code></a>
-</li>
-  <li>
-<a href="https://github.com/thegecko/webbluetooth">webbluetooth <img src="https://img.shields.io/github/stars/thegecko/webbluetooth" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/thegecko/webbluetooth" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API"><code class="language-plaintext highlighter-rouge">Bluetooth</code></a>
-</li>
-  <li>
-<a href="https://github.com/que-etc/resize-observer-polyfill">resize-observer-polyfill <img src="https://img.shields.io/github/stars/que-etc/resize-observer-polyfill" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/que-etc/resize-observer-polyfill" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver"><code class="language-plaintext highlighter-rouge">ResizeObserver</code></a>
-</li>
-  <li>
-<a href="https://github.com/vibornoff/webcrypto-shim">webcrypto-shim <img src="https://img.shields.io/github/stars/vibornoff/webcrypto-shim" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vibornoff/webcrypto-shim" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Crypto_API"><code class="language-plaintext highlighter-rouge">crypto</code></a>
-</li>
-  <li>
-<a href="https://github.com/jhildenbiddle/css-vars-ponyfill/">css-vars-ponyfill <img src="https://img.shields.io/github/stars/jhildenbiddle/css-vars-ponyfill" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jhildenbiddle/css-vars-ponyfill" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties">CSS variables/custom properties</a>
-</li>
-  <li>
-<a href="https://github.com/chrisdickinson/raf">raf <img src="https://img.shields.io/github/stars/chrisdickinson/raf" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/chrisdickinson/raf" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame"><code class="language-plaintext highlighter-rouge">requestAnimationFrame</code></a>
-</li>
-  <li>
-<a href="https://github.com/pwnall/node-xhr2">xhr2 <img src="https://img.shields.io/github/stars/pwnall/node-xhr2" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/pwnall/node-xhr2" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest"><code class="language-plaintext highlighter-rouge">XMLHttpRequest</code></a>
-</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="browser-features" class="anchor" aria-label="Permalink: Browser Features" href="#browser-features"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Browser Features</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/lquixada/cross-fetch">cross-fetch <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/lquixada/cross-fetch"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/lquixada/cross-fetch"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API" rel="nofollow"><code>fetch</code></a></li>
+<li><a href="https://github.com/Richienb/cross-blob">cross-blob <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Richienb/cross-blob"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Richienb/cross-blob"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Blob" rel="nofollow"><code>Blob</code></a></li>
+<li><a href="https://github.com/Richienb/cross-formdata">cross-formdata <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Richienb/cross-formdata"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Richienb/cross-formdata"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/FormData" rel="nofollow"><code>FormData</code></a></li>
+<li><a href="https://github.com/mo/abortcontroller-polyfill">abortcontroller-polyfill <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mo/abortcontroller-polyfill"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mo/abortcontroller-polyfill"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/AbortController" rel="nofollow"><code>AbortController</code></a></li>
+<li><a href="https://github.com/fastly/performance-observer-polyfill">@fastly/performance-observer-polyfill <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fastly/performance-observer-polyfill"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fastly/performance-observer-polyfill"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/PerformanceObserver" rel="nofollow"><code>PerformanceObserver</code></a></li>
+<li><a href="https://github.com/braveg1rl/performance-now">performance-now <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/braveg1rl/performance-now"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/braveg1rl/performance-now"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Performance/now" rel="nofollow"><code>performance.now</code></a></li>
+<li><a href="https://github.com/bahmutov/console.table">console.table <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bahmutov/console.table"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bahmutov/console.table"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Console/table" rel="nofollow"><code>console.table</code></a></li>
+<li><a href="https://github.com/thegecko/webbluetooth">webbluetooth <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/thegecko/webbluetooth"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/thegecko/webbluetooth"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API" rel="nofollow"><code>Bluetooth</code></a></li>
+<li><a href="https://github.com/que-etc/resize-observer-polyfill">resize-observer-polyfill <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/que-etc/resize-observer-polyfill"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/que-etc/resize-observer-polyfill"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver" rel="nofollow"><code>ResizeObserver</code></a></li>
+<li><a href="https://github.com/vibornoff/webcrypto-shim">webcrypto-shim <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vibornoff/webcrypto-shim"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vibornoff/webcrypto-shim"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Crypto_API" rel="nofollow"><code>crypto</code></a></li>
+<li><a href="https://github.com/jhildenbiddle/css-vars-ponyfill/">css-vars-ponyfill <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jhildenbiddle/css-vars-ponyfill"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jhildenbiddle/css-vars-ponyfill"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties" rel="nofollow">CSS variables/custom properties</a></li>
+<li><a href="https://github.com/chrisdickinson/raf">raf <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/chrisdickinson/raf"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/chrisdickinson/raf"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame" rel="nofollow"><code>requestAnimationFrame</code></a></li>
+<li><a href="https://github.com/pwnall/node-xhr2">xhr2 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/pwnall/node-xhr2"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/pwnall/node-xhr2"></a> - <a href="https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest" rel="nofollow"><code>XMLHttpRequest</code></a></li>
 </ul>
-
-<h2 id="nodejs-features">Node.js Features</h2>
-
-<ul>
-  <li>
-<a href="https://github.com/Gozala/events">events <img src="https://img.shields.io/github/stars/Gozala/events" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Gozala/events" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://nodejs.org/api/events.html#events_class_eventemitter"><code class="language-plaintext highlighter-rouge">EventEmitter</code></a>
-</li>
-  <li>
-<a href="https://github.com/jamiebuilds/tickedoff">tickedoff <img src="https://img.shields.io/github/stars/jamiebuilds/tickedoff" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jamiebuilds/tickedoff" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://nodejs.org/api/timers.html#timers_setimmediate_callback_args"><code class="language-plaintext highlighter-rouge">setImmediate</code></a>
-</li>
-  <li>
-<a href="https://github.com/LinusU/buffer-from">buffer-from <img src="https://img.shields.io/github/stars/LinusU/buffer-from" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/LinusU/buffer-from" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://nodejs.org/api/buffer.html#buffer_class_method_buffer_from_array"><code class="language-plaintext highlighter-rouge">Buffer.from</code></a>
-</li>
-  <li>
-<a href="https://github.com/Richienb/cross-exit">cross-exit <img src="https://img.shields.io/github/stars/Richienb/cross-exit" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Richienb/cross-exit" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://nodejs.org/api/process.html#process_process_exit_code"><code class="language-plaintext highlighter-rouge">process.exit</code></a>
-</li>
-  <li>
-<a href="https://github.com/medikoo/next-tick">next-tick <img src="https://img.shields.io/github/stars/medikoo/next-tick" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/medikoo/next-tick" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <a href="https://nodejs.org/api/process.html#process_process_nexttick_callback_args"><code class="language-plaintext highlighter-rouge">process.nextTick</code></a>
-</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="nodejs-features" class="anchor" aria-label="Permalink: Node.js Features" href="#nodejs-features"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Node.js Features</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/Gozala/events">events <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Gozala/events"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Gozala/events"></a> - <a href="https://nodejs.org/api/events.html#events_class_eventemitter" rel="nofollow"><code>EventEmitter</code></a></li>
+<li><a href="https://github.com/jamiebuilds/tickedoff">tickedoff <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jamiebuilds/tickedoff"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jamiebuilds/tickedoff"></a> - <a href="https://nodejs.org/api/timers.html#timers_setimmediate_callback_args" rel="nofollow"><code>setImmediate</code></a></li>
+<li><a href="https://github.com/LinusU/buffer-from">buffer-from <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/LinusU/buffer-from"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/LinusU/buffer-from"></a> - <a href="https://nodejs.org/api/buffer.html#buffer_class_method_buffer_from_array" rel="nofollow"><code>Buffer.from</code></a></li>
+<li><a href="https://github.com/Richienb/cross-exit">cross-exit <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Richienb/cross-exit"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Richienb/cross-exit"></a> - <a href="https://nodejs.org/api/process.html#process_process_exit_code" rel="nofollow"><code>process.exit</code></a></li>
+<li><a href="https://github.com/medikoo/next-tick">next-tick <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/medikoo/next-tick"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/medikoo/next-tick"></a> - <a href="https://nodejs.org/api/process.html#process_process_nexttick_callback_args" rel="nofollow"><code>process.nextTick</code></a></li>
 </ul>
-
-
-      
-    </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
-    <script>anchors.add();</script>
-  </body>
+</article></div>
+</body>
 </html>

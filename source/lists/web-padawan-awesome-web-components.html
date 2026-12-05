@@ -1,0 +1,817 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Web Components <a href="https://awesome.re" rel="nofollow"><img src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-web-components-" class="anchor" aria-label="Permalink: Awesome Web Components " href="#awesome-web-components-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">A curated list of awesome Web Components resources.</p>
+<blockquote>
+<p dir="auto"><strong>Note</strong>
+This project was previously named "Web Components the Right Way"</p>
+</blockquote>
+<p dir="auto"><a href="https://developer.mozilla.org/en-US/docs/Web/Web_Components" rel="nofollow">Web Components</a> — a suite of different technologies allowing you to create reusable custom elements — with their functionality encapsulated away from the rest of your code — and utilize them in your web apps.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#standards">Standards</a>
+<ul dir="auto">
+<li><a href="#custom-elements">Custom Elements</a></li>
+<li><a href="#shadow-dom">Shadow DOM</a></li>
+<li><a href="#html-templates">HTML Templates</a></li>
+<li><a href="#css-shadow-parts">CSS Shadow Parts</a></li>
+<li><a href="#form-associated-custom-elements">Form Associated Custom Elements</a></li>
+</ul>
+</li>
+<li><a href="#guides">Guides</a>
+<ul dir="auto">
+<li><a href="#accessibility">Accessibility</a></li>
+<li><a href="#best-practices">Best Practices</a></li>
+<li><a href="#usage-patterns">Usage Patterns</a></li>
+<li><a href="#codelabs">Codelabs</a></li>
+<li><a href="#examples">Examples</a></li>
+</ul>
+</li>
+<li><a href="#articles">Articles</a>
+<ul dir="auto">
+<li><a href="#architecture">Architecture</a></li>
+<li><a href="#interoperability">Interoperability</a></li>
+<li><a href="#opinions">Opinions</a></li>
+<li><a href="#limitations">Limitations</a></li>
+<li><a href="#styling">Styling</a></li>
+</ul>
+</li>
+<li><a href="#real-world">Real World</a>
+<ul dir="auto">
+<li><a href="#case-studies">Case Studies</a></li>
+<li><a href="#components">Components</a></li>
+<li><a href="#component-libraries">Component Libraries</a></li>
+<li><a href="#design-systems">Design Systems</a></li>
+<li><a href="#use-cases">Use Cases</a></li>
+</ul>
+</li>
+<li><a href="#libraries">Libraries</a>
+<ul dir="auto">
+<li><a href="#class-based">Class Based</a></li>
+<li><a href="#functional">Functional</a></li>
+<li><a href="#integrations">Integrations</a></li>
+<li><a href="#benchmarks">Benchmarks</a></li>
+</ul>
+</li>
+<li><a href="#frameworks">Frameworks</a>
+<ul dir="auto">
+<li><a href="#angular">Angular</a></li>
+<li><a href="#react">React</a></li>
+<li><a href="#vue">Vue</a></li>
+<li><a href="#svelte">Svelte</a></li>
+</ul>
+</li>
+<li><a href="#ecosystem">Ecosystem</a>
+<ul dir="auto">
+<li><a href="#meta-frameworks">Meta Frameworks</a></li>
+<li><a href="#starter-kits">Starter Kits</a></li>
+<li><a href="#testing-solutions">Testing Solutions</a></li>
+<li><a href="#tools">Tools</a></li>
+</ul>
+</li>
+<li><a href="#books">Books</a></li>
+<li><a href="#tutorials">Tutorials</a></li>
+<li><a href="#insights">Insights</a>
+<ul dir="auto">
+<li><a href="#podcasts">Podcasts</a></li>
+<li><a href="#presentations">Presentations</a></li>
+<li><a href="#talks">Talks</a></li>
+</ul>
+</li>
+<li><a href="#usage-metrics">Usage Metrics</a></li>
+<li><a href="#web-platform-tests">Web Platform Tests</a></li>
+<li><a href="#proposals">Proposals</a>
+<ul dir="auto">
+<li><a href="#constructable-stylesheet-objects">Constructable Stylesheet Objects</a></li>
+<li><a href="#custom-state-pseudo-class">Custom State Pseudo Class</a></li>
+</ul>
+</li>
+<li><a href="#miscellaneous">Miscellaneous</a></li>
+<li><a href="#archive">Archive</a>
+<ul dir="auto">
+<li><a href="#polyfills">Polyfills</a></li>
+<li><a href="#history">History</a></li>
+</ul>
+</li>
+<li><a href="#maintainers">Maintainers</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Introduction</h2><a id="user-content-introduction" class="anchor" aria-label="Permalink: Introduction" href="#introduction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://developer.salesforce.com/blogs/2020/01/intro-to-web-components" rel="nofollow">Intro to Web Components</a></li>
+<li><a href="https://www.thinktecture.com/web-components/introduction-and-motivation/" rel="nofollow">The Motivation For Using Web Components, an Introduction</a></li>
+<li><a href="https://nhswd.com/blog/web-components-101-what-are-web-components/" rel="nofollow">Web Components 101</a></li>
+<li><a href="https://javascript.info/webcomponents-intro" rel="nofollow">Web Components: From the orbital height</a></li>
+<li><a href="https://gomakethings.com/what-are-browser-native-web-components/" rel="nofollow">What are browser-native web components?</a></li>
+<li><a href="https://fast.design/docs/3.x/resources/why-web-components/" rel="nofollow">Why Web Components?</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Standards</h2><a id="user-content-standards" class="anchor" aria-label="Permalink: Standards" href="#standards"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Custom Elements</h3><a id="user-content-custom-elements" class="anchor" aria-label="Permalink: Custom Elements" href="#custom-elements"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Custom Elements provide a way for authors to build their own fully-featured DOM elements.</p>
+<ul dir="auto">
+<li><a href="https://javascript.info/custom-elements" rel="nofollow">Custom elements</a></li>
+<li><a href="https://web.dev/custom-elements-v1/" rel="nofollow">Custom Elements v1: Reusable Web Components</a></li>
+<li><a href="https://nolanlawson.com/2021/08/03/handling-properties-in-custom-element-upgrades/" rel="nofollow">Handling properties in custom element upgrades</a></li>
+<li><a href="https://html.spec.whatwg.org/multipage/custom-elements.html" rel="nofollow">HTML Living Standard: Custom elements</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements" rel="nofollow">MDN - Using Custom Elements</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Shadow DOM</h3><a id="user-content-shadow-dom" class="anchor" aria-label="Permalink: Shadow DOM" href="#shadow-dom"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Shadow DOM describes a method of combining multiple DOM trees into one hierarchy and how these trees interact with each other within a document, thus enabling better composition of the DOM.</p>
+<ul dir="auto">
+<li><a href="https://pm.dartus.fr/blog/a-complete-guide-on-shadow-dom-and-event-propagation/" rel="nofollow">A complete guide on shadow DOM and event propagation</a></li>
+<li><a href="https://dom.spec.whatwg.org/#shadow-trees" rel="nofollow">DOM Living Standard: Shadow tree</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_shadow_DOM" rel="nofollow">MDN - Using Shadow DOM</a></li>
+<li><a href="https://dev.to/open-wc/mind-the-document-activeelement-2o9a" rel="nofollow">Mind the document.activeElement!</a></li>
+<li><a href="https://javascript.info/shadow-dom" rel="nofollow">Shadow DOM</a></li>
+<li><a href="https://javascript.info/shadow-dom-events" rel="nofollow">Shadow DOM and events</a></li>
+<li><a href="https://github.com/praveenpuglia/shadow-dom-in-depth">Shadow DOM in depth</a></li>
+<li><a href="https://javascript.info/slots-composition" rel="nofollow">Shadow DOM slots, composition</a></li>
+<li><a href="https://javascript.info/shadow-dom-style" rel="nofollow">Shadow DOM styling</a></li>
+<li><a href="https://web.dev/shadowdom-v1/" rel="nofollow">Shadow DOM v1: Self-Contained Web Components</a></li>
+<li><a href="https://medium.com/@rgndunes/the-shadow-dom-explained-achieving-true-encapsulation-in-web-components-e3422f5957cd" rel="nofollow">The Shadow DOM Explained: Achieving True Encapsulation in Web Components</a></li>
+<li><a href="https://coryrylan.com/blog/understanding-slot-updates-with-web-components" rel="nofollow">Understanding Slot Updates with Web Components</a></li>
+<li><a href="https://www.smashingmagazine.com/2025/07/web-components-working-with-shadow-dom/" rel="nofollow">Web Components: Working With Shadow DOM</a></li>
+<li><a href="https://bitsofco.de/what-is-the-shadow-dom/" rel="nofollow">What is the Shadow DOM?</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">HTML Templates</h3><a id="user-content-html-templates" class="anchor" aria-label="Permalink: HTML Templates" href="#html-templates"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><code>&lt;template&gt;</code> element is used to declare fragments of HTML that can be cloned and inserted in the document by script.</p>
+<ul dir="auto">
+<li><a href="https://css-tricks.com/crafting-reusable-html-templates/" rel="nofollow">Crafting Reusable HTML Templates</a></li>
+<li><a href="https://html.spec.whatwg.org/multipage/scripting.html#the-template-element" rel="nofollow">HTML Living Standard: The <code>template</code> element</a></li>
+<li><a href="https://gomakethings.com/html-templates-with-vanilla-javascript/" rel="nofollow">HTML templates with vanilla JavaScript</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template" rel="nofollow">MDN - &lt;template&gt;: The Content Template element</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_templates_and_slots" rel="nofollow">MDN - Using templates and slots</a></li>
+<li><a href="https://javascript.info/template-element" rel="nofollow">Template element</a></li>
+<li><a href="https://kittygiraudel.com/2022/09/30/templating-in-html/" rel="nofollow">Templating in HTML</a></li>
+<li><a href="https://dev.to/ahferroin7/the-html5-template-element-26b6" rel="nofollow">The HTML5 template element</a></li>
+<li><a href="https://blog.openreplay.com/understanding-the-template-element-in-html/" rel="nofollow">Understanding The Template Element In HTML</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">CSS Shadow Parts</h3><a id="user-content-css-shadow-parts" class="anchor" aria-label="Permalink: CSS Shadow Parts" href="#css-shadow-parts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM for styling purposes.</p>
+<ul dir="auto">
+<li><a href="https://www.w3.org/TR/css-shadow-parts-1/" rel="nofollow">CSS Shadow Parts Module Level 1</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Shadow_parts" rel="nofollow">CSS shadow parts</a></li>
+<li><a href="https://dev.to/webpadawan/css-shadow-parts-are-coming-mi5" rel="nofollow">CSS Shadow Parts are coming!</a></li>
+<li><a href="https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part">web-platform-tests</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Form Associated Custom Elements</h3><a id="user-content-form-associated-custom-elements" class="anchor" aria-label="Permalink: Form Associated Custom Elements" href="#form-associated-custom-elements"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://html.spec.whatwg.org/dev/custom-elements.html#custom-elements-face-example" rel="nofollow">HTML Living Standard: Creating a form-associated custom element</a></li>
+<li><a href="https://dev.to/grimicorn/form-associated-custom-elements-web-components-that-belong-in-a-form-19kd" rel="nofollow">Form-Associated Custom Elements: Web Components That Belong in a Form</a></li>
+<li><a href="https://blog.master.dev/form-associated-custom-elements-in-practice/" rel="nofollow">Form-Associated Custom Elements in Practice</a></li>
+<li><a href="https://webkit.org/blog/13711/elementinternals-and-form-associated-custom-elements/" rel="nofollow">ElementInternals and Form-Associated Custom Elements</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Guides</h2><a id="user-content-guides" class="anchor" aria-label="Permalink: Guides" href="#guides"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Accessibility</h3><a id="user-content-accessibility" class="anchor" aria-label="Permalink: Accessibility" href="#accessibility"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://developer.salesforce.com/blogs/2020/01/accessibility-for-web-components" rel="nofollow">Accessibility for Web Components</a></li>
+<li><a href="https://coryrylan.com/blog/accessibility-with-id-referencing-and-shadow-dom" rel="nofollow">Accessibility with ID Referencing and Shadow DOM</a></li>
+<li><a href="https://nolanlawson.com/2022/06/14/dialogs-and-shadow-dom-can-we-make-it-accessible/" rel="nofollow">Dialogs and shadow DOM: can we make it accessible?</a></li>
+<li><a href="https://alice.pages.igalia.com/blog/how-shadow-dom-and-accessibility-are-in-conflict/" rel="nofollow">How Shadow DOM and accessibility are in conflict</a></li>
+<li><a href="https://www.sitepoint.com/accessible-web-components/" rel="nofollow">How to Make Accessible Web Components — a Brief Guide</a></li>
+<li><a href="https://nolanlawson.com/2021/02/13/managing-focus-in-the-shadow-dom/" rel="nofollow">Managing focus in the shadow DOM</a></li>
+<li><a href="https://blog.master.dev/shadow-dom-focus-delegation-getting-delegatesfocus-right/" rel="nofollow">Shadow DOM Focus Delegation: Getting delegatesFocus Right</a></li>
+<li><a href="https://robdodson.me/the-future-of-accessibility-for-custom-elements/" rel="nofollow">The future of accessibility for custom elements</a></li>
+<li><a href="https://www.erikkroes.nl/blog/accessibility/the-guide-to-accessible-web-components-draft/" rel="nofollow">The Guide to Accessible Web Components</a></li>
+<li><a href="https://www.accessibility-developer-guide.com/knowledge/web-components/" rel="nofollow">Web Components and accessibility</a></li>
+<li><a href="https://www.tpgi.com/web-components-punch-list/" rel="nofollow">Web Components punch list</a></li>
+<li><a href="https://www.24a11y.com/2018/web-components-still-need-to-be-accessible/" rel="nofollow">Web components still need to be accessible</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Best Practices</h3><a id="user-content-best-practices" class="anchor" aria-label="Permalink: Best Practices" href="#best-practices"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://web.dev/custom-elements-best-practices/" rel="nofollow">Custom Element Best Practices</a></li>
+<li><a href="https://open-wc.org/guides/developing-components/publishing/" rel="nofollow">Developing Components: Publishing</a></li>
+<li><a href="https://github.com/webcomponents/gold-standard/wiki">Gold Standard Checklist for Web Components</a></li>
+<li><a href="https://w3ctag.github.io/webcomponents-design-guidelines/" rel="nofollow">Guidelines for creating web platform compatible components</a></li>
+<li><a href="https://justinfagnani.com/2019/11/01/how-to-publish-web-components-to-npm/" rel="nofollow">How to Publish Web Components to NPM</a></li>
+<li><a href="https://open-wc.org" rel="nofollow">Open Web Components Recommendations</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Usage Patterns</h3><a id="user-content-usage-patterns" class="anchor" aria-label="Permalink: Usage Patterns" href="#usage-patterns"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://gist.github.com/WebReflection/ec9f6687842aa385477c4afca625bbf4">Handy Custom Elements' Patterns</a></li>
+<li><a href="https://knowler.dev/blog/managing-event-listeners-in-custom-elements" rel="nofollow">Managing event listeners in custom elements</a></li>
+<li><a href="https://dev.to/westbrook/who-doesnt-love-some-s-3de0" rel="nofollow">Who doesn't love some slots?</a></li>
+<li><a href="https://dev.to/westbrook/your-content-in-shadow-dom-portals-3cdb" rel="nofollow">Your Content in Shadow DOM Portals</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Codelabs</h3><a id="user-content-codelabs" class="anchor" aria-label="Permalink: Codelabs" href="#codelabs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://dev.to/straversi/build-a-story-web-component-with-litelement-e59" rel="nofollow">Build a Story Web Component with LitElement</a></li>
+<li><a href="https://medium.com/stories-from-upstatement/building-custom-elements-with-web-components-for-the-2020-elections-f767ff9e9c6a" rel="nofollow">Building Custom Elements with Web Components for the 2020 Elections</a></li>
+<li><a href="https://css-tricks.com/creating-custom-form-controls-with-elementinternals/" rel="nofollow">Creating Custom Form Controls with ElementInternals</a></li>
+<li><a href="https://codelabs.developers.google.com/codelabs/the-lit-path" rel="nofollow">From Web Component to Lit Element</a></li>
+<li><a href="https://web.dev/components-howto-checkbox/" rel="nofollow">HowTo Components –<code>&lt;howto-checkbox&gt;</code></a></li>
+<li><a href="https://web.dev/components-howto-tabs/" rel="nofollow">HowTo Components –<code>&lt;howto-tabs&gt;</code></a></li>
+<li><a href="https://web.dev/components-howto-tooltip/" rel="nofollow">HowTo Components – <code>&lt;howto-tooltip&gt;</code></a></li>
+<li><a href="https://open-wc.org/codelabs/basics/lit-html.html#0" rel="nofollow">Lit: basics</a></li>
+<li><a href="https://open-wc.org/codelabs/intermediate/lit-html.html#0" rel="nofollow">Lit: intermediate</a></li>
+<li><a href="https://codelabs.developers.google.com/codelabs/lit-2-for-react-devs#0" rel="nofollow">Lit for React Developers</a></li>
+<li><a href="https://open-wc.org/codelabs/basics/web-components.html#0" rel="nofollow">Web Components: basics</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Examples</h3><a id="user-content-examples" class="anchor" aria-label="Permalink: Examples" href="#examples"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/thepassle/generic-components">generic-components</a> - Collection of generic web components with a focus on accessibility, and ease of use.</li>
+<li><a href="https://github.com/GoogleChromeLabs/howto-components">howto-components</a> - Collection of web components that implement common web UI patterns.</li>
+<li><a href="https://github.com/LeaVerou/nudeui">Nude UI</a> - Collection of accessible, customizable, ultra-light web components.</li>
+<li><a href="https://open-wc.org/guides/developing-components/code-examples/" rel="nofollow">open-wc code examples</a> - Collection of best practices and design patterns for developing web components.</li>
+<li><a href="https://github.com/martine-dowden/vanilla-retro-js">vanilla-retro-js</a> - Vanilla JS UI component library of HTML deprecated tags.</li>
+<li><a href="https://github.com/mdn/web-components-examples">web-components-examples</a> - Series of web components examples, related to the MDN web components documentation.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Articles</h2><a id="user-content-articles" class="anchor" aria-label="Permalink: Articles" href="#articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Architecture</h3><a id="user-content-architecture" class="anchor" aria-label="Permalink: Architecture" href="#architecture"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://itnext.io/a-deep-analysis-into-isomorphic-autonomous-cross-framework-usage-microfrontends-364271dc5fa9" rel="nofollow">A deep analysis into isomorphic, autonomous cross-framework usage #MicroFrontends</a></li>
+<li><a href="https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-1/" rel="nofollow">Frankenstein Migration: Framework-Agnostic Approach (Part 1)</a></li>
+<li><a href="https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-2/" rel="nofollow">Frankenstein Migration: Framework-Agnostic Approach (Part 2)</a></li>
+<li><a href="https://codeburst.io/generating-config-driven-dynamic-forms-using-web-components-7c8d400f7f2e" rel="nofollow">Generating Config driven Dynamic Forms using Web Components</a></li>
+<li><a href="https://component.kitchen/blog/posts/hiding-internal-framework-methods-and-properties-from-web-component-apis" rel="nofollow">Hiding internal framework methods and properties from web component APIs</a></li>
+<li><a href="https://medium.com/@WebReflection/how-to-deliver-custom-elements-702fae32d25c" rel="nofollow">How to deliver Custom Elements</a></li>
+<li><a href="https://css-tricks.com/making-web-components-for-different-contexts/" rel="nofollow">Making Web Components for Different Contexts</a></li>
+<li><a href="https://component.kitchen/blog/posts/supporting-both-automatic-and-manual-registration-of-custom-elements" rel="nofollow">Supporting both automatic and manual registration of custom elements</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Interoperability</h3><a id="user-content-interoperability" class="anchor" aria-label="Permalink: Interoperability" href="#interoperability"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://css-tricks.com/advanced-tooling-for-web-components/" rel="nofollow">Advanced Tooling for Web Components</a></li>
+<li><a href="https://custom-elements-everywhere.com" rel="nofollow">Custom Elements Everywhere</a></li>
+<li><a href="https://robdodson.me/interoperable-custom-elements/" rel="nofollow">Custom Elements That Work Anywhere</a></li>
+<li><a href="https://www.voorhoede.nl/en/blog/javascript-frameworks-meet-web-components/" rel="nofollow">JavaScript frameworks, meet Web Components</a></li>
+<li><a href="https://lamplightdev.com/blog/2020/01/18/web-components-arent-a-framework-replacement-theyre-better-than-that/" rel="nofollow">Web Components aren't a framework replacement - they're better than that</a></li>
+<li><a href="https://medium.com/@sergicontre/web-components-seamlessly-interoperable-82efd6989ca4" rel="nofollow">Web Components: Seamlessly interoperable</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Opinions</h3><a id="user-content-opinions" class="anchor" aria-label="Permalink: Opinions" href="#opinions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.baldurbjarnason.com/2024/liskovs-gun/" rel="nofollow">Liskov's Gun: The parallel evolution of React and Web Components</a></li>
+<li><a href="https://lea.verou.me/blog/2024/wcs-vs-frameworks/" rel="nofollow">Web Components are not Framework Components — and That’s Okay</a></li>
+<li><a href="https://nolanlawson.com/2024/09/28/web-components-are-okay/" rel="nofollow">Web components are okay</a></li>
+<li><a href="https://www.abeautifulsite.net/posts/web-components-are-not-the-future-they-re-the-present/" rel="nofollow">Web Components Are Not the Future — They’re the Present</a></li>
+<li><a href="https://dev.to/ryansolid/web-components-are-not-the-future-48bh" rel="nofollow">Web Components Are Not the Future</a></li>
+<li><a href="https://blog.jim-nielsen.com/2023/html-web-components/" rel="nofollow">HTML Web Components</a> by Jim Nielsen</li>
+<li><a href="https://adactio.com/journal/20618" rel="nofollow">HTML Web Components</a> by Jeremy Keith</li>
+<li><a href="https://daverupert.com/2023/07/why-not-webcomponents/" rel="nofollow">If Web Components are so great, why am I not using them?</a></li>
+<li><a href="https://eisenbergeffect.medium.com/debunking-web-component-myths-and-misconceptions-ea9bb13daf61" rel="nofollow">Debunking Web Component Myths and Misconceptions</a></li>
+<li><a href="https://bradfrost.com/blog/post/lets-talk-about-web-components/" rel="nofollow">Let’s talk about web components</a></li>
+<li><a href="https://www.abeautifulsite.net/posts/a-web-component-story/" rel="nofollow">A Web Component Story</a></li>
+<li><a href="https://nolanlawson.com/2021/08/01/why-its-okay-for-web-components-to-use-frameworks/" rel="nofollow">Why it’s okay for web components to use frameworks</a></li>
+<li><a href="https://www.falldowngoboone.com/blog/misadventures-in-web-components/" rel="nofollow">Misadventures in web components</a></li>
+<li><a href="https://blog.logrocket.com/what-happened-to-web-components/" rel="nofollow">What happened to web components?</a></li>
+<li><a href="https://www.dannymoerkerke.com/blog/the-failed-criticism-of-web-components/" rel="nofollow">The Failed Criticism of Web Components</a></li>
+<li><a href="https://lea.verou.me/blog/2020/09/the-failed-promise-of-web-components/" rel="nofollow">The failed promise of Web Components</a></li>
+<li><a href="https://www.thinktecture.com/web-components/web-components-flaws/" rel="nofollow">The Flaws Of Web Components (And Possible Solutions)</a></li>
+<li><a href="https://www.thinktecture.com/web-components/web-components-perks/%22" rel="nofollow">The Perks Of Web Components</a></li>
+<li><a href="https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/" rel="nofollow">There’s No Need To Hate Web Components</a></li>
+<li><a href="https://dev.to/richharris/why-i-don-t-use-web-components-2cia" rel="nofollow">Why I don't use web components</a></li>
+<li><a href="https://dev.to/webpadawan/the-journey-of-web-components-wrong-ways-lacking-parts-and-promising-paths-1d5a" rel="nofollow">The Web Components journey: wrong ways, lacking parts and promising paths</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Limitations</h3><a id="user-content-limitations" class="anchor" aria-label="Permalink: Limitations" href="#limitations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.hjorthhansen.dev/shadow-dom-and-forms/" rel="nofollow">Custom elements, shadow DOM and implicit form submission</a></li>
+<li><a href="https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/" rel="nofollow">You might not need shadow DOM</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Styling</h3><a id="user-content-styling" class="anchor" aria-label="Permalink: Styling" href="#styling"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/" rel="nofollow">Does shadow DOM improve style performance?</a></li>
+<li><a href="https://every-layout.dev/blog/eschewing-shadow-dom/" rel="nofollow">Eschewing Shadow DOM</a></li>
+<li><a href="https://web.dev/custom-properties-web-components/" rel="nofollow">How Nordhealth uses Custom Properties in Web Components</a></li>
+<li><a href="https://nolanlawson.com/2021/01/03/options-for-styling-web-components/" rel="nofollow">Options for styling web components</a></li>
+<li><a href="https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/" rel="nofollow">Style scoping versus shadow DOM: which is fastest?</a></li>
+<li><a href="https://css-tricks.com/styling-a-web-component/" rel="nofollow">Styling a Web Component</a></li>
+<li><a href="https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/" rel="nofollow">Styling in the Shadow DOM With CSS Shadow Parts</a></li>
+<li><a href="https://css-tricks.com/thinking-through-styling-options-for-web-components/" rel="nofollow">Thinking Through Styling Options for Web Components</a></li>
+<li><a href="https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/" rel="nofollow">Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think</a></li>
+<li><a href="https://css-tricks.com/web-standards-meet-user-land-using-css-in-js-to-style-custom-elements/" rel="nofollow">Web Standards Meet User-Land: Using CSS-in-JS to Style Custom Elements</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Real World</h2><a id="user-content-real-world" class="anchor" aria-label="Permalink: Real World" href="#real-world"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Case Studies</h3><a id="user-content-case-studies" class="anchor" aria-label="Permalink: Case Studies" href="#case-studies"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://dev.to/ionic/apple-just-shipped-web-components-to-production-and-you-probably-missed-it-57pf" rel="nofollow">Apple Just Shipped Web Components to Production and You Probably Missed It</a></li>
+<li><a href="https://dev.to/thatjoemoore/bringing-order-to-web-design-chaos--3fhb" rel="nofollow">Bringing Order to Web Design Chaos (with Web Components)</a></li>
+<li><a href="https://www.infoworld.com/article/3618410/get-moving-with-microsofts-fast-web-components.html" rel="nofollow">Get moving with Microsoft’s FAST web components</a></li>
+<li><a href="https://thenewstack.io/how-web-components-are-used-at-github-and-salesforce/" rel="nofollow">How Web Components Are Used at GitHub and Salesforce</a></li>
+<li><a href="https://github.blog/2021-05-04-how-we-use-web-components-at-github/" rel="nofollow">How we use Web Components at GitHub</a></li>
+<li><a href="https://medium.com/@Danetag/implementing-a-design-language-system-with-stencil-js-515432918eb5" rel="nofollow">Implementing a Design Language System with Stencil.js</a></li>
+<li><a href="https://dev.to/thepassle/ing--web-components-aef" rel="nofollow">ING ❤ Web Components</a></li>
+<li><a href="https://www.infoq.com/articles/ing-open-sources-lion-web-component/" rel="nofollow">ING Open-Sources Lion, Its White-Label Web Component Library – Q&amp;A with Thomas Allmer</a></li>
+<li><a href="https://medium.com/samsung-internet-dev/lessons-learned-making-our-app-with-web-components-bf55379cfcda" rel="nofollow">Lessons Learned, making our app with Web Components</a></li>
+<li><a href="https://bitworking.org/news/2019/07/looking-back-on-five-years-of-web-components" rel="nofollow">Looking back on five years of web components</a></li>
+<li><a href="https://dev.to/joe8bit/shipping-web-components-in-2020-2h54" rel="nofollow">Shipping Web Components in 2020</a></li>
+<li><a href="https://briangrinstead.com/blog/firefox-webcomponents/" rel="nofollow">The Firefox UI is now built with Web Components</a></li>
+<li><a href="https://developer.mozilla.org/en-US/blog/mdn-front-end-deep-dive/" rel="nofollow">Under the hood of MDN's new frontend</a></li>
+<li><a href="https://about.gitlab.com/blog/2021/05/03/using-web-components-to-encapsulate-css-and-resolve-design-system-conflicts/" rel="nofollow">Using web components to encapsulate CSS and resolve design system conflicts</a></li>
+<li><a href="https://www.infoq.com/news/2020/08/web-components-sf-meetup-2020/" rel="nofollow">Web Components at GitHub - Web Components SF Meetup</a></li>
+<li><a href="https://www.infoq.com/news/2020/03/web-components-salesforce-lwc/" rel="nofollow">Web Components at Scale at Salesforce: Challenges Encountered, Lessons Learnt</a></li>
+<li><a href="https://medium.com/@jarrodek/composable-applications-with-web-components-ebe5158387be" rel="nofollow">Web Development At Scale: Composable Applications With Web Components</a></li>
+<li><a href="https://web.dev/how-we-build-webdev-and-use-web-components/" rel="nofollow">web.dev engineering blog #1: How we build the site and use Web Components</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Components</h3><a id="user-content-components" class="anchor" aria-label="Permalink: Components" href="#components"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/OvidijusParsiunas/active-table"><code>&lt;active-table&gt;</code></a> - Editable table web component.</li>
+<li><a href="https://github.com/web-padawan/api-viewer-element"><code>&lt;api-viewer&gt;</code></a> - API documentation and live playground for Web Components.</li>
+<li><a href="https://github.com/aura-ui/router"><code>&lt;aura-router&gt;</code></a> - HTML-first client-side router web component.</li>
+<li><a href="https://github.com/justinfagnani/chessboard-element"><code>&lt;chess-board&gt;</code></a> - Standalone chess board web component.</li>
+<li><a href="https://github.com/css-doodle/css-doodle"><code>&lt;css-doodle&gt;</code></a> - Web component for drawing patterns with CSS.</li>
+<li><a href="https://github.com/GoogleChromeLabs/dark-mode-toggle"><code>&lt;dark-mode-toggle&gt;</code></a> - Custom element that allows to create a dark mode toggle or switch.</li>
+<li><a href="https://github.com/OvidijusParsiunas/deep-chat"><code>&lt;deep-chat&gt;</code></a> - Web component for chat with AI capabilities.</li>
+<li><a href="https://github.com/nolanlawson/emoji-picker-element"><code>&lt;emoji-picker&gt;</code></a> - Lightweight emoji picker, distributed as a web component.</li>
+<li><a href="https://github.com/filamentgroup/fg-modal"><code>&lt;fg-modal&gt;</code></a> - Accessible modal dialog web component.</li>
+<li><a href="https://github.com/avipunes/file-viewer"><code>&lt;file-viewer&gt;</code></a> - Web component built with Svelte to view files.</li>
+<li><a href="https://github.com/alenaksu/json-viewer"><code>&lt;json-viewer&gt;</code></a> - Web component to visualize JSON data in a tree view.</li>
+<li><a href="https://github.com/paulirish/lite-youtube-embed"><code>&lt;lite-youtube&gt;</code></a> - Lite YouTube embed with a focus on visual performance.</li>
+<li><a href="https://github.com/cifkao/html-midi-player"><code>&lt;midi-player&gt;</code></a> - MIDI file player and visualizer web components.</li>
+<li><a href="https://github.com/google/model-viewer"><code>&lt;model-viewer&gt;</code></a> - Web component for rendering interactive 3D models.</li>
+<li><a href="https://github.com/Samyssmile/notectl"><code>&lt;notectl-editor&gt;</code></a> - Modern rich text editor with plugin architecture, immutable state, and zero-config framework-agnostic deployment.</li>
+<li><a href="https://github.com/alekswebnet/pdfjs-viewer-element"><code>&lt;pdfjs-viewer-element&gt;</code></a> - Custom element that embeds PDF.js default viewer.</li>
+<li><a href="https://github.com/Aejkatappaja/phantom-ui"><code>&lt;phantom-ui&gt;</code></a> - Skeleton loader that measures your real DOM to render matching shimmer placeholders.</li>
+<li><a href="https://github.com/playerxo/playerx"><code>&lt;player-x&gt;</code></a> - Media player web component.</li>
+<li><a href="https://github.com/andreruffert/progressive-image-element"><code>&lt;progressive-image&gt;</code></a> - Custom element to progressively enhance image placeholders.</li>
+<li><a href="https://github.com/bitjson/qr-code"><code>&lt;qr-code&gt;</code></a> – Web component for rendering customizable, animate-able, SVG-based QR codes.</li>
+<li><a href="https://github.com/andreruffert/range-slider-element"><code>&lt;range-slider&gt;</code></a> - Accessible range slider custom element with keyboard support.</li>
+<li><a href="https://github.com/mrin9/RapiDoc"><code>&lt;rapi-doc&gt;</code></a> - Web component for creating documentation from OpenAPI Specification.</li>
+<li><a href="https://github.com/halvves/shader-doodle"><code>&lt;shader-doodle&gt;</code></a> - Web component for writing and rendering shaders.</li>
+<li><a href="https://github.com/mahozad/theme-switch"><code>&lt;theme-switch&gt;</code></a> - Animated toggle button to switch between light, dark, and system theme.</li>
+<li><a href="https://github.com/basecamp/trix"><code>&lt;trix-editor&gt;</code></a> - Rich text editor custom element for everyday writing.</li>
+<li><a href="https://github.com/vime-js/vime"><code>&lt;vime-player&gt;</code></a> - Customizable, extensible, accessible and framework agnostic media player.</li>
+<li><a href="https://github.com/stefanjudis/web-vitals-element"><code>&lt;web-vitals&gt;</code></a> - Bring <a href="https://github.com/GoogleChrome/web-vitals">web vitals</a> quickly into your page using custom elements.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Component Libraries</h3><a id="user-content-component-libraries" class="anchor" aria-label="Permalink: Component Libraries" href="#component-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Accesserty/UI-Kit">Accesserty UI Kit</a> - HTML-first accessible web components with built-in keyboard behavior, state handling, and i18n. No runtime dependencies.</li>
+<li><a href="https://github.com/AgnosticUI/agnosticui">AgnosticUI</a> - A CLI-based UI component library that copies Lit web components directly into your project. Full React and Vue wrappers for native framework experience.</li>
+<li><a href="https://github.com/ampproject/amphtml">AMP</a> - Web component framework for easily creating user-first websites, stories, ads, emails and more.</li>
+<li><a href="https://github.com/adaleks/anywhere-ui">AnywhereUI</a> - Collection of rich web components that includes framework bindings. Created with StencilJS.</li>
+<li><a href="https://github.com/apollo-elements/apollo-elements">Apollo Elements</a> - Custom elements for using Apollo GraphQL with various web components libraries.</li>
+<li><a href="https://github.com/axa-ch-webhub-cloud/pattern-library">AXA Pattern Library</a> - AXA CH UI components library built with Web Components.</li>
+<li><a href="https://github.com/awc-ui/core">AWC UI</a> - Material Design 3 component library built with Stencil and shipped as custom elements.</li>
+<li><a href="https://github.com/kjantzer/bui">Blackstone UI</a> - Web components for creating interfaces by Blackstone Publishing.</li>
+<li><a href="https://github.com/BlazeSoftware/atoms">Blaze UI Atoms</a> - Set of web components powered by Blaze CSS.</li>
+<li><a href="https://github.com/BrightspaceUI/core">Brightspace UI core</a> - Collection of web components for building Brightspace applications.</li>
+<li><a href="https://github.com/danfking/burnish/tree/main/packages/components">Burnish Components</a> - Web components for rendering MCP tool-call output as UI.</li>
+<li><a href="https://github.com/CleverCloud/clever-components">Clever components</a> - Collection of Web Components made by Clever Cloud.</li>
+<li><a href="https://github.com/curvenote/article">Curvenote</a> - Web components for creating interactive scientific articles.</li>
+<li><a href="https://github.com/dataformsjs/dataformsjs">DataFormsJS</a> - Standalone Components for SPA routing, displaying data from web services, and more.</li>
+<li><a href="https://github.com/Polydile/dile-components">Dile Components</a> - General use Web Components for websites and applications.</li>
+<li><a href="https://github.com/github/github-elements">github-elements</a> - GitHub's Web Component collection.</li>
+<li><a href="https://github.com/elix/elix">Elix</a> - High-quality, customizable web components for common user interface patterns.</li>
+<li><a href="https://github.com/eclipse/eclipsefuro-web">Furo Webcomponents</a> - Enterprise ready set of web components which work best with Eclipse Furo.</li>
+<li><a href="https://github.com/equinor/fusion-web-components">Fusion Web Components</a> - Ser of web components used by Equinor Fusion.</li>
+<li><a href="https://www.npmjs.com/package/@iconoven/web-component" rel="nofollow">IconOven</a> - 85,000+ UI Icons as a Web Component on One 24 px Grid, Free in the Stroke Style Under MIT.</li>
+<li><a href="https://github.com/IgniteUI/igniteui-webcomponents">Ignite UI Web Components</a> - Complete library of UI components from Infragistics.</li>
+<li><a href="https://github.com/joomla-projects/custom-elements">Joomla UI custom elements</a> - Compilation of Joomla 4 Custom Elements.</li>
+<li><a href="https://github.com/smeup/ketchup">Ketch.UP</a> - Web components library for Sme.UP.</li>
+<li><a href="https://github.com/GriffinJohnston/ldrs">LDRS</a> - Lightweight, customizable loading animations/spinners.</li>
+<li><a href="https://github.com/ing-bank/lion">Lion Web Components</a> - Set of highly performant, accessible and flexible Web Components.</li>
+<li><a href="https://github.com/elmsln/lrnwebcomponents/">LRNWebComponents</a> - ELMS:LN produced web components for any project.</li>
+<li><a href="https://github.com/lume/lume">Lume</a> - Custom elements for 3D graphics. Built with Three.js for WebGL/WebGPU rendering, and Solid.js for reactivity and templating.</li>
+<li><a href="https://github.com/marvelous-ui/marvelous-ui">Marvelous UI</a> - Framework-agnostic custom elements and CSS components with design tokens and no runtime dependencies.</li>
+<li><a href="https://github.com/medblocks/medblocks-ui">Medblocks UI</a> - Web Components for rapid development of openEHR and FHIR systems.</li>
+<li><a href="https://github.com/romshark/morpheus">Morpheus</a> - An experimental web components UI kit.</li>
+<li><a href="https://github.com/stryker-mutator/mutation-testing-elements">Mutation testing elements</a> - A schema for mutation testing results with the web components to visualize it.</li>
+<li><a href="https://github.com/ebi-webcomponents/nightingale">Nightingale</a> - Data visualisation web components for the life sciences.</li>
+<li><a href="https://github.com/nuxeo/nuxeo-elements">Nuxeo Elements</a> - Components for building web applications with Nuxeo using Web Components.</li>
+<li><a href="https://github.com/1-Platform/op-components">One Platform Components</a> - Set of web components for Red Hat One Platform.</li>
+<li><a href="https://github.com/openbap/obap-elements">Open Business Application Platform Web Components</a> - Collection of web components designed for business applications.</li>
+<li><a href="https://github.com/pixano/pixano-elements">Pixano Elements</a> - Re-usable web components dedicated to data annotation tasks.</li>
+<li><a href="https://github.com/playcanvas/web-components">PlayCanvas Web Components</a> - Custom elements for building 3D interactive web apps with the PlayCanvas Engine.</li>
+<li><a href="https://github.com/PolymerLabs/playground-elements">Playground Elements</a> - Serverless code experiences with web components.</li>
+<li><a href="https://github.com/vollowx/seele">seele</a> - An extensible Web Components library, with Material Design 3 components pre-provided.</li>
+<li><a href="https://github.com/HTMLElements/smart-webcomponents">Smart Web Components</a> - Web components for business applications.</li>
+<li><a href="https://snice.dev" rel="nofollow">Snice</a> - Comprehensive and full-featured component library and web component design system.</li>
+<li><a href="https://github.com/bennypowers/stripe-elements">Stripe Elements</a> - Custom Element Wrapper for Stripe.js v3 Elements.</li>
+<li><a href="https://github.com/eeditiones/tei-publisher-components">TEI Publisher Components</a> - Collection of web components used by TEI Publisher and apps generated by it.</li>
+<li><a href="https://github.com/LeavittSoftware/titanium-elements">Titanium Elements</a> - Collection of lightweight web components used by Leavitt Group Enterprises.</li>
+<li><a href="https://github.com/Tradeshift/elements">Tradeshift Elements</a> - Reusable Tradeshift UI Components as Web Components.</li>
+<li><a href="https://github.com/WebLogin/trendchart-elements">TrendChart Elements</a> - Components to generate simple, light and responsive charts.</li>
+<li><a href="https://github.com/umbraco/Umbraco.UI">Umbraco UI Components</a> - Collection of user interface web components for Umbraco CMS.</li>
+<li><a href="https://github.com/vaadin/web-components">Vaadin components</a> - Evolving set of high-quality web components for building business web applications.</li>
+<li><a href="https://github.com/vscode-elements/elements">VSCode Elements</a> - Web component library for developing Visual Studio Code extensions.</li>
+<li><a href="https://github.com/shoelace-style/webawesome">Web Awesome</a> - Open source library of web components from Font Awesome.</li>
+<li><a href="https://github.com/Webmarkets/wm-web-components">Webmarkets web components</a> - Set of Webmarkets' public web components.</li>
+<li><a href="https://github.com/wiredjs/wired-elements">Wired Elements</a> - Set of common UI elements with a hand-drawn, sketchy look.</li>
+<li><a href="https://github.com/wokwi/wokwi-elements">Wokwi Elements</a> - Web Components for Arduino and various electronic parts.</li>
+<li><a href="https://github.com/kherrick/x-weather">XWeather</a> - Collection of web components implementing portions of the OpenWeatherMap API.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Design Systems</h3><a id="user-content-design-systems" class="anchor" aria-label="Permalink: Design Systems" href="#design-systems"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/RocketCommunicationsInc/astro">Astro Space UX Design System</a> - Set of components to build rich space app experiences with established interaction patterns.</li>
+<li><a href="https://auro.alaskaair.com" rel="nofollow">Auro Design System</a> - Alaska Airlines design system to innovate on ideas and collaborate on the future.</li>
+<li><a href="https://blueprintui.dev" rel="nofollow">Blueprint UI</a> - Web Component based design system with flexible and lightweight components.</li>
+<li><a href="https://github.com/Esri/calcite-design-system">Calcite Design System</a> - Web Components for Esri's Calcite design framework.</li>
+<li><a href="https://github.com/carbon-design-system/carbon-for-ibm-dotcom/tree/main/packages/web-components">Carbon Web Components</a> - Carbon Design System variant on top of Web Components.</li>
+<li><a href="https://github.com/freshdesk/crayons">Crayons</a> - Collection of web components that adheres to the Freshworks Design System.</li>
+<li><a href="https://github.com/microsoft/fluentui/tree/master/packages/web-components">Fluent UI Web Components</a> - Library of Web Components that supports Microsoft's Fluent design language.</li>
+<li><a href="https://github.com/tyler-technologies-oss/forge">Forge Components</a> - Library of Web Components adhering to the Forge Design System.</li>
+<li><a href="https://github.com/emdgroup-liquid/liquid">Liquid</a> - UI component library based on the Liquid Design System.</li>
+<li><a href="https://github.com/sbb-design-systems/lyne-components">Lyne Components</a> - Building blocks of the Lyne Design System are based on Web Components.</li>
+<li><a href="https://github.com/material-components/material-web">Material Web Components</a> - Material Design implemented as Web Components.</li>
+<li><a href="https://github.com/momentum-design/momentum-ui/tree/main/web-components">Momentum UI Web Components</a> - Set of UI components based on Momentum Design.</li>
+<li><a href="https://design.ns.nl" rel="nofollow">Nessie Design System</a> - Web components  by NS Dutch Railways for consumer (external) applications.</li>
+<li><a href="https://nordhealth.design" rel="nofollow">Nord</a> - Nordhealth’s design system for products, digital experiences and brand.</li>
+<li><a href="https://britishgas.design/introduction/" rel="nofollow">Nucleus design system</a> - Standardised set of reusable components for British Gas.</li>
+<li><a href="https://github.com/nvidia/elements">NVIDIA Elements</a> - The Design Language and UI Agent Harness for AI/ML Factories, Robotics, and Autonomous Vehicles.</li>
+<li><a href="https://github.com/phase2/outline">OutlineJS</a> - Web component based design system starter kit.</li>
+<li><a href="https://github.com/patternfly/patternfly-elements">PatternFly Elements</a> - Collection of flexible and lightweight Web Components based on the Unified Design Kit.</li>
+<li><a href="https://github.com/ithaka/pharos">Pharos Design System</a> - JSTOR's design system to create cohesive, supportive, and beautiful experiences.</li>
+<li><a href="https://pie.design" rel="nofollow">PIE Design System</a> - Just Eat Takeaway.com’s global design system</li>
+<li><a href="https://shopify.dev/docs/api/app-home/latest/web-components" rel="nofollow">Polaris web components</a> - Native UI elements that follow Shopify's design system.</li>
+<li><a href="https://designsystem.porsche.com/v4/" rel="nofollow">Porsche Design System</a> - Toolkit for creating web applications based on Web Components.</li>
+<li><a href="https://github.com/RedHat-UX/red-hat-design-system">Red Hat Design System</a> - Web components for building uniform experiences with the Red Hat brand.</li>
+<li><a href="https://github.com/siemens/ix/tree/main/packages/core">Siemens iX Web Components</a> - Web Components implementing Siemens iX design system.</li>
+<li><a href="https://github.com/adobe/spectrum-web-components">Spectrum Web Components</a> - Adobe Spectrum design language implementation built with Web Components.</li>
+<li><a href="https://tractie.ns.nl" rel="nofollow">Tractie — NS Design System</a> -  Web components by NS Dutch Railways for employee internal applications.</li>
+<li><a href="https://github.com/UI5/webcomponents">UI5 Web Components</a> - Set of reusable UI elements implementing SAP Fiori Design Guidelines.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Use Cases</h3><a id="user-content-use-cases" class="anchor" aria-label="Permalink: Use Cases" href="#use-cases"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://medium.com/8451/how-we-chose-to-build-our-design-system-using-stenciljs-web-components-4878c36743c5" rel="nofollow">How we chose to build our Design System using StencilJS Web Components</a></li>
+<li><a href="https://www.bryanbraun.com/2020/08/31/how-searching-for-a-bundle-free-react-led-me-to-web-components/" rel="nofollow">How searching for a bundle-free React led me to web components</a></li>
+<li><a href="https://blog.master.dev/post-mortem-rewriting-agnosticui-with-lit-web-components/" rel="nofollow">Post Mortem: Rewriting AgnosticUI with Lit Web Components</a></li>
+<li><a href="https://medium.com/@sergicontre/reasons-web-components-are-perfect-for-a-big-company-28790d712ad5" rel="nofollow">Reasons Web Components are perfect for a big company</a></li>
+<li><a href="https://ionicframework.com/blog/5-reasons-web-components-are-perfect-for-design-systems/" rel="nofollow">5 Reasons Web Components Are Perfect for Design Systems</a></li>
+<li><a href="https://web.dev/web-components-io-2019/" rel="nofollow">Web components: the secret ingredient helping power the web</a></li>
+<li><a href="https://dev.to/webpadawan/web-components-for-enterprise-part-1-salesforce-oracle-sap-e70" rel="nofollow">Web Components for Enterprise. Part 1: Salesforce, Oracle, SAP</a></li>
+<li><a href="https://dev.to/webpadawan/web-components-for-enterprise-part-2-nuxeo-ionic-vaadin-22l7" rel="nofollow">Web Components for Enterprise. Part 2: Nuxeo, Ionic, Vaadin</a></li>
+<li><a href="https://dev.to/shihn/why-i-use-web-components-my-use-cases-1nip" rel="nofollow">Why I use Web Components - My use cases</a></li>
+<li><a href="https://arielsalminen.com/2019/why-we-use-web-components/" rel="nofollow">Why we use Web Components</a></li>
+<li><a href="https://dev.to/ionic/why-we-use-web-components-2c1i" rel="nofollow">Why we use Web Components</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Libraries</h2><a id="user-content-libraries" class="anchor" aria-label="Permalink: Libraries" href="#libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Class Based</h3><a id="user-content-class-based" class="anchor" aria-label="Permalink: Class Based" href="#class-based"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/chialab/dna">DNA</a> - Progressive Web Components library.</li>
+<li><a href="https://github.com/webtides/element-js">element-js</a> - Simple and lightweight base classes for web components with a beautiful API.</li>
+<li><a href="https://github.com/microsoft/fast/tree/main/packages/fast-element">FAST Element</a> - Lightweight library for building performant, memory-efficient, standards-compliant Web Components.</li>
+<li><a href="https://github.com/joist-framework/joist">Joist</a> - Set of small libraries designed to add the bare minimum to web components to make you productive.</li>
+<li><a href="https://lit.dev" rel="nofollow">Lit</a> - Simple library for building fast, lightweight web components.</li>
+<li><a href="https://github.com/salesforce/lwc">Lightning Web Components</a> - blazing fast, enterprise-grade Web Components foundation.</li>
+<li><a href="https://github.com/lume/element">Lume Element</a> - Write custom elements with reactivity and templating powered by Solid.js signals and effects.</li>
+<li><a href="https://github.com/Tencent/omi">Omi</a> - Next generation web framework in 4kb JavaScript (Web Components + JSX + Proxy + Store + Path Updating).</li>
+<li><a href="https://github.com/mixpanel/panel">Panel</a> - Web Components + Virtual DOM: web standards for powerful UIs.</li>
+<li><a href="https://github.com/readymade-ui/readymade/tree/main/src/modules/core">ReadyMade</a> - Write custom element classes with decorators. No dependencies.</li>
+<li><a href="https://gitlab.com/Hedzer/snice" rel="nofollow">Snice</a> - Elegant decorators for building web components declaratively or imperatively.</li>
+<li><a href="https://github.com/stenciljs/core">Stencil</a> - Compiler for generating Web Components.</li>
+<li><a href="https://github.com/EasyWebApp/WebCell">WebCell</a> - Web Components engine based on VDOM, JSX, MobX &amp; TypeScript.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Functional</h3><a id="user-content-functional" class="anchor" aria-label="Permalink: Functional" href="#functional"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/atomicojs/atomico">atomico</a> - Small library for the creation of interfaces based on web components using functions and hooks.</li>
+<li><a href="https://github.com/dsolimando/elemento">Elemento</a> - A lightweight library for building functional web components using signals and Lit.</li>
+<li><a href="https://github.com/matthewp/haunted">haunted</a> - React's Hooks API implemented for web components.</li>
+<li><a href="https://github.com/pionjs/pion">pion</a> - React's Hooks API for web components with lit-html.</li>
+<li><a href="https://github.com/hybridsjs/hybrids">hybrids</a> - UI library for creating Web Components with simple and functional API.</li>
+<li><a href="https://github.com/solidjs/solid/tree/main/packages/solid-element">Solid Element</a> - Library that extends Solid adding Custom Web Components and extensions.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Integrations</h3><a id="user-content-integrations" class="anchor" aria-label="Permalink: Integrations" href="#integrations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Ravenstine/ember-custom-elements">ember-custom-elements</a> - Render Ember and Glimmer components using custom elements.</li>
+<li><a href="https://github.com/preactjs/preact-custom-element">preact-custom-element</a> - Generate/register a custom element from a preact component.</li>
+<li><a href="https://github.com/adobe/react-webcomponent">@adobe/react-webcomponent</a> - Automate the wrapping of a React component in a custom element.</li>
+<li><a href="https://github.com/GrabarzUndPartner/nuxt-custom-elements">nuxt-custom-elements</a> - Export your project components as custom elements for integration into external pages.</li>
+<li><a href="https://github.com/Wildhoney/ReactShadow">react-shadow</a> - Utilise Shadow DOM in React with all the benefits of style encapsulation.</li>
+<li><a href="https://github.com/BBKolton/reactify-wc">reactify-wc</a> - Use web components with React properties and functions.</li>
+<li><a href="https://github.com/rstacruz/remount">remount</a> - Mount React components to the DOM using custom elements.</li>
+<li><a href="https://github.com/riot/custom-elements">@riotjs/custom-elements</a> - Simple API to create vanilla custom elements with Riot.js.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Benchmarks</h3><a id="user-content-benchmarks" class="anchor" aria-label="Permalink: Benchmarks" href="#benchmarks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://webcomponents.dev/blog/all-the-ways-to-make-a-web-component/" rel="nofollow">All the Ways to Make a Web Component</a></li>
+<li><a href="https://vogloblinsky.github.io/web-components-benchmark/" rel="nofollow">web-components-benchmark</a> - Benchmark Web Components technologies with various examples.</li>
+<li><a href="https://github.com/shprink/web-components-todo">web-components-todo</a> - The same todo application built in different Web Components libraries for benchmark purpose.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Frameworks</h2><a id="user-content-frameworks" class="anchor" aria-label="Permalink: Frameworks" href="#frameworks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Angular</h3><a id="user-content-angular" class="anchor" aria-label="Permalink: Angular" href="#angular"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://dev.to/ujja/web-components-in-angular-integrating-react-components-across-framework-boundaries-29l5" rel="nofollow">Web Components in Angular: Integrating React Components Across Framework Boundaries</a></li>
+<li><a href="https://dev.to/playfulprogramming-angular/web-components-in-angular-why-passing-inputs-breaks-on-navigation-52b6" rel="nofollow">Web Components in Angular - Why Passing Inputs Breaks on Navigation</a></li>
+<li><a href="https://angular.dev/guide/elements" rel="nofollow">Angular Elements Overview</a></li>
+<li><a href="https://angular.love/building-and-consuming-angular-elements-as-web-components" rel="nofollow">Building and consuming Angular Elements as Web Components</a></li>
+<li><a href="https://itnext.io/how-to-use-angular-ngmodel-and-ngforms-with-webcomponents-802bd9e1d3d7" rel="nofollow">How to use Angular ngModel and ngForms with WebComponents</a></li>
+<li><a href="https://coryrylan.com/blog/using-web-components-in-angular" rel="nofollow">Using Web Components in Angular</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">React</h3><a id="user-content-react" class="anchor" aria-label="Permalink: React" href="#react"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://css-tricks.com/3-approaches-to-integrate-react-with-custom-elements/" rel="nofollow">3 Approaches to Integrate React with Custom Elements</a></li>
+<li><a href="https://css-tricks.com/building-interoperable-web-components-react/" rel="nofollow">Building Interoperable Web Components That Even Work With React</a></li>
+<li><a href="https://guillaumebriday.fr/rendering-react-components-with-custom-elements" rel="nofollow">Rendering React Components With Custom Elements</a></li>
+<li><a href="https://www.robinwieruch.de/react-web-components" rel="nofollow">How to use Web Components in React</a></li>
+<li><a href="https://css-tricks.com/using-web-components-with-next-or-any-ssr-framework/" rel="nofollow">Using Web Components With Next (or Any SSR Framework)</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Vue</h3><a id="user-content-vue" class="anchor" aria-label="Permalink: Vue" href="#vue"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://coryrylan.com/blog/using-web-components-in-vue" rel="nofollow">Using Web Components in Vue</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Svelte</h3><a id="user-content-svelte" class="anchor" aria-label="Permalink: Svelte" href="#svelte"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://svelte.dev/docs/svelte/custom-elements" rel="nofollow">Svelte Custom Element API</a></li>
+<li><a href="https://dev.to/silvio/how-to-create-a-web-components-in-svelte-2g4j" rel="nofollow">How to Create a Web Component in Svelte</a></li>
+<li><a href="https://itnext.io/svelte-web-component-5-4kb-4afe46590d99" rel="nofollow">Svelte Web Component — 5.4KB</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Ecosystem</h2><a id="user-content-ecosystem" class="anchor" aria-label="Permalink: Ecosystem" href="#ecosystem"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Meta Frameworks</h2><a id="user-content-meta-frameworks" class="anchor" aria-label="Permalink: Meta Frameworks" href="#meta-frameworks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ampproject/amphtml">AMP</a> - Web component framework to easily create user-first experiences for the web.</li>
+<li><a href="https://enhance.dev/docs/" rel="nofollow">Enhance</a> - Web standards-based HTML framework for building lightweight web applications.</li>
+<li><a href="https://github.com/webtides/luna-js">luna-js</a> - SSR framework that makes working with the WebComponents standard a breeze.</li>
+<li><a href="https://rocket.modern-web.dev" rel="nofollow">Rocket</a> - Modern web setup for static sites with a sprinkle of JavaScript.</li>
+<li><a href="https://github.com/ProjectEvergreen/wcc">Web Components Compiler</a> - Compiler to make server-side rendering of native web components easier.</li>
+<li><a href="https://github.com/11ty/webc">WebC</a> - Framework-independent standalone HTML serializer for generating markup for web components.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Starter Kits</h3><a id="user-content-starter-kits" class="anchor" aria-label="Permalink: Starter Kits" href="#starter-kits"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://open-wc.org/docs/development/generator/" rel="nofollow">Create Open Web Components</a> - Web component project scaffolding.</li>
+<li><a href="https://github.com/github/custom-element-boilerplate">custom-element-boilerplate</a> - Boilerplate for creating a custom element.</li>
+<li><a href="https://github.com/fernandopasik/hello-web-components">hello-web-components</a> - Simple starter hello world web component written in TypeScript.</li>
+<li><a href="https://github.com/abraham/nutmeg">nutmeg</a> - Build, test, and publish vanilla Web Components with a little spice.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Testing Solutions</h3><a id="user-content-testing-solutions" class="anchor" aria-label="Permalink: Testing Solutions" href="#testing-solutions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/yuki24/capybara-shadowdom">capybara-shadowdom</a> - Ruby gem that adds basic support for the Shadow DOM to Capybara.</li>
+<li><a href="https://dev.to/simonireilly/cypress-component-tests-for-lit-elements-web-components-45oj" rel="nofollow">Cypress component tests for Lit</a> - How to run component tests for a Lit web component with Cypress.</li>
+<li><a href="https://github.com/simonireilly/cypress-lit">cypress-lit</a> - Test your Lit elements and native web components in Cypress with all the modern browsers.</li>
+<li><a href="https://open-wc.org/guides/developing-components/testing/" rel="nofollow">Developing Components: Testing</a> - Using @web/test-runner for testing web components in a real browser.</li>
+<li><a href="https://www.lambdatest.com/blog/shadow-dom-in-selenium/" rel="nofollow">How To Automate Shadow DOM In Selenium WebDriver</a> - Locating Shadow DOM elements using Selenium WebDriver in a Maven project.</li>
+<li><a href="https://staleelement.medium.com/native-automation-support-for-shadow-dom-with-webdriverio-and-cypress-chapter-3-26249a589f5e" rel="nofollow">Native Automation support for Shadow DOM</a> - Shadow DOM and open-source testing frameworks.</li>
+<li><a href="https://open-wc.org/docs/testing/testing-package/" rel="nofollow">Open Web Components: Testing</a> - Opinionated package that combines and configures testing libraries.</li>
+<li><a href="https://github.com/webdriverio/query-selector-shadow-dom">query-selector-shadow-dom</a> - querySelector that can pierce Shadow DOM roots, useful for automated testing.</li>
+<li><a href="https://github.com/sukgu/shadow-automation-selenium">shadow-automation-selenium</a> - Shadow DOM automation using Selenium.</li>
+<li><a href="https://alexbilson.dev/plants/technology/test-web-components-with-playwright/" rel="nofollow">Test web components with Playwright</a> - So you’ve created a native web component or two. How do you test them in popular browsers?</li>
+<li><a href="https://staleelement.medium.com/w3c-webdriver-conquering-automation-of-shadow-dom-chapter-2-d92c7fe9e74c" rel="nofollow">W3C Webdriver conquering automation of Shadow DOM</a> - Shadow DOM tree and its interaction with the W3C Webdriver.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Tools</h3><a id="user-content-tools" class="anchor" aria-label="Permalink: Tools" href="#tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://custom-elements-manifest.open-wc.org/" rel="nofollow">Custom Elements Manifest</a> - Codegen for Web Components.</li>
+<li><a href="https://github.com/open-wc/locator">Custom Elements Locator</a> - Chrome extension to find custom elements on a page.</li>
+<li><a href="https://www.npmjs.com/package/@storybook/web-components" rel="nofollow">@storybook/web-components</a> - UI development environment for plain web-component snippets.</li>
+<li><a href="https://modern-web.dev/docs/storybook-builder/overview/" rel="nofollow">@web/storybook-builder</a> - Storybook builder with support for Web Components.</li>
+<li><a href="https://github.com/runem/web-component-analyzer">web-component-analyzer</a> - CLI that analyzes web components and emits documentation / diagnostics.</li>
+<li><a href="https://github.com/kcmr/web-components-codemods">Web Components Codemods</a> - Codemods for Web Components.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Books</h2><a id="user-content-books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.manning.com/books/web-components-in-action" rel="nofollow">Web Components in Action</a> - Book by Ben Farrell, available at Manning early release program.</li>
+<li><a href="https://www.manning.com/books/web-component-development-with-modern-libraries-and-tooling" rel="nofollow">Web Component Development with Modern Libraries and Tooling</a> - Book by Mark Volkmann, available at Manning early access program.</li>
+<li><a href="https://leanpub.com/web-component-essentials" rel="nofollow">Web Component Essentials</a> - Book by Cory Rylan, early preview edition available at Leanpub.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tutorials</h2><a id="user-content-tutorials" class="anchor" aria-label="Permalink: Tutorials" href="#tutorials"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://dev.to/aspittel/building-web-components-with-vanilla-javascript--jho" rel="nofollow">Building Web Components with Vanilla JavaScript</a></li>
+<li><a href="https://css-tricks.com/creating-a-custom-element-from-scratch/" rel="nofollow">Creating a Custom Element from Scratch</a></li>
+<li><a href="https://marcoslooten.com/blog/creating-a-reusable-avatar-web-component/" rel="nofollow">Creating a Reusable Avatar Web Component</a></li>
+<li><a href="https://auth0.com/blog/creating-web-components-with-stencil/" rel="nofollow">Creating Web Components with Stencil</a></li>
+<li><a href="https://css-tricks.com/encapsulating-style-and-structure-with-shadow-dom/" rel="nofollow">Encapsulating Style and Structure with Shadow DOM</a></li>
+<li><a href="https://www.thisdot.co/blog/getting-started-with-litelement-and-typescript" rel="nofollow">Getting started with LitElement and TypeScript</a></li>
+<li><a href="https://dev.to/thepassle/web-components-from-zero-to-hero-4n4m" rel="nofollow">Web Components: from zero to hero</a></li>
+<li><a href="https://www.thinktecture.com/web-components/dependency-injection/" rel="nofollow">Deep Dive: Web Components &amp; Dependency Injection – The Experiment</a></li>
+<li><a href="https://www.smashingmagazine.com/2020/01/recreating-arduino-pushbutton-svg/" rel="nofollow">Recreating The Arduino Pushbutton Using SVG And <code>&lt;lit-element&gt;</code></a></li>
+<li><a href="https://dev.to/dntzhang/snake-eating-game-making-with-web-components-of-omi-and-mvp-architecture-206" rel="nofollow">Snake-Eating Game Making with Web Components of Omi and MVP Architecture</a></li>
+<li><a href="https://www.thinktecture.com/web-components/stenciljs-web-components-on-steroids/" rel="nofollow">Stencil – Web Components On Steroids</a></li>
+<li><a href="https://blog.master.dev/the-missing-link-for-web-components/" rel="nofollow">The Missing Link for Web Components</a></li>
+<li><a href="https://coryrylan.com/blog/using-modern-web-components" rel="nofollow">Using Modern Web Components</a></li>
+<li><a href="https://css-tricks.com/using-web-components-in-wordpress-is-easier-than-you-think/" rel="nofollow">Using Web Components in WordPress is Easier Than You Think</a></li>
+<li><a href="https://coderpad.io/blog/development/web-components-101-framework-comparison/" rel="nofollow">Web Components 101: Framework Comparison</a></li>
+<li><a href="https://coderpad.io/blog/development/web-components-101-lit-framework/" rel="nofollow">Web Components 101: Lit Framework</a></li>
+<li><a href="https://developer.vonage.com/en/blog/web-components-tools-a-comparison" rel="nofollow">Web Components Tools: A Comparison</a></li>
+<li><a href="https://dev.to/alangdm/where-to-begin-building-web-components-the-basics-3b78" rel="nofollow">Where to begin building Web Components? - The Basics</a></li>
+<li><a href="https://dev.to/alangdm/where-to-begin-building-web-components-class-based-libraries-18m6" rel="nofollow">Where to begin building Web Components? - Class-based Libraries</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Insights</h2><a id="user-content-insights" class="anchor" aria-label="Permalink: Insights" href="#insights"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Podcasts</h3><a id="user-content-podcasts" class="anchor" aria-label="Permalink: Podcasts" href="#podcasts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.heroku.com/codeish-podcasts/38-building-with-web-components/" rel="nofollow">Code[ish], episode 38: Building with Web Components</a></li>
+<li><a href="https://frontendhappyhour.com/episodes/web-components-shots-of-shadow-dom/" rel="nofollow">Frontend Happy Hour, episode 62: Web Components - shots of shadow DOM</a></li>
+<li><a href="https://www.youtube.com/watch?v=LPzYKrBzUoY" rel="nofollow">JSJ 424: UI5 and web components with Peter Muessig</a></li>
+<li><a href="https://www.devshows.dev/podcasts/web-rush/episode-7-custom-web-components-with-rob-wormald" rel="nofollow">Real Talk JavaScript, episode 7: Custom Web Components with Rob Wormald</a></li>
+<li><a href="https://www.devshows.dev/podcasts/web-rush/episode-101-back-to-basics-with-native-html-and-litelement" rel="nofollow">Real Talk JavaScript, episode 101: Back to Basics with Native HTML and LitElement</a></li>
+<li><a href="https://shoptalkshow.com/657/" rel="nofollow">ShopTalk Show, episode 657: David Darnes on Web Components and Design Systems</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Presentations</h3><a id="user-content-presentations" class="anchor" aria-label="Permalink: Presentations" href="#presentations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://noti.st/lostinbrittany/EjUZyd/are-web-components-the-betamax-of-web-development" rel="nofollow">Are Web Components the Betamax of web development?</a> by <a href="https://twitter.com/lostinbrittany" rel="nofollow">@lostinbrittany</a></li>
+<li><a href="https://speakerdeck.com/sghoweri/frontend-architecture-for-scalable-design-systems" rel="nofollow">Frontend Architecture for Scalable Design Systems</a> by <a href="https://twitter.com/salem_cobalt" rel="nofollow">@salem_cobalt</a></li>
+<li><a href="https://apolloelements.dev/using-lit-apollo/" rel="nofollow">lit-apollo: Data-Driven Components that Use the Platform</a> by <a href="https://twitter.com/PowersBenny" rel="nofollow">@PowersBenny</a></li>
+<li><a href="https://martine.dev/publications/mastering-shadow-dom" rel="nofollow">Mastering Shadow DOM</a> by <a href="https://twitter.com/Martine_Dowden" rel="nofollow">@Martine_Dowden</a></li>
+<li><a href="https://speakerdeck.com/samjulien/modernizing-large-frontends-with-web-components" rel="nofollow">Modernizing Large Frontends with Web Components</a> by <a href="https://twitter.com/samjulien" rel="nofollow">@samjulien</a></li>
+<li><a href="https://docs.google.com/presentation/d/1wi74YiTLtLSfgjyccKm5LxYp9k8aeJda0AekWV5mqJI/edit?usp=sharing" rel="nofollow">Shadow DOM: off the beaten track</a> by <a href="https://twitter.com/serhiikulykov" rel="nofollow">@serhiikulykov</a></li>
+<li><a href="https://gotochgo.com/2019/sessions/866/using-web-components-to-build-a-framework-agnostic-ui-library" rel="nofollow">Using Web Components to Build a Framework-agnostic UI Library</a> by <a href="https://twitter.com/brianbouril" rel="nofollow">@brianbouril</a> and <a href="https://twitter.com/danciupuliga" rel="nofollow">@danciupuliga</a></li>
+<li><a href="https://slides.com/vogloblinsky/web-components-can-do-that" rel="nofollow">Web Components can do that?!</a> by <a href="https://twitter.com/vogloblinsky" rel="nofollow">@vogloblinsky</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Talks</h3><a id="user-content-talks" class="anchor" aria-label="Permalink: Talks" href="#talks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://youtu.be/mtHf7crZZIQ" rel="nofollow">Better Apps: Delivering Universal UI Patterns as Web Components</a> by <a href="https://twitter.com/janmiksovsky" rel="nofollow">@janmiksovsky</a></li>
+<li><a href="https://vimeo.com/364370506" rel="nofollow">Custom Web Shadow Elements, or Whatever…</a> by <a href="https://twitter.com/aerotwist" rel="nofollow">@aerotwist</a></li>
+<li><a href="https://youtu.be/FM7ROEVPA4k" rel="nofollow">Styling and Theming Web Components</a> by <a href="https://twitter.com/justinfagnani" rel="nofollow">@justinfagnani</a></li>
+<li><a href="https://youtu.be/iFp-P2UJT_Y" rel="nofollow">Web Components at Enterprise Scale</a> by <a href="https://twitter.com/diervo" rel="nofollow">@diervo</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Usage Metrics</h2><a id="user-content-usage-metrics" class="anchor" aria-label="Permalink: Usage Metrics" href="#usage-metrics"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://chromestatus.com/metrics/feature/timeline/popularity/1689" rel="nofollow">Chrome Platform Status: <code>CustomElementRegistryDefine</code></a></li>
+<li><a href="https://chromestatus.com/metrics/feature/timeline/popularity/804" rel="nofollow">Chrome Platform Status: <code>ElementAttachShadow</code></a></li>
+<li><a href="https://chromestatus.com/metrics/feature/timeline/popularity/2769" rel="nofollow">Chrome Platform Status: <code>HTMLTemplateElement</code></a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Web Platform Tests</h3><a id="user-content-web-platform-tests" class="anchor" aria-label="Permalink: Web Platform Tests" href="#web-platform-tests"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/web-platform-tests/wpt/tree/master/custom-elements">wpt/custom-elements</a></li>
+<li><a href="https://github.com/web-platform-tests/wpt/tree/master/shadow-dom">wpt/shadow-dom</a></li>
+<li><a href="https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part">wpt/css-shadow</a></li>
+<li><a href="https://github.com/web-platform-tests/wpt/tree/master/html/semantics/scripting-1/the-template-element">wpt/template-element</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Proposals</h2><a id="user-content-proposals" class="anchor" aria-label="Permalink: Proposals" href="#proposals"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Constructable Stylesheet Objects</h3><a id="user-content-constructable-stylesheet-objects" class="anchor" aria-label="Permalink: Constructable Stylesheet Objects" href="#constructable-stylesheet-objects"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://wicg.github.io/construct-stylesheets/" rel="nofollow">Specification Draft</a></li>
+<li><a href="https://github.com/WICG/construct-stylesheets/blob/gh-pages/explainer.md">Explainer</a></li>
+<li><a href="https://www.chromestatus.com/feature/5394843094220800" rel="nofollow">Constructable Stylesheets</a> - Feature in Chrome platform status.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Custom State Pseudo Class</h3><a id="user-content-custom-state-pseudo-class" class="anchor" aria-label="Permalink: Custom State Pseudo Class" href="#custom-state-pseudo-class"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://groups.google.com/a/chromium.org/forum/#!topic/blink-dev/CApU9QIu3TM" rel="nofollow">Blink: Intent to implement</a></li>
+<li><a href="https://github.com/w3c/webcomponents/blob/gh-pages/proposals/custom-states-and-state-pseudo-class.md"><code>ElementInternals</code>'s <code>states</code> property and the <code>:state()</code> pseudo class</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Miscellaneous</h2><a id="user-content-miscellaneous" class="anchor" aria-label="Permalink: Miscellaneous" href="#miscellaneous"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Heydon/bruck">bruck</a> - Prototyping system built with web components and the Houdini Paint API.</li>
+<li><a href="https://vaadin.com/directory" rel="nofollow">Vaadin Directory</a> - Publish, discuss and rate web components</li>
+<li><a href="http://webcomponents.org/" rel="nofollow">webcomponents.org</a> - Discuss &amp; share web components.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Archive</h2><a id="user-content-archive" class="anchor" aria-label="Permalink: Archive" href="#archive"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Polyfills</h3><a id="user-content-polyfills" class="anchor" aria-label="Permalink: Polyfills" href="#polyfills"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Modern browsers supports web components standards without any of the polyfills listed below.
+The only notable exception is that customized built-in elements are rejected by WebKit (Safari).</p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Custom Elements polyfills</h4><a id="user-content-custom-elements-polyfills" class="anchor" aria-label="Permalink: Custom Elements polyfills" href="#custom-elements-polyfills"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/webcomponents/polyfills/tree/master/packages/custom-elements">@webcomponents/custom-elements</a> - Custom Elements polyfill by Polymer team.</li>
+<li><a href="https://github.com/WebReflection/document-register-element">document-register-element</a> - Custom Elements polyfill by Andrea Giammarchi.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Customized Built-in Elements polyfills</h4><a id="user-content-customized-built-in-elements-polyfills" class="anchor" aria-label="Permalink: Customized Built-in Elements polyfills" href="#customized-built-in-elements-polyfills"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/corpusculejs/custom-builtin-elements">@corpuscule/custom-builtin-elements</a> - Customized built-in elements polyfill by <a href="https://github.com/corpusculejs">CorpusculeJS</a>.</li>
+<li><a href="https://github.com/ungap/custom-elements-builtin">@ungap/custom-elements-builtin</a> - Customized built-in elements polyfill by <a href="https://ungap.github.io" rel="nofollow">ungap project</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Shadow DOM shims</h4><a id="user-content-shadow-dom-shims" class="anchor" aria-label="Permalink: Shadow DOM shims" href="#shadow-dom-shims"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/webcomponents/polyfills/tree/master/packages/shadydom">@webcomponents/shadydom</a> - ShadowDOM v1 shim.</li>
+<li><a href="https://github.com/webcomponents/polyfills/tree/master/packages/shadycss">@webcomponents/shadycss</a> - ShadowDOM style encapsulation shim.</li>
+<li><a href="https://github.com/salesforce/lwc/blob/master/packages/@lwc/synthetic-shadow">@lwc/synthetic-shadow</a> - Shadow DOM polyfill by <a href="https://lwc.dev" rel="nofollow">LWC</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">HTML Templates polyfills</h4><a id="user-content-html-templates-polyfills" class="anchor" aria-label="Permalink: HTML Templates polyfills" href="#html-templates-polyfills"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/webcomponents/polyfills/tree/master/packages/template">@webcomponents/template</a> - Minimal polyfill for <code>&lt;template&gt;</code>.</li>
+<li><a href="https://github.com/ungap/import-node">@ungap/import-node</a> - An <code>importNode</code> polyfill for IE11 by <a href="https://ungap.github.io" rel="nofollow">ungap project</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">History</h3><a id="user-content-history" class="anchor" aria-label="Permalink: History" href="#history"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The articles below represent a long story of the Web Components specifications on the way towards the standardization.
+Some of them refer to earlier, so-called "v0" Shadow DOM and Custom Elements specs, and abandoned HTML Imports spec.
+These materials are here for historical reasons only, they are grouped by years and listed in chronological order.</p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">2019</h4><a id="user-content-2019" class="anchor" aria-label="Permalink: 2019" href="#2019"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><em>2019-12-02</em> <a href="https://www.24a11y.com/2019/web-components-and-the-aom/" rel="nofollow">Web Components and the Accessibility Object model (AOM)</a></li>
+<li><em>2019-09-02</em> <a href="https://codeburst.io/web-components-for-cross-framework-component-libraries-2647741f9470" rel="nofollow">Web Components for Cross-Framework Component Libraries</a></li>
+<li><em>2019-07-01</em> <a href="https://www.hjorthhansen.dev/shadow-dom-form-participation/" rel="nofollow">Form-associated custom elements</a></li>
+<li><em>2019-07-01</em> <a href="https://codeburst.io/web-components-in-2019-part-4-7fe8e63a4dee" rel="nofollow">Web Components in 2019: Part 4</a></li>
+<li><em>2019-06-30</em> <a href="https://codeburst.io/web-components-in-2019-part-3-e725b781a414" rel="nofollow">Web Components in 2019: Part 3</a></li>
+<li><em>2019-06-30</em> <a href="https://codeburst.io/web-components-in-2019-part-2-a7de8c770c5a" rel="nofollow">Web Components in 2019: Part 2</a></li>
+<li><em>2019-06-29</em> <a href="https://codeburst.io/web-components-in-2019-part-1-6bd7251edce5" rel="nofollow">Web Components in 2019: Part 1</a></li>
+<li><em>2019-04-09</em> <a href="https://dev.to/webpadawan/beyond-the-polyfills-how-web-components-affect-us-today-3j0a" rel="nofollow">Beyond the polyfills: how Web Components affect us today?</a></li>
+<li><em>2019-03-18</em> <a href="https://css-tricks.com/an-introduction-to-web-components/" rel="nofollow">An Introduction to Web Components</a></li>
+<li><em>2019-04-08</em> <a href="https://component.kitchen/blog/posts/a-history-of-the-html-slot-element" rel="nofollow">A history of the HTML slot element</a></li>
+<li><em>2019-02-05</em> <a href="https://medium.com/angular-in-depth/developments-in-web-components-im-excited-about-in-2019-3ae7751c2f64" rel="nofollow">Developments in Web Components I’m excited about in 2019</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">2018</h4><a id="user-content-2018" class="anchor" aria-label="Permalink: 2018" href="#2018"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><em>2018-12-19</em> <a href="https://medium.com/@cfscorreia/styling-accessibility-a-web-components-approach-dc2aa8123eb2" rel="nofollow">Styling Accessibility: A Web Components Approach</a></li>
+<li><em>2018-11-29</em> <a href="https://medium.com/front-end-hacking/the-rise-of-shadow-dom-84aa1f731e82" rel="nofollow">The Rise of Shadow DOM</a></li>
+<li><em>2018-11-28</em> <a href="https://www.telerik.com/blogs/web-components-101-an-introduction-to-web-components" rel="nofollow">Web Components 101: An Introduction to Web Components</a></li>
+<li><em>2018-11-21</em> <a href="https://medium.com/@royprins/get-started-with-vue-web-components-593b3d5b3200" rel="nofollow">Get started with Vue web components</a></li>
+<li><em>2018-11-15</em> <a href="https://hacks.mozilla.org/2018/11/the-power-of-web-components/" rel="nofollow">The Power of Web Components</a></li>
+<li><em>2018-11-08</em> <a href="https://css-tricks.com/a-guide-to-custom-elements-for-react-developers/" rel="nofollow">A Guide to Custom Elements for React Developers</a></li>
+<li><em>2018-08-21</em> <a href="https://github.com/shawnbot/custom-elements">All about HTML Custom Elements</a></li>
+<li><em>2018-08-19</em> <a href="https://codeburst.io/6-reasons-you-should-use-native-web-components-b45e18e069c2" rel="nofollow">6 Reasons You Should Use Native Web Components</a></li>
+<li><em>2018-07-16</em> <a href="https://www.smashingmagazine.com/2018/07/reusable-components-custom-elements-shadow-dom-npm/" rel="nofollow">The Holy Grail Of Reusable Components: Custom Elements, Shadow DOM, And NPM</a></li>
+<li><em>2018-07-06</em> <a href="https://www.sitepen.com/blog/web-components-in-2018" rel="nofollow">Web Components in 2018</a></li>
+<li><em>2018-05-23</em> <a href="https://www.grapecity.com/en/blogs/web-components-introduction-creating-custom-html-elements-2018" rel="nofollow">Web Components Introduction: Creating Custom HTML Elements in 2018</a></li>
+<li><em>2018-05-21</em> <a href="https://vuejsdevelopers.com/2018/05/21/vue-js-web-component/" rel="nofollow">Create &amp; Publish Web Components With Vue CLI 3</a></li>
+<li><em>2018-04-17</em> <a href="https://medium.com/revillweb/extending-native-dom-elements-with-web-components-233350c8e86a" rel="nofollow">Extending Native DOM Elements with Web Components</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">2017</h4><a id="user-content-2017" class="anchor" aria-label="Permalink: 2017" href="#2017"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><em>2017-12-18</em> <a href="https://meowni.ca/posts/part-theme-explainer/" rel="nofollow">::part and ::theme, an ::explainer</a></li>
+<li><em>2017-11-20</em> <a href="https://component.kitchen/blog/posts/styling-is-critical-to-web-component-reuse-but-may-prove-difficult-in-practice" rel="nofollow">Styling is critical to web component reuse, but may prove difficult in practice</a></li>
+<li><em>2017-10-01</em> <a href="https://infrequently.org/2017/10/web-components-the-long-game/" rel="nofollow">Web Components: The Long Game</a></li>
+<li><em>2017-08-23</em> <a href="https://youtu.be/y-8Lmg5Gobw" rel="nofollow">Web Components: Just in the Nick of Time (Polymer Summit 2017)</a></li>
+<li><em>2017-08-23</em> <a href="https://youtu.be/UfD-k7aHkQE" rel="nofollow">Using Web Components in Ionic (Polymer Summit 2017)</a></li>
+<li><em>2017-08-23</em> <a href="https://youtu.be/8GmTu2JF4-0" rel="nofollow">Web Components for VR (Polymer Summit 2017)</a></li>
+<li><em>2017-08-22</em> <a href="https://youtu.be/FJ2KEvzlyo4" rel="nofollow">Building UI at Enterprise Scale with Web Components (Polymer Summit 2017)</a></li>
+<li><em>2017-08-22</em> <a href="https://youtu.be/sK1ODp0nDbM" rel="nofollow">Custom Elements Everywhere (Polymer Summit 2017)</a></li>
+<li><em>2017-08-22</em> <a href="https://youtu.be/rvpJ5O0W_6A" rel="nofollow">Evolving the Next Generation of Polymer Elements (Polymer Summit 2017)</a></li>
+<li><em>2017-08-22</em> <a href="https://youtu.be/tNulrEbTQf8" rel="nofollow">Polymer @ YouTube (Polymer Summit 2017)</a></li>
+<li><em>2017-08-22</em> <a href="https://youtu.be/c-WDHG6rrdU" rel="nofollow">Web Components for CMS (Polymer Summit 2017)</a></li>
+<li><em>2017-06-06</em> <a href="https://meowni.ca/posts/web-components-with-otters/" rel="nofollow">An intro to web components with otters</a></li>
+<li><em>2017-05-04</em> <a href="https://bendyworks.com/blog/native-web-components/" rel="nofollow">Make a Native Web Component with Custom Elements v1 and Shadow DOM v1</a></li>
+<li><em>2017-03-16</em> <a href="https://dmitriid.com/the-broken-promise-of-web-components" rel="nofollow">The broken promise of Web Components</a></li>
+<li><em>2017-03-16</em> <a href="https://robdodson.me/posts/regarding-the-broken-promise-of-web-components/" rel="nofollow">Regarding the broken promise of Web Components</a></li>
+<li><em>2017-01-10</em> <a href="https://web.dev/webcomponents-org/" rel="nofollow">Web Components v1 - the next generation</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">2016</h4><a id="user-content-2016" class="anchor" aria-label="Permalink: 2016" href="#2016"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://webkit.org/blog/7027/introducing-custom-elements/" rel="nofollow">Introducing Custom Elements</a></li>
+<li><a href="https://medium.com/dev-channel/the-case-for-custom-elements-part-1-65d807b4b439" rel="nofollow">The Case for Custom Elements: Part 1</a></li>
+<li><a href="https://medium.com/dev-channel/the-case-for-custom-elements-part-2-2efe42ce9133" rel="nofollow">The Case for Custom Elements: Part 2</a></li>
+<li><a href="https://backalleycoder.com/posts/demythstifying-web-components/" rel="nofollow">Demythstifying Web Components</a></li>
+<li><a href="https://adactio.com/journal/11052" rel="nofollow">Extensible web components</a></li>
+<li><a href="https://archive.is/RUhaE" rel="nofollow">Web Component Challenges</a></li>
+<li><a href="https://onishi.ltd/articles/2016/08/web-components-and-progressive-enhancement/" rel="nofollow">Web Components and progressive enhancement</a></li>
+<li><a href="https://annevankesteren.nl/2015/07/shadow-dom-custom-elements-update" rel="nofollow">Update on standardizing Shadow DOM and Custom Elements</a></li>
+<li><a href="https://hayatoito.github.io/2016/shadowdomv1/" rel="nofollow">What's New in Shadow DOM v1 (by examples)</a></li>
+<li><a href="https://archive.is/aHSeX" rel="nofollow">Why web components are so important</a></li>
+<li><a href="https://medium.com/the-ui-files/understanding-web-components-d051baa66019" rel="nofollow">Understanding Web Components</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">2015</h4><a id="user-content-2015" class="anchor" aria-label="Permalink: 2015" href="#2015"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://webkit.org/blog/4096/introducing-shadow-dom-api/" rel="nofollow">Introducing Slot-Based Shadow DOM API</a></li>
+<li><a href="https://medium.com/synsugar/there-is-an-element-for-that-a9fcdafe4a25" rel="nofollow">There is an Element for that</a></li>
+<li><a href="https://2ality.com/2015/08/web-component-status.html" rel="nofollow">What happened to Web Components?</a></li>
+<li><a href="http://kaytcat.github.io/web-components/" rel="nofollow">Web Components and their role in the future of web development</a></li>
+<li><a href="https://archive.is/BtcAM" rel="nofollow">Microsoft Edge and Web Components</a></li>
+<li><a href="https://blogs.windows.com/msedgedev/2015/07/14/bringing-componentization-to-the-web-an-overview-of-web-components/" rel="nofollow">Bringing componentization to the web: An overview of Web Components</a></li>
+<li><a href="https://medium.com/@kaelig/why-web-components-will-make-the-web-a-better-place-for-our-users-38dc3154fc1d" rel="nofollow">Why Web Components will make the web a better place for our users</a></li>
+<li><a href="https://www.ianfeather.co.uk/practical-questions-around-web-components/" rel="nofollow">Practical Questions around Web Components</a></li>
+<li><a href="https://hacks.mozilla.org/2015/06/the-state-of-web-components/" rel="nofollow">The state of Web Components</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">2014</h4><a id="user-content-2014" class="anchor" aria-label="Permalink: 2014" href="#2014"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-1-the-specs/" rel="nofollow">A No-Nonsense Guide to Web Components, Part 1: The Specs</a></li>
+<li><a href="http://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-2-practical-use/" rel="nofollow">A No-Nonsense Guide to Web Components, Part 2: Practical Use</a></li>
+<li><a href="https://youtu.be/dztuKgjk0Bg" rel="nofollow">Web Components + Backbone: A Game-Changing Combination</a></li>
+<li><a href="https://hacks.mozilla.org/2014/12/mozilla-and-web-components/" rel="nofollow">Mozilla and Web Components: Update</a></li>
+<li><a href="https://youtu.be/MdcD1rNkNLE" rel="nofollow">Server-less applications powered by Web Components</a></li>
+<li><a href="https://youtu.be/QHxrr6Q82yI" rel="nofollow">Web Components and the Future of CSS</a></li>
+<li><a href="https://youtu.be/6vcQlD-jadk" rel="nofollow">Easy composition and reuse with Web Components</a></li>
+<li><a href="https://youtu.be/kV0hgdMpH28" rel="nofollow">Let’s build some apps with Polymer!</a></li>
+<li><a href="https://youtu.be/0LT6W5QVCJI" rel="nofollow">Polymer: State of the Union</a></li>
+<li><a href="https://youtu.be/hEzmy93zr0Y?t=540" rel="nofollow">Web Components 101: An Introduction to Fundamental Changes in HTML</a></li>
+<li><a href="https://youtu.be/dwxaG-eoxdU" rel="nofollow">Web Components 201: Designing Web Components for Reuse</a></li>
+<li><a href="https://medium.com/@shaunwalla/why-web-components-does-the-web-really-need-another-component-4af010b6446" rel="nofollow">Why Web Components — Does the Web Really Need Another Component?</a></li>
+<li><a href="https://youtu.be/gSTNTXtQwaY" rel="nofollow">“Don’t stop thinking about tomorrow” - AngularJS and Web Components</a></li>
+<li><a href="https://youtu.be/kn0y7uugO0Y" rel="nofollow">Multi-device Apps with Web Components</a></li>
+<li><a href="https://youtu.be/nbsWP2cPhhU" rel="nofollow">As I Walk Through The Valley Of The Shadow Of DOM</a></li>
+<li><a href="https://www.telerik.com/blogs/web-components-ready-production" rel="nofollow">Why Web Components Are Ready For Production</a></li>
+<li><a href="https://www.leggetter.co.uk/2014/08/06/state-componentised-web.html" rel="nofollow">The State of the Componentised Web</a></li>
+<li><a href="https://www.tjvantoll.com/2014/07/18/an-addendum-to-why-web-components-arent-ready-for-production-yet/" rel="nofollow">An Addendum to Why Web Components Aren't Ready for Production Yet</a></li>
+<li><a href="https://www.telerik.com/blogs/web-components-arent-ready-production-yet" rel="nofollow">Why Web Components Aren't Ready for Production... Yet</a></li>
+<li><a href="https://addyosmani.com/blog/component-interop-with-react-and-custom-elements/" rel="nofollow">Component Interop With React And Custom Elements</a></li>
+<li><a href="https://youtu.be/BgvDZZ8Ms8c" rel="nofollow">Accessibility of Web Components</a></li>
+<li><a href="https://youtu.be/GOPXVLxp9Nc" rel="nofollow">Componentize The Web: Back To The Browser!</a></li>
+<li><a href="https://youtu.be/yRbOSdAe_JU" rel="nofollow">Google I/O 2014 - Polymer and the Web Components revolution</a></li>
+<li><a href="https://youtu.be/8OJ7ih8EE7s" rel="nofollow">Google I/O 2014 - Polymer and Web Components change everything you know about Web development</a></li>
+<li><a href="https://youtu.be/HKrYfrAzqFA" rel="nofollow">Google I/O 2014 - Unlock the next era of UI development with Polymer</a></li>
+<li><a href="https://youtu.be/_IBiXfxhF-A" rel="nofollow">Making Polymer Elements Accessible</a></li>
+<li><a href="https://stevefaulkner.github.io/Articles/Building%20an%20Accessible%20Disclosure%20Button%20%E2%80%93%20using%20Web%20Components.html" rel="nofollow">Building an Accessible Disclosure Button – using Web Components</a></li>
+<li><a href="https://youtu.be/yLyyXHhSl8w" rel="nofollow">The Road to Web Components</a></li>
+<li><a href="https://youtu.be/3QLmAm9xtnU" rel="nofollow">The Web Components Revolution is Here</a></li>
+<li><a href="https://youtu.be/JUzjr1bIRUg" rel="nofollow">Web Components: A chance to create the future</a></li>
+<li><a href="https://youtu.be/75EuHl6CSTo" rel="nofollow">Web Component Mashups at 3 a.m.</a></li>
+<li><a href="https://youtu.be/iPmN4CvLGJc" rel="nofollow">Web Components Tools &amp; Libraries</a></li>
+<li><a href="https://addyosmani.com/fitc-wccdt/" rel="nofollow">Web Components Can Do That?!</a></li>
+<li><a href="https://christianheilmann.com/2014/04/18/web-components-and-you-dangers-to-avoid/" rel="nofollow">Web Components and you – dangers to avoid</a></li>
+<li><a href="https://github.com/domenic/html-as-custom-elements">HTML as Custom Elements</a></li>
+<li><a href="https://addyosmani.com/blog/the-webs-declarative-composable-future/" rel="nofollow">The Web's Declarative, Composable Future</a></li>
+<li><a href="https://code.tutsplus.com/tutorials/using-polymer-to-create-web-components--cms-20475" rel="nofollow">Using Polymer to Create Web Components</a></li>
+<li><a href="https://gist.github.com/dglazkov/efd2deec54f65aa86f2e">The Shadow DOM Diaries</a></li>
+<li><a href="https://www.smashingmagazine.com/2014/03/introduction-to-custom-elements/" rel="nofollow">A Detailed Introduction To Custom Elements</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">2013</h4><a id="user-content-2013" class="anchor" aria-label="Permalink: 2013" href="#2013"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://speakerdeck.com/zenorocha/a-future-called-web-components" rel="nofollow">A future called Web Components</a></li>
+<li><a href="https://youtu.be/dW2ib0bkxGQ" rel="nofollow">Building Mobile Web Applications With Brick</a></li>
+<li><a href="https://youtu.be/DH1vTVkqCDQ" rel="nofollow">Polymer: declarative, encapsulated, and reusable components for the web</a></li>
+<li><a href="https://youtu.be/s1PTPZwzQA4" rel="nofollow">Web Components: Why you're already an expert</a></li>
+<li><a href="https://youtu.be/booRxAJblwM" rel="nofollow">Yo Polymer: a new way of building web apps</a></li>
+<li><a href="https://www.stevesouders.com/blog/2013/11/26/performance-and-custom-elements/" rel="nofollow">Performance and Custom Elements</a></li>
+<li><a href="https://robdodson.github.io/webcomponents-revolution/" rel="nofollow">Web Components Revolution</a></li>
+<li><a href="https://css-tricks.com/modular-future-web-components/" rel="nofollow">A Guide to Web Components</a></li>
+<li><a href="https://vimeo.com/78899868" rel="nofollow">Return of Inspector Web: Web Components a Year Later</a></li>
+<li><a href="https://web.dev/customelements/" rel="nofollow">Working with Custom Elements</a></li>
+<li><a href="https://blog.teamtreehouse.com/creating-reusable-markup-with-the-html-template-element" rel="nofollow">Creating Reusable Markup with The HTML Template Element</a></li>
+<li><a href="https://blog.teamtreehouse.com/working-with-shadow-dom" rel="nofollow">Working with Shadow DOM</a></li>
+<li><a href="https://www.lukew.com/ff/entry.asp?1752" rel="nofollow">Breaking Development: Web Components</a></li>
+<li><a href="https://youtu.be/fqULJBBEVQE" rel="nofollow">Web Components: A Tectonic Shift for Web Development - Google I/O 2013</a></li>
+<li><a href="https://web.dev/shadowdom/" rel="nofollow">Shadow DOM 101</a></li>
+<li><a href="https://web.dev/shadowdom-201/" rel="nofollow">Shadow DOM 201</a></li>
+<li><a href="https://web.dev/shadowdom-301/" rel="nofollow">Shadow DOM 301</a></li>
+<li><a href="https://developer.chrome.com/blog/visualizing-shadow-dom-concepts/" rel="nofollow">Visualizing shadow DOM concepts</a></li>
+<li><a href="https://youtu.be/pb6DsPNdoXk" rel="nofollow">Web components and the future of web development</a></li>
+<li><a href="https://web.dev/webcomponents-template/" rel="nofollow">HTML's New Template Tag</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">2012</h4><a id="user-content-2012" class="anchor" aria-label="Permalink: 2012" href="#2012"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.sitepoint.com/the-basics-of-the-shadow-dom/" rel="nofollow">The Basics of the Shadow DOM</a></li>
+<li><a href="https://stevefaulkner.github.io/Articles/Notes%20on%20Web%20Components%20+%20ARIA.html" rel="nofollow">Notes on Web Components + ARIA</a></li>
+<li><a href="https://youtu.be/2txPYQOWBtg" rel="nofollow">Google I/O 2012 - The Web Platform's Cutting Edge</a></li>
+<li><a href="https://www.w3.org/TR/2012/WD-components-intro-20120522/" rel="nofollow">Introduction to Web Components</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">2011</h4><a id="user-content-2011" class="anchor" aria-label="Permalink: 2011" href="#2011"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://fronteers.nl/congres/2011/sessions/web-components-and-model-driven-views-alex-russell" rel="nofollow">Web Components and Model Driven Views by Alex Russell</a></li>
+<li><a href="https://glazkov.com/2011/01/14/what-the-heck-is-shadow-dom/" rel="nofollow">What the Heck is Shadow DOM?</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Maintainers</h2><a id="user-content-maintainers" class="anchor" aria-label="Permalink: Maintainers" href="#maintainers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>Created by <a href="https://github.com/mateusortiz">@mateusortiz</a> in 2014.</li>
+<li>Maintained by <a href="https://github.com/web-padawan">@web-padawan</a> since 2018.</li>
+</ul>
+</article></div>

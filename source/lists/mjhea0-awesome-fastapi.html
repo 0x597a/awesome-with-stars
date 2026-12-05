@@ -1,0 +1,364 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text">
+<div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome FastAPI | <a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/a81d5fa9d356b195b24fd4c8399db01964e2c675f29194fd7d7db4ee2bc2083e/68747470733a2f2f617765736f6d652e72652f62616467652d666c61742e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge-flat.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-fastapi--" class="anchor" aria-label="Permalink: Awesome FastAPI | " href="#awesome-fastapi--"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<blockquote>
+<p dir="auto">A curated list of awesome things related to FastAPI.</p>
+</blockquote>
+<p dir="auto"><a href="https://fastapi.tiangolo.com/" rel="nofollow">FastAPI</a> is a modern, high-performance, batteries-included Python web framework that's perfect for building RESTful APIs.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#third-party-extensions">Third-Party Extensions</a>
+<ul dir="auto">
+<li><a href="#admin">Admin</a></li>
+<li><a href="#auth">Auth</a></li>
+<li><a href="#cybersecurity">CyberSecurity</a></li>
+<li><a href="#databases">Databases</a></li>
+<li><a href="#dependency-injection">Dependency Injection</a></li>
+<li><a href="#developer-tools">Developer Tools</a></li>
+<li><a href="#email">Email</a></li>
+<li><a href="#utils">Utils</a></li>
+</ul>
+</li>
+<li><a href="#resources">Resources</a>
+<ul dir="auto">
+<li><a href="#official-resources">Official Resources</a></li>
+<li><a href="#external-resources">External Resources</a></li>
+<li><a href="#podcasts">Podcasts</a></li>
+<li><a href="#articles">Articles</a></li>
+<li><a href="#tutorials">Tutorials</a></li>
+<li><a href="#talks">Talks</a></li>
+<li><a href="#videos">Videos</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#best-practices">Best Practices</a></li>
+</ul>
+</li>
+<li><a href="#hosting">Hosting</a>
+<ul dir="auto">
+<li><a href="#paas">PaaS</a></li>
+<li><a href="#iaas">IaaS</a></li>
+<li><a href="#serverless">Serverless</a></li>
+</ul>
+</li>
+<li><a href="#projects">Projects</a>
+<ul dir="auto">
+<li><a href="#boilerplate">Boilerplate</a></li>
+<li><a href="#docker-images">Docker Images</a></li>
+<li><a href="#open-source-projects">Open Source Projects</a></li>
+</ul>
+</li>
+<li><a href="#sponsors">Sponsors</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Third-Party Extensions</h2><a id="user-content-third-party-extensions" class="anchor" aria-label="Permalink: Third-Party Extensions" href="#third-party-extensions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Admin</h3><a id="user-content-admin" class="anchor" aria-label="Permalink: Admin" href="#admin"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/vsdudakov/fastadmin">FastAdmin</a> - Easy-to-use admin dashboard for FastAPI (also Flask and Django), inspired by Django Admin.</li>
+<li><a href="https://github.com/fastapi-admin/fastapi-admin">FastAPI Admin</a> - Functional admin panel that provides a user interface for performing CRUD operations on your data. Currently only works with the Tortoise ORM.</li>
+<li><a href="https://github.com/amisadmin/fastapi-amis-admin">FastAPI Amis Admin</a> - A high-performance, efficient and easily extensible FastAPI admin framework.</li>
+<li><a href="https://github.com/piccolo-orm/piccolo_admin">Piccolo Admin</a> - A powerful and modern admin GUI, using the Piccolo ORM.</li>
+<li><a href="https://github.com/smithyhq/sqladmin">SQLAlchemy Admin</a> - Admin Panel for FastAPI/Starlette that works with SQLAlchemy models.</li>
+<li><a href="https://github.com/jowilf/starlette-admin">Starlette Admin</a> - Admin framework for FastAPI/Starlette, supporting SQLAlchemy, SQLModel, MongoDB, and ODMantic.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Auth</h3><a id="user-content-auth" class="anchor" aria-label="Permalink: Auth" href="#auth"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/yezz123/AuthX">AuthX</a> - Customizable Authentications and Oauth2 management for FastAPI.</li>
+<li><a href="https://github.com/dmontagu/fastapi-auth">FastAPI Auth</a> - Pluggable auth that supports the OAuth2 Password Flow with JWT access and refresh tokens.</li>
+<li><a href="https://github.com/Intility/fastapi-azure-auth">FastAPI Azure Auth</a> - Azure AD authentication for your APIs with single and multi tenant support.</li>
+<li><a href="https://github.com/apache/casbin-python-fastapi-casbin-auth">FastAPI Casbin Auth</a> - Authorization which supports various access control models like RBAC, ReBAC and ABAC through Casbin.</li>
+<li><a href="https://github.com/tokusumi/fastapi-cloudauth">FastAPI Cloud Auth</a> - Simple integration between FastAPI and cloud authentication services (AWS Cognito, Auth0, Firebase Authentication).</li>
+<li><a href="https://github.com/maxrdu/fastapi_login">FastAPI Login</a> - Account management and authentication (based on <a href="https://github.com/maxcountryman/flask-login">Flask-Login</a>).</li>
+<li><a href="https://github.com/IndominusByte/fastapi-jwt-auth">FastAPI JWT Auth</a> - JWT auth (based on <a href="https://github.com/vimalloc/flask-jwt-extended">Flask-JWT-Extended</a>).</li>
+<li><a href="https://github.com/holgi/fastapi-permissions">FastAPI Permissions</a> - Row-level permissions.</li>
+<li><a href="https://github.com/jacobsvante/fastapi-security">FastAPI Security</a> - Implements authentication and authorization as dependencies in FastAPI.</li>
+<li><a href="https://github.com/mrtolkien/fastapi_simple_security">FastAPI Simple Security</a> - Out-of-the-box API key security manageable through path operations.</li>
+<li><a href="https://github.com/fastapi-users/fastapi-users">FastAPI Users</a> - Account management, authentication, authorization.</li>
+<li><a href="https://github.com/cleanenergyexchange/fastapi-zitadel-auth">FastAPI Zitadel Auth</a> - OAuth2 using the IAM platform <a href="https://github.com/zitadel/zitadel">Zitadel</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">CyberSecurity</h3><a id="user-content-cybersecurity" class="anchor" aria-label="Permalink: CyberSecurity" href="#cybersecurity"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/rennf93/fastapi-guard">FastAPI Guard</a> - Rate Limiting, Automatically Ban IPs, Penetration Attack Detection, Whitelist/blacklist (countries, IPs, Cloud Providers), User Agent Filtering, Geolocation, Redis integration for persistence, and more.</li>
+<li><a href="https://github.com/TypeError/secure">secure</a> - Define and apply HTTP security headers consistently in FastAPI apps using ASGI middleware and a single configuration object.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Databases</h3><a id="user-content-databases" class="anchor" aria-label="Permalink: Databases" href="#databases"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">ORMs</h4><a id="user-content-orms" class="anchor" aria-label="Permalink: ORMs" href="#orms"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/dymmond/edgy">Edgy ORM</a> - Complex databases made simple.</li>
+<li><a href="https://github.com/mfreeborn/fastapi-sqlalchemy">FastAPI SQLAlchemy</a> - Simple integration between FastAPI and <a href="https://www.sqlalchemy.org/" rel="nofollow">SQLAlchemy</a>.</li>
+<li><a href="https://github.com/dialoguemd/fastapi-sqla">Fastapi-SQLA</a> - SQLAlchemy extension for FastAPI with support for pagination, asyncio, and pytest.</li>
+<li><a href="https://github.com/Ignisor/FastAPIwee">FastAPIwee</a> - A simple way to create REST API based on <a href="https://github.com/coleifer/peewee">PeeWee</a> models.</li>
+<li><a href="https://github.com/hadrien/FastSQLA">FastSQLA</a> - Async SQLAlchemy 2.0+ extension for FastAPI with SQLModel support, built-in pagination &amp; more.</li>
+<li><a href="https://github.com/python-gino/gino">GINO</a> - A lightweight asynchronous ORM built on top of SQLAlchemy core for Python asyncio.
+<ul dir="auto">
+<li><a href="https://github.com/leosussan/fastapi-gino-arq-uvicorn">FastAPI Example</a></li>
+</ul>
+</li>
+<li><a href="https://github.com/encode/orm">ORM</a> - An async ORM.</li>
+<li><a href="https://collerek.github.io/ormar/" rel="nofollow">ormar</a> - Ormar is an async ORM that uses Pydantic validation and can be used directly in FastAPI requests and responses so you are left with only one set of models to maintain. Alembic migrations included.
+<ul dir="auto">
+<li><a href="https://collerek.github.io/ormar/latest/fastapi/" rel="nofollow">FastAPI Example</a> - Using FastAPI with ormar.</li>
+</ul>
+</li>
+<li><a href="https://github.com/piccolo-orm/piccolo">Piccolo</a> - An async ORM and query builder, supporting Postgres and SQLite, with batteries (migrations, security, etc).
+<ul dir="auto">
+<li><a href="https://github.com/piccolo-orm/piccolo_examples">FastAPI Examples</a> - Using FastAPI with Piccolo.</li>
+</ul>
+</li>
+<li><a href="https://tortoise.github.io" rel="nofollow">Tortoise ORM</a> - An easy-to-use asyncio ORM (Object Relational Mapper) inspired by Django.
+<ul dir="auto">
+<li><a href="https://tortoise.github.io/examples/fastapi.html" rel="nofollow">FastAPI Example</a> - An example of the Tortoise-ORM FastAPI integration.</li>
+<li><a href="https://web.archive.org/web/20200523174158/https://robwagner.dev/tortoise-fastapi-setup/" rel="nofollow">Tutorial: Setting up Tortoise ORM with FastAPI</a></li>
+<li><a href="https://github.com/tortoise/aerich">Aerich</a> - Tortoise ORM migrations tools.</li>
+</ul>
+</li>
+<li><a href="https://github.com/tarsil/saffier">Saffier ORM</a> - The only Python ORM you will ever need.</li>
+<li><a href="https://sqlmodel.tiangolo.com/" rel="nofollow">SQLModel</a> - SQLModel (which is powered by Pydantic and SQLAlchemy) is a library for interacting with SQL databases from Python code, with Python objects.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Query Builders</h4><a id="user-content-query-builders" class="anchor" aria-label="Permalink: Query Builders" href="#query-builders"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/CanopyTax/asyncpgsa">asyncpgsa</a> - A wrapper around <a href="https://github.com/MagicStack/asyncpg">asyncpg</a> for use with <a href="https://docs.sqlalchemy.org/en/latest/core/" rel="nofollow">SQLAlchemy Core</a>.</li>
+<li><a href="https://github.com/encode/databases">Databases</a> - Async SQL query builder that works on top of the <a href="https://docs.sqlalchemy.org/en/latest/core/" rel="nofollow">SQLAlchemy Core</a> expression language.</li>
+<li><a href="https://github.com/kayak/pypika">PyPika</a> - A SQL query builder that exposes the full richness of the SQL language.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">ODMs</h4><a id="user-content-odms" class="anchor" aria-label="Permalink: ODMs" href="#odms"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/BeanieODM/beanie">Beanie</a> - Asynchronous Python ODM for MongoDB, based on <a href="https://motor.readthedocs.io/en/stable/" rel="nofollow">Motor</a> and <a href="https://pydantic.dev/docs/" rel="nofollow">Pydantic</a>, which supports data and schema migrations out of the box.</li>
+<li><a href="https://github.com/MongoEngine/mongoengine">MongoEngine</a> - A Document-Object Mapper (think ORM, but for document databases) for working with MongoDB from Python.</li>
+<li><a href="https://motor.readthedocs.io/" rel="nofollow">Motor</a> - Asynchronous Python driver for MongoDB.</li>
+<li><a href="https://art049.github.io/odmantic/" rel="nofollow">ODMantic</a> - AsyncIO MongoDB ODM integrated with <a href="https://pydantic.dev/docs/" rel="nofollow">Pydantic</a>.</li>
+<li><a href="https://github.com/pynamodb/PynamoDB">PynamoDB</a> - A pythonic interface to Amazon's DynamoDB.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Other Tools</h4><a id="user-content-other-tools" class="anchor" aria-label="Permalink: Other Tools" href="#other-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/tiangolo/pydantic-sqlalchemy">Pydantic-SQLAlchemy</a> - Convert SQLAlchemy models to <a href="https://pydantic.dev/docs/" rel="nofollow">Pydantic</a> models.</li>
+<li><a href="https://nf1s.github.io/fastapi-camelcase/" rel="nofollow">FastAPI-CamelCase</a> - CamelCase JSON support for FastAPI utilizing <a href="https://pydantic.dev/docs/" rel="nofollow">Pydantic</a>.
+<ul dir="auto">
+<li><a href="https://medium.com/analytics-vidhya/camel-case-models-with-fast-api-and-pydantic-5a8acb6c0eee" rel="nofollow">CamelCase Models with FastAPI and Pydantic</a> - Accompanying blog post from the author of the extension.</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Dependency Injection</h3><a id="user-content-dependency-injection" class="anchor" aria-label="Permalink: Dependency Injection" href="#dependency-injection"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/modern-python/modern-di">modern-di</a> - Dependency injection framework with IoC container and scopes, with a <a href="https://github.com/modern-python/modern-di-fastapi">FastAPI integration</a>.</li>
+<li><a href="https://github.com/maldoinc/wireup">Wireup</a> - Inject dependencies with zero runtime overhead in FastAPI; Share dependencies across web, cli or other interfaces.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Developer Tools</h3><a id="user-content-developer-tools" class="anchor" aria-label="Permalink: Developer Tools" href="#developer-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/koxudaxi/fastapi-code-generator">FastAPI Code Generator</a> - Create a FastAPI app from an OpenAPI file, enabling schema-driven development.</li>
+<li><a href="https://github.com/dmontagu/fastapi_client">FastAPI Client Generator</a> - Generate a mypy- and IDE-friendly API client from an OpenAPI spec.</li>
+<li><a href="https://github.com/mdconaway/fastapi-cruddy-framework">FastAPI Cruddy Framework</a> - A companion library to FastAPI designed to bring the development productivity of Ruby on Rails, Ember.js or Sails.js to the FastAPI ecosystem.</li>
+<li><a href="https://github.com/fastapi-mvc/fastapi-mvc">FastAPI MVC</a> - Developer productivity tool for making high-quality FastAPI production-ready APIs.</li>
+<li><a href="https://github.com/sunhailin-Leo/fastapi_profiler">FastAPI Profiler</a> - A FastAPI Middleware of joerick/pyinstrument to check your service performance.</li>
+<li><a href="https://github.com/DeanWay/fastapi-versioning">FastAPI Versioning</a> - API versioning.</li>
+<li><a href="https://github.com/Invictify/Jupter-Notebook-REST-API">Jupyter Notebook REST API</a> - Run your Jupyter notebooks as RESTful API endpoints.</li>
+<li><a href="https://github.com/ycd/manage-fastapi">Manage FastAPI</a> - CLI tool for generating and managing FastAPI projects.</li>
+<li><a href="https://github.com/florimondmanca/msgpack-asgi">msgpack-asgi</a> - Automatic <a href="https://msgpack.org/" rel="nofollow">MessagePack</a> content negotiation.</li>
+<li><a href="https://github.com/pypatterns/python-cqrs">python-cqrs</a> - Event-Driven Architecture Framework with CQRS, Transaction Outbox, Saga orchestration, seamless FastAPI/FastStream integration.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Email</h3><a id="user-content-email" class="anchor" aria-label="Permalink: Email" href="#email"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/sabuhish/fastapi-mail">FastAPI Mail</a> - Lightweight mail system for sending emails and attachments (individual and bulk).</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Utils</h3><a id="user-content-utils" class="anchor" aria-label="Permalink: Utils" href="#utils"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/apitally/apitally-py">Apitally</a> - API analytics, monitoring, and request logging for FastAPI.</li>
+<li><a href="https://github.com/snok/asgi-correlation-id">ASGI Correlation ID</a> - Request ID logging middleware.</li>
+<li><a href="https://github.com/chanx-dev/chanx">chanx</a> - Typed WebSocket handlers with Pydantic validation, groups and broadcasting, AsyncAPI 3.0 docs and generated Python and TypeScript clients.</li>
+<li><a href="https://github.com/comeuplater/fastapi_cache">FastAPI Cache</a> - A simple lightweight cache system.</li>
+<li><a href="https://github.com/long2ice/fastapi-cache">FastAPI Cache</a> - A tool to cache FastAPI response and function results, with support for Redis, Memcached, DynamoDB, and in-memory backends.</li>
+<li><a href="https://github.com/mikeckennedy/fastapi-chameleon">FastAPI Chameleon</a> - Adds integration of the Chameleon template language to FastAPI.</li>
+<li><a href="https://github.com/sasha-tkachev/fastapi-cloudevents">FastAPI CloudEvents</a> - <a href="https://cloudevents.io/" rel="nofollow">CloudEvents</a> integration for FastAPI.</li>
+<li><a href="https://github.com/identixone/fastapi_contrib">FastAPI Contrib</a> - Opinionated set of utilities: pagination, auth middleware, permissions, custom exception handlers, MongoDB support, and Opentracing middleware.</li>
+<li><a href="https://github.com/benavlabs/fastcrud">FastAPI FastCRUD</a>) - Robust async CRUD operations and flexible endpoint creation utilities.</li>
+<li><a href="https://github.com/melvinkcx/fastapi-events">FastAPI Events</a> - Asynchronous event dispatching/handling library for FastAPI and Starlette.</li>
+<li><a href="https://github.com/Pytlicek/fastapi-featureflags">FastAPI FeatureFlags</a> - Simple implementation of feature flags for FastAPI.</li>
+<li><a href="https://github.com/JasperSui/fastapi-injectable">FastAPI Injectable</a> - Use FastAPI's dependency injection outside route handlers in CLI tools, background tasks, workers, and more.</li>
+<li><a href="https://github.com/AGeekInside/fastapi-jinja">FastAPI Jinja</a> - Adds integration of the Jinja template language to FastAPI.</li>
+<li><a href="https://github.com/yezz123/fastango">FastAPI Lazy</a> - Lazy package to start your project using FastAPI.</li>
+<li><a href="https://github.com/long2ice/fastapi-limiter">FastAPI Limiter</a> - A request rate limiter for FastAPI.</li>
+<li><a href="https://github.com/danielhasan1/fastapi-listing">FastAPI Listing</a> - A library to design/build listing APIs using component-based architecture, inbuilt query paginator, sorter, django-admin like filters &amp; much more.</li>
+<li><a href="https://github.com/sabuhish/fastapi-mqtt">FastAPI MQTT</a> - An extension for the MQTT protocol.</li>
+<li><a href="https://github.com/wesdu/fastapi-opentracing">FastAPI Opentracing</a> - Opentracing middleware and database tracing support for FastAPI.</li>
+<li><a href="https://github.com/uriyyo/fastapi-pagination">FastAPI Pagination</a> - Pagination for FastAPI.</li>
+<li><a href="https://github.com/madkote/fastapi-plugins">FastAPI Plugins</a> - Redis and Scheduler plugins.</li>
+<li><a href="https://github.com/skallfass/fastapi_serviceutils">FastAPI ServiceUtils</a> - Generator for creating API services.</li>
+<li><a href="https://github.com/jymchng/fastapi-shield">FastAPI Shield</a> - General FastAPI library for writing any generic endpoint decorators capable of lazy dependencies injection.</li>
+<li><a href="https://github.com/pyropy/fastapi-socketio">FastAPI SocketIO</a> - Easy integration for FastAPI and SocketIO.</li>
+<li><a href="https://github.com/fastapiutils/fastapi-utils">FastAPI Utilities</a> - Reusable utilities: class-based views, response inferring router, periodic tasks, timing middleware, SQLAlchemy session, OpenAPI spec simplification.</li>
+<li><a href="https://github.com/svalench/fastapi_viewsets">FastAPI Viewsets</a> - Django REST Framework-inspired ViewSets for FastAPI, enabling class-based CRUD endpoint organization with automatic route registration.</li>
+<li><a href="https://github.com/authorizon/fastapi_websocket_pubsub">FastAPI Websocket Pub/Sub</a> - The classic pub/sub pattern made easily accessible and scalable over the web and across your cloud in realtime.</li>
+<li><a href="https://github.com/authorizon/fastapi_websocket_rpc">FastAPI Websocket RPC</a> - RPC (bidirectional JSON RPC) over Websockets made easy, robust, and production ready.</li>
+<li><a href="https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/instrumentation/opentelemetry-instrumentation-fastapi">OpenTelemetry FastAPI Instrumentation</a> - Library provides automatic and manual instrumentation of FastAPI web frameworks, instrumenting http requests served by applications utilizing the framework.</li>
+<li><a href="https://github.com/BeeMyDesk/prerender-python-starlette">Prerender Python Starlette</a> - Starlette middleware for Prerender.</li>
+<li><a href="https://github.com/trallnag/prometheus-fastapi-instrumentator">Prometheus FastAPI Instrumentator</a> - A configurable and modular Prometheus Instrumentator for your FastAPI application.</li>
+<li><a href="https://github.com/laurents/slowapi">SlowApi</a> - Rate limiter (based on <a href="https://flask-limiter.readthedocs.io" rel="nofollow">Flask-Limiter</a>).</li>
+<li><a href="https://github.com/tomwojcik/starlette-context">Starlette Context</a> - Allows you to store and access the request data anywhere in your project, useful for logging.</li>
+<li><a href="https://github.com/stephenhillier/starlette_exporter">Starlette Exporter</a> - One more prometheus integration for FastAPI and Starlette.</li>
+<li><a href="https://github.com/acidjunk/starlette-opentracing">Starlette OpenTracing</a> - Opentracing support for Starlette and FastAPI.</li>
+<li><a href="https://github.com/perdy/starlette-prometheus">Starlette Prometheus</a> - Prometheus integration for FastAPI and Starlette.</li>
+<li><a href="https://github.com/strawberry-graphql/strawberry">Strawberry GraphQL</a> - Python GraphQL library based on dataclasses.</li>
+<li><a href="https://github.com/KLR-Pattern/pydantic-resolve">Pydantic Resolve</a> -  Turns pydantic class into a powerful composable computing container by introducing resolve and post-process hooks.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Resources</h2><a id="user-content-resources" class="anchor" aria-label="Permalink: Resources" href="#resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Official Resources</h3><a id="user-content-official-resources" class="anchor" aria-label="Permalink: Official Resources" href="#official-resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://fastapi.tiangolo.com/" rel="nofollow">Documentation</a> - Comprehensive documentation.</li>
+<li><a href="https://fastapi.tiangolo.com/tutorial/" rel="nofollow">Tutorial</a> - Official tutorial showing you how to use FastAPI with most of its features, step by step.</li>
+<li><a href="https://github.com/fastapi/fastapi">Source Code</a> - Hosted on GitHub.</li>
+<li><a href="https://discord.com/invite/VQjSZaeJmf" rel="nofollow">Discord</a> - Chat with other FastAPI users.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">External Resources</h3><a id="user-content-external-resources" class="anchor" aria-label="Permalink: External Resources" href="#external-resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://testdriven.io/blog/topics/fastapi/" rel="nofollow">TestDriven.io FastAPI</a> - Multiple FastAPI-specific articles that focus on developing and testing production-ready RESTful APIs, serving up machine learning models, and more.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Podcasts</h3><a id="user-content-podcasts" class="anchor" aria-label="Permalink: Podcasts" href="#podcasts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.pythonpodcast.com/fastapi-web-application-framework-episode-259/" rel="nofollow">Build The Next Generation Of Python Web Applications With FastAPI</a> - In this episode of <a href="https://www.pythonpodcast.com/" rel="nofollow">Podcast Init</a>, the creator of FastAPI, <a href="https://tiangolo.com/" rel="nofollow">Sebastián Ramirez</a>, shares his motivations for building FastAPI and how it works under the hood.</li>
+<li><a href="https://pythonbytes.fm/episodes/show/123/time-to-right-the-py-wrongs?time_in_sec=855" rel="nofollow">FastAPI on PythonBytes</a> - Nice overview of the project.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Articles</h3><a id="user-content-articles" class="anchor" aria-label="Permalink: Articles" href="#articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://medium.com/data-science/fastapi-has-ruined-flask-forever-for-me-73916127da" rel="nofollow">FastAPI has Ruined Flask Forever for Me</a></li>
+<li><a href="https://medium.com/@calebkaiser/why-we-switched-from-flask-to-fastapi-for-production-machine-learning-765aab9b3679" rel="nofollow">Why we switched from Flask to FastAPI for production machine learning</a> - In-depth look at why you may want to move from Flask to FastAPI.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Tutorials</h3><a id="user-content-tutorials" class="anchor" aria-label="Permalink: Tutorials" href="#tutorials"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://stribny.name/posts/fastapi-asyncalchemy/" rel="nofollow">Async SQLAlchemy with FastAPI</a> - Learn how to use SQLAlchemy asynchronously.</li>
+<li><a href="https://medium.com/analytics-vidhya/deploy-machine-learning-models-with-keras-fastapi-redis-and-docker-4940df614ece" rel="nofollow">Deploy Machine Learning Models with Keras, FastAPI, Redis and Docker</a></li>
+<li><a href="https://testdriven.io/blog/fastapi-crud/" rel="nofollow">Developing and Testing an Asynchronous API with FastAPI and Pytest</a> - Develop and test an asynchronous API with FastAPI, Postgres, Pytest, and Docker using Test-Driven Development.</li>
+<li><a href="https://amitness.com/posts/fastapi-vs-flask" rel="nofollow">FastAPI for Flask Users</a> - Learn FastAPI with a side-by-side code comparison to Flask.</li>
+<li><a href="https://www.logiclooptech.dev/fastapi-session-leak-detection-sqlalchemy-long-running/" rel="nofollow">FastAPI Session Leak Detection</a> - Diagnose and fix long-running SQLAlchemy sessions and connection pool exhaustion in production.</li>
+<li><a href="https://camillovisini.com/coding/abstracting-fastapi-services" rel="nofollow">Implementing FastAPI Services – Abstraction and Separation of Concerns</a> - FastAPI application and service structure for a more maintainable codebase.</li>
+<li><a href="https://www.mongodb.com/docs/languages/python/pymongo-driver/current/integrations/fastapi-integration/" rel="nofollow">Introducing FARM Stack - FastAPI, React, and MongoDB</a> - Getting started with a complete FastAPI web application stack.</li>
+<li><a href="https://mergeboard.com/blog/6-multitenancy-fastapi-sqlalchemy-postgresql/" rel="nofollow">Multitenancy with FastAPI, SQLAlchemy and PostgreSQL</a> - Learn how to make FastAPI applications multi-tenant ready.</li>
+<li><a href="https://stribny.name/posts/real-time-data-streaming-using-fastapi-and-websockets/" rel="nofollow">Real-time data streaming using FastAPI and WebSockets</a> - Learn how to stream data from FastAPI directly into a real-time chart.</li>
+<li><a href="https://stribny.name/posts/fastapi-production/" rel="nofollow">Running FastAPI applications in production</a> - Use Gunicorn with systemd for production deployments.</li>
+<li><a href="https://medium.com/@8B_EC/tutorial-serving-machine-learning-models-with-fastapi-in-python-c1a27319c459" rel="nofollow">Serving Machine Learning Models with FastAPI in Python</a> - Use FastAPI to quickly and easily deploy and serve machine learning models in Python as a RESTful API.</li>
+<li><a href="https://stribny.name/posts/fastapi-video/" rel="nofollow">Streaming video with FastAPI</a> - Learn how to serve video streams.</li>
+<li><a href="https://testdriven.io/blog/fastapi-hypothesis/" rel="nofollow">Using Hypothesis and Schemathesis to Test FastAPI</a> - Apply property-based testing to FastAPI.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Talks</h3><a id="user-content-talks" class="anchor" aria-label="Permalink: Talks" href="#talks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/watch?v=z9K5pwb0rt8" rel="nofollow">PyConBY 2020: Serve ML models easily with FastAPI</a> - From the talk by Sebastian Ramirez you will learn how to easily build a production-ready web (JSON) API for your ML models with FastAPI, including best practices by default.</li>
+<li><a href="https://www.youtube.com/watch?v=3DLwPcrE5mA" rel="nofollow">PyCon UK 2019: FastAPI from the ground up</a> - This talk shows how to build a simple REST API for a database from the ground up using FastAPI.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Videos</h3><a id="user-content-videos" class="anchor" aria-label="Permalink: Videos" href="#videos"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/watch?v=5GorMC2lPpk" rel="nofollow">Building a Stock Screener with FastAPI</a> - A you build a web-based stock screener with FastAPI, you'll be introduced to many of FastAPI's features, including Pydantic models, dependency injection, background tasks, and SQLAlchemy integration.</li>
+<li><a href="https://www.youtube.com/watch?v=Pe66M8mn-wA" rel="nofollow">Building Web APIs Using FastAPI</a> - Use FastAPI to build a web application programming interface (RESTful API).</li>
+<li><a href="https://www.youtube.com/watch?v=PUhio8CprhI&amp;list=PL5gdMNl42qynpY-o43Jk3evfxEKSts3HS" rel="nofollow">FastAPI - A Web Framework for Python</a> - See how to do numeric validations with FastAPI.</li>
+<li><a href="https://www.youtube.com/watch?v=9YBAOYQOzWs" rel="nofollow">FastAPI vs. Django vs. Flask</a> - Which framework is best for Python in 2020? Which uses async/await the best? Which is the fastest?</li>
+<li><a href="https://www.youtube.com/watch?v=mkDxuRvKUL8" rel="nofollow">Serving Machine Learning Models As API with FastAPI</a> - Build a machine learning API with FastAPI.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Courses</h3><a id="user-content-courses" class="anchor" aria-label="Permalink: Courses" href="#courses"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://testdriven.io/courses/tdd-fastapi/" rel="nofollow">Test-Driven Development with FastAPI and Docker</a> - Learn how to build, test, and deploy a text summarization microservice with Python, FastAPI, and Docker.</li>
+<li><a href="https://training.talkpython.fm/courses/modern-fastapi-apis" rel="nofollow">Modern APIs with FastAPI and Python</a> - A course designed to get you creating new APIs running in the cloud with FastAPI quickly.</li>
+<li><a href="https://training.talkpython.fm/courses/full-html-web-applications-with-fastapi" rel="nofollow">Full Web Apps with FastAPI Course</a> - You'll learn to build full web apps with FastAPI, equivalent to what you can do with Flask or Django.</li>
+<li><a href="https://testdriven.io/courses/fastapi-celery/" rel="nofollow">The Definitive Guide to Celery and FastAPI</a> - Learn how to add Celery to a FastAPI application to provide asynchronous task processing.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Best Practices</h3><a id="user-content-best-practices" class="anchor" aria-label="Permalink: Best Practices" href="#best-practices"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/zhanymkanov/fastapi-best-practices">FastAPI Best Practices</a> - Collection of best practices in a GitHub repo.</li>
+<li><a href="https://github.com/faststream-community/fastapi-dishka-faststream">FastAPI-Dishka-FastStream</a> - Combines FastAPI, dishka, faststream, sqlalchemy, pydantic.</li>
+<li><a href="https://github.com/ivan-borovets/fastapi-clean-example">FastAPI Clean Example</a> - Clean Architecture backend example built with FastAPI.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Hosting</h2><a id="user-content-hosting" class="anchor" aria-label="Permalink: Hosting" href="#hosting"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">PaaS</h3><a id="user-content-paas" class="anchor" aria-label="Permalink: PaaS" href="#paas"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">(Platforms-as-a-Service)</p>
+<ul dir="auto">
+<li><a href="https://aws.amazon.com/elasticbeanstalk/" rel="nofollow">AWS Elastic Beanstalk</a></li>
+<li><a href="https://fly.io" rel="nofollow">Fly</a> (<a href="https://fly.io/docs/python/frameworks/fastapi/" rel="nofollow">tutorial</a>, <a href="https://github.com/fly-apps/hello-fastapi">Deploy from a Git repo</a>)</li>
+<li><a href="https://cloud.google.com/appengine" rel="nofollow">Google App Engine</a></li>
+<li><a href="https://www.heroku.com/" rel="nofollow">Heroku</a> (<a href="https://tutlinks.com/create-and-deploy-fastapi-app-to-heroku/" rel="nofollow">Step-by-step tutorial</a>, <a href="https://testdriven.io/blog/fastapi-machine-learning/" rel="nofollow">ML model on Heroku tutorial</a>)</li>
+<li><a href="https://azure.microsoft.com/en-us/products/app-service/" rel="nofollow">Microsoft Azure App Service</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">IaaS</h3><a id="user-content-iaas" class="anchor" aria-label="Permalink: IaaS" href="#iaas"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">(Infrastructure-as-a-Service)</p>
+<ul dir="auto">
+<li><a href="https://aws.amazon.com/ec2/" rel="nofollow">AWS EC2</a></li>
+<li><a href="https://cloud.google.com/compute" rel="nofollow">Google Compute Engine</a></li>
+<li><a href="https://www.digitalocean.com/" rel="nofollow">Digital Ocean</a></li>
+<li><a href="https://www.linode.com/" rel="nofollow">Linode</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Serverless</h3><a id="user-content-serverless" class="anchor" aria-label="Permalink: Serverless" href="#serverless"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Frameworks:</p>
+<ul dir="auto">
+<li><a href="https://github.com/aws/chalice">Chalice</a></li>
+<li><a href="https://mangum.io/" rel="nofollow">Mangum</a> - Adapter for running ASGI applications with AWS Lambda and API Gateway.</li>
+<li><a href="https://vercel.com/" rel="nofollow">Vercel</a> - (formerly Zeit) (<a href="https://github.com/Snailedlt/Markdown-Videos">example</a>).</li>
+</ul>
+<p dir="auto">Compute:</p>
+<ul dir="auto">
+<li><a href="https://aws.amazon.com/lambda/" rel="nofollow">AWS Lambda</a> (<a href="https://github.com/iwpnd/fastapi-aws-lambda-example">example</a>)</li>
+<li><a href="https://cloud.google.com/functions" rel="nofollow">Google Cloud Functions</a></li>
+<li><a href="https://azure.microsoft.com/en-us/products/functions/" rel="nofollow">Azure Functions</a></li>
+<li><a href="https://cloud.google.com/run" rel="nofollow">Google Cloud Run</a> (<a href="https://github.com/anthonycorletti/cloudrun-fastapi">example</a>)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Projects</h2><a id="user-content-projects" class="anchor" aria-label="Permalink: Projects" href="#projects"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Boilerplate</h3><a id="user-content-boilerplate" class="anchor" aria-label="Permalink: Boilerplate" href="#boilerplate"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/fastapi/full-stack-fastapi-template">Full Stack FastAPI and PostgreSQL - Base Project Generator</a> - Full Stack FastAPI Template
+, which includes FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS, and more (developed by the creator of FastAPI, <a href="https://github.com/tiangolo">Sebastián Ramírez</a>).</li>
+<li><a href="https://github.com/prostomarkeloff/fastapi-tortoise">FastAPI and Tortoise ORM</a> - Powerful but simple template for web APIs w/ FastAPI (as web framework) and Tortoise-ORM (for working via database without headache).</li>
+<li><a href="https://github.com/modern-python/fastapi-sqlalchemy-template">FastAPI + SQLAlchemy 2 + PostgreSQL Template</a> - Dockerized starter with dependency injection (modern-di), Alembic migrations, and a justfile workflow.</li>
+<li><a href="https://github.com/eightBEC/fastapi-ml-skeleton">FastAPI Model Server Skeleton</a> - Skeleton app to serve machine learning models production-ready.</li>
+<li><a href="https://github.com/microsoft/cookiecutter-spacy-fastapi">cookiecutter-spacy-fastapi</a> - Quick deployments of spaCy models with FastAPI.</li>
+<li><a href="https://github.com/arthurhenrique/cookiecutter-fastapi">cookiecutter-fastapi</a> - Cookiecutter template for FastAPI projects using: Machine Learning, Poetry, Azure Pipelines and pytest.</li>
+<li><a href="https://github.com/openapi-generators/openapi-python-client">openapi-python-client</a> - Generate modern FastAPI Python clients (via FastAPI) from OpenAPI.</li>
+<li><a href="https://github.com/vutran1710/YeomanPywork">Pywork</a> - <a href="https://yeoman.io/" rel="nofollow">Yeoman</a> generator to scaffold a FastAPI app.</li>
+<li><a href="https://github.com/leosussan/fastapi-gino-arq-uvicorn">fastapi-gino-arq-uvicorn</a> - Template for a high-performance async REST API, in Python. FastAPI + GINO + Arq + Uvicorn (w/ Redis and PostgreSQL).</li>
+<li><a href="https://github.com/Buuntu/fastapi-react">FastAPI and React Template</a> - Full stack cookiecutter boilerplate using FastAPI, TypeScript, Docker, PostgreSQL, and React.</li>
+<li><a href="https://github.com/rednafi/fastapi-nano">FastAPI Nano</a> - Simple FastAPI template with factory pattern architecture.</li>
+<li><a href="https://github.com/s3rius/FastAPI-template">FastAPI template</a> - Flexible, lightweight FastAPI project generator. It includes support for SQLAlchemy, multiple databases, CI/CD, Docker, and Kubernetes.</li>
+<li><a href="https://github.com/anthonycorletti/cloudrun-fastapi">FastAPI on Google Cloud Run</a> - Boilerplate for API building with FastAPI, SQLModel, and Google Cloud Run.</li>
+<li><a href="https://github.com/anthonycorletti/firestore-fastapi">FastAPI with Firestore</a> - Boilerplate for API building with FastAPI and Google Cloud Firestore.</li>
+<li><a href="https://github.com/vargasjona/fastapi-alembic-sqlmodel-async">fastapi-alembic-sqlmodel-async</a> - This is a project template which uses FastAPI, Alembic, and async SQLModel as ORM.</li>
+<li><a href="https://github.com/mirzadelic/fastapi-starter-project">fastapi-starter-project</a> - A project template which uses FastAPI, SQLModel, Alembic, Pytest, Docker, GitHub Actions CI.</li>
+<li><a href="https://github.com/mongodb-labs/full-stack-fastapi-mongodb">Full Stack FastAPI and MongoDB - Base Project Generator</a> - Full stack, modern web application generator, which includes FastAPI, MongoDB, Docker, Celery, React frontend, automatic HTTPS and more.</li>
+<li><a href="https://github.com/max-pfeiffer/uvicorn-poetry-fastapi-project-template">Uvicorn Poetry FastAPI Project Template</a> - Cookiecutter project template for starting a FastAPI application. Runs in a Docker container with Uvicorn ASGI server on Kubernetes. Supports AMD64 and ARM64 CPU architectures.</li>
+<li><a href="https://github.com/Mr-DooSun/fastapi-agent-blueprint">FastAPI Agent Blueprint</a> - DDD layered template where generic base classes give async CRUD with no boilerplate, domains self-register on discovery, and pre-commit hooks block cross-layer imports at commit time.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Docker Images</h3><a id="user-content-docker-images" class="anchor" aria-label="Permalink: Docker Images" href="#docker-images"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/br3ndonland/inboard">inboard</a> - Docker images to power your FastAPI apps and help you ship faster.</li>
+<li><a href="https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker">uvicorn-gunicorn-fastapi-docker</a> - Docker image with Uvicorn managed by Gunicorn for high-performance FastAPI web applications in Python 3.7 and 3.6 with performance auto-tuning.</li>
+<li><a href="https://github.com/max-pfeiffer/uvicorn-gunicorn-poetry">uvicorn-gunicorn-poetry</a> - Docker image with Gunicorn using Uvicorn workers for running Python web applications. Uses Poetry for managing dependencies and setting up a virtual environment. Supports AMD64 and ARM64 CPU architectures.</li>
+<li><a href="https://github.com/max-pfeiffer/uvicorn-poetry">uvicorn-poetry</a> - Docker image with Uvicorn ASGI server for running Python web applications on Kubernetes. Uses Poetry for managing dependencies and setting up a virtual environment. Supports AMD64 and ARM64 CPU architectures.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Open Source Projects</h3><a id="user-content-open-source-projects" class="anchor" aria-label="Permalink: Open Source Projects" href="#open-source-projects"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/anthonycorletti/astrobase">Astrobase</a> - Simple, fast, and secure deployments anywhere.</li>
+<li><a href="https://github.com/Kludex/awesome-fastapi-projects">Awesome FastAPI Projects</a> - Organized list of projects that use FastAPI.</li>
+<li><a href="https://github.com/bitcart/bitcart">Bitcart</a> - Platform for merchants, users and developers which offers easy setup and use.</li>
+<li><a href="https://github.com/bali-framework/bali">Bali</a> - Simplify Cloud Native Microservices development base on FastAPI and gRPC.</li>
+<li><a href="https://github.com/pietrobassi/bunnybook">Bunnybook</a> - A tiny social network built with FastAPI, React+RxJs, Neo4j, PostgreSQL, and Redis.</li>
+<li><a href="https://github.com/egbakou/coronavirus-tg-api">Coronavirus-tg-api</a> - API for tracking the global coronavirus (COVID-19, SARS-CoV-2) outbreak.</li>
+<li><a href="https://github.com/Netflix/dispatch">Dispatch</a> - Manage security incidents.</li>
+<li>FastAPI CRUD Example:
+<ul dir="auto">
+<li><a href="https://github.com/testdrivenio/fastapi-crud-async">Async flavor</a></li>
+<li><a href="https://github.com/testdrivenio/fastapi-crud-sync">Sync Flavor</a></li>
+</ul>
+</li>
+<li><a href="https://github.com/Blueswen/fastapi-observability">FastAPI with Observability</a> - Observe FastAPI app with three pillars of observability: Traces (Tempo), Metrics (Prometheus), Logs (Loki) on Grafana through OpenTelemetry and OpenMetrics.</li>
+<li><a href="https://github.com/kthwaite/fastapi-websocket-broadcast">FastAPI Websocket Broadcast</a> - Websocket 'broadcast' demo.</li>
+<li><a href="https://github.com/GregaVrbancic/fastapi-celery">FastAPI with Celery, RabbitMQ, and Redis</a> - Minimal example utilizing FastAPI and Celery with RabbitMQ for task queue, Redis for Celery backend, and Flower for monitoring the Celery tasks.</li>
+<li><a href="https://github.com/koldakov/futuramaapi">FuturamaAPI</a> - A REST and GraphQL playground built with best practices, providing WebSockets, SSE, callbacks, secret messages, and more.</li>
+<li><a href="https://github.com/yezz123/JeffQL/">JeffQL</a> - Simple authentication and login API using GraphQL and JWT.</li>
+<li><a href="https://github.com/smagafurov/fastapi-jsonrpc">JSON-RPC Server</a> - JSON-RPC server based on FastAPI.</li>
+<li><a href="https://github.com/rclement/mailer">Mailer</a> - Dead-simple mailer micro-service for static websites.</li>
+<li><a href="https://github.com/Snailedlt/Markdown-Videos">Markdown-Videos</a> - API for generating thumbnails to embed into your markdown content.</li>
+<li><a href="https://github.com/harshitsinghai77/nemo-backend">Nemo</a> - Be productive with Nemo.</li>
+<li><a href="https://github.com/authorizon/opal">OPAL (Open Policy Administration Layer)</a> - Real-time authorization updates on top of Open-Policy; built with FastAPI, Typer, and FastAPI WebSocket pub/sub.</li>
+<li><a href="https://github.com/owasp-sbot/OSBot-Fast-API">OSBot-Fast-API</a> - Type-safe FastAPI wrapper that provides middleware, HTTP event tracking, AWS Lambda integration, test utilities, and auto-conversion between Type_Safe, Pydantic, and dataclasses.</li>
+<li><a href="https://github.com/polarsource/polar">Polar</a> - A funding and monetization platform for developers, built with FastAPI, SQLAlchemy, Alembic, and Arq.</li>
+<li><a href="https://github.com/markqiu/fastapi-mongodb-realworld-example-app">RealWorld Example App - mongo</a></li>
+<li><a href="https://github.com/nsidnev/fastapi-realworld-example-app">RealWorld Example App - postgres</a></li>
+<li><a href="https://github.com/leonh/redis-streams-fastapi-chat">redis-streams-fastapi-chat</a> - A simple Redis Streams backed chat app using Websockets, Asyncio and FastAPI/Starlette.</li>
+<li><a href="https://github.com/ljvmiranda921/sprites-as-a-service">Sprites as a service</a> - Generate your personal 8-bit avatars using Cellular Automata.</li>
+<li><a href="https://github.com/uhavin/slackers">Slackers</a> - Slack webhooks API.</li>
+<li><a href="https://github.com/cs01/termpair">TermPair</a> - View and control terminals from your browser with end-to-end encryption.</li>
+<li><a href="https://github.com/ycd/universities">Universities</a> - API service for obtaining information about +9600 universities worldwide.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Sponsors</h2><a id="user-content-sponsors" class="anchor" aria-label="Permalink: Sponsors" href="#sponsors"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Please support this open source project by checking out our sponsors:</p>
+<p dir="auto"><a href="https://testdriven.io/courses/tdd-fastapi/?ref=awesome-fastapi" title="Learn to build high-quality web apps with best practices" rel="nofollow"><img src="images/testdriven.svg" style="max-width: 100%;"></a></p>
+</article></div>

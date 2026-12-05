@@ -1,271 +1,170 @@
-<!DOCTYPE html>
-<html lang="en-US">
-  <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChromeDevTools/awesome-chrome-devtools</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
 
-<!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Awesome Chrome DevTools | Awesome Lists with GitHub stars</title>
-<meta name="generator" content="Jekyll v3.10.0">
-<meta property="og:title" content="Awesome Chrome DevTools">
-<meta property="og:locale" content="en_US">
-<link rel="canonical" href="https://awesome.imyz.dev/lists/ChromeDevTools-awesome-chrome-devtools.html">
-<meta property="og:url" content="https://awesome.imyz.dev/lists/ChromeDevTools-awesome-chrome-devtools.html">
-<meta property="og:site_name" content="Awesome Lists with GitHub stars">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Awesome Chrome DevTools">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","headline":"Awesome Chrome DevTools","url":"https://awesome.imyz.dev/lists/ChromeDevTools-awesome-chrome-devtools.html"}</script>
-<!-- End Jekyll SEO tag -->
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
-    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
-
-<!-- Setup Google Analytics -->
-
-
-
-<!-- You can set your favicon here -->
-<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
-
-<!-- end custom head snippets -->
-
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      
-      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
-      
-
-      <h1 id="awesome-chrome-devtools-">Awesome Chrome DevTools <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer"></a>
-</h1>
-
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+<div id="readme" class="md" data-path="readme.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto"><a id="awesome-chrome-devtools-" class="anchor" aria-label="Permalink: Awesome Chrome DevTools " href="#awesome-chrome-devtools-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Awesome Chrome DevTools <a href="https://awesome.re" rel="nofollow"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1></div>
 <blockquote>
-  <p>Awesome tooling and resources in the Chrome DevTools ecosystem</p>
+<p dir="auto">Awesome tooling and resources in the Chrome DevTools ecosystem</p>
 </blockquote>
-
-<p>Tools, protocol drivers, trace viewers, and standalone frontends built around Chrome DevTools and the Chrome DevTools Protocol (CDP). Following the <a href="https://github.com/sindresorhus/awesome/blob/main/awesome.md">Awesome Manifesto <img src="https://img.shields.io/github/stars/sindresorhus/awesome" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sindresorhus/awesome" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, we keep this list focused on what’s genuinely useful rather than indexing everything in the space.</p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#learning">Learning</a></li>
-  <li><a href="#tracing--profiling">Tracing &amp; Profiling</a></li>
-  <li><a href="#chrome-devtools-protocol">Chrome DevTools Protocol</a></li>
-  <li><a href="#using-devtools-frontend-with-other-platforms">Using DevTools frontend with other platforms</a></li>
-  <li><a href="#devtools-extensions">DevTools Extensions</a></li>
-  <li><a href="#alumni">Alumni</a></li>
+<p dir="auto">Tools, protocol drivers, trace viewers, and standalone frontends built around Chrome DevTools and the Chrome DevTools Protocol (CDP). Following the <a href="https://github.com/sindresorhus/awesome/blob/main/awesome.md">Awesome Manifesto <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sindresorhus/awesome"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sindresorhus/awesome"></a>, we keep this list focused on what's genuinely useful rather than indexing everything in the space.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Contents</h2></div>
+<ul dir="auto">
+<li><a href="#learning">Learning</a></li>
+<li><a href="#tracing--profiling">Tracing &amp; Profiling</a></li>
+<li><a href="#chrome-devtools-protocol">Chrome DevTools Protocol</a></li>
+<li><a href="#using-devtools-frontend-with-other-platforms">Using DevTools frontend with other platforms</a></li>
+<li><a href="#devtools-extensions">DevTools Extensions</a></li>
+<li><a href="#alumni">Alumni</a></li>
 </ul>
-
 <hr>
-
-<h2 id="learning">Learning</h2>
-<ul>
-  <li>
-<a href="https://umaar.com/dev-tips/">Dev Tips</a> - Large collection of tips as animated gifs.</li>
-  <li>
-<a href="https://devtoolstips.org/">DevTools Tips</a> - Collection of illustrated tips as mini tutorials.</li>
-  <li>
-<a href="https://codepo8.github.io/web-cheatcodes/">Web cheatcodes</a> - Browser developer tools for non-developers.</li>
-  <li>
-<a href="https://codepo8.github.io/dearconsole">Dear Console</a> - A collection of snippets to use in the browser console.</li>
-  <li>
-<a href="https://github.com/sparkyrider/chrome-secret-menus">Chrome Secret Menus <img src="https://img.shields.io/github/stars/sparkyrider/chrome-secret-menus" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sparkyrider/chrome-secret-menus" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Guide to Chrome’s internal <code class="language-plaintext highlighter-rouge">chrome://</code> pages and diagnostic tools.</li>
-  <li>
-<a href="https://github.com/lala-hakobyan/front-end-debugging-handbook">Front-end Debugging Tools Handbook <img src="https://img.shields.io/github/stars/lala-hakobyan/front-end-debugging-handbook" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/lala-hakobyan/front-end-debugging-handbook" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Practical guide to front-end debugging across DevTools, framework extensions, and IDEs.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="learning" class="anchor" aria-label="Permalink: Learning" href="#learning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Learning</h2></div>
+<ul dir="auto">
+<li><a href="https://umaar.com/dev-tips/" rel="nofollow">Dev Tips</a> - Large collection of tips as animated gifs.</li>
+<li><a href="https://devtoolstips.org/" rel="nofollow">DevTools Tips</a> - Collection of illustrated tips as mini tutorials.</li>
+<li><a href="https://codepo8.github.io/web-cheatcodes/" rel="nofollow">Web cheatcodes</a> - Browser developer tools for non-developers.</li>
+<li><a href="https://codepo8.github.io/dearconsole" rel="nofollow">Dear Console</a> - A collection of snippets to use in the browser console.</li>
+<li><a href="https://github.com/sparkyrider/chrome-secret-menus">Chrome Secret Menus <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sparkyrider/chrome-secret-menus"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sparkyrider/chrome-secret-menus"></a> - Guide to Chrome's internal <code>chrome://</code> pages and diagnostic tools.</li>
+<li><a href="https://github.com/lala-hakobyan/front-end-debugging-handbook">Front-end Debugging Tools Handbook <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/lala-hakobyan/front-end-debugging-handbook"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/lala-hakobyan/front-end-debugging-handbook"></a> - Practical guide to front-end debugging across DevTools, framework extensions, and IDEs.</li>
 </ul>
-
 <hr>
-
-<h2 id="tracing--profiling">Tracing &amp; Profiling</h2>
-
-<p>DevTools Performance traces and V8 <code class="language-plaintext highlighter-rouge">.cpuprofile</code> logs are plain JSON under the hood, and a few standalone viewers do great things with them:</p>
-
-<ul>
-  <li>
-<a href="https://trace.cafe/">trace.cafe</a> - Share and view web performance traces directly in the DevTools Performance panel (<a href="https://github.com/paulirish/trace.cafe">source <img src="https://img.shields.io/github/stars/paulirish/trace.cafe" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/paulirish/trace.cafe" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>).</li>
-  <li>
-<a href="https://github.com/jlfwong/speedscope">speedscope <img src="https://img.shields.io/github/stars/jlfwong/speedscope" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jlfwong/speedscope" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Fast, interactive flamegraph viewer that imports Chrome <code class="language-plaintext highlighter-rouge">.cpuprofile</code> and timeline traces.</li>
-  <li>
-<a href="https://github.com/discoveryjs/cpupro">cpupro <img src="https://img.shields.io/github/stars/discoveryjs/cpupro" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/discoveryjs/cpupro" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Deep V8/Chrome <code class="language-plaintext highlighter-rouge">.cpuprofile</code> analyzer with flamegraphs, call trees, and hot-spot diagnostics.</li>
-  <li>
-<a href="https://github.com/google/perfetto">Perfetto <img src="https://img.shields.io/github/stars/google/perfetto" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/google/perfetto" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - System profiling and trace analysis suite (<a href="https://ui.perfetto.dev/">ui.perfetto.dev</a>) with Chromium trace support and SQL trace querying.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="tracing--profiling" class="anchor" aria-label="Permalink: Tracing &amp; Profiling" href="#tracing--profiling"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Tracing &amp; Profiling</h2></div>
+<p dir="auto">DevTools Performance traces and V8 <code>.cpuprofile</code> logs are plain JSON under the hood, and a few standalone viewers do great things with them:</p>
+<ul dir="auto">
+<li><a href="https://trace.cafe/" rel="nofollow">trace.cafe</a> - Share and view web performance traces directly in the DevTools Performance panel (<a href="https://github.com/paulirish/trace.cafe">source <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/paulirish/trace.cafe"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/paulirish/trace.cafe"></a>).</li>
+<li><a href="https://github.com/jlfwong/speedscope">speedscope <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jlfwong/speedscope"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jlfwong/speedscope"></a> - Fast, interactive flamegraph viewer that imports Chrome <code>.cpuprofile</code> and timeline traces.</li>
+<li><a href="https://github.com/discoveryjs/cpupro">cpupro <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/discoveryjs/cpupro"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/discoveryjs/cpupro"></a> - Deep V8/Chrome <code>.cpuprofile</code> analyzer with flamegraphs, call trees, and hot-spot diagnostics.</li>
+<li><a href="https://github.com/google/perfetto">Perfetto <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/google/perfetto"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/google/perfetto"></a> - System profiling and trace analysis suite (<a href="https://ui.perfetto.dev/" rel="nofollow">ui.perfetto.dev</a>) with Chromium trace support and SQL trace querying.</li>
 </ul>
-
 <hr>
-
-<h2 id="chrome-devtools-protocol">Chrome DevTools Protocol</h2>
-
-<p>Pro-tip: flip on Chrome’s built-in <a href="https://developer.chrome.com/docs/devtools/protocol-monitor">Protocol Monitor</a> (<code class="language-plaintext highlighter-rouge">More tools &gt; Protocol monitor</code>) to watch live CDP traffic and fire off raw commands right in the browser.</p>
-
-<ul>
-  <li>
-<a href="https://github.com/chromedevtools/devtools-protocol">ChromeDevTools/devtools-protocol <img src="https://img.shields.io/github/stars/chromedevtools/devtools-protocol" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/chromedevtools/devtools-protocol" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <strong>Canonical location of the protocol JSON</strong>, TypeScript types, and issue tracker for protocol bugs.</li>
-  <li>
-<a href="https://chromedevtools.github.io/devtools-protocol/">DevTools Protocol API Docs</a> - Browsable UI for exploring the protocol’s domains, methods, and events.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="chrome-devtools-protocol" class="anchor" aria-label="Permalink: Chrome DevTools Protocol" href="#chrome-devtools-protocol"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Chrome DevTools Protocol</h2></div>
+<p dir="auto">Pro-tip: flip on Chrome's built-in <a href="https://developer.chrome.com/docs/devtools/protocol-monitor" rel="nofollow">Protocol Monitor</a> (<code>More tools &gt; Protocol monitor</code>) to watch live CDP traffic and fire off raw commands right in the browser.</p>
+<ul dir="auto">
+<li><a href="https://github.com/chromedevtools/devtools-protocol">ChromeDevTools/devtools-protocol <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/chromedevtools/devtools-protocol"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/chromedevtools/devtools-protocol"></a> - <strong>Canonical location of the protocol JSON</strong>, TypeScript types, and issue tracker for protocol bugs.</li>
+<li><a href="https://chromedevtools.github.io/devtools-protocol/" rel="nofollow">DevTools Protocol API Docs</a> - Browsable UI for exploring the protocol's domains, methods, and events.</li>
 </ul>
-
-<h3 id="developing-with-the-protocol">Developing with the protocol</h3>
-<ul>
-  <li>
-<a href="https://github.com/cyrus-and/chrome-remote-interface/wiki">chrome-remote-interface Wiki <img src="https://img.shields.io/github/stars/cyrus-and/chrome-remote-interface" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cyrus-and/chrome-remote-interface" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Handy recipes for common raw-CDP tasks.</li>
-  <li>
-<a href="https://github.com/wendigo/chrome-protocol-proxy">Chrome Protocol Proxy <img src="https://img.shields.io/github/stars/wendigo/chrome-protocol-proxy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/wendigo/chrome-protocol-proxy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Proxy for inspecting and debugging CDP client traffic.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="developing-with-the-protocol" class="anchor" aria-label="Permalink: Developing with the protocol" href="#developing-with-the-protocol"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Developing with the protocol</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/cyrus-and/chrome-remote-interface/wiki">chrome-remote-interface Wiki <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cyrus-and/chrome-remote-interface"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cyrus-and/chrome-remote-interface"></a> - Handy recipes for common raw-CDP tasks.</li>
+<li><a href="https://github.com/wendigo/chrome-protocol-proxy">Chrome Protocol Proxy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/wendigo/chrome-protocol-proxy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/wendigo/chrome-protocol-proxy"></a> - Proxy for inspecting and debugging CDP client traffic.</li>
 </ul>
-
-<h3 id="the-big-two-automation-libraries">The big two automation libraries</h3>
-<ul>
-  <li>
-<a href="https://github.com/puppeteer/puppeteer">Puppeteer <img src="https://img.shields.io/github/stars/puppeteer/puppeteer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/puppeteer/puppeteer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-level Node.js API for controlling Chrome over CDP and WebDriver BiDi. See also <a href="https://github.com/transitive-bullshit/awesome-puppeteer">awesome-puppeteer <img src="https://img.shields.io/github/stars/transitive-bullshit/awesome-puppeteer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/transitive-bullshit/awesome-puppeteer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/microsoft/playwright">Playwright <img src="https://img.shields.io/github/stars/microsoft/playwright" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/microsoft/playwright" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Cross-browser automation for Chromium, Firefox, and WebKit across Node.js, Python, .NET, and Java. See also <a href="https://github.com/mxschmitt/awesome-playwright">awesome-playwright <img src="https://img.shields.io/github/stars/mxschmitt/awesome-playwright" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mxschmitt/awesome-playwright" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="the-big-two-automation-libraries" class="anchor" aria-label="Permalink: The big two automation libraries" href="#the-big-two-automation-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>The big two automation libraries</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/puppeteer/puppeteer">Puppeteer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/puppeteer/puppeteer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/puppeteer/puppeteer"></a> - High-level Node.js API for controlling Chrome over CDP and WebDriver BiDi. See also <a href="https://github.com/transitive-bullshit/awesome-puppeteer">awesome-puppeteer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/transitive-bullshit/awesome-puppeteer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/transitive-bullshit/awesome-puppeteer"></a>.</li>
+<li><a href="https://github.com/microsoft/playwright">Playwright <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/microsoft/playwright"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/microsoft/playwright"></a> - Cross-browser automation for Chromium, Firefox, and WebKit across Node.js, Python, .NET, and Java. See also <a href="https://github.com/mxschmitt/awesome-playwright">awesome-playwright <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mxschmitt/awesome-playwright"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mxschmitt/awesome-playwright"></a>.</li>
 </ul>
-
-<h3 id="libraries-for-driving-the-protocol-or-a-layer-above">Libraries for driving the protocol (or a layer above)</h3>
-
-<ul>
-  <li>JavaScript/Node.js: <a href="https://github.com/cyrus-and/chrome-remote-interface">chrome-remote-interface <img src="https://img.shields.io/github/stars/cyrus-and/chrome-remote-interface" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cyrus-and/chrome-remote-interface" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Low-level CDP client</li>
-  <li>Rust: <a href="https://github.com/mattsse/chromiumoxide">chromiumoxide <img src="https://img.shields.io/github/stars/mattsse/chromiumoxide" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mattsse/chromiumoxide" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Async/tokio library with generated types</li>
-  <li>Rust: <a href="https://github.com/rust-headless-chrome/rust-headless-chrome">Rust Headless Chrome <img src="https://img.shields.io/github/stars/rust-headless-chrome/rust-headless-chrome" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/rust-headless-chrome/rust-headless-chrome" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-level headless Chrome client</li>
-  <li>Java: <a href="https://github.com/kklisura/chrome-devtools-java-client">chrome-devtools-java-client <img src="https://img.shields.io/github/stars/kklisura/chrome-devtools-java-client" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/kklisura/chrome-devtools-java-client" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Low-level protocol client</li>
-  <li>Java: <a href="https://github.com/fanyong920/jvppeteer">jvppeteer <img src="https://img.shields.io/github/stars/fanyong920/jvppeteer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/fanyong920/jvppeteer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Headless Chrome for Java</li>
-  <li>Python: <a href="https://github.com/cdpdriver/zendriver">Zendriver <img src="https://img.shields.io/github/stars/cdpdriver/zendriver" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cdpdriver/zendriver" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Async CDP browser automation</li>
-  <li>Python: <a href="https://github.com/hyperiongray/python-chrome-devtools-protocol">PyCDP <img src="https://img.shields.io/github/stars/hyperiongray/python-chrome-devtools-protocol" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hyperiongray/python-chrome-devtools-protocol" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Sans-IO wrappers (see also <a href="https://github.com/hyperiongray/trio-chrome-devtools-protocol">Trio driver <img src="https://img.shields.io/github/stars/hyperiongray/trio-chrome-devtools-protocol" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hyperiongray/trio-chrome-devtools-protocol" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>)</li>
-  <li>Python: <a href="https://github.com/fake-name/ChromeController">ChromeController <img src="https://img.shields.io/github/stars/fake-name/ChromeController" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/fake-name/ChromeController" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-level browser mgmt</li>
-  <li>Go: <a href="https://github.com/chromedp/chromedp">chromedp <img src="https://img.shields.io/github/stars/chromedp/chromedp" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/chromedp/chromedp" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-level actions and tasks</li>
-  <li>Go: <a href="https://github.com/go-rod/rod">Rod <img src="https://img.shields.io/github/stars/go-rod/rod" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/go-rod/rod" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-level automation and scraping</li>
-  <li>Go: <a href="https://github.com/mafredri/cdp">cdp <img src="https://img.shields.io/github/stars/mafredri/cdp" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mafredri/cdp" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Type-safe bindings for CDP</li>
-  <li>C#/.NET: <a href="https://github.com/hardkoded/puppeteer-sharp">Puppeteer Sharp <img src="https://img.shields.io/github/stars/hardkoded/puppeteer-sharp" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hardkoded/puppeteer-sharp" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Puppeteer port</li>
-  <li>C#/.NET: <a href="https://github.com/seclerp/dotnet-chrome-protocol">dotnet-chrome-protocol <img src="https://img.shields.io/github/stars/seclerp/dotnet-chrome-protocol" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/seclerp/dotnet-chrome-protocol" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Runtime library and schema codegen</li>
-  <li>Ruby: <a href="https://github.com/rubycdp/ferrum">Ferrum <img src="https://img.shields.io/github/stars/rubycdp/ferrum" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/rubycdp/ferrum" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-level API to control Chrome</li>
-  <li>Ruby: <a href="https://github.com/rubycdp/cuprite">Cuprite <img src="https://img.shields.io/github/stars/rubycdp/cuprite" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/rubycdp/cuprite" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Capybara driver</li>
-  <li>Kotlin: <a href="https://github.com/joffrey-bion/chrome-devtools-kotlin">chrome-devtools-kotlin <img src="https://img.shields.io/github/stars/joffrey-bion/chrome-devtools-kotlin" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/joffrey-bion/chrome-devtools-kotlin" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Coroutine-based client library</li>
-  <li>Kotlin: <a href="https://github.com/cdpdriver/kdriver">kdriver <img src="https://img.shields.io/github/stars/cdpdriver/kdriver" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cdpdriver/kdriver" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-level coroutine-based automation</li>
-  <li>Clojure: <a href="https://github.com/tatut/clj-chrome-devtools">clj-chrome-devtools <img src="https://img.shields.io/github/stars/tatut/clj-chrome-devtools" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tatut/clj-chrome-devtools" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Autogenerated CDP wrapper</li>
-  <li>Clojure: <a href="https://github.com/milankinen/cuic">cuic <img src="https://img.shields.io/github/stars/milankinen/cuic" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/milankinen/cuic" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-level UI test automation</li>
-  <li>PHP: <a href="https://github.com/jakubkulhan/chrome-devtools-protocol">chrome-devtools-protocol <img src="https://img.shields.io/github/stars/jakubkulhan/chrome-devtools-protocol" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jakubkulhan/chrome-devtools-protocol" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Client library</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="libraries-for-driving-the-protocol-or-a-layer-above" class="anchor" aria-label="Permalink: Libraries for driving the protocol (or a layer above)" href="#libraries-for-driving-the-protocol-or-a-layer-above"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Libraries for driving the protocol (or a layer above)</h3></div>
+<ul dir="auto">
+<li>JavaScript/Node.js: <a href="https://github.com/cyrus-and/chrome-remote-interface">chrome-remote-interface <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cyrus-and/chrome-remote-interface"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cyrus-and/chrome-remote-interface"></a> - Low-level CDP client</li>
+<li>Rust: <a href="https://github.com/mattsse/chromiumoxide">chromiumoxide <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mattsse/chromiumoxide"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mattsse/chromiumoxide"></a> - Async/tokio library with generated types</li>
+<li>Rust: <a href="https://github.com/rust-headless-chrome/rust-headless-chrome">Rust Headless Chrome <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/rust-headless-chrome/rust-headless-chrome"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/rust-headless-chrome/rust-headless-chrome"></a> - High-level headless Chrome client</li>
+<li>Java: <a href="https://github.com/kklisura/chrome-devtools-java-client">chrome-devtools-java-client <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/kklisura/chrome-devtools-java-client"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/kklisura/chrome-devtools-java-client"></a> - Low-level protocol client</li>
+<li>Java: <a href="https://github.com/fanyong920/jvppeteer">jvppeteer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fanyong920/jvppeteer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fanyong920/jvppeteer"></a> - Headless Chrome for Java</li>
+<li>Python: <a href="https://github.com/cdpdriver/zendriver">Zendriver <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cdpdriver/zendriver"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cdpdriver/zendriver"></a> - Async CDP browser automation</li>
+<li>Python: <a href="https://github.com/hyperiongray/python-chrome-devtools-protocol">PyCDP <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hyperiongray/python-chrome-devtools-protocol"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hyperiongray/python-chrome-devtools-protocol"></a> - Sans-IO wrappers (see also <a href="https://github.com/hyperiongray/trio-chrome-devtools-protocol">Trio driver <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hyperiongray/trio-chrome-devtools-protocol"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hyperiongray/trio-chrome-devtools-protocol"></a>)</li>
+<li>Python: <a href="https://github.com/fake-name/ChromeController">ChromeController <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fake-name/ChromeController"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fake-name/ChromeController"></a> - High-level browser mgmt</li>
+<li>Go: <a href="https://github.com/chromedp/chromedp">chromedp <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/chromedp/chromedp"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/chromedp/chromedp"></a> - High-level actions and tasks</li>
+<li>Go: <a href="https://github.com/go-rod/rod">Rod <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/go-rod/rod"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/go-rod/rod"></a> - High-level automation and scraping</li>
+<li>Go: <a href="https://github.com/mafredri/cdp">cdp <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mafredri/cdp"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mafredri/cdp"></a> - Type-safe bindings for CDP</li>
+<li>C#/.NET: <a href="https://github.com/hardkoded/puppeteer-sharp">Puppeteer Sharp <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hardkoded/puppeteer-sharp"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hardkoded/puppeteer-sharp"></a> - Puppeteer port</li>
+<li>C#/.NET: <a href="https://github.com/seclerp/dotnet-chrome-protocol">dotnet-chrome-protocol <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/seclerp/dotnet-chrome-protocol"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/seclerp/dotnet-chrome-protocol"></a> - Runtime library and schema codegen</li>
+<li>Ruby: <a href="https://github.com/rubycdp/ferrum">Ferrum <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/rubycdp/ferrum"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/rubycdp/ferrum"></a> - High-level API to control Chrome</li>
+<li>Ruby: <a href="https://github.com/rubycdp/cuprite">Cuprite <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/rubycdp/cuprite"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/rubycdp/cuprite"></a> - Capybara driver</li>
+<li>Kotlin: <a href="https://github.com/joffrey-bion/chrome-devtools-kotlin">chrome-devtools-kotlin <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/joffrey-bion/chrome-devtools-kotlin"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/joffrey-bion/chrome-devtools-kotlin"></a> - Coroutine-based client library</li>
+<li>Kotlin: <a href="https://github.com/cdpdriver/kdriver">kdriver <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cdpdriver/kdriver"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cdpdriver/kdriver"></a> - High-level coroutine-based automation</li>
+<li>Clojure: <a href="https://github.com/tatut/clj-chrome-devtools">clj-chrome-devtools <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tatut/clj-chrome-devtools"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tatut/clj-chrome-devtools"></a> - Autogenerated CDP wrapper</li>
+<li>Clojure: <a href="https://github.com/milankinen/cuic">cuic <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/milankinen/cuic"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/milankinen/cuic"></a> - High-level UI test automation</li>
+<li>PHP: <a href="https://github.com/jakubkulhan/chrome-devtools-protocol">chrome-devtools-protocol <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jakubkulhan/chrome-devtools-protocol"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jakubkulhan/chrome-devtools-protocol"></a> - Client library</li>
 </ul>
-
-<h3 id="agentic-browser-automation">Agentic Browser Automation</h3>
-
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="agentic-browser-automation" class="anchor" aria-label="Permalink: Agentic Browser Automation" href="#agentic-browser-automation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Agentic Browser Automation</h3></div>
 <blockquote>
-  <p>We’re <em>extremely</em> picky with this section. Everyone is wrapping a browser for agents right now—expect any PR adding another MCP server or agent CLI to be closed unless it has real traction and does something novel with CDP under the hood.</p>
+<p dir="auto">We're <em>extremely</em> picky with this section. Everyone is wrapping a browser for agents right now—expect any PR adding another MCP server or agent CLI to be closed unless it has real traction and does something novel with CDP under the hood.</p>
 </blockquote>
-
-<ul>
-  <li>
-<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">chrome-devtools-mcp <img src="https://img.shields.io/github/stars/ChromeDevTools/chrome-devtools-mcp" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ChromeDevTools/chrome-devtools-mcp" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Official MCP server for Chrome DevTools, which also includes a <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/chrome-devtools-cli/SKILL.md">CLI <img src="https://img.shields.io/github/stars/ChromeDevTools/chrome-devtools-mcp" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ChromeDevTools/chrome-devtools-mcp" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/agentrhq/webcmd">Webcmd <img src="https://img.shields.io/github/stars/agentrhq/webcmd" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/agentrhq/webcmd" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Compiles site navigation into deterministic per-site CLI commands for AI agents.</li>
-  <li>
-<a href="https://github.com/omxyz/lumen">Lumen <img src="https://img.shields.io/github/stars/omxyz/lumen" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/omxyz/lumen" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Vision-first browser agent with self-healing deterministic replay over CDP.</li>
-  <li>
-<a href="https://github.com/szymdzum/browser-debugger-cli">bdg <img src="https://img.shields.io/github/stars/szymdzum/browser-debugger-cli" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/szymdzum/browser-debugger-cli" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Persistent background CDP session exposing DOM, network, console, and raw protocol methods as shell commands.</li>
+<ul dir="auto">
+<li><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">chrome-devtools-mcp <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ChromeDevTools/chrome-devtools-mcp"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ChromeDevTools/chrome-devtools-mcp"></a> - Official MCP server for Chrome DevTools, which also includes a <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/chrome-devtools-cli/SKILL.md">CLI <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ChromeDevTools/chrome-devtools-mcp"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ChromeDevTools/chrome-devtools-mcp"></a>.</li>
+<li><a href="https://github.com/agentrhq/webcmd">Webcmd <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/agentrhq/webcmd"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/agentrhq/webcmd"></a> - Compiles site navigation into deterministic per-site CLI commands for AI agents.</li>
+<li><a href="https://github.com/omxyz/lumen">Lumen <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/omxyz/lumen"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/omxyz/lumen"></a> - Vision-first browser agent with self-healing deterministic replay over CDP.</li>
+<li><a href="https://github.com/szymdzum/browser-debugger-cli">bdg <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/szymdzum/browser-debugger-cli"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/szymdzum/browser-debugger-cli"></a> - Persistent background CDP session exposing DOM, network, console, and raw protocol methods as shell commands.</li>
 </ul>
-
-<h3 id="browser-adapters">Browser Adapters</h3>
-<ul>
-  <li>
-<a href="https://github.com/Nice-PLQ/devtools-remote-debugger">devtools-remote-debugger <img src="https://img.shields.io/github/stars/Nice-PLQ/devtools-remote-debugger" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Nice-PLQ/devtools-remote-debugger" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Debug a webpage remotely via a CDP agent implemented in client-side JS.</li>
-  <li>
-<a href="https://inspect.dev/">Inspect</a> - Use DevTools against iOS and Android browsers and WebViews. <strong>(closed source)</strong>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="browser-adapters" class="anchor" aria-label="Permalink: Browser Adapters" href="#browser-adapters"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Browser Adapters</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/Nice-PLQ/devtools-remote-debugger">devtools-remote-debugger <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Nice-PLQ/devtools-remote-debugger"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Nice-PLQ/devtools-remote-debugger"></a> - Debug a webpage remotely via a CDP agent implemented in client-side JS.</li>
+<li><a href="https://inspect.dev/" rel="nofollow">Inspect</a> - Use DevTools against iOS and Android browsers and WebViews. <strong>(closed source)</strong></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="using-devtools-frontend-with-other-platforms" class="anchor" aria-label="Permalink: Using DevTools frontend with other platforms" href="#using-devtools-frontend-with-other-platforms"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Using DevTools frontend with other platforms</h2></div>
+<p dir="auto">The DevTools UI is a web app speaking CDP over a WebSocket, so you can embed it or point it at Node, Ruby, mobile webviews, or custom runtimes (see <code>chrome://inspect</code> for built-in targets).</p>
+<ul dir="auto">
+<li><a href="https://github.com/ChromeDevTools/devtools-frontend">ChromeDevTools/devtools-frontend <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ChromeDevTools/devtools-frontend"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ChromeDevTools/devtools-frontend"></a> - Canonical source repo for the Chrome DevTools UI (published to npm as <a href="https://www.npmjs.com/package/chrome-devtools-frontend" rel="nofollow">chrome-devtools-frontend</a>).</li>
+<li><a href="https://github.com/liriliri/chii">Chii <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/liriliri/chii"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/liriliri/chii"></a> &amp; <a href="https://github.com/liriliri/eruda">Eruda <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/liriliri/eruda"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/liriliri/eruda"></a> - Remote debugging server using the real <code>devtools-frontend</code> UI (<code>Chii</code>, a modern Weinre replacement) and in-page mobile DevTools console (<code>Eruda</code>).</li>
+<li><a href="https://github.com/microsoft/vscode-js-debug">vscode-js-debug <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/microsoft/vscode-js-debug"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/microsoft/vscode-js-debug"></a> - Official DAP-compliant JavaScript and Chrome CDP debugger powering VS Code.</li>
+<li><a href="https://github.com/microsoft/vscode-edge-devtools">VS Code - Elements for Microsoft Edge <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/microsoft/vscode-edge-devtools"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/microsoft/vscode-edge-devtools"></a> - Elements and Network panels embedded inside VS Code.</li>
+<li><a href="https://medium.com/@paul_irish/debugging-node-js-nightlies-with-chrome-devtools-7c4a1b95ae27" rel="nofollow">Debugging Node.js with Chrome DevTools</a> - Guide on debugging and profiling Node.js with <code>node --inspect</code>.</li>
+<li><a href="https://github.com/ruby/debug">ruby/debug <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ruby/debug"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ruby/debug"></a> - Ruby's official debugger, which supports connecting Chrome DevTools over CDP (<code>rdbg --open=chrome</code>).</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="devtools-extensions" class="anchor" aria-label="Permalink: DevTools Extensions" href="#devtools-extensions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>DevTools Extensions</h2></div>
+<ul dir="auto">
+<li><a href="https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi" rel="nofollow">React Developer Tools</a> - Inspect React component hierarchies, props, and profiler flamegraphs.</li>
+<li><a href="https://github.com/vuejs/devtools">Vue.js Developer Tools <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vuejs/devtools"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vuejs/devtools"></a> - Inspect Vue.js components, state, and routing.</li>
+<li><a href="https://chromewebstore.google.com/detail/angular-devtools/ienfalfjdbdpebioblfackkekamfmbnh" rel="nofollow">Angular DevTools</a> - Component tree inspection and change-detection profiling for Angular.</li>
+<li><a href="https://chromewebstore.google.com/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd" rel="nofollow">Redux Devtools</a> - Time-travel debugging and action history for Redux.</li>
+<li><a href="https://chromewebstore.google.com/detail/ember-inspector/bmdblncegkenkacieihfhpjfppoconhi" rel="nofollow">Ember.js Inspector</a> - Inspect Ember.js objects, routes, and data.</li>
+<li><a href="https://chromewebstore.google.com/detail/web-component-devtools/gdniinfdlmmmjpnhgnkmfpffipenjljo" rel="nofollow">Web Component DevTools</a> - Inspect, modify, and observe custom elements and shadow DOM on the page.</li>
+<li><a href="https://chromewebstore.google.com/detail/clockwork/dmggabnehkmmfmdffgajcflpdjlnoemp?hl=en" rel="nofollow">Clockwork</a> - PHP application profiling and request inspection in DevTools.</li>
+<li><a href="https://chromewebstore.google.com/detail/railspanel/gjpfobpafnhjhbajcjgccbbdofdckggg?hl=en-US" rel="nofollow">RailsPanel</a> - Ruby on Rails request and SQL profiling panel.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="alumni" class="anchor" aria-label="Permalink: Alumni" href="#alumni"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Alumni</h2></div>
+<p dir="auto">Old projects, likely not maintained any longer… But still cool.</p>
+<ul dir="auto">
+<li><a href="https://github.com/GoogleChromeLabs/ndb">ndb <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/GoogleChromeLabs/ndb"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/GoogleChromeLabs/ndb"></a> - Improved Node.js debugging experience built on the DevTools frontend.</li>
+<li><a href="https://github.com/sfninja/thetool">thetool <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sfninja/thetool"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sfninja/thetool"></a> - CPU, memory, coverage, and type profiling for Node.js.</li>
+<li><a href="https://github.com/facebook/stetho">Facebook Stetho <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/facebook/stetho"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/facebook/stetho"></a> - Native Android debugging with Chrome DevTools.</li>
+<li><a href="https://github.com/square/PonyDebugger">PonyDebugger <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/square/PonyDebugger"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/square/PonyDebugger"></a> - Remote network and Core Data debugging for iOS apps via Chrome DevTools.</li>
+<li><a href="https://github.com/kdzwinel/betwixt">betwixt <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/kdzwinel/betwixt"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/kdzwinel/betwixt"></a> - System-level network proxy inspected through a standalone DevTools Network panel.</li>
+<li><a href="https://github.com/binaryage/dirac">Dirac <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/binaryage/dirac"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/binaryage/dirac"></a> - ClojureScript debugging with a custom DevTools fork.</li>
+<li><a href="https://github.com/Microsoft/vscode-chrome-debug/">VS Code - Debugger for Chrome <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Microsoft/vscode-chrome-debug"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Microsoft/vscode-chrome-debug"></a> - Original Chrome debugger for VS Code (superseded by built-in <a href="https://github.com/microsoft/vscode-js-debug">vscode-js-debug <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/microsoft/vscode-js-debug"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/microsoft/vscode-js-debug"></a>, which has a rich CDP/DAP implementation).</li>
+<li><a href="https://github.com/nojvek/noice-json-rpc">noice-json-rpc <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nojvek/noice-json-rpc"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nojvek/noice-json-rpc"></a> - Proxy-based TypeScript/JS library exposing CDP domains directly as an API.</li>
+<li><a href="https://github.com/rialto-php/puphpeteer">PuPHPeteer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/rialto-php/puphpeteer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/rialto-php/puphpeteer"></a> - PHP bridge to Node Puppeteer.</li>
+<li><a href="https://github.com/3Dparallax/insight/">Insight <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/3Dparallax/insight"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/3Dparallax/insight"></a> - WebGL debugging toolkit for Chrome DevTools.</li>
+<li><a href="https://github.com/RemoteDebug/remotedebug-gateway">Remote Debug Gateway <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/RemoteDebug/remotedebug-gateway"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/RemoteDebug/remotedebug-gateway"></a> - Connect a debugging client to multiple browsers at once.
+<ul dir="auto">
+<li>Multiuser DevTools: <a href="https://github.com/auchenberg/devtools-remote">DevTools Remote <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/auchenberg/devtools-remote"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/auchenberg/devtools-remote"></a> - Remotely debug someone else's browser.</li>
+</ul>
 </li>
+<li><a href="https://github.com/christian-bromann/devtools-backend">DevTools Backend <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/christian-bromann/devtools-backend"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/christian-bromann/devtools-backend"></a> - Standalone implementation of the Chrome DevTools backend to debug arbitrary web environments.</li>
+<li>Python CDP driver: <a href="https://github.com/fate0/pychrome">pychrome <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fate0/pychrome"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fate0/pychrome"></a> - Low-level CDP transport handler.</li>
+<li><a href="https://github.com/google/ios-webkit-debug-proxy">ios-webkit-debug-proxy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/google/ios-webkit-debug-proxy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/google/ios-webkit-debug-proxy"></a> - Exposes Mobile Safari &amp; UIWebView instances via CDP.
+<ul dir="auto">
+<li><a href="https://github.com/RemoteDebug/remotedebug-ios-webkit-adapter">Remote Debug iOS WebKit adapter <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/RemoteDebug/remotedebug-ios-webkit-adapter"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/RemoteDebug/remotedebug-ios-webkit-adapter"></a> - Builds on <code>ios-webkit-debug-proxy</code> and translates WebKit's Remote Debugging Protocol to CDP.</li>
 </ul>
-
-<h2 id="using-devtools-frontend-with-other-platforms">Using DevTools frontend with other platforms</h2>
-
-<p>The DevTools UI is a web app speaking CDP over a WebSocket, so you can embed it or point it at Node, Ruby, mobile webviews, or custom runtimes (see <code class="language-plaintext highlighter-rouge">chrome://inspect</code> for built-in targets).</p>
-
-<ul>
-  <li>
-<a href="https://github.com/ChromeDevTools/devtools-frontend">ChromeDevTools/devtools-frontend <img src="https://img.shields.io/github/stars/ChromeDevTools/devtools-frontend" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ChromeDevTools/devtools-frontend" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Canonical source repo for the Chrome DevTools UI (published to npm as <a href="https://www.npmjs.com/package/chrome-devtools-frontend">chrome-devtools-frontend</a>).</li>
-  <li>
-<a href="https://github.com/liriliri/chii">Chii <img src="https://img.shields.io/github/stars/liriliri/chii" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/liriliri/chii" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> &amp; <a href="https://github.com/liriliri/eruda">Eruda <img src="https://img.shields.io/github/stars/liriliri/eruda" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/liriliri/eruda" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Remote debugging server using the real <code class="language-plaintext highlighter-rouge">devtools-frontend</code> UI (<code class="language-plaintext highlighter-rouge">Chii</code>, a modern Weinre replacement) and in-page mobile DevTools console (<code class="language-plaintext highlighter-rouge">Eruda</code>).</li>
-  <li>
-<a href="https://github.com/microsoft/vscode-js-debug">vscode-js-debug <img src="https://img.shields.io/github/stars/microsoft/vscode-js-debug" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/microsoft/vscode-js-debug" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Official DAP-compliant JavaScript and Chrome CDP debugger powering VS Code.</li>
-  <li>
-<a href="https://github.com/microsoft/vscode-edge-devtools">VS Code - Elements for Microsoft Edge <img src="https://img.shields.io/github/stars/microsoft/vscode-edge-devtools" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/microsoft/vscode-edge-devtools" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Elements and Network panels embedded inside VS Code.</li>
-  <li>
-<a href="https://medium.com/@paul_irish/debugging-node-js-nightlies-with-chrome-devtools-7c4a1b95ae27">Debugging Node.js with Chrome DevTools</a> - Guide on debugging and profiling Node.js with <code class="language-plaintext highlighter-rouge">node --inspect</code>.</li>
-  <li>
-<a href="https://github.com/ruby/debug">ruby/debug <img src="https://img.shields.io/github/stars/ruby/debug" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ruby/debug" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Ruby’s official debugger, which supports connecting Chrome DevTools over CDP (<code class="language-plaintext highlighter-rouge">rdbg --open=chrome</code>).</li>
+</li>
+<li><a href="https://github.com/Microsoft/IEDiagnosticsAdapter">IE Diagnostics Adapter <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Microsoft/IEDiagnosticsAdapter"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Microsoft/IEDiagnosticsAdapter"></a> - Protocol adapter translating IE 11 to CDP.</li>
 </ul>
-
-<hr>
-
-<h2 id="devtools-extensions">DevTools Extensions</h2>
-
-<ul>
-  <li>
-<a href="https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi">React Developer Tools</a> - Inspect React component hierarchies, props, and profiler flamegraphs.</li>
-  <li>
-<a href="https://github.com/vuejs/devtools">Vue.js Developer Tools <img src="https://img.shields.io/github/stars/vuejs/devtools" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vuejs/devtools" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Inspect Vue.js components, state, and routing.</li>
-  <li>
-<a href="https://chromewebstore.google.com/detail/angular-devtools/ienfalfjdbdpebioblfackkekamfmbnh">Angular DevTools</a> - Component tree inspection and change-detection profiling for Angular.</li>
-  <li>
-<a href="https://chromewebstore.google.com/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd">Redux Devtools</a> - Time-travel debugging and action history for Redux.</li>
-  <li>
-<a href="https://chromewebstore.google.com/detail/ember-inspector/bmdblncegkenkacieihfhpjfppoconhi">Ember.js Inspector</a> - Inspect Ember.js objects, routes, and data.</li>
-  <li>
-<a href="https://chromewebstore.google.com/detail/web-component-devtools/gdniinfdlmmmjpnhgnkmfpffipenjljo">Web Component DevTools</a> - Inspect, modify, and observe custom elements and shadow DOM on the page.</li>
-  <li>
-<a href="https://chromewebstore.google.com/detail/clockwork/dmggabnehkmmfmdffgajcflpdjlnoemp?hl=en">Clockwork</a> - PHP application profiling and request inspection in DevTools.</li>
-  <li>
-<a href="https://chromewebstore.google.com/detail/railspanel/gjpfobpafnhjhbajcjgccbbdofdckggg?hl=en-US">RailsPanel</a> - Ruby on Rails request and SQL profiling panel.</li>
-</ul>
-
-<h2 id="alumni">Alumni</h2>
-<p>Old projects, likely not maintained any longer… But still cool.</p>
-
-<ul>
-  <li>
-<a href="https://github.com/GoogleChromeLabs/ndb">ndb <img src="https://img.shields.io/github/stars/GoogleChromeLabs/ndb" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/GoogleChromeLabs/ndb" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Improved Node.js debugging experience built on the DevTools frontend.</li>
-  <li>
-<a href="https://github.com/sfninja/thetool">thetool <img src="https://img.shields.io/github/stars/sfninja/thetool" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sfninja/thetool" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - CPU, memory, coverage, and type profiling for Node.js.</li>
-  <li>
-<a href="https://github.com/facebook/stetho">Facebook Stetho <img src="https://img.shields.io/github/stars/facebook/stetho" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/facebook/stetho" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Native Android debugging with Chrome DevTools.</li>
-  <li>
-<a href="https://github.com/square/PonyDebugger">PonyDebugger <img src="https://img.shields.io/github/stars/square/PonyDebugger" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/square/PonyDebugger" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Remote network and Core Data debugging for iOS apps via Chrome DevTools.</li>
-  <li>
-<a href="https://github.com/kdzwinel/betwixt">betwixt <img src="https://img.shields.io/github/stars/kdzwinel/betwixt" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/kdzwinel/betwixt" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - System-level network proxy inspected through a standalone DevTools Network panel.</li>
-  <li>
-<a href="https://github.com/binaryage/dirac">Dirac <img src="https://img.shields.io/github/stars/binaryage/dirac" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/binaryage/dirac" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - ClojureScript debugging with a custom DevTools fork.</li>
-  <li>
-<a href="https://github.com/Microsoft/vscode-chrome-debug/">VS Code - Debugger for Chrome <img src="https://img.shields.io/github/stars/Microsoft/vscode-chrome-debug" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Microsoft/vscode-chrome-debug" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Original Chrome debugger for VS Code (superseded by built-in <a href="https://github.com/microsoft/vscode-js-debug">vscode-js-debug <img src="https://img.shields.io/github/stars/microsoft/vscode-js-debug" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/microsoft/vscode-js-debug" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, which has a rich CDP/DAP implementation).</li>
-  <li>
-<a href="https://github.com/nojvek/noice-json-rpc">noice-json-rpc <img src="https://img.shields.io/github/stars/nojvek/noice-json-rpc" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nojvek/noice-json-rpc" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Proxy-based TypeScript/JS library exposing CDP domains directly as an API.</li>
-  <li>
-<a href="https://github.com/rialto-php/puphpeteer">PuPHPeteer <img src="https://img.shields.io/github/stars/rialto-php/puphpeteer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/rialto-php/puphpeteer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - PHP bridge to Node Puppeteer.</li>
-  <li>
-<a href="https://github.com/3Dparallax/insight/">Insight <img src="https://img.shields.io/github/stars/3Dparallax/insight" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/3Dparallax/insight" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - WebGL debugging toolkit for Chrome DevTools.</li>
-  <li>
-<a href="https://github.com/RemoteDebug/remotedebug-gateway">Remote Debug Gateway <img src="https://img.shields.io/github/stars/RemoteDebug/remotedebug-gateway" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/RemoteDebug/remotedebug-gateway" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Connect a debugging client to multiple browsers at once.
-    <ul>
-      <li>Multiuser DevTools: <a href="https://github.com/auchenberg/devtools-remote">DevTools Remote <img src="https://img.shields.io/github/stars/auchenberg/devtools-remote" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/auchenberg/devtools-remote" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Remotely debug someone else’s browser.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://github.com/christian-bromann/devtools-backend">DevTools Backend <img src="https://img.shields.io/github/stars/christian-bromann/devtools-backend" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/christian-bromann/devtools-backend" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Standalone implementation of the Chrome DevTools backend to debug arbitrary web environments.</li>
-  <li>Python CDP driver: <a href="https://github.com/fate0/pychrome">pychrome <img src="https://img.shields.io/github/stars/fate0/pychrome" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/fate0/pychrome" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Low-level CDP transport handler.</li>
-  <li>
-<a href="https://github.com/google/ios-webkit-debug-proxy">ios-webkit-debug-proxy <img src="https://img.shields.io/github/stars/google/ios-webkit-debug-proxy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/google/ios-webkit-debug-proxy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Exposes Mobile Safari &amp; UIWebView instances via CDP.
-    <ul>
-      <li>
-<a href="https://github.com/RemoteDebug/remotedebug-ios-webkit-adapter">Remote Debug iOS WebKit adapter <img src="https://img.shields.io/github/stars/RemoteDebug/remotedebug-ios-webkit-adapter" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/RemoteDebug/remotedebug-ios-webkit-adapter" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Builds on <code class="language-plaintext highlighter-rouge">ios-webkit-debug-proxy</code> and translates WebKit’s Remote Debugging Protocol to CDP.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://github.com/Microsoft/IEDiagnosticsAdapter">IE Diagnostics Adapter <img src="https://img.shields.io/github/stars/Microsoft/IEDiagnosticsAdapter" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Microsoft/IEDiagnosticsAdapter" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Protocol adapter translating IE 11 to CDP.</li>
-</ul>
-
-
-
-      
-    </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
-    <script>anchors.add();</script>
-  </body>
+</article></div>
+</body>
 </html>

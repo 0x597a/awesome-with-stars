@@ -1,0 +1,649 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Microservices <a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-microservices-" class="anchor" aria-label="Permalink: Awesome Microservices " href="#awesome-microservices-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">A curated list of Microservice Architecture related principles and technologies.</p>
+<p dir="auto"><strong>Table of Contents</strong></p>
+<ul dir="auto">
+<li><a href="#platforms">Platforms</a></li>
+<li><a href="#frameworks--runtimes">Frameworks / Runtimes</a></li>
+<li><a href="#service-toolkits">Service Toolkits</a>
+<ul dir="auto">
+<li><a href="#polyglot">Polyglot</a></li>
+<li><a href="#c">C</a></li>
+<li><a href="#c-1">C++</a></li>
+<li><a href="#csharp">C#</a></li>
+<li><a href="#d">D</a></li>
+<li><a href="#erlang-vm">Erlang VM</a></li>
+<li><a href="#go">Go</a></li>
+<li><a href="#haskell">Haskell</a></li>
+<li><a href="#java-vm">Java VM</a></li>
+<li><a href="#nodejs">Node.js</a></li>
+<li><a href="#perl">Perl</a></li>
+<li><a href="#php">PHP</a></li>
+<li><a href="#python">Python</a></li>
+<li><a href="#ruby">Ruby</a></li>
+<li><a href="#rust">Rust</a></li>
+</ul>
+</li>
+<li><a href="#frontend--ui">Frontend / UI</a></li>
+<li><a href="#capabilities">Capabilities</a>
+<ul dir="auto">
+<li><a href="#api-gateways--edge-services">API Gateways / Edge Services</a></li>
+<li><a href="#configuration--discovery">Configuration &amp; Discovery</a></li>
+<li><a href="#workflow-orchestration">Workflow Orchestration</a></li>
+<li><a href="#elasticity">Elasticity</a></li>
+<li><a href="#job-schedulers--workload-automation">Job Schedulers / Workload Automation</a></li>
+<li><a href="#local-development">Local Development</a></li>
+<li><a href="#logging">Logging</a></li>
+<li><a href="#messaging">Messaging</a></li>
+<li><a href="#monitoring--debugging">Monitoring &amp; Debugging</a></li>
+<li><a href="#reactivity">Reactivity</a></li>
+<li><a href="#resilience">Resilience</a></li>
+<li><a href="#security">Security</a></li>
+<li><a href="#serialization">Serialization</a></li>
+<li><a href="#storage">Storage</a></li>
+<li><a href="#testing">Testing</a></li>
+</ul>
+</li>
+<li><a href="#continuous-integration--delivery">Continuous Integration &amp; Delivery</a></li>
+<li><a href="#web-api-modeling--documentation">Web API Modeling &amp; Documentation</a>
+<ul dir="auto">
+<li><a href="#async">Async</a></li>
+<li><a href="#graphql">GraphQL</a></li>
+<li><a href="#json">JSON</a></li>
+<li><a href="#rest">REST</a></li>
+</ul>
+</li>
+<li><a href="#standards--recommendations">Standards / Recommendations</a>
+<ul dir="auto">
+<li><a href="#world-wide-web">World Wide Web</a></li>
+<li><a href="#self-sovereignty--decentralisation">Self-sovereignty &amp; Decentralisation</a></li>
+<li><a href="#http11">HTTP/1.1</a></li>
+<li><a href="#http2">HTTP/2</a></li>
+<li><a href="#quic">QUIC</a></li>
+<li><a href="#rpc">RPC</a></li>
+<li><a href="#messaging-1">Messaging</a></li>
+<li><a href="#security-1">Security</a></li>
+<li><a href="#service-discovery">Service Discovery</a></li>
+<li><a href="#data-formats">Data Formats</a></li>
+<li><a href="#vocabularies">Vocabularies</a></li>
+<li><a href="#unicode">Unicode</a></li>
+</ul>
+</li>
+<li><a href="#organization-design--team-dynamics">Organization Design / Team Dynamics</a></li>
+<li><a href="#enterprise--verticals">Enterprise &amp; Verticals</a></li>
+<li><a href="#theory">Theory</a>
+<ul dir="auto">
+<li><a href="#articles--papers">Articles &amp; Papers</a></li>
+<li><a href="#sites--organizations">Sites &amp; Organizations</a></li>
+</ul>
+</li>
+<li><a href="#license">License</a></li>
+<li><a href="#contributing">Contributing</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Platforms</h2><a id="user-content-platforms" class="anchor" aria-label="Permalink: Platforms" href="#platforms"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/1backend/1backend">1Backend</a> - AI-native microservices platform.</li>
+<li><a href="https://jolie-lang.org" rel="nofollow">Jolie</a> - Open source microservice-oriented programming language.</li>
+<li><a href="https://github.com/apache/openwhisk">OpenWhisk</a> - Serverless, open source cloud platform that executes functions in response to events at any scale.</li>
+<li><a href="https://pulumi.io/" rel="nofollow">Pulumi</a> - SDK for cloud native infrastructure as code. Use your favorite language to preview and manage updates to your apps and infrastructure, and continuously deploy to any cloud (no YAML required).</li>
+<li><a href="https://github.com/joyent/triton">Triton</a> - Open-source cloud management platform that delivers next generation, container-based, service-oriented infrastructure across one or more data centers.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Frameworks / Runtimes</h2><a id="user-content-frameworks--runtimes" class="anchor" aria-label="Permalink: Frameworks / Runtimes" href="#frameworks--runtimes"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://akka.io/" rel="nofollow">Akka</a> - Toolkit and runtime for building highly concurrent, distributed, and resilient message-driven applications on the JVM.</li>
+<li><a href="https://axoniq.io/" rel="nofollow">Axon (c)</a> - An end-to-end development and infrastructure platform for easy development and running of any DDD, CQRS and Event Sourcing applications on JVM.</li>
+<li><a href="https://ballerina.io" rel="nofollow">Ballerina</a> - Cloud native programming language.</li>
+<li><a href="https://bun.sh/" rel="nofollow">Bun</a> - Fast all-in-one JavaScript runtime.</li>
+<li><a href="https://dapr.io" rel="nofollow">Dapr</a> - Open source runtime for writing highly performant microservices using any programming language.</li>
+<li><a href="https://deno.land/" rel="nofollow">Deno</a> - JavaScript, TypeScript, and WebAssembly runtime with secure defaults and a great developer experience.</li>
+<li><a href="https://microprofile.io/" rel="nofollow">Eclipse Microprofile</a> - An open forum to optimize Enterprise Java for a microservices architecture by innovating across multiple implementations and collaborating on common areas of interest with a goal of standardization.</li>
+<li><a href="https://github.com/erlang/otp">Erlang/OTP</a> - Programming language used to build massively scalable soft real-time systems with requirements on high availability.</li>
+<li><a href="http://twitter.github.io/finagle" rel="nofollow">Finagle</a> - Extensible RPC system for the JVM, used to construct high-concurrency servers.</li>
+<li><a href="https://gleam.run/" rel="nofollow">Gleam</a> - A friendly language for building type-safe, scalable systems.</li>
+<li><a href="https://www.graalvm.org/" rel="nofollow">GraalVM</a> - High-performance runtime that provides significant improvements in application performance and efficiency which is ideal for microservices.</li>
+<li><a href="https://helidon.io/" rel="nofollow">Helidon</a> - Collection of Java libraries for writing microservices that run on a fast web core powered by Netty.</li>
+<li><a href="https://github.com/zeroc-ice/ice">Ice</a> - Comprehensive RPC framework with support for C++, C#, Java, JavaScript, Python, and more.</li>
+<li><a href="https://github.com/networknt/light-4j">Light-4j</a> - A high throughput, low latency, small memory footprint and more productive microservices platform.</li>
+<li><a href="http://micronaut.io/" rel="nofollow">Micronaut</a> - A modern, JVM-based, full-stack framework for building modular, easily testable microservice applications.</li>
+<li><a href="http://moleculer.services/" rel="nofollow">Moleculer</a> - Fast &amp; powerful microservices framework for Node.js, Java, Go and Ruby.</li>
+<li><a href="https://openliberty.io/" rel="nofollow">Open Liberty</a> - A lightweight open framework for building fast and efficient cloud-native Java microservices.</li>
+<li><a href="https://github.com/holepunchto/pear">Pears</a> - Peer-to-peer runtime, development and deployment.</li>
+<li><a href="https://smallrye.io/" rel="nofollow">SmallRye</a> - APIs and implementations tailored for cloud development, including Eclipse MicroProfile.</li>
+<li><a href="https://github.com/fermyon/spin">Spin</a> - An open source framework for building and running fast, secure, and composable cloud microservices with WebAssembly.</li>
+<li><a href="https://github.com/scalecube/scalecube">ScaleCube</a> - Toolkit for building reactive microservices for the JVM: low-latency, high-throughput, scalable and resilient.</li>
+<li><a href="http://vertx.io/" rel="nofollow">Vert.X</a> - Toolkit for building reactive applications on the JVM.</li>
+<li><a href="https://github.com/vert-x3/vertx-microservices-toolbox">Vert.X Toolbox</a> - A set of Vert.x components to build reactive microservice applications.</li>
+<li><a href="https://github.com/facebook/wangle">Wangle</a> - A framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Service Toolkits</h2><a id="user-content-service-toolkits" class="anchor" aria-label="Permalink: Service Toolkits" href="#service-toolkits"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Polyglot</h3><a id="user-content-polyglot" class="anchor" aria-label="Permalink: Polyglot" href="#polyglot"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.grpc.io/" rel="nofollow">GRPC</a> - A high performance, open source, general RPC framework that puts mobile and HTTP/2 first. Libraries in C, C++, Java, Go, Node.js, Python, Ruby, Objective-C, PHP and C#.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">C</h3><a id="user-content-c" class="anchor" aria-label="Permalink: C" href="#c"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://lwan.ws/" rel="nofollow">Lwan</a> - High-performance and scalable web server.</li>
+<li><a href="https://github.com/uNetworking/uSockets">uSockets</a> - Miniscule cross-platform eventing, networking &amp; crypto for async applications.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">C++</h3><a id="user-content-c-1" class="anchor" aria-label="Permalink: C++" href="#c-1"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+<ul dir="auto">
+<li><a href="https://capnproto.org/cxxrpc.html" rel="nofollow">Cap’n Proto RPC</a> - The Cap’n Proto C++ RPC implementation.</li>
+<li><a href="https://github.com/CppMicroServices/CppMicroServices">C++ Micro Services</a> - An OSGi-like C++ dynamic module system and service registry.</li>
+<li><a href="https://github.com/endurox-dev/endurox/">Enduro/X</a> - XATMI based service framework for GNU/Linux.</li>
+<li><a href="https://github.com/oktal/pistache">Pistache</a> - A high-performance REST toolkit written in C++.</li>
+<li><a href="http://pocoproject.org/" rel="nofollow">Poco</a> - C++ class libraries for building network-based applications and servers.</li>
+<li><a href="https://github.com/sogou/workflow">Sogou Workflow</a> - Enterprise-grade programming engine aimed to satisfy most of the backend development requirements.</li>
+<li><a href="https://github.com/uNetworking/uWebSockets">uWebSockets</a> - Simple, secure &amp; standards compliant web server for the most demanding of applications.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">CSharp</h3><a id="user-content-csharp" class="anchor" aria-label="Permalink: CSharp" href="#csharp"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/mjebrahimi/Awesome-Microservices-NetCore">Awesome Microservices .NET Core</a> ⭐ - A collection of awesome training series, articles, videos, books, courses, sample projects, and tools for microservices in .NET Core.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">D</h3><a id="user-content-d" class="anchor" aria-label="Permalink: D" href="#d"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://vibed.org/" rel="nofollow">Vibe.d</a> - Asynchronous I/O that doesn’t get in your way, written in D.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Erlang VM</h3><a id="user-content-erlang-vm" class="anchor" aria-label="Permalink: Erlang VM" href="#erlang-vm"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Elixir</h4><a id="user-content-elixir" class="anchor" aria-label="Permalink: Elixir" href="#elixir"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.phoenixframework.org/" rel="nofollow">Phoenix</a> - Framework for building HTML5 apps, API backends and distributed systems.</li>
+<li><a href="https://github.com/elixir-lang/plug">Plug</a> - A specification and conveniences for composable modules between web applications.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Erlang</h4><a id="user-content-erlang" class="anchor" aria-label="Permalink: Erlang" href="#erlang"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ninenines/cowboy">Cowboy</a> - Small, fast, modular HTTP server written in Erlang.</li>
+<li><a href="https://github.com/mochi/mochiweb">Mochiweb</a> - Erlang library for building lightweight HTTP servers.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Go</h3><a id="user-content-go" class="anchor" aria-label="Permalink: Go" href="#go"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/go-chi/chi">Chi</a> - Lightweight, idiomatic and composable router for building Go HTTP services.</li>
+<li><a href="https://echo.labstack.com/" rel="nofollow">Echo</a> - Fast and unfancy HTTP server framework for Go. Up to 10x faster than the rest.</li>
+<li><a href="https://github.com/gofiber/fiber">Fiber</a> - Express inspired web framework built on top of Fasthttp, the fastest HTTP engine for Go. Designed to ease things up for fast development with zero memory allocation and performance in mind.</li>
+<li><a href="https://github.com/gin-gonic/gin">Gin</a> - Gin is a HTTP web framework written in Go (Golang). It features a Martini-like API with much better performance, up to 40 times faster.</li>
+<li><a href="https://github.com/goadesign/goa">Goa</a> - Design-based HTTP microservices in Go.</li>
+<li><a href="https://github.com/gofr-dev/gofr">GoFr</a> - An opinionated microservice development framework emphasizing scalability and robustness. Designed to simplify the development of microservices.</li>
+<li><a href="https://github.com/go-chassis/go-chassis">Go Chassis</a> - A framework for rapid development of microservices in Go that is easy to integrate with some cloud ecosystems.</li>
+<li><a href="https://github.com/micro/go-micro">Go-micro</a> - A distributed systems development framework.</li>
+<li><a href="https://github.com/tal-tech/go-zero">Go-zero</a> - A web and rpc distributed system development framework.</li>
+<li><a href="http://www.gorillatoolkit.org/" rel="nofollow">Gorilla</a> - Web toolkit for the Go programming language.</li>
+<li><a href="https://github.com/kataras/iris">Iris</a> - Fast, simple and efficient micro web framework for Go.</li>
+<li><a href="https://github.com/luraproject/lura">Lura</a> - Framework to build ultra performance API Gateways with middlewares.</li>
+<li><a href="https://github.com/smallnest/rpcx">RPCX</a> - A distributed RPC service framework based on NET/RPC like Alibaba Dubbo and Weibo Motan.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Haskell</h3><a id="user-content-haskell" class="anchor" aria-label="Permalink: Haskell" href="#haskell"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/scotty-web/scotty">Scotty</a> - Micro web framework inspired by Ruby's Sinatra, using WAI and Warp.</li>
+<li><a href="https://github.com/haskell-servant/servant">Servant</a> - Type-level web DSL.</li>
+<li><a href="https://github.com/yesodweb/yesod">Yesod</a> - The Haskell RESTful web framework.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Java VM</h3><a id="user-content-java-vm" class="anchor" aria-label="Permalink: Java VM" href="#java-vm"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Clojure</h4><a id="user-content-clojure" class="anchor" aria-label="Permalink: Clojure" href="#clojure"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/weavejester/compojure">Compojure</a> - A concise routing library for Ring/Clojure.</li>
+<li><a href="https://duct-framework.org/" rel="nofollow">Duct</a> - A server-side framework for Clojure.</li>
+<li><a href="https://github.com/danielsz/system">System</a> - Built on top of Stuart Sierra's component library, offers a set of readymade components.</li>
+<li><a href="https://github.com/otto-de/tesla-microservice">Tesla</a> - Common basis for some of Otto.de's Clojure microservices.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Java</h4><a id="user-content-java" class="anchor" aria-label="Permalink: Java" href="#java"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/activej/activej">ActiveJ</a> - Lightweight and fast library for complex high-load distributed applications and Memcached-like solutions.</li>
+<li><a href="https://github.com/airlift/airlift">Airlift</a> - Framework for building REST services in Java.</li>
+<li><a href="https://line.github.io/armeria/" rel="nofollow">Armeria</a> - Open-source asynchronous HTTP/2 RPC/REST client/server library built on top of Java 8, Netty, Thrift and gRPC.</li>
+<li><a href="https://github.com/LMAX-Exchange/disruptor">Disruptor</a> - High-performance inter-thread messaging library.</li>
+<li><a href="https://github.com/dropwizard/dropwizard">Dropwizard</a> - Java framework for developing ops-friendly, high-performance, RESTful web services.</li>
+<li><a href="https://github.com/apache/dubbo">Dubbo</a> - A high-performance, java based RPC framework open-sourced by Alibaba.</li>
+<li><a href="https://github.com/palantir/conjure-java-runtime">Conjure</a> - Opinionated set of libraries for defining and creating RESTish/RPC servers and clients based on Feign or Retrofit as a client and Dropwizard/Jersey with JAX-RS service definitions as a server.</li>
+<li><a href="https://github.com/eclipse-ee4j/jersey">Jersey</a> - RESTful services in Java. JAX-RS reference implementation.</li>
+<li><a href="https://quarkus.io/" rel="nofollow">Quarkus</a> - A Kubernetes Native Java stack tailored for OpenJDK HotSpot and GraalVM, crafted from the best of breed Java libraries and standards.</li>
+<li><a href="https://ratpack.io/" rel="nofollow">Ratpack</a> - Set of Java libraries that facilitate fast, efficient, evolvable and well tested HTTP applications. specific support for the Groovy language is provided.</li>
+<li><a href="http://projects.spring.io/spring-boot/" rel="nofollow">Spring Boot</a> - Makes it easy to create stand-alone, production-grade Spring based applications.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Kotlin</h4><a id="user-content-kotlin" class="anchor" aria-label="Permalink: Kotlin" href="#kotlin"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.http4k.org/" rel="nofollow">Http4k</a> - Lightweight but fully-featured HTTP toolkit written in pure Kotlin that enables the serving and consuming of HTTP services in a functional and consistent way.</li>
+<li><a href="https://ktor.io/" rel="nofollow">Ktor</a> - Framework for building asynchronous servers and clients in connected systems using the Kotlin programming language.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Scala</h4><a id="user-content-scala" class="anchor" aria-label="Permalink: Scala" href="#scala"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://twitter.github.io/finatra/" rel="nofollow">Finatra</a> - Fast, testable, Scala HTTP services built on Twitter-Server and Finagle.</li>
+<li><a href="http://http4s.org/" rel="nofollow">Http4s</a> - A minimal, idiomatic Scala interface for HTTP</li>
+<li><a href="https://www.playframework.com/" rel="nofollow">Play</a> - The high velocity web framework for Java and Scala.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Node.js</h3><a id="user-content-nodejs" class="anchor" aria-label="Permalink: Node.js" href="#nodejs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.actionherojs.com/" rel="nofollow">Actionhero</a> - Multi-transport Node.js API server with integrated cluster capabilities and delayed tasks.</li>
+<li><a href="http://expressjs.com/" rel="nofollow">Express</a> - Fast, unopinionated, minimalist web framework for Node.js</li>
+<li><a href="https://www.fastify.io/" rel="nofollow">Fastify</a> - Fastify, Fast and low overhead web framework, for Node.js.</li>
+<li><a href="http://feathersjs.com/" rel="nofollow">FeathersJS</a> - An open source REST and realtime API layer for modern applications.</li>
+<li><a href="https://hono.dev/" rel="nofollow">Hono</a> - Small, simple, and ultrafast web framework for the Edges. It works on any JavaScript runtime.</li>
+<li><a href="http://koajs.com/" rel="nofollow">Koa</a> - Next generation web framework for Node.js</li>
+<li><a href="http://loopback.io/" rel="nofollow">Loopback</a> - Node.js framework for creating APIs and easily connecting to backend data sources.</li>
+<li><a href="https://docs.nestjs.com/" rel="nofollow">NestJS</a> - A Node.js framework for building efficient and scalable server-side applications with a built-in microservices support.</li>
+<li><a href="https://github.com/senecajs/seneca">Seneca</a> - A microservices toolkit for Node.js</li>
+<li><a href="https://github.com/serverless/serverless">Serverless</a> - Build and maintain web, mobile and IoT applications running on AWS Lambda and API Gateway (formerly known as JAWS).</li>
+<li><a href="https://github.com/trpc/trpc">tRPC</a> - End-to-end typesafe APIs.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Perl</h3><a id="user-content-perl" class="anchor" aria-label="Permalink: Perl" href="#perl"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://cro.services/" rel="nofollow">Cro</a> - Libraries for creating reactive distributed systems using Perl 6.</li>
+<li><a href="https://mojolicious.org/" rel="nofollow">Mojolicious</a> - Next generation web framework for Perl.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">PHP</h3><a id="user-content-php" class="anchor" aria-label="Permalink: PHP" href="#php"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://api-platform.com/" rel="nofollow">API Platform</a> - API-first web framework on top of Symfony with JSON-LD, Schema.org and Hydra support.</li>
+<li><a href="https://docs.ecotone.tech/" rel="nofollow">Ecotone</a> - Framework based on architectural principles of DDD, CQRS and Event Sourcing that provides building blocks to create scalable and extensible applications.</li>
+<li><a href="https://github.com/hyperf/hyperf">Hyperf</a> - Hyperf is an extremely performant and flexible PHP CLI framework based on Swoole 4.5+, powered by the state-of-the-art coroutine server and a large number of battle-tested components.</li>
+<li><a href="https://lumen.laravel.com/" rel="nofollow">Lumen</a> - Stunningly fast micro-framework.</li>
+<li><a href="http://www.slimframework.com/" rel="nofollow">Slim</a> - Micro-framework that helps you quickly write simple yet powerful web applications and APIs.</li>
+<li><a href="https://spiral.dev/" rel="nofollow">Spiral</a> - Framework designed for long-running applications using <a href="https://roadrunner.dev/" rel="nofollow">RoadRunner</a>. It offers advanced features like integration with the <a href="https://temporal.io/" rel="nofollow">Temporal</a> workflow engine and <a href="https://centrifugal.dev/" rel="nofollow">Centrifugo</a> websocket server. It is particularly effective for microservices architecture, providing robust support for REST APIs and gRPC services.</li>
+<li><a href="https://github.com/swoft-cloud/swoft/">Swoft</a> - PHP microservices coroutine framework for building high-performance web systems, APIs, middleware, and basic services.</li>
+<li><a href="https://symfony.com/" rel="nofollow">Symfony</a> - Micro-framework based on the Symfony components.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Python</h3><a id="user-content-python" class="anchor" aria-label="Permalink: Python" href="#python"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/aio-libs/aiohttp">Aiohttp</a> - HTTP client/server for asyncio.</li>
+<li><a href="https://bottlepy.org" rel="nofollow">Bottle</a> - Fast, simple and lightweight WSGI micro web-framework for Python.</li>
+<li><a href="https://github.com/zalando/connexion">Connexion</a> - Swagger/OpenAPI framework for Python on top of Flask with automatic endpoint validation and OAuth2 support.</li>
+<li><a href="https://falconframework.org/" rel="nofollow">Falcon</a> - Bare-metal Python web API framework for building very fast app backends and microservices.</li>
+<li><a href="https://fastapi.tiangolo.com/" rel="nofollow">FastAPI</a> - Modern, fast (high-performance), web framework for building APIs with Python 3.6+ based on standard Python type hints.</li>
+<li><a href="http://flask.pocoo.org/" rel="nofollow">Flask</a> - Python framework for microservices based on Werkzeug and Jinja 2.</li>
+<li><a href="https://github.com/onefinestay/nameko">Nameko</a> - Python framework for building microservices.</li>
+<li><a href="https://github.com/sanic-org/sanic">Sanic</a> - Sanic is a Flask-like Python 3.5+ web server that's written to go fast.</li>
+<li><a href="http://www.tornadoweb.org/" rel="nofollow">Tornado</a> - Web framework and asynchronous networking library.</li>
+<li><a href="https://twisted.org/" rel="nofollow">Twisted</a> - Event-driven network programming engine.</li>
+<li><a href="https://github.com/webpy/webpy/">Web.py</a> - Minimalist web framework for Python.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Ruby</h3><a id="user-content-ruby" class="anchor" aria-label="Permalink: Ruby" href="#ruby"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ruby-grape/grape">Grape</a> - An opinionated framework for creating REST-like APIs</li>
+<li><a href="https://github.com/hanami">Hanami</a> - A modern web framework for Ruby.</li>
+<li><a href="https://github.com/rightscale/praxis">Praxis</a> - Framework for both designing and implementing APIs.</li>
+<li><a href="https://github.com/wardrop/Scorched">Scorched</a> - Light-weight web framework for Ruby.</li>
+<li><a href="http://www.sinatrarb.com/" rel="nofollow">Sinatra</a> - Sinatra is a DSL for quickly creating web applications in Ruby with minimal effort.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Rust</h3><a id="user-content-rust" class="anchor" aria-label="Permalink: Rust" href="#rust"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.arewewebyet.org/" rel="nofollow">Are we web yet?</a> ⭐ - A summary of the current state of web programming in Rust.</li>
+<li><a href="https://actix.rs/" rel="nofollow">Actix</a> - Powerful, pragmatic, and extremely fast web framework for Rust.</li>
+<li><a href="https://github.com/google/tarpc">Tarpc</a> - RPC framework for Rust with a focus on ease of use.</li>
+<li><a href="https://tokio.rs" rel="nofollow">Tokio</a> - Asynchronous runtime for writing network applications.</li>
+<li><a href="https://github.com/tower-rs/tower">Tower</a> - Library of modular and reusable components for building robust networking clients and servers.</li>
+<li><a href="https://github.com/c410-f3r/wtx">Wtx</a> - HTTP/2 client/server framework.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Frontend / UI</h2><a id="user-content-frontend--ui" class="anchor" aria-label="Permalink: Frontend / UI" href="#frontend--ui"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ChristianUlbrich/awesome-microfrontends">Awesome Micro Frontends</a> ⭐ - A curated list of resources about Micro Frontends.</li>
+<li><a href="https://github.com/electrode-io">Electrode</a> - Universal React/Node.js application platform.</li>
+<li><a href="https://micro-frontends.org" rel="nofollow">Micro Frontends</a> - Extending the microservice idea to frontend development.</li>
+<li><a href="https://w3c.github.io/miniapp-white-paper/" rel="nofollow">MiniApp White Paper</a> - MiniApp standardization white paper.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Capabilities</h2><a id="user-content-capabilities" class="anchor" aria-label="Permalink: Capabilities" href="#capabilities"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">API Gateways / Edge Services</h3><a id="user-content-api-gateways--edge-services" class="anchor" aria-label="Permalink: API Gateways / Edge Services" href="#api-gateways--edge-services"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.getambassador.io" rel="nofollow">Ambassador (c)</a> - Kubernetes-native API gateway for microservices built on Envoy.</li>
+<li><a href="https://apisix.apache.org/" rel="nofollow">Apache APISIX</a> - High-performance, real-time API gateway and AI gateway built on NGINX and etcd, with hot-reloaded routing and 100+ plugins.</li>
+<li><a href="https://github.com/3scale/APIcast">APIcast</a> - APIcast is an API gateway built on top of NGINX. It is part of the Red Hat 3scale API Management Platform.</li>
+<li><a href="https://github.com/bunkerity/bunkerweb">Bunker Web</a> - Web app hosting and reverse proxy secure by default.</li>
+<li><a href="https://caddyserver.com/" rel="nofollow">Caddy</a> - Extensible HTTP/2 web server with automatic HTTPS.</li>
+<li><a href="http://camel.apache.org/" rel="nofollow">Camel</a> - Empowers you to define routing and mediation rules in a variety of domain-specific languages, including a Java-based fluent API, Spring or Blueprint XML configuration files, and a Scala DSL.</li>
+<li><a href="https://github.com/lyft/envoy">Envoy</a> - Open source edge and service proxy, from the developers at Lyft.</li>
+<li><a href="https://github.com/haproxy/haproxy">HAProxy</a> - Reliable, high Performance TCP/HTTP load balancer.</li>
+<li><a href="https://istio.io/" rel="nofollow">Istio</a> - An open platform to connect, manage, and secure microservices.</li>
+<li><a href="http://www.keepalived.org/" rel="nofollow">Keepalived</a> - Simple and robust facilities for loadbalancing and high-availability to Linux system and Linux based infrastructures.</li>
+<li><a href="https://github.com/kong/kong">Kong</a> - Open source management layer for APIs.</li>
+<li><a href="http://krakend.io/" rel="nofollow">KrakenD</a> - Open source ultra performance API Gateway.</li>
+<li><a href="https://kuma.io/" rel="nofollow">Kuma</a> - Platform agnostic open source control plane for service mesh and microservices.</li>
+<li><a href="https://linkerd.io/" rel="nofollow">Linkerd</a> - Resilient service mesh for cloud native apps.</li>
+<li><a href="https://github.com/eBay/Neutrino">Neutrino</a> - Extensible software load balancer.</li>
+<li><a href="http://openresty.org/" rel="nofollow">OpenResty</a> - Fast web application server built on top of Nginx.</li>
+<li><a href="https://openservicemesh.io/" rel="nofollow">Open Service Mesh</a> - Lightweight and extensible cloud native service mesh.</li>
+<li><a href="https://www.otoroshi.io/" rel="nofollow">Otoroshi</a> - Modern HTTP reverse proxy with lightweight API management.</li>
+<li><a href="https://github.com/cloudflare/pingora">Pingora</a> - A library for building fast, reliable and evolvable network services.</li>
+<li><a href="https://github.com/zalando/skipper">Skipper</a> - HTTP router useful for decoupling routing from service logic.</li>
+<li><a href="https://cloud.spring.io/spring-cloud-gateway/" rel="nofollow">Spring Cloud Gateway</a> - API Gateway on top of Spring MVC. Aims to provide a simple, yet effective way to route to APIs.</li>
+<li><a href="http://tengine.taobao.org/" rel="nofollow">Tengine</a> - A distribution of Nginx with some advanced features.</li>
+<li><a href="http://traefik.io/" rel="nofollow">Træfɪk</a> - A modern HTTP reverse proxy and load balancer made to deploy microservices with ease.</li>
+<li><a href="https://github.com/apache/trafficserver">Traffic Server</a> - High-performance building block for cloud services.</li>
+<li><a href="https://tyk.io/" rel="nofollow">Tyk</a> - Open source, fast and scalable API gateway, portal and API management platform.</li>
+<li><a href="https://github.com/vulcand/vulcand">Vulcand</a> - Programmatic load balancer backed by Etcd.</li>
+<li><a href="https://github.com/Netflix/zuul">Zuul</a> - An edge service that provides dynamic routing, monitoring, resiliency, security, and more.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Configuration &amp; Discovery</h3><a id="user-content-configuration--discovery" class="anchor" aria-label="Permalink: Configuration &amp; Discovery" href="#configuration--discovery"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://line.github.io/centraldogma/" rel="nofollow">Central Dogma</a> - Open-source highly-available version-controlled service configuration repository based on Git, ZooKeeper and HTTP/2.</li>
+<li><a href="https://www.consul.io/" rel="nofollow">Consul</a> - Service discovery and configuration made easy. Distributed, highly available, and datacenter-aware.</li>
+<li><a href="https://github.com/coreos/etcd">Etcd</a> - Highly-available key-value store for shared configuration and service discovery.</li>
+<li><a href="https://github.com/Netflix/eureka/wiki/Eureka-at-a-glance">Eureka</a> - REST based service that is primarily used in the AWS cloud for locating services for the purpose of load balancing and failover of middle-tier servers.</li>
+<li><a href="https://microconfig.io" rel="nofollow">Microconfig</a> - Modern and simple way of microservice configuration management.</li>
+<li><a href="https://github.com/alibaba/nacos">Nacos</a> - Easy-to-use dynamic service discovery, configuration and service management platform.</li>
+<li><a href="https://github.com/skynetservices/skydns">SkyDNS</a> - Distributed service for announcement and discovery of services built on top of etcd. It utilizes DNS queries to discover available services.</li>
+<li><a href="http://cloud.spring.io/spring-cloud-config/" rel="nofollow">Spring Cloud Config</a> - Provides server and client-side support for externalized configuration in a distributed system.</li>
+<li><a href="https://zookeeper.apache.org/" rel="nofollow">ZooKeeper</a> - Open source server which enables highly reliable distributed coordination.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Workflow Orchestration</h3><a id="user-content-workflow-orchestration" class="anchor" aria-label="Permalink: Workflow Orchestration" href="#workflow-orchestration"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://aws.amazon.com/step-functions/" rel="nofollow">AWS Step Functions (c)</a> - Coordinate the components of distributed applications and microservices using visual workflows.</li>
+<li><a href="https://cadenceworkflow.io/" rel="nofollow">Cadence</a> - Fault-oblivious stateful code platform.</li>
+<li><a href="https://github.com/Netflix/conductor">Conductor</a> - A microservices orchestration engine.</li>
+<li><a href="https://github.com/inngest/inngest">Inngest</a> - Durable functions for reliable background logic, from background jobs to complex workflows.</li>
+<li><a href="https://github.com/kestra-io/kestra">Kestra</a> - Open source microservices event-driven, language-agnostic orchestration and scheduling platform.</li>
+<li><a href="https://github.com/temporalio/temporal">Temporal</a> - Open source microservices orchestration platform for running mission critical code at any scale.</li>
+<li><a href="https://camunda.com/platform/zeebe/" rel="nofollow">Zeebe</a> - Define, orchestrate, and monitor business processes across microservices.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Elasticity</h3><a id="user-content-elasticity" class="anchor" aria-label="Permalink: Elasticity" href="#elasticity"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://hazelcast.org/" rel="nofollow">Hazelcast</a> - Open source in-memory data-grid. Allows you to distribute data and computation across servers, clusters and geographies, and to manage very large data sets or high data ingest rates. Mature technology.</li>
+<li><a href="http://helix.apache.org/" rel="nofollow">Helix</a> - Generic cluster management framework used for the automatic management of partitioned, replicated and distributed resources hosted on a cluster of nodes.</li>
+<li><a href="http://ignite.apache.org/" rel="nofollow">Ignite</a> - High-performance, integrated and distributed in-memory platform for computing and transacting on large-scale data sets in real-time, orders of magnitude faster than possible with traditional disk-based or flash technologies.</li>
+<li><a href="https://libp2p.io/" rel="nofollow">Libp2p</a> - A framework and suite of protocols for building peer-to-peer network applications.</li>
+<li><a href="https://mesos.apache.org/" rel="nofollow">Mesos</a> - Abstracts CPU, memory, storage, and other compute resources away from machines (physical or virtual), enabling fault-tolerant and elastic distributed systems to easily be built and run effectively.</li>
+<li><a href="https://www.nomadproject.io/" rel="nofollow">Nomad</a> - Distributed, highly available, datacenter-aware scheduler.</li>
+<li><a href="https://github.com/mrniko/redisson">Redisson</a> - Distributed and scalable Java data structures on top of Redis server.</li>
+<li><a href="https://www.serf.io/" rel="nofollow">Serf</a> - Decentralized solution for cluster membership, failure detection and orchestration.</li>
+<li><a href="https://github.com/valkey-io/valkey">Valkey</a> - A new project to resume development on the formerly open-source Redis project.</li>
+<li><a href="https://zenoh.io/" rel="nofollow">Zenoh</a> - Pub/sub/query protocol unifying data in motion, data at rest and computations. Efficiently blends traditional pub/sub with geo distributed storage, queries and computations.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Job Schedulers / Workload Automation</h3><a id="user-content-job-schedulers--workload-automation" class="anchor" aria-label="Permalink: Job Schedulers / Workload Automation" href="#job-schedulers--workload-automation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/celery/celery">Celery</a> - Asynchronous task queue/job queue based on distributed message passing. Focused on real-time operation and supports scheduling.</li>
+<li><a href="http://dkron.io/" rel="nofollow">Dkron</a> - Distributed, fault tolerant job scheduling system.</li>
+<li><a href="https://github.com/contribsys/faktory">Faktory</a> - Language-agnostic persistent background job server.</li>
+<li><a href="http://rundeck.org/" rel="nofollow">Rundeck (c)</a> - Job scheduler and runbook automation. Enable self-service access to existing scripts and tools.</li>
+<li><a href="https://github.com/schedulix/schedulix">Schedulix</a> - Open source enterprise job scheduling system lays down ground-breaking standards for the professional automation of IT processes in advanced system environments.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Local Development</h3><a id="user-content-local-development" class="anchor" aria-label="Permalink: Local Development" href="#local-development"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://metalbear.com/mirrord/" rel="nofollow">mirrord</a> - Run local code as if it were a pod in a remote Kubernetes cluster.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Logging</h3><a id="user-content-logging" class="anchor" aria-label="Permalink: Logging" href="#logging"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.fluentd.org/" rel="nofollow">Fluentd</a> - Open source data collector for unified logging layer.</li>
+<li><a href="https://www.graylog.org/" rel="nofollow">Graylog</a> - Fully integrated open source log management platform.</li>
+<li><a href="https://www.elastic.co/products/kibana" rel="nofollow">Kibana</a> - Flexible analytics and visualization platform.</li>
+<li><a href="https://logdna.com/" rel="nofollow">LogDNA (c)</a> - Centralized log management software. Instantly collect, centralize, and analyze logs in real-time from any platform, at any volume.</li>
+<li><a href="https://www.elastic.co/logstash" rel="nofollow">Logstash</a> - Tool for managing events and logs.</li>
+<li><a href="https://github.com/grafana/loki">Loki</a> - Like Prometheus, but for logs.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Messaging</h3><a id="user-content-messaging" class="anchor" aria-label="Permalink: Messaging" href="#messaging"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://zeromq.org/" rel="nofollow">ØMQ</a> - Brokerless intelligent transport layer.</li>
+<li><a href="http://activemq.apache.org/" rel="nofollow">ActiveMQ</a> - Powerful open source messaging and integration patterns server.</li>
+<li><a href="https://github.com/real-logic/Aeron">Aeron</a> - Efficient reliable UDP unicast, UDP multicast, and IPC message transport.</li>
+<li><a href="https://beanstalkd.github.io/" rel="nofollow">Beanstalk</a> - Simple, fast work queue.</li>
+<li><a href="https://github.com/OptimalBits/bull">Bull</a> - Fast and reliable Redis-based queue for Node.</li>
+<li><a href="https://github.com/crossbario/crossbar">Crossbar</a> - Open source networking platform for distributed and microservice applications. It implements the open Web Application Messaging Protocol (WAMP).</li>
+<li><a href="http://kafka.apache.org/" rel="nofollow">Kafka</a> - Publish-subscribe messaging rethought as a distributed commit log.</li>
+<li><a href="https://github.com/zeromq/malamute">Malamute</a> - ZeroMQ enterprise messaging broker.</li>
+<li><a href="http://mosquitto.org/" rel="nofollow">Mosquitto</a> - Open source message broker that implements the MQTT protocol.</li>
+<li><a href="https://nats.io/" rel="nofollow">NATS</a> - Open source, high-performance, lightweight cloud messaging system.</li>
+<li><a href="http://nsq.io/" rel="nofollow">NSQ</a> - A realtime distributed messaging platform.</li>
+<li><a href="https://pulsar.apache.org/" rel="nofollow">Pulsar</a> - Distributed pub-sub messaging system.</li>
+<li><a href="https://www.rabbitmq.com/" rel="nofollow">RabbitMQ</a> - Open source Erlang-based message broker that just works.</li>
+<li><a href="https://github.com/redpanda-data/redpanda/">Redpanda</a> - Streaming data platform for developers: Kafka API compatible, 10x faster, no ZooKeeper and no JVM.</li>
+<li><a href="https://github.com/apache/incubator-rocketmq">RocketMQ</a> - A low latency, reliable, scalable, easy to use message oriented middleware born from alibaba massive messaging business.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Monitoring &amp; Debugging</h3><a id="user-content-monitoring--debugging" class="anchor" aria-label="Permalink: Monitoring &amp; Debugging" href="#monitoring--debugging"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.elastic.co/beats/" rel="nofollow">Beats</a> - Lightweight shippers for Elasticsearch &amp; Logstash.</li>
+<li><a href="https://github.com/yelp/elastalert">Elastalert</a> - Easy &amp; flexible alerting for Elasticsearch.</li>
+<li><a href="http://ganglia.info/" rel="nofollow">Ganglia</a> - A scalable distributed monitoring system for high-performance computing systems such as clusters and grids.</li>
+<li><a href="http://grafana.org/" rel="nofollow">Grafana</a> - An open source, feature rich metrics dashboard and graph editor for Graphite, InfluxDB &amp; OpenTSDB.</li>
+<li><a href="http://graphite.wikidot.com/" rel="nofollow">Graphite</a> - Scalable realtime graphing.</li>
+<li><a href="https://www.iopipe.com/" rel="nofollow">IOpipe (c)</a> - Application performance monitoring for Amazon Lambda.</li>
+<li><a href="https://www.jaegertracing.io/" rel="nofollow">Jaeger</a> - An open source, end-to-end distributed tracing</li>
+<li><a href="https://opentelemetry.io/" rel="nofollow">OpenTelemetry</a> - High-quality, ubiquitous, and portable telemetry to enable effective observability.</li>
+<li><a href="http://prometheus.io/" rel="nofollow">Prometheus</a> - An open source service monitoring system and time series database.</li>
+<li><a href="http://riemann.io/" rel="nofollow">Riemann</a> - Monitors distributed systems.</li>
+<li><a href="https://github.com/sensu">Sensu</a> - Monitoring for today's infrastructure.</li>
+<li><a href="https://skywalking.apache.org/" rel="nofollow">SkyWalking</a> - Application performance monitor tool for distributed systems, especially designed for microservices, cloud native and container-based (Docker, K8s, Mesos) architectures.</li>
+<li><a href="http://www.zabbix.com/" rel="nofollow">Zabbix</a> - Open source enterprise-class monitoring solution.</li>
+<li><a href="http://zipkin.io" rel="nofollow">Zipkin</a> - Distributed tracing system.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Reactivity</h3><a id="user-content-reactivity" class="anchor" aria-label="Permalink: Reactivity" href="#reactivity"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ArroyoSystems/arroyo">Arroyo</a> - Distributed stream processing engine to transform, filter, aggregate, and join data streams by writing SQL.</li>
+<li><a href="https://github.com/reactor">Reactor.io</a> - A second-generation Reactive library for building non-blocking applications on the JVM based on the Reactive Streams Specification.</li>
+<li><a href="https://github.com/akka/alpakka-kafka">Reactive Kafka</a> - Reactive Streams API for Apache Kafka.</li>
+<li><a href="http://reactivex.io/" rel="nofollow">ReactiveX</a> - API for asynchronous programming with observable streams. Available for idiomatic Java, Scala, C#, C++, Clojure, JavaScript, Python, Groovy, JRuby, and others.</li>
+<li><a href="https://rsocket.io/" rel="nofollow">RSocket</a> - Application protocol providing Reactive Streams semantics.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Resilience</h3><a id="user-content-resilience" class="anchor" aria-label="Permalink: Resilience" href="#resilience"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/dastergon/awesome-chaos-engineering">Awesome Chaos Engineering</a> ⭐ - A curated list of awesome chaos engineering resources.</li>
+<li><a href="https://raft.github.io/" rel="nofollow">Raft Consensus</a> - Consensus algorithm that is designed to be easy to understand. It's equivalent to Paxos in fault-tolerance and performance.</li>
+<li><a href="https://github.com/resilience4j/resilience4j">Resilience4j</a> - Fault tolerance library designed for Java8 and functional programming.</li>
+<li><a href="https://svix.com" rel="nofollow">Svix</a> - Webhooks service that sends webhooks to your users with full retry schedules, exponential backoff, signature verification, and event types.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Security</h3><a id="user-content-security" class="anchor" aria-label="Permalink: Security" href="#security"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.cerbos.dev/product-cerbos-hub" rel="nofollow">Cerbos Hub</a> - Authorization management system for authoring, testing, and deploying access policies. Built scalable, fine-grained authorization in a microservice architecture.</li>
+<li><a href="https://github.com/coreos/dex">Dex</a> - Opinionated auth/directory service with pluggable connectors. OpenID Connect provider and third-party OAuth 2.0 delegation.</li>
+<li><a href="http://jwt.io/" rel="nofollow">JWT</a> - JSON Web Tokens are an open, industry standard RFC 7519 method for representing claims securely between two parties.</li>
+<li><a href="https://github.com/keycloak/keycloak">Keycloak</a> - Full-featured and extensible auth service. OpenID Connect provider and third-party OAuth 2.0 delegation.</li>
+<li><a href="http://oauth.net/2/" rel="nofollow">OAuth</a> - Provides specific authorization flows for web applications, desktop applications, mobile phones, and living room devices. Many implementations.</li>
+<li><a href="https://openid.net/certified-open-id-developer-tools/" rel="nofollow">OpenID Connect</a> - Libraries, products, and tools implementing current OpenID specifications and related specs.</li>
+<li><a href="https://openziti.io/" rel="nofollow">Open Ziti</a> - Zero trust security and overlay networking as pure open source software.</li>
+<li><a href="https://www.ory.sh/" rel="nofollow">ORY</a> - Open source identity infrastructure and services.</li>
+<li><a href="https://github.com/OWASP/www-project-agent-memory-guard">OWASP Agent Memory Guard</a> — Runtime defense layer for AI agent memory poisoning (OWASP ASI06). Detects tampered memory entries, prompt injection in memory paths, and secret leakage. YAML policies, microsecond latency, zero external dependencies.</li>
+<li><a href="https://simplecloud.info/" rel="nofollow">SCIM</a> - System for Cross-domain Identity Management.</li>
+<li><a href="https://www.vaultproject.io/" rel="nofollow">Vault</a> - Secures, stores, and tightly controls access to tokens, passwords, certificates, API keys, and other secrets in modern computing.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Serialization</h3><a id="user-content-serialization" class="anchor" aria-label="Permalink: Serialization" href="#serialization"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://avro.apache.org/" rel="nofollow">Avro</a> - Apache data serialization system providing rich data structures in a compact, fast, binary data format.</li>
+<li><a href="https://github.com/microsoft/bond/">Bond</a> - Cross-platform framework for working with schematized data, broadly used at Microsoft in high scale services.</li>
+<li><a href="https://github.com/ochrons/boopickle">BooPickle</a> - Binary serialization library for efficient network communication. For Scala and Scala.js</li>
+<li><a href="https://capnproto.org/" rel="nofollow">Cap’n Proto</a> - Insanely fast data interchange format and capability-based RPC system.</li>
+<li><a href="http://cbor.io/" rel="nofollow">CBOR</a> - Implementations of the CBOR standard (RFC 7049) in many languages.</li>
+<li><a href="http://uscilab.github.io/cereal/" rel="nofollow">Cereal</a> - C++11 library for serialization.</li>
+<li><a href="https://github.com/dakrone/cheshire">Cheshire</a> - Clojure JSON and JSON SMILE encoding/decoding.</li>
+<li><a href="http://etch.apache.org/" rel="nofollow">Etch</a> - Cross-platform, language and transport-independent framework for building and consuming network services.</li>
+<li><a href="https://github.com/alibaba/fastjson">Fastjson</a> - Fast JSON Processor.</li>
+<li><a href="https://github.com/pquerna/ffjson">Ffjson</a> - Faster JSON serialization for Go.</li>
+<li><a href="https://github.com/RuedigerMoeller/fast-serialization">FST</a> - Fast java serialization drop in-replacement.</li>
+<li><a href="https://github.com/FasterXML/jackson">Jackson</a> -  A multi-purpose Java library for processing JSON data format.</li>
+<li><a href="https://github.com/FasterXML/jackson-module-afterburner">Jackson Afterburner</a> - Jackson module that uses bytecode generation to further speed up data binding (+30-40% throughput for serialization, deserialization).</li>
+<li><a href="https://github.com/EsotericSoftware/kryo">Kryo</a> - Java serialization and cloning: fast, efficient, automatic.</li>
+<li><a href="https://github.com/fastserial/lite3">Lite³</a> - JSON-compatible zero-copy serialization format.</li>
+<li><a href="http://msgpack.org/" rel="nofollow">MessagePack</a> - Efficient binary serialization format.</li>
+<li><a href="https://github.com/protostuff/protostuff">Protostuff</a> - A serialization library with built-in support for forward-backward compatibility (schema evolution) and validation.</li>
+<li><a href="https://github.com/harrah/sbinary">SBinary</a> - Library for describing binary formats for Scala types.</li>
+<li><a href="http://thrift.apache.org/" rel="nofollow">Thrift</a> - The Apache Thrift software framework, for scalable cross-language services development.</li>
+<li><a href="https://github.com/ibireme/yyjson">yyjson</a> - The fastest JSON library in C.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Storage</h3><a id="user-content-storage" class="anchor" aria-label="Permalink: Storage" href="#storage"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://cassandra.apache.org" rel="nofollow">Apache Cassandra</a> - Column-oriented and providing high availability with no single point of failure.</li>
+<li><a href="http://www.aerospike.com/" rel="nofollow">Aerospike (c)</a> - High performance NoSQL database delivering speed at scale.</li>
+<li><a href="https://www.arangodb.com/" rel="nofollow">ArangoDB</a> - A distributed free and open source database with a flexible data model for documents, graphs, and key-values.</li>
+<li><a href="https://github.com/citusdata/citus">Citus</a> - Distributed PostgreSQL as an extension.</li>
+<li><a href="https://www.cockroachlabs.com/" rel="nofollow">CockroachDB (c)</a> - A cloud-native SQL database modelled after Google Spanner.</li>
+<li><a href="https://github.com/couchbase">Couchbase</a> - A distributed database engineered for performance, scalability, and simplified administration.</li>
+<li><a href="https://crate.io/" rel="nofollow">Crate (c)</a> - Scalable SQL database with the NoSQL goodies.</li>
+<li><a href="http://druid.io/" rel="nofollow">Druid</a> - Fast column-oriented distributed data store.</li>
+<li><a href="https://www.elastic.co/elasticsearch" rel="nofollow">Elasticsearch</a> - Open source distributed, scalable, and highly available search server.</li>
+<li><a href="http://geode.incubator.apache.org/" rel="nofollow">Geode</a> - Open source, distributed, in-memory database for scale-out applications.</li>
+<li><a href="http://infinispan.org/" rel="nofollow">Infinispan</a> - Highly concurrent key/value datastore used for caching.</li>
+<li><a href="https://github.com/influxdata/influxdb">InfluxDB</a> - Scalable datastore for metrics, events, and real-time analytics.</li>
+<li><a href="http://rethinkdb.com/" rel="nofollow">RethinkDB</a> - Open source, scalable database that makes building realtime apps easier.</li>
+<li><a href="https://github.com/tikv">TiKV</a> - Distributed transactional key-value database.</li>
+<li><a href="https://github.com/timescale/timescaledb">TimescaleDB</a> - A time-series database for high-performance real-time analytics packaged as a Postgres extension.</li>
+<li><a href="https://trino.io/" rel="nofollow">Trino</a> - Fast distributed SQL query engine for big data analytics that helps you explore your data universe.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Testing</h3><a id="user-content-testing" class="anchor" aria-label="Permalink: Testing" href="#testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/buger/goreplay">Goreplay</a> - A tool for capturing and replaying live HTTP traffic into a test environment.</li>
+<li><a href="https://keploy.io" rel="nofollow">Keploy</a> - Open-source tool for API testing and mocking by capturing real traffic and converting it into test cases and stubs, enabling reliable microservice testing.</li>
+<li><a href="https://mitmproxy.org/" rel="nofollow">Mitmproxy</a> - An interactive console program that allows traffic flows to be intercepted, inspected, modified and replayed.</li>
+<li><a href="https://www.mock-server.com" rel="nofollow">MockServer</a> - Mocking, debugging proxy and chaos engineering for multiple protocols (HTTP, gRPC, GraphQL, LLM, MCP, Kafka, TCP and more); mock dependencies, record/replay traffic, verify requests, and inject faults for integration and resilience testing.</li>
+<li><a href="http://www.mbtest.org/" rel="nofollow">Mountebank</a> - Cross-platform, multi-protocol test doubles over the wire.</li>
+<li><a href="https://docs.pact.io" rel="nofollow">Pact</a> - Contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems.</li>
+<li><a href="https://github.com/restqa/restqa">RestQA</a> - A tool to manage microservices mocking, unit and performance testing locally with best in class developer experience.</li>
+<li><a href="https://specmatic.io" rel="nofollow">Specmatic</a> - Converts API specifications (OpenAPI, AsyncAPI, GraphQL, gRPC etc) into executable contracts for automated testing, service virtualisation, and backward compatibility validation without writing code.</li>
+<li><a href="https://github.com/vcr/vcr">VCR</a> - Record your test suite's HTTP interactions and replay them during future test runs for fast, deterministic, accurate tests. See the list of ports for implementations in other languages.</li>
+<li><a href="https://github.com/epam/Wilma">Wilma</a> - Combined HTTP/HTTPS service stub and transparent proxy solution.</li>
+<li><a href="http://wiremock.org/" rel="nofollow">WireMock</a> - Flexible library for stubbing and mocking web services. Unlike general purpose mocking tools it works by creating an actual HTTP server that your code under test can connect to as it would a real web service.</li>
+<li><a href="https://github.com/spectolabs/hoverfly">Hoverfly</a> - Lightweight service virtualization/API simulation tool for developers and testers.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Continuous Integration &amp; Delivery</h2><a id="user-content-continuous-integration--delivery" class="anchor" aria-label="Permalink: Continuous Integration &amp; Delivery" href="#continuous-integration--delivery"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ciandcd/awesome-ciandcd">Awesome CI/CD DevOps</a> ⭐ - A curated list of awesome tools for continuous integration, continuous delivery and DevOps.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Web API Modeling &amp; Documentation</h2><a id="user-content-web-api-modeling--documentation" class="anchor" aria-label="Permalink: Web API Modeling &amp; Documentation" href="#web-api-modeling--documentation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Async</h3><a id="user-content-async" class="anchor" aria-label="Permalink: Async" href="#async"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/asyncapi/spec">AsyncAPI</a> - AsyncAPI specification, the industry standard for defining asynchronous APIs.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">GraphQL</h3><a id="user-content-graphql" class="anchor" aria-label="Permalink: GraphQL" href="#graphql"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://graphql.org/" rel="nofollow">GraphQL</a> - Query language designed to build client applications by providing an intuitive and flexible syntax and system for describing their data requirements and interactions.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">JSON</h3><a id="user-content-json" class="anchor" aria-label="Permalink: JSON" href="#json"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://jsonapi.org/" rel="nofollow">JSON:API</a> - A specification for how a client should request that resources be fetched or modified, and how a server should respond to those requests.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">REST</h3><a id="user-content-rest" class="anchor" aria-label="Permalink: REST" href="#rest"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://apiblueprint.org/" rel="nofollow">API Blueprint</a> - Tools for your whole API lifecycle. Use it to discuss your API with others. Generate documentation automatically. Or a test suite. Or even some code.</li>
+<li><a href="https://www.openapis.org/" rel="nofollow">OpenAPI</a> - The OpenAPI Specification (OAS) provides a consistent means to carry information through each stage of the API lifecycle.</li>
+<li><a href="http://raml.org/" rel="nofollow">RAML</a> - RESTful API Modeling Language, a simple and succinct way of describing practically-RESTful APIs.</li>
+<li><a href="https://github.com/Redocly/redoc">ReDoc</a> - OpenAPI/Swagger-generated API Documentation.</li>
+<li><a href="https://github.com/scalar/scalar">Scalar</a> - Open-source API platform: beautiful API references and 1st-class OpenAPI/Swagger support.</li>
+<li><a href="https://github.com/slatedocs/slate">Slate</a> - Beautiful static documentation for your API.</li>
+<li><a href="http://projects.spring.io/spring-restdocs/" rel="nofollow">Spring REST Docs</a> - Document RESTful services by combining hand-written documentation with auto-generated snippets produced with Spring MVC Test.</li>
+<li><a href="https://swagger.io/" rel="nofollow">Swagger</a> - A simple yet powerful representation of your RESTful API.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Standards / Recommendations</h2><a id="user-content-standards--recommendations" class="anchor" aria-label="Permalink: Standards / Recommendations" href="#standards--recommendations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">World Wide Web</h3><a id="user-content-world-wide-web" class="anchor" aria-label="Permalink: World Wide Web" href="#world-wide-web"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.w3.org/TR/webarch/" rel="nofollow">W3C.REC-Webarch</a> - Architecture of the World Wide Web, Volume One.</li>
+<li><a href="https://tools.ietf.org/html/rfc3986" rel="nofollow">RFC3986</a> - Uniform Resource Identifier (URI): Generic Syntax.</li>
+<li><a href="https://tools.ietf.org/html/rfc6570" rel="nofollow">RFC6570</a> - URI Template.</li>
+<li><a href="https://tools.ietf.org/html/rfc7320" rel="nofollow">RFC7320</a> - URI Design and Ownership.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Self-sovereignty &amp; Decentralisation</h3><a id="user-content-self-sovereignty--decentralisation" class="anchor" aria-label="Permalink: Self-sovereignty &amp; Decentralisation" href="#self-sovereignty--decentralisation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.w3.org/TR/did-core/" rel="nofollow">DID</a> - W3C specification of Decentralized identifiers (DIDs): a new type of identifier that enables verifiable, decentralized digital identity.</li>
+<li><a href="https://github.com/decentralized-identity/didcomm-messaging">DIDComm</a> - Private communication methodology built atop the decentralized design of DIDs.</li>
+<li><a href="https://didcomm.org/" rel="nofollow">DIDComm Protocols</a> - Registry of protocols built on DIDComm, for high-trust, self-sovereign interactions over any transport.</li>
+<li><a href="https://internationaldataspaces.org/" rel="nofollow">IDSA</a> - The International Data Spaces Association (IDSA) is on a mission to create the future of the global, digital economy with International Data Spaces (IDS), a secure, sovereign system of data sharing in which all participants can realize the full value of their data.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">HTTP/1.1</h3><a id="user-content-http11" class="anchor" aria-label="Permalink: HTTP/1.1" href="#http11"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://tools.ietf.org/html/rfc7230" rel="nofollow">RFC7230</a> - Message Syntax and Routing.</li>
+<li><a href="https://tools.ietf.org/html/rfc7231" rel="nofollow">RFC7231</a> - Semantics and Content.</li>
+<li><a href="https://tools.ietf.org/html/rfc7232" rel="nofollow">RFC7232</a> - Conditional Requests.</li>
+<li><a href="https://tools.ietf.org/html/rfc7233" rel="nofollow">RFC7233</a> - Range Requests.</li>
+<li><a href="https://tools.ietf.org/html/rfc7234" rel="nofollow">RFC7234</a> - Caching.</li>
+<li><a href="https://tools.ietf.org/html/rfc7235" rel="nofollow">RFC7235</a> - Authentication.</li>
+<li><a href="https://tools.ietf.org/html/rfc7807" rel="nofollow">RFC7807</a> - Problem Details for HTTP APIs.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">HTTP/2</h3><a id="user-content-http2" class="anchor" aria-label="Permalink: HTTP/2" href="#http2"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://tools.ietf.org/html/rfc7540" rel="nofollow">RFC7540</a> - Hypertext Transfer Protocol Version 2.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">QUIC</h3><a id="user-content-quic" class="anchor" aria-label="Permalink: QUIC" href="#quic"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://quicwg.org/" rel="nofollow">QUIC-WG</a> - IETF Working Group that is chartered to deliver the next transport protocol for the Internet.</li>
+<li><a href="https://tools.ietf.org/html/draft-ietf-quic-transport-27" rel="nofollow">QUIC-Transport</a> - A UDP-based multiplexed and secure transport.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">RPC</h3><a id="user-content-rpc" class="anchor" aria-label="Permalink: RPC" href="#rpc"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.jsonrpc.org/specification" rel="nofollow">JSON-RPC 2.0</a> - A stateless, light-weight remote procedure call (RPC) protocol.</li>
+<li><a href="https://open-rpc.org/" rel="nofollow">Open RPC</a> - The OpenRPC Specification defines a standard, programming language-agnostic interface description for JSON-RPC 2.0 APIs.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Messaging</h3><a id="user-content-messaging-1" class="anchor" aria-label="Permalink: Messaging" href="#messaging-1"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.amqp.org/" rel="nofollow">AMQP</a> - Advanced Message Queuing Protocol.</li>
+<li><a href="https://mqtt.org/" rel="nofollow">MQTT</a> - MQ Telemetry Transport.</li>
+<li><a href="https://stomp.github.io/" rel="nofollow">STOMP</a> - Simple Text Oriented Messaging Protocol.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Security</h3><a id="user-content-security-1" class="anchor" aria-label="Permalink: Security" href="#security-1"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://datatracker.ietf.org/doc/html/draft-ietf-gnap-core-protocol" rel="nofollow">GNAP</a> - Grant Negotiation and Authorization Protocol defines a mechanism for delegating authorization to a piece of software, and conveying that delegation to the software. This delegation can include access to a set of APIs as well as information passed directly to the software.<sup>DRAFT</sup></li>
+<li><a href="http://openid.net/connect/" rel="nofollow">OIDCONN</a> - OpenID Connect 1.0 is a simple identity layer on top of the OAuth 2.0 protocol. It allows clients to verify the identity of the end-user based on the authentication performed by an Authorization Server, as well as to obtain basic profile information about the end-user in an interoperable and REST-like manner.</li>
+<li><a href="https://paseto.io/" rel="nofollow">PASETO</a> - Paseto is everything you love about JOSE (JWT, JWE, JWS) without any of the many design deficits that plague the JOSE standards. <sup>DRAFT</sup></li>
+<li><a href="https://tools.ietf.org/html/rfc5246" rel="nofollow">RFC5246</a> - The Transport Layer Security (TLS) Protocol Version 1.2.</li>
+<li><a href="https://tools.ietf.org/html/rfc6066" rel="nofollow">RFC6066</a> - TLS Extensions.</li>
+<li><a href="https://tools.ietf.org/html/rfc6347" rel="nofollow">RFC6347</a> - Datagram Transport Layer Security Version 1.2.</li>
+<li><a href="https://tools.ietf.org/html/rfc6749" rel="nofollow">RFC6749</a> - The OAuth 2.0 authorization framework.</li>
+<li><a href="https://tools.ietf.org/html/rfc6962" rel="nofollow">RFC6962</a> - Certificate transparency.</li>
+<li><a href="https://tools.ietf.org/html/rfc7515" rel="nofollow">RFC7515</a> - JSON Web Signature (JWS) represents content secured with digital signatures or Message Authentication Codes (MACs) using JSON-based data structures.</li>
+<li><a href="https://tools.ietf.org/html/rfc7519" rel="nofollow">RFC7519</a> - JSON Web Token (JWT) is a compact, URL-safe means of representing claims to be transferred between two parties.</li>
+<li><a href="https://tools.ietf.org/html/rfc7642" rel="nofollow">RFC7642</a> - SCIM: Definitions, overview, concepts, and requirements.</li>
+<li><a href="https://tools.ietf.org/html/rfc7643" rel="nofollow">RFC7643</a> - SCIM: Core Schema, provides a platform-neutral schema and extension model for representing users and groups.</li>
+<li><a href="https://tools.ietf.org/html/rfc7644" rel="nofollow">RFC7644</a> - SCIM: Protocol, an application-level, REST protocol for provisioning and managing identity data on the web.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Service Discovery</h3><a id="user-content-service-discovery" class="anchor" aria-label="Permalink: Service Discovery" href="#service-discovery"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://datatracker.ietf.org/doc/html/rfc6763" rel="nofollow">DNS-SD</a> - Mechanism for clients to discover a list of named instances of a service, using standard DNS queries.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc2782" rel="nofollow">RFC2782</a> - A DNS RR for specifying the location of services (DNS SRV).</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Data Formats</h3><a id="user-content-data-formats" class="anchor" aria-label="Permalink: Data Formats" href="#data-formats"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://tools.ietf.org/html/rfc4627" rel="nofollow">RFC4627</a> - JavaScript Object Notation (JSON).</li>
+<li><a href="https://tools.ietf.org/html/rfc7049" rel="nofollow">RFC7049</a> - Concise Binary Object Representation (CBOR).</li>
+<li><a href="http://bsonspec.org/" rel="nofollow">BSON</a> - Binary JSON (BSON).</li>
+<li><a href="http://json-ld.org/" rel="nofollow">JSON-LD</a> - JSON for Linking Data.</li>
+<li><a href="https://github.com/FIXTradingCommunity/fix-simple-binary-encoding">SBE</a> - Simple Binary Encoding (SBE).</li>
+<li><a href="https://github.com/msgpack/msgpack/blob/master/spec.md">MSGPACK</a> - MessagePack Specification.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Vocabularies</h3><a id="user-content-vocabularies" class="anchor" aria-label="Permalink: Vocabularies" href="#vocabularies"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://json-schema.org/" rel="nofollow">JSON Schema</a> - Vocabulary that allows you to annotate and validate JSON documents.</li>
+<li><a href="http://schema.org/" rel="nofollow">Schema.org</a> - Collaborative, community activity with a mission to create, maintain, and promote schemas for structured data on the Internet, on web pages, in email messages, and beyond.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Unicode</h3><a id="user-content-unicode" class="anchor" aria-label="Permalink: Unicode" href="#unicode"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.unicode.org/versions/Unicode8.0.0/" rel="nofollow">UNIV8</a> - The Unicode Consortium. The Unicode Standard, Version 8.0.0, (Mountain View, CA: The Unicode Consortium, 2015. ISBN 978-1-936213-10-8).</li>
+<li><a href="https://tools.ietf.org/html/rfc3629" rel="nofollow">RFC3629</a> - UTF-8, a transformation format of ISO 10646.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Organization Design / Team Dynamics</h2><a id="user-content-organization-design--team-dynamics" class="anchor" aria-label="Permalink: Organization Design / Team Dynamics" href="#organization-design--team-dynamics"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.melconway.com/Home/pdf/committees.pdf" rel="nofollow">How Do Committees Invent?</a> 🔸<sup>PDF</sup> - Melvin E. Conway, Datamation magazine 1968. The original article defining Conway's Law.</li>
+<li><a href="https://microservices.io/patterns/decomposition/service-per-team.html" rel="nofollow">Service per Team</a> - Each team is responsible for one or more business functions (e.g. business capabilities). A team owns a code base consisting of one or more modules. Its code base is sized so as to not exceed the cognitive capacity of team. The team deploys its code as one or more services. A team should have exactly one service unless there is a proven need to have multiple services.</li>
+<li><a href="https://www.youtube.com/watch?v=haejb5rzKsM" rel="nofollow">Start with Team Cognitive Load - Team Topologies</a> 🔺<sup>YT</sup> - DOES19 London. The "monoliths vs microservices" debate often focuses on technological aspects, ignoring strategy and team dynamics. Instead of technology, smart-thinking organizations are beginning with team cognitive load as the guiding principle for modern software. In this talk, we explain how and why, illustrated by real case studies.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Enterprise &amp; Verticals</h2><a id="user-content-enterprise--verticals" class="anchor" aria-label="Permalink: Enterprise &amp; Verticals" href="#enterprise--verticals"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://commercetools.com/" rel="nofollow">Commercetools</a> - Headless commerce platform.</li>
+<li><a href="https://www.infosysequinox.com/" rel="nofollow">Equinox</a> - Infosys Equinox is a human-centric commerce and marketing platform that supports rich, hyper-personalized experiences across any channel and touchpoint.</li>
+<li><a href="https://www.flamingo.me/" rel="nofollow">Flamingo</a> - Framework to build flexible and modern e-commerce applications.</li>
+<li><a href="https://medusajs.com/" rel="nofollow">Medusa</a> - Headless open source commerce platform.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Theory</h2><a id="user-content-theory" class="anchor" aria-label="Permalink: Theory" href="#theory"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Articles &amp; Papers</h3><a id="user-content-articles--papers" class="anchor" aria-label="Permalink: Articles &amp; Papers" href="#articles--papers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.mdpi.com/2409-9287/6/4/81" rel="nofollow">Autonomy, Hyperconnectivity, and Residual Causality</a> - Philosophical introduction to the design of adaptive hyperliminal systems through complexity science theories.</li>
+<li><a href="https://github.com/binhnguyennus/awesome-scalability">Awesome Scalability</a> ⭐ - An updated and organized reading list for illustrating the patterns of scalable, reliable, and performant large-scale systems. Concepts are explained in the articles of prominent engineers and credible references. Case studies are taken from battle-tested systems that serve millions to billions of users.</li>
+<li><a href="http://akfpartners.com/techblog/2008/05/08/splitting-applications-or-services-for-scale/" rel="nofollow">AKF Scale Cube</a> - Model depicting the dimensions to scale a service.</li>
+<li><a href="http://db.cs.berkeley.edu/papers/cidr11-bloom.pdf" rel="nofollow">CALM</a> 🔸<sup>PDF</sup> - Consistency as logical monotonicity.</li>
+<li><a href="http://martinfowler.com/bliki/CanaryRelease.html" rel="nofollow">Canary Release</a> - Technique to reduce the risk of introducing a new software version in production by slowly rolling out the change to a small subset of users before rolling it out to the entire infrastructure and making it available to everybody.</li>
+<li><a href="http://blog.thislongrun.com/2015/03/the-cap-theorem-series.html" rel="nofollow">CAP Theorem</a> -  States that it is impossible for a distributed computer system to simultaneously provide all three of the following guarantees: Consistency, Availability and Partition tolerance.</li>
+<li><a href="https://arxiv.org/pdf/1902.05870.pdf" rel="nofollow">Formal Foundations of Serverless Computing</a> 🔸<sup>PDF</sup> - The serverless computing abstraction exposes several low-level operational details that make it hard for programmers to write and reason about their code. This paper sheds light on this problem by presenting λ, an operational semantics of the essence of serverless computing.</li>
+<li><a href="http://martinfowler.com/articles/microservices.html" rel="nofollow">Microservice Architecture</a> - Particular way of designing software applications as suites of independently deployable services.</li>
+<li><a href="https://www.f5.com/content/dam/f5/corp/global/pdf/ebooks/Microservices_Designing_Deploying.pdf" rel="nofollow">Microservices - From Design to Deployment</a> 🔸<sup>PDF</sup> - F5's seven-part series on microservices.</li>
+<li><a href="https://riak.com/posts/technical/microservices-please-dont/" rel="nofollow">Microservices – Please, don’t</a> - Critical advice about some problems regarding a microservices approach.</li>
+<li><a href="http://martinfowler.com/articles/microservice-trade-offs.html" rel="nofollow">Microservices Trade-Offs</a> - Guide to ponder costs and benefits of the mircoservices architectural style.</li>
+<li><a href="http://www.reactivemanifesto.org/" rel="nofollow">Reactive Manifesto</a> - Reactive systems definition.</li>
+<li><a href="http://www.reactive-streams.org/" rel="nofollow">Reactive Streams</a> - Initiative to provide a standard for asynchronous stream processing with non-blocking back pressure.</li>
+<li><a href="http://resources.1060research.com/docs/2015/Resource-Oriented-Computing-Adaptive-Systems-ROCAS-1.2.pdf" rel="nofollow">ROCAS</a> 🔸<sup>PDF</sup> - Resource Oriented Computing for Adaptive Systems.</li>
+<li><a href="http://ceur-ws.org/Vol-746/IWSECO2011-6-DengYu.pdf" rel="nofollow">SECO</a> 🔸<sup>PDF</sup> - Understanding software ecosystems: a strategic modeling approach.</li>
+<li><a href="http://martinfowler.com/articles/microservice-testing/" rel="nofollow">Testing Strategies in a Microservice Architecture</a> - Approaches for managing the additional testing complexity of multiple independently deployable components.</li>
+<li><a href="http://monkey.org/~marius/funsrv.pdf" rel="nofollow">Your Server as a Function</a> 🔸<sup>PDF</sup> - Describes three abstractions which combine to present a powerful programming model for building safe, modular, and efficient server software: Composable futures, services and filters.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Sites &amp; Organizations</h3><a id="user-content-sites--organizations" class="anchor" aria-label="Permalink: Sites &amp; Organizations" href="#sites--organizations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.cncf.io/" rel="nofollow">Cloud Native Computing Foundation</a> - The Cloud Native Computing Foundation builds sustainable ecosystems and fosters a community around a constellation of high-quality projects that orchestrate containers as part of a microservices architecture.</li>
+<li><a href="https://landscape.cncf.io/" rel="nofollow">CNCF Cloud Native Interactive Landscape</a> - Interactive landscape of cloud native technologies.</li>
+<li><a href="http://martinfowler.com/microservices/" rel="nofollow">Microservices Resource Guide</a> - Martin Fowler's choice of articles, videos, books, and podcasts that can teach you more about the microservices architectural style.</li>
+<li><a href="http://microservices.io/" rel="nofollow">Microservice Patterns</a> - Microservice architecture patterns and best practices.</li>
+<li><a href="https://www.oreilly.com/ideas/microservices-antipatterns-and-pitfalls" rel="nofollow">Microservice Antipatterns and Pitfalls</a> - Microservice mostly known antipatterns and pitfalls.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="http://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow"><img src="https://camo.githubusercontent.com/776f3f8d46745eb5cab76fbb7322d388304e9b82dfe00bdfa59a2ea9481777e7/687474703a2f2f692e6372656174697665636f6d6d6f6e732e6f72672f702f7a65726f2f312e302f38387833312e706e67" alt="CC0" data-canonical-src="http://i.creativecommons.org/p/zero/1.0/88x31.png" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contributing</h2><a id="user-content-contributing" class="anchor" aria-label="Permalink: Contributing" href="#contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Please, read the <a href="https://github.com/mfornos/awesome-microservices/blob/master/CONTRIBUTING.md">Contribution Guidelines</a> before submitting your suggestion.</p>
+<p dir="auto">Feel free to <a href="https://github.com/mfornos/awesome-microservices/issues">open an issue</a> or <a href="https://github.com/mfornos/awesome-microservices/pulls">create a pull request</a> with your additions.</p>
+<p dir="auto">🌟 Thank you!</p>
+</article></div>

@@ -1,0 +1,477 @@
+<div id="readme" class="md" data-path="readme.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Lua <a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-lua-" class="anchor" aria-label="Permalink: Awesome Lua " href="#awesome-lua-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<blockquote>
+<p dir="auto">A curated list of quality Lua <a href="#packages">packages</a> and <a href="#resources">resources</a>.</p>
+</blockquote>
+<p dir="auto">Inspired by the lists <a href="https://github.com/sindresorhus/awesome">awesome</a>, <a href="https://github.com/bayandin/awesome-awesomeness">awesome-awesomeness</a>, and <a href="https://github.com/sindresorhus/awesome-nodejs">awesome-nodejs</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Packages</h2><a id="user-content-packages" class="anchor" aria-label="Permalink: Packages" href="#packages"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#implementations-interpreters-and-bindings">Implementations, Interpreters, and Bindings</a></li>
+<li><a href="#package-managers">Package Managers</a></li>
+<li><a href="#build-tools-and-standalone-makers">Build Tools and Standalone Makers</a></li>
+<li><a href="#debugging-and-profiling">Debugging and Profiling</a></li>
+<li><a href="#ides-and-plugins">IDEs and Plugins</a></li>
+<li><a href="#utility-belts">Utility Belts</a></li>
+<li><a href="#game-engines">Game Engines</a></li>
+<li><a href="#game-development">Game Development</a></li>
+<li><a href="#logging">Logging</a></li>
+<li><a href="#webnetworking-platforms">Web/Networking Platforms</a></li>
+<li><a href="#openresty">OpenResty</a></li>
+<li><a href="#command-line-utilities">Command-line Utilities</a></li>
+<li><a href="#concurrency-and-multithreading">Concurrency and Multithreading</a></li>
+<li><a href="#templating">Templating</a></li>
+<li><a href="#documentation">Documentation</a></li>
+<li><a href="#object-oriented-programming">Object-oriented Programming</a></li>
+<li><a href="#file-system-and-os">File system and OS</a></li>
+<li><a href="#time-and-date">Time and Date</a></li>
+<li><a href="#image-manipulation">Image Manipulation</a></li>
+<li><a href="#digital-signal-processing">Digital Signal Processing</a></li>
+<li><a href="###hardware-and-embedded-systems">Hardware and Embedded Systems</a></li>
+<li><a href="#math-and-scientific-computing">Math and Scientific Computing</a></li>
+<li><a href="#parsing-and-serialization">Parsing and Serialization</a></li>
+<li><a href="#humanize">Humanize</a></li>
+<li><a href="#compression">Compression</a></li>
+<li><a href="#cryptography">Cryptography</a></li>
+<li><a href="#network">Network</a></li>
+<li><a href="#data-stores">Data Stores</a></li>
+<li><a href="#message-brokers">Message Brokers</a></li>
+<li><a href="#testing">Testing</a></li>
+<li><a href="#foreign-function-interfaces">Foreign Function Interfaces</a></li>
+<li><a href="#analysis-tools-and-asts">Analysis Tools and ASTs</a></li>
+<li><a href="#experimental-etc">Experimental, etc</a></li>
+<li><a href="#scriptable-by-lua">Scriptable by Lua</a></li>
+<li><a href="#miscellaneous">Miscellaneous</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Resources</h2><a id="user-content-resources" class="anchor" aria-label="Permalink: Resources" href="#resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#community">Community</a></li>
+<li><a href="#references">References</a></li>
+<li><a href="#style-guides">Style Guides</a></li>
+<li><a href="#tutorials">Tutorials</a></li>
+<li><a href="#articles">Articles</a></li>
+<li><a href="#talks--slides">Talks &amp; Slides</a></li>
+<li><a href="#books">Books</a></li>
+<li><a href="#other-lists">Other Lists</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Implementations, Interpreters, and Bindings</h3><a id="user-content-implementations-interpreters-and-bindings" class="anchor" aria-label="Permalink: Implementations, Interpreters, and Bindings" href="#implementations-interpreters-and-bindings"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.lua.org/download.html" rel="nofollow">Lua</a> - Lua's original ANSI C interpreter.
+<ul dir="auto">
+<li><a href="https://github.com/lua/lua">Lua Repo</a> - The official Lua repo, as seen by the Lua team, mirrored to GitHub.</li>
+</ul>
+</li>
+<li><a href="http://luajit.org/luajit.html" rel="nofollow">LuaJIT</a> - High-performance Just-In-Time compiler for Lua.</li>
+<li><a href="https://github.com/neopallium/llvm-lua">LLVM-Lua</a> - Compiles Lua to LLVM.</li>
+<li><a href="https://github.com/daurnimator/lua.vm.js">lua.vm.js</a> - Lua VM on the web; a direct port of the C interpreter via LLVM, emscripten, and asm.js.</li>
+<li><a href="https://github.com/gamesys/moonshine">Moonshine</a> - A Lua VM implemented in JavaScript. Slower than lua.vm.js, but with better docs, examples, and JS interfacing.</li>
+<li><a href="https://fengari.io/" rel="nofollow">Fengari</a> - The Lua VM rewritten in Javascript with seamless JS and DOM interoperability.</li>
+<li><a href="https://github.com/xanathar/moonsharp">MoonSharp</a> - A Lua interpreter written entirely in C# for the .NET, Mono and Unity platforms.</li>
+<li><a href="https://github.com/xebecnan/UniLua">UniLua</a> - A pure C# implementation of Lua 5.2, focused on compatibility with the Unity game engine.</li>
+<li><a href="https://github.com/scoder/lupa">lupa</a> - Python bindings to LuaJIT2.</li>
+<li><a href="https://github.com/aarzilli/golua">golua</a> - Golang bindings to the Lua C API.</li>
+<li><a href="https://github.com/yuin/gopher-lua">GopherLua</a> - Lua 5.1 VM and compiler implemented in Go with Go APIs.</li>
+<li><a href="https://github.com/vinniefalco/LuaBridge">LuaBridge</a> - A lightweight library for mapping data, functions, and classes back and forth between C++ and Lua.</li>
+</ul>
+<p dir="auto">Note: From LuaJIT to Lua to lua.vm.js to Moonshine, a basic benchmark sees performance drop by roughly a factor of 6 with each hop.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Package Managers</h3><a id="user-content-package-managers" class="anchor" aria-label="Permalink: Package Managers" href="#package-managers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://luarocks.org/" rel="nofollow">LuaRocks</a> - De-facto tool for installing Lua modules as packages called "rocks", plus public rock repository and website.  Much like npm or pip.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Build Tools and Standalone Makers</h3><a id="user-content-build-tools-and-standalone-makers" class="anchor" aria-label="Permalink: Build Tools and Standalone Makers" href="#build-tools-and-standalone-makers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/stevedonovan/Lake">Lake</a> - A build engine written in Lua, similar to Ruby's rake.</li>
+<li><a href="https://github.com/stevedonovan/luabuild">Luabuild</a> - Highly customizable Lua 5.2 build system.</li>
+<li><a href="https://github.com/ers35/luastatic">luastatic</a> - Simple tool for turning Lua programs into standalone executables.</li>
+<li><a href="https://github.com/tongson/omnia">omnia</a> - A batteries-included creator of standalone executables, built on top of luastatic.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Debugging and Profiling</h3><a id="user-content-debugging-and-profiling" class="anchor" aria-label="Permalink: Debugging and Profiling" href="#debugging-and-profiling"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://gist.github.com/perky/2838755">ProFi</a> - Simple profiler that works with LuaJIT and produces a report file.</li>
+<li><a href="https://github.com/geoffleyland/luatrace">luatrace</a> - Toolset for tracing/analyzing/profiling script execution and generating detailed reports.</li>
+<li><a href="https://github.com/ignacio/StackTracePlus">StackTracePlus</a> - Drop-in upgrade to Lua's stack traces which adds local context and improves readability.</li>
+<li><a href="https://github.com/pkulchenko/MobDebug">MobDebug</a> - Powerful remote debugger with breakpoints and stack inspection. Used by ZeroBraneStudio.</li>
+<li><a href="https://github.com/rxi/lovebird">lovebird</a> - Browser-based debug console. Originally made for LÖVE, but works in any project with LuaSocket support.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">IDEs and Plugins</h3><a id="user-content-ides-and-plugins" class="anchor" aria-label="Permalink: IDEs and Plugins" href="#ides-and-plugins"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://eclipse.org/ldt/" rel="nofollow">Lua Development Tools</a> - Eclipse plugin which provides code completion, debugging, and more. Built on Metalua.</li>
+<li><a href="https://bitbucket.org/sylvanaar2/lua-for-idea/wiki/Home" rel="nofollow">Lua for IDEA</a> - IntelliJ IDEA plugin which, among other things, provides code completion, smart highlighting, and experimental debugging.</li>
+<li><a href="https://studio.zerobrane.com/" rel="nofollow">ZeroBraneStudio</a> - Lightweight, customizable, cross-platform Lua-dedicated IDE with code completion and analysis, written in Lua. Has broad debugging support for numerous Lua engines.</li>
+<li><a href="https://archive.codeplex.com/?p=babelua" rel="nofollow">BabeLua</a> - Lua editor/debugger extension for VS2012-13 with highlighting, auto-completion, linting, and formatting capabilities.</li>
+<li><a href="https://github.com/immerrr/lua-mode">lua-mode</a> - Emacs major mode for editing Lua.</li>
+<li><a href="https://github.com/trixnz/vscode-lua">vscode-lua</a> - VSCode intellisense and linting.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Utility Belts</h3><a id="user-content-utility-belts" class="anchor" aria-label="Permalink: Utility Belts" href="#utility-belts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/luafun/luafun">Lua Fun</a> - High-performance functional programming library designed for LuaJIT.</li>
+<li><a href="https://github.com/Yonaba/Moses">Moses</a> - Functional programming utility belt, inspired by Underscore.js.</li>
+<li><a href="https://github.com/stevedonovan/Penlight">Penlight</a> - Broad, heavyweight utility library, inspired by Python's standard libs. Provides the batteries that Lua doesn't.</li>
+<li><a href="https://github.com/lua-stdlib/lua-stdlib">lua-stdlib</a> - Middle-weight standard library extension; adds some useful data structures, utility functions, and basic functional stuff.</li>
+<li><a href="https://github.com/stevedonovan/Microlight">Microlight</a> - A little library of useful Lua functions; the 'extra light' version of Penlight.</li>
+<li><a href="https://luarocks.org/modules/siffiejoe/compat53" rel="nofollow">compat53</a> - Compatibility module providing Lua-5.3-style APIs for Lua 5.2 and 5.1.</li>
+<li><a href="https://github.com/bjornbytes/RxLua">RxLua</a> - Reactive Extensions, Observables, etc.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Game Engines</h3><a id="user-content-game-engines" class="anchor" aria-label="Permalink: Game Engines" href="#game-engines"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://love2d.org/" rel="nofollow">LÖVE 2D</a> - Desktop game development platform. Cross-platform, feature-complete, well-adopted.</li>
+<li><a href="https://coronalabs.com/" rel="nofollow">Corona SDK</a> - Development platform for iOS and Android. Proprietary, but used by numerous top games and apps, totaling over 150 million downloads.</li>
+<li><a href="http://getmoai.com/" rel="nofollow">MOAI</a> - Open source, cross-platform, mobile game development framework. Minimalist C++ engine powered by Lua scripting.</li>
+<li><a href="https://drystal.github.io/" rel="nofollow">Drystal</a> - Open source, games can run on Linux or on any platform with a recent web browser.</li>
+<li><a href="http://www.amulet.xyz/" rel="nofollow">Amulet</a> - Open source, audio/visual toolkit suitable for small games and experimentation. It runs on Windows, Mac, Linux, HTML5 and iOS.</li>
+<li><a href="https://lovr.org" rel="nofollow">LÖVR</a> - 3D framework for creating virtual reality experiences, inspired by LÖVE 2D.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Game Development</h3><a id="user-content-game-development" class="anchor" aria-label="Permalink: Game Development" href="#game-development"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>Corona
+<ul dir="auto">
+<li><a href="https://develephant.github.io/coronium-core-docs/" rel="nofollow">Coronium</a> - Simple cloud platform supporting analytics, data objects, user management, and more.</li>
+</ul>
+</li>
+<li>LÖVE
+<ul dir="auto">
+<li><a href="https://github.com/love2d-community/awesome-love2d">awesome-love2d</a> - A list like this one, but focused on game dev and the LÖVE platform.</li>
+<li><a href="https://github.com/rxi/lurker">lurker</a> - Shortens the iteration cycle by auto-swapping changed Lua files in a running LÖVE project.</li>
+<li><a href="http://vrld.github.io/hump/" rel="nofollow">HUMP</a> - A set of lightweight helpers for LÖVE; a game-oriented utility belt.</li>
+</ul>
+</li>
+<li>MOAI
+<ul dir="auto">
+<li><a href="https://moaifiddle.com" rel="nofollow">moaifiddle</a> - Edit and share short scripts for the MOAI game engine and run them in the browser using WebGL.</li>
+</ul>
+</li>
+<li><a href="https://github.com/Yonaba/Jumper">Jumper</a> - Fast, lightweight, and easy-to-use pathfinding library for grid-based games.</li>
+<li><a href="https://github.com/rxi/lume/">lume</a> - Utility belt library geared toward game development.</li>
+<li><a href="https://github.com/Overtorment/NoobHub">NoobHub</a> - Network multiplayer for Corona, LÖVE, and more, following a simple pub-sub model.</li>
+<li>Collision detection
+<ul dir="auto">
+<li><a href="https://github.com/kikito/bump.lua">bump.lua</a> - Minimal rectangle-based collision detection which handles tunnelling and basic collision resolution.</li>
+<li><a href="http://vrld.github.io/HardonCollider/" rel="nofollow">HardonCollider</a> - Detect collisions between arbitrarily positioned and rotated shapes of any type.</li>
+</ul>
+</li>
+<li>Tweening
+<ul dir="auto">
+<li><a href="https://github.com/rxi/flux">flux</a> - A fast, lightweight tweening library for Lua with easing functions and the ability to group tweens together.</li>
+<li><a href="https://github.com/kikito/tween.lua">tween.lua</a> - Small library for tweening, with several easing functions.</li>
+</ul>
+</li>
+<li>Examples
+<ul dir="auto">
+<li><a href="https://github.com/tylerneylon/termtris">termtris</a> - A tetris clone, written in literate style with "an emphasis on learn-from-ability".</li>
+<li><a href="https://github.com/tylerneylon/pacpac">PacPac</a> - A Pac-man clone, made with LÖVE.</li>
+<li><a href="https://github.com/Stabyourself/mari0">Mari0</a> - Fusion of Mario and Portal, made with LÖVE. See also its <a href="https://en.wikipedia.org/wiki/Mari0" rel="nofollow">wikipedia entry</a>.</li>
+<li><a href="https://github.com/hawkthorne/hawkthorne-journey">Journey to the Center of Hawkthorne</a> - 2D platformer based on Community's <a href="https://en.wikipedia.org/wiki/Digital_Estate_Planning" rel="nofollow">Digital Estate Planning</a> episode, made with LÖVE.</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Logging</h3><a id="user-content-logging" class="anchor" aria-label="Permalink: Logging" href="#logging"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/moteus/lua-log">lua-log</a> - Asynchronous logging library with pluggable writers for file system, network, ZeroMQ, and more.</li>
+<li><a href="https://github.com/Neopallium/lualogging">LuaLogging</a> - Log4j-inspired logging library supporting various appenders.</li>
+<li><a href="https://luarocks.org/modules/luarocks/luasyslog" rel="nofollow">luasyslog</a> - Log to syslog, based on LuaLogging.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Web/Networking Platforms</h3><a id="user-content-webnetworking-platforms" class="anchor" aria-label="Permalink: Web/Networking Platforms" href="#webnetworking-platforms"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://openresty.org/en/" rel="nofollow">OpenResty</a> - A fast and scalable web application platform created by extending Nginx with Lua. Today's de-facto Lua web platform, used heavily by Cloudflare, Taobao, Tencent, and others.</li>
+<li><a href="https://turbo.readthedocs.io/en/latest/" rel="nofollow">turbo</a> - Event-driven, non-blocking, LuaJIT-based networking suite and framework, inspired by Tornado.</li>
+<li><a href="https://github.com/keplerproject">Kepler Project</a> - A collection of web-oriented projects using a common set of standards and components.</li>
+<li><a href="https://github.com/EvandroLG/pegasus.lua">Pegasus.lua</a> - Pegasus.lua is a http server to work with web applications written in Lua language.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">OpenResty</h3><a id="user-content-openresty" class="anchor" aria-label="Permalink: OpenResty" href="#openresty"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/bungle/awesome-resty">awesome-resty</a> - A list like this one, but focused on OpenResty.</li>
+<li>Core platform
+<ul dir="auto">
+<li><a href="https://www.nginx.com/resources/wiki/modules/lua/" rel="nofollow">ngx_lua</a> - The core piece of OpenResty. Embeds Lua in Nginx and exposes, among other things, the cosocket API for non-blocking sockets (compatible with LuaSocket's API).</li>
+<li><a href="https://github.com/openresty">OpenResty GitHub Organization</a> - Home of the repositories for ngx_lua, ngx_openresty, and many related modules.</li>
+</ul>
+</li>
+<li>Third-party modules
+<ul dir="auto">
+<li><a href="https://github.com/pintsized/lua-resty-http">lua-resty-http</a> - Lua HTTP client driver, built on the cosocket API.</li>
+</ul>
+</li>
+<li>Frameworks &amp; tools
+<ul dir="auto">
+<li><a href="http://leafo.net/lapis/" rel="nofollow">Lapis</a> - Full-stack framework for Lua and OpenResty. Like the Django or Rails of Lua. Supports Moonscript.</li>
+<li><a href="https://github.com/pintsized/ledge">ledge</a> - Lua module providing scriptable, RFC-compliant HTTP cache functionality.</li>
+<li><a href="https://github.com/sailorproject/sailor">Sailor</a> — An MVC web framework compatible with OpenResty, Apache and other webservers.</li>
+<li><a href="https://github.com/Kong/kong">Kong</a> - Microservice &amp; API Management Layer.</li>
+</ul>
+</li>
+</ul>
+<p dir="auto">Search this page for 'OpenResty' to find related packages under other categories (data stores in particular).</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Command-line Utilities</h3><a id="user-content-command-line-utilities" class="anchor" aria-label="Permalink: Command-line Utilities" href="#command-line-utilities"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/kikito/ansicolors.lua">ansicolors</a> - Simple function for printing to the console in color.</li>
+<li><a href="https://github.com/amireh/lua_cliargs">cliargs</a> - A simple command-line argument parsing module.</li>
+<li><a href="https://github.com/hoelzro/lua-term">lua-term</a> - Terminal operations and manipulations.</li>
+<li><a href="https://github.com/mpeterv/argparse">argparse</a> - A feature-rich command line parser inspired by argparse for Python.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Concurrency and Multithreading</h3><a id="user-content-concurrency-and-multithreading" class="anchor" aria-label="Permalink: Concurrency and Multithreading" href="#concurrency-and-multithreading"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>Coroutine-based multitasking:
+<ul dir="auto">
+<li><a href="https://github.com/xopxe/Lumen">Lumen</a> - Simple concurrent task scheduling.</li>
+<li><a href="https://github.com/lefcha/concurrentlua">ConcurrentLua</a> - Implements an Erlang-style message-passing concurrency model.</li>
+<li><a href="http://25thandclement.com/~william/projects/cqueues.html" rel="nofollow">cqueues</a> - Library for managing sockets, signals, and threads based on an event loop with coroutines.</li>
+</ul>
+</li>
+<li>Multithreading:
+<ul dir="auto">
+<li><a href="https://github.com/Neopallium/lua-llthreads">llthreads</a> - A simple wrapper for low-level pthreads &amp; WIN32 threads.</li>
+<li><a href="https://github.com/moteus/lua-llthreads2">llthreads2</a> - Newer rewrite of llthreads.</li>
+<li><a href="https://github.com/LuaLanes/lanes">lanes</a> - Library implementing a message passing model with one OS thread per Lua thread.</li>
+<li><a href="https://github.com/askyrme/luaproc">luaproc</a> - Message-passing model which allows multiple threads per OS thread and easily generalizes across a network. See also <a href="http://www.inf.puc-rio.br/~roberto/docs/ry08-05.pdf" rel="nofollow">the paper</a> where it originated.</li>
+</ul>
+</li>
+</ul>
+<p dir="auto">For more on the differences (particularly between <code>lanes</code> and <code>luaproc</code>), see this <a href="http://www.luteus.biz/Download/LoriotPro_Doc/LUA/LUA_For_Windows/lanes/comparison.html" rel="nofollow">comparison</a> of options; somewhat dated, but covers how each one works and the significant differences.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Templating</h3><a id="user-content-templating" class="anchor" aria-label="Permalink: Templating" href="#templating"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://olivinelabs.com/lustache/" rel="nofollow">lustache</a> - Mustache template implementation.</li>
+<li><a href="https://github.com/leafo/etlua">etlua</a> - Embedded Lua templates, ERB-style.</li>
+<li><a href="https://github.com/bungle/lua-resty-template">lua-resty-template</a> - Lua-oriented template engine for OpenResty, somewhat Jinja-like.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Documentation</h3><a id="user-content-documentation" class="anchor" aria-label="Permalink: Documentation" href="#documentation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://stevedonovan.github.io/ldoc/" rel="nofollow">LDoc</a> - Documentation generator which modernizes and extends <a href="http://keplerproject.github.io/luadoc/" rel="nofollow">LuaDoc</a>.</li>
+<li><a href="http://rgieseke.github.io/locco/" rel="nofollow">Locco</a> - Lua port of <a href="http://ashkenas.com/docco/" rel="nofollow">Docco</a>, the "quick-and-dirty, hundred-line-long, literate-programming-style documentation generator".</li>
+<li><a href="https://github.com/bjornbytes/docroc">docroc</a> - Parse comments into a Lua table to generate documentation.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Object-oriented Programming</h3><a id="user-content-object-oriented-programming" class="anchor" aria-label="Permalink: Object-oriented Programming" href="#object-oriented-programming"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Yonaba/30log">30log</a> - Minimalist OOP library with basic classes, inheritance, and mixins in 30 lines.</li>
+<li><a href="https://github.com/kikito/middleclass">middleclass</a> - Simple but robust OOP library with inheritance, methods, metamethods, class variables and mixins.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">File system and OS</h3><a id="user-content-file-system-and-os" class="anchor" aria-label="Permalink: File system and OS" href="#file-system-and-os"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://keplerproject.github.io/luafilesystem/" rel="nofollow">LuaFileSystem</a> - Extends and complements Lua's built-in set of file system functions.</li>
+<li><a href="https://github.com/luaposix/luaposix">luaposix</a> - Bindings for POSIX APIs, including curses.</li>
+<li><a href="http://25thandclement.com/~william/projects/lunix.html" rel="nofollow">lunix</a> - Bindings to common Unix system APIs, striving for thread-safety.</li>
+<li><a href="https://github.com/moteus/lua-path">lua-path</a> - File system path manipulation library.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Time and Date</h3><a id="user-content-time-and-date" class="anchor" aria-label="Permalink: Time and Date" href="#time-and-date"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Tieske/date">LuaDate</a> - Date and time module with parsing, formatting, addition/subtraction, localization, and ISO 8601 support.</li>
+<li><a href="https://github.com/kikito/cron.lua">cron.lua</a> - Time-related functions for Lua, inspired by JavaScript's setTimeout and setInterval.</li>
+<li><a href="https://github.com/daurnimator/luatz">luatx</a> - Time, date, and timezone library.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Image Manipulation</h3><a id="user-content-image-manipulation" class="anchor" aria-label="Permalink: Image Manipulation" href="#image-manipulation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/leafo/magick">magick</a> - Lua bindings to ImageMagick for LuaJIT using FFI.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Digital Signal Processing</h3><a id="user-content-digital-signal-processing" class="anchor" aria-label="Permalink: Digital Signal Processing" href="#digital-signal-processing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/h4rm/luafft">LuaFFT</a> - An easy to use Fast Fourier Transformation package in pure Lua.</li>
+<li><a href="http://worp.zevv.nl/about.html" rel="nofollow">Worp</a> - Sound/music/DSP engine written for LuaJIT.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Hardware and Embedded Systems</h3><a id="user-content-hardware-and-embedded-systems" class="anchor" aria-label="Permalink: Hardware and Embedded Systems" href="#hardware-and-embedded-systems"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.eluaproject.net/" rel="nofollow">eLua</a> - Lua, extended with optimizations and specific features for efficient and portable embedded software development.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Math and Scientific Computing</h3><a id="user-content-math-and-scientific-computing" class="anchor" aria-label="Permalink: Math and Scientific Computing" href="#math-and-scientific-computing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://scilua.org/" rel="nofollow">SciLua</a> - Numerical/scientific computing framework built on LuaJIT, with an interface to R.</li>
+<li><a href="http://torch.ch/" rel="nofollow">Torch7</a> - Scientific computing framework with wide support for machine learning algorithms, used by Facebook, Google, and more.</li>
+<li><a href="http://webserver2.tecgraf.puc-rio.br/~lhf/ftp/lua/" rel="nofollow">lhf's Lua Tools</a> - Assorted libraries and tools, many math- or data-related.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Parsing and Serialization</h3><a id="user-content-parsing-and-serialization" class="anchor" aria-label="Permalink: Parsing and Serialization" href="#parsing-and-serialization"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>JSON
+<ul dir="auto">
+<li><a href="https://github.com/mpx/lua-cjson/">lua-cjson</a> - Blazing fast JSON encoding/decoding implemented in C and exposed to Lua.</li>
+<li><a href="https://github.com/harningt/luajson">luajson</a> - JSON encoder/decoder implemented in Lua on top of LPeg.</li>
+<li><a href="http://dkolf.de/src/dkjson-lua.fsl/home" rel="nofollow">dkjson</a> - JSON encoder/decoder implemented in pure Lua.</li>
+<li><a href="https://github.com/rxi/json.lua">json.lua</a> - A fast and tiny JSON library in pure Lua.</li>
+</ul>
+</li>
+<li>XML
+<ul dir="auto">
+<li><a href="https://matthewwild.co.uk/projects/luaexpat/" rel="nofollow">LuaExpat</a> - SAX XML parser via binding to the Expat library.</li>
+<li><a href="https://github.com/Phrogz/SLAXML">SLAXML</a> - Pure Lua SAX-like streaming XML parser.</li>
+</ul>
+</li>
+<li>MessagePack
+<ul dir="auto">
+<li><a href="https://github.com/fperrad/lua-MessagePack">lua-MessagePack</a> - Pure Lua implementation of MessagePack.</li>
+<li><a href="https://github.com/antirez/lua-cmsgpack">lua-cmsgpack</a> - A MessagePack C implementation with Lua bindings, as used by Redis.=</li>
+</ul>
+</li>
+<li>LPeg
+<ul dir="auto">
+<li><a href="http://www.inf.puc-rio.br/~roberto/lpeg/" rel="nofollow">LPeg</a> - A pattern-matching library for Lua, based on Parsing Expression Grammars.</li>
+<li><a href="https://github.com/daurnimator/lpeg_patterns">lpeg_patterns</a> - A collection of LPeg patterns.</li>
+<li><a href="https://github.com/pygy/LuLPeg">LuLPeg</a> - A pure Lua implementation of LPeg v0.12.</li>
+<li><a href="https://github.com/sacek/LPegLJ">LPegLJ</a> - A pure LuaJIT implementation of LPeg v1.0.</li>
+<li><a href="https://github.com/sqmedeiros/lpeglabel">LPegLabel</a> - An extension of LPeg adding support for labeled failures.</li>
+</ul>
+</li>
+<li><a href="https://github.com/gvvaughan/lyaml">lyaml</a> - YAML encoding/decoding via binding to LibYAML.</li>
+<li><a href="https://github.com/jgm/lunamark">lunamark</a> - Converts Markdown to other textual formats including HTML and LaTeX. Uses LPeg for fast parsing.</li>
+<li><a href="https://github.com/xolox/lua-lxsh">LXSH</a> - A collection of lexers and syntax highlighters written with LPeg.</li>
+<li><a href="https://github.com/Neopallium/lua-pb">lua-pb</a> - Protocol Buffers implementation.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Humanize</h3><a id="user-content-humanize" class="anchor" aria-label="Permalink: Humanize" href="#humanize"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/kikito/i18n.lua">i18n.lua</a> - Internationalization library with locales, formatting, and pluralization.</li>
+<li><a href="https://github.com/kikito/inspect.lua">inspect.lua</a> - Human-readable representation of Lua tables.</li>
+<li><a href="https://github.com/pkulchenko/serpent">serpent</a> - Serializer and pretty printer.</li>
+<li><a href="https://github.com/gvx/Ser">Ser</a> - Dead simple serializer with good performance.</li>
+<li><a href="https://github.com/Olivine-Labs/say">say</a> - Simple string key-value store for i18n.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Compression</h3><a id="user-content-compression" class="anchor" aria-label="Permalink: Compression" href="#compression"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/brimworks/lua-zlib">lua-zlib</a> - Simple streaming interface to zlib for gzip/gunzip.</li>
+<li><a href="https://github.com/brimworks/lua-zip">lua-zip</a> - Lua binding to libzip. Reads and writes zip files.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Cryptography</h3><a id="user-content-cryptography" class="anchor" aria-label="Permalink: Cryptography" href="#cryptography"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/mkottman/luacrypto">LuaCrypto</a> - Lua bindings to OpenSSL.</li>
+<li><a href="https://github.com/somesocks/lua-lockbox">lua-lockbox</a> - A collection of cryptographic primitives written in pure Lua.</li>
+<li><a href="https://github.com/philanc/luatweetnacl">luatweetnacl</a> - Bindings to tweetnacl, modern high-security cryptographic library.</li>
+<li><a href="https://github.com/wahern/luaossl">luaossl</a> - "Most comprehensive OpenSSL module in the Lua universe" - used by lapis, kong, and lua-http.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Network</h3><a id="user-content-network" class="anchor" aria-label="Permalink: Network" href="#network"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/diegonehab/luasocket">LuaSocket</a> - Networking extension which provides a socket API for TCP and UDP, and implements HTTP, FTP, and SMTP.</li>
+<li><a href="https://github.com/lipp/lua-websockets">lua-websockets</a> - WebSocket client and server modules. Webserver-agnostic, implemented in Lua on top of LuaSocket.</li>
+<li><a href="https://github.com/Lua-cURL/Lua-cURLv3">lua-cURLv3</a> - Lua binding to libcurl.</li>
+<li><a href="https://github.com/daurnimator/lua-http">lua-http</a> - Asynchronous HTTP and WebSocket library with client and server APIs, TLS, and HTTP/2; based on cqueues.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Data Stores</h3><a id="user-content-data-stores" class="anchor" aria-label="Permalink: Data Stores" href="#data-stores"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://keplerproject.github.io/luasql/" rel="nofollow">LuaSQL</a> - Simple interface for connecting to ODBC, ADO, Oracle, MySQL, SQLite and PostgreSQL.</li>
+<li><a href="https://github.com/leafo/pgmoon">pgmoon</a> - Lua PostgreSQL driver for OpenResty, LuaSocket, and cqueues.</li>
+<li><a href="https://github.com/openresty/lua-resty-mysql">lua-resty-mysql</a> - Lua MySQL driver for OpenResty.</li>
+<li><a href="https://github.com/jbochi/lua-resty-cassandra">lua-resty-cassandra</a> - Lua Cassandra client driver for OpenResty and others.</li>
+<li>Redis
+<ul dir="auto">
+<li><a href="https://github.com/nrk/redis-lua">redis-lua</a> - Pure Lua client library for Redis.</li>
+<li><a href="https://github.com/openresty/lua-resty-redis">lua-resty-redis</a> - Lua Redis client driver for OpenResty.</li>
+<li><a href="https://github.com/daurnimator/lredis">lredis</a> - Asynchronous Redis client with pipelining and Pub/Sub support; based on cqueues.</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Message Brokers</h3><a id="user-content-message-brokers" class="anchor" aria-label="Permalink: Message Brokers" href="#message-brokers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Neopallium/lua-zmq">lua-zmq</a> - Lua bindings to ZeroMQ.</li>
+<li><a href="https://github.com/zeromq/lzmq">lzmq</a> - A newer Lua binding to ZeroMQ.</li>
+<li><a href="https://github.com/doujiang24/lua-resty-kafka">lua-resty-kafka</a> - Kafka client driver based on OpenResty cosockets.</li>
+<li><a href="https://github.com/wingify/lua-resty-rabbitmqstomp">lua-resty-rabbitmqstomp</a> - RabbitMQ client library based on OpenResty cosockets.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Testing</h3><a id="user-content-testing" class="anchor" aria-label="Permalink: Testing" href="#testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://olivinelabs.com/busted/" rel="nofollow">busted</a> - BDD-style unit testing framework with great docs and Moonscript support.</li>
+<li><a href="https://github.com/norman/telescope">telescope</a> - Flexible and highly customizable testing library.</li>
+<li><a href="https://github.com/Olivine-Labs/luassert">luassert</a> - Assertion library extending Lua's built-in assertions.</li>
+<li><a href="https://github.com/bjornbytes/lust">lust</a> - Minimal test framework.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Foreign Function Interfaces</h3><a id="user-content-foreign-function-interfaces" class="anchor" aria-label="Permalink: Foreign Function Interfaces" href="#foreign-function-interfaces"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://luajit.org/ext_ffi.html" rel="nofollow">LuaJIT FFI</a> - LuaJIT's mechanism for calling external C functions and using C data structures from pure Lua code.</li>
+<li><a href="https://github.com/jmckaskill/luaffi">luaffi</a> - Standalone FFI library, compatible with the LuaJIT FFI interface.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Analysis Tools and ASTs</h3><a id="user-content-analysis-tools-and-asts" class="anchor" aria-label="Permalink: Analysis Tools and ASTs" href="#analysis-tools-and-asts"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/sztupy/luadec51">luadec51</a> - Lua Decompiler for Lua version 5.1.</li>
+<li><a href="http://keplerproject.github.io/luacov/" rel="nofollow">luacov</a> - Simple coverage analyzer, used by busted and telescope for checking test coverage.
+<ul dir="auto">
+<li><a href="https://github.com/moteus/luacov-coveralls">luacov-coveralls</a> - LuaCov reporter for coveralls.io.</li>
+</ul>
+</li>
+<li><a href="https://github.com/mpeterv/luacheck">luacheck</a> - Simple static analyzer which detects accidental globals and undefined or shadowed locals.</li>
+<li><a href="https://github.com/fab13n/metalua">Metalua</a> - Pure Lua parser and compiler, used for generating ASTs. A number of other tools make use of the Metalua parser in this way.</li>
+<li><a href="https://github.com/davidm/lua-inspect">LuaInspect</a> - Lua's most powerful code analysis and linting tool, built on Metalua. Used by ZeroBraneStudio, among others.</li>
+<li><a href="https://github.com/stravant/LuaMinify">LuaMinify</a> - Minifier which also brings its own static analysis tools, lexer, and parser.</li>
+<li><a href="https://github.com/andremm/typedlua">Typed Lua</a> - A typed superset of Lua that compiles to plain Lua.</li>
+<li><a href="https://github.com/andremm/lua-parser">lua-parser</a> - A Lua 5.3 parser written using LPegLabel, with improved error messages.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Experimental, etc</h3><a id="user-content-experimental-etc" class="anchor" aria-label="Permalink: Experimental, etc" href="#experimental-etc"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/TannerRogalsky/punchdrunk">punchdrunk.js</a> - Moonshine + LÖVE API reimplementation = run LÖVE games in the browser.</li>
+<li><a href="https://github.com/luvit/luvit">luvit</a> - Node.js's underlying architecture (libUV) with Lua on top instead of JavaScript.</li>
+<li><a href="https://github.com/bjornbytes/graphql-lua">graphql-lua</a> - Lua implementation of <a href="http://graphql.org/" rel="nofollow">GraphQL</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Scriptable by Lua</h3><a id="user-content-scriptable-by-lua" class="anchor" aria-label="Permalink: Scriptable by Lua" href="#scriptable-by-lua"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://luakit.github.io/luakit/" rel="nofollow">luakit</a> - Fast, small, webkit based browser framework extensible by Lua.</li>
+<li><a href="http://www.hammerspoon.org" rel="nofollow">Hammerspoon</a> - A powerful, extensible OS X automation tool. A community-maintained fork of <a href="http://www.mjolnir.io/" rel="nofollow">Mjolnir</a>.</li>
+<li><a href="https://github.com/skx/kpie">kpie</a> - A scripting utility to juggle windows.</li>
+<li><a href="https://lumail.org/" rel="nofollow">lumail</a> - A console-based mail client, with extensive scripting capabilities.</li>
+<li><a href="https://awesomewm.org/" rel="nofollow">AwesomeWM</a> - A highly configurable and extensible window manager for X, scripted and configured by Lua.</li>
+<li><a href="https://foicica.com/textadept/" rel="nofollow">Textadept</a> - Extremely lightweight, customizable, cross-platform editor, written (mostly) in (and scripted by) Lua.</li>
+<li><a href="https://github.com/koreader/koreader">KoReader</a> - An ebook reader application supports PDF, DJVU, EPUB, FB2 and much more, running on Kindle, Kobo, PocketBook and Android devices.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Miscellaneous</h3><a id="user-content-miscellaneous" class="anchor" aria-label="Permalink: Miscellaneous" href="#miscellaneous"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://moonscript.org/" rel="nofollow">MoonScript</a> - Moonscript is a dynamic scripting language that compiles to Lua. It reduces verbosity and provides a rich set of features like comprehensions and classes. Its author calls it 'CoffeeScript for Lua'.</li>
+<li><a href="http://leafo.net/sitegen/" rel="nofollow">sitegen</a> - A static site generator which uses MoonScript and supports HTML and Markdown, page grouping, and plugins.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Resources</h2><a id="user-content-resources-1" class="anchor" aria-label="Permalink: Resources" href="#resources-1"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Community</h3><a id="user-content-community" class="anchor" aria-label="Permalink: Community" href="#community"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.lua.org/lua-l.html" rel="nofollow">lua-l</a> - The official Lua mailing list, and one of the focal points of the Lua community.</li>
+<li><a href="http://lua.space/" rel="nofollow">Lua.Space</a> - The Lua community blog.</li>
+<li><a href="https://github.com/lua-users-foundation">Lua Users Foundation</a> - An association of individuals with the mission of supporting and promoting Lua and its community and ecosystems.</li>
+<li><a href="http://lua-users.org/" rel="nofollow">lua-users.org</a> - A site for and by users of Lua, featuring an IRC channel, a web archive of lua-l, and a large wiki.</li>
+<li>Conferences/Meetups
+<ul dir="auto">
+<li><a href="https://www.lua.org/community.html#workshop" rel="nofollow">Lua Workshop</a> - Annual 2-day meeting of the Lua community, in rotating locations.</li>
+<li><a href="http://luaconf.com/" rel="nofollow">Lua Conf</a> - Annual 1-day Lua conference in Brazil.</li>
+<li><a href="https://fosdem.org/" rel="nofollow">FOSDEM</a> - Annual 2-day gathering of F/OSS developers in Brussels which sometimes has a "Lua devroom".</li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">References</h3><a id="user-content-references" class="anchor" aria-label="Permalink: References" href="#references"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.lua.org/manual/5.3/" rel="nofollow">Reference Manual</a> - The official definition of the Lua language.</li>
+<li><a href="http://lua-users.org/wiki/" rel="nofollow">lua-users wiki</a> - A large community-maintained collection of Lua information and resources, supplementing the official website.</li>
+<li><a href="http://www.luafaq.org/" rel="nofollow">Lua Unofficial FAQ</a> - Answers all sorts of Lua-related questions, including many of the form 'How to ___?'.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Glossaries</h3><a id="user-content-glossaries" class="anchor" aria-label="Permalink: Glossaries" href="#glossaries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://rawgit.com/dlaurie/lua-notes/master/glossary.html" rel="nofollow">Lua 5.3 Glossary</a> - A glossary of some essential Lua terms.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Style Guides</h3><a id="user-content-style-guides" class="anchor" aria-label="Permalink: Style Guides" href="#style-guides"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://lua-users.org/wiki/LuaStyleGuide" rel="nofollow">Lua-users style guide</a> - A general, high-level style guide; unopinionated, easily agreed on.</li>
+<li><a href="https://github.com/Olivine-Labs/lua-style-guide">Olivine style guide</a> - A more opinionated and specific, and therefore more rigorous, guide.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Tutorials</h3><a id="user-content-tutorials" class="anchor" aria-label="Permalink: Tutorials" href="#tutorials"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.coppeliarobotics.com/helpFiles/en/luaCrashCourse.htm" rel="nofollow">Lua Crash Course</a> - Short crash course readover, or reference for when you forget the basics.</li>
+<li><a href="http://tylerneylon.com/a/learn-lua/" rel="nofollow">Learn Lua in 15 Minutes</a> - A well-commented example file which covers the basics.</li>
+<li><a href="http://phrogz.net/lua/LearningLua_FromJS.html" rel="nofollow">Learning Lua from JS</a> - An overview of the similarities and differences between Lua and JS; a great start for JavaScript folks looking to pick up Lua.</li>
+<li><a href="http://lua-users.org/wiki/LuaTutorial" rel="nofollow">lua-users tutorial</a> - In-depth collection of tutorials aimed at newcomers.</li>
+<li><a href="https://github.com/kikito/lua_missions">Lua Missions</a> - A series of 'Missions' to work through which are designed to teach aspects of Lua along the way.</li>
+<li><a href="http://leafo.net/posts/creating_an_image_server.html" rel="nofollow">Creating an Image Server</a> - Walks through setting up and using OpenResty to build a simple image processing server; a great starting point for playing with OpenResty.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Articles</h3><a id="user-content-articles" class="anchor" aria-label="Permalink: Articles" href="#articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://debian-administration.org/article/264/Embedding_a_scripting_language_inside_your_C/C_code" rel="nofollow">Embedding Lua in C</a> - An introductory walkthrough of embedding Lua in a C program. A bit dated, but still a great walkthrough.</li>
+<li><a href="http://notebook.kulchenko.com/programming/lua-good-different-bad-and-ugly-parts" rel="nofollow">Lua: Good, bad, and ugly parts</a> - A thorough summary of the good, different, bad, and ugly aspects of Lua, including many subtle quirks, by the author of ZeroBraneStudio.</li>
+<li><a href="http://www.thijsschreijer.nl/blog/?p=693" rel="nofollow">Lua states, libraries, coroutines and memory</a> - Diagrams and explains some more advanced concepts of the Lua VM, particularly when interfacing with C.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Talks &amp; Slides</h3><a id="user-content-talks--slides" class="anchor" aria-label="Permalink: Talks &amp; Slides" href="#talks--slides"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.inf.puc-rio.br/~roberto/talks/index.html" rel="nofollow">Roberto's Talks</a> - History of talks given by Lua's chief architect, with slides for each.</li>
+<li><a href="http://www.lua.org/wshop14.html#abstracts" rel="nofollow">Lua Workshop Talks</a> - High-quality talks are given at each ~annual Lua Workshop, and a history of them is online, slides included.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Books</h3><a id="user-content-books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.lua.org/pil/" rel="nofollow">Programming in Lua</a> - The authoritative intro to all aspects of Lua programming, written by Lua's chief architect. Three editions released; first edition available online.</li>
+<li><a href="https://foicica.com/lua/" rel="nofollow">Lua Quick Reference</a> - A quick reference on how to program in and embed Lua 5.1 through 5.3, by the creator of Textadept.</li>
+<li><a href="http://www.lua.org/gems/" rel="nofollow">Programming Gems</a> - A collection of articles covering existing wisdom and practices on programming well in Lua, in a broad variety of use cases.</li>
+<li><a href="https://en.wikibooks.org/wiki/Lua_Programming" rel="nofollow">Lua Programming</a> - A shorter overview of the language, up to date for Lua 5.2, and available online.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Other Lists</h3><a id="user-content-other-lists" class="anchor" aria-label="Permalink: Other Lists" href="#other-lists"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/bungle/awesome-resty">awesome-resty</a> - A list like this one, but focused on OpenResty.</li>
+<li><a href="https://github.com/love2d-community/awesome-love2d">awesome-love2d</a> - A list like this one, but focused on game dev and the LÖVE platform.</li>
+<li><a href="https://sites.google.com/site/marbux/home/where-lua-is-used" rel="nofollow">Where Lua is Used</a> - A comprehensive list of stand-alone programs written in or extensible using Lua.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contribute</h2><a id="user-content-contribute" class="anchor" aria-label="Permalink: Contribute" href="#contribute"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Contributions welcome and wanted! Read the <a href="contributing.md">contribution guidelines</a> first.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow"><img src="https://camo.githubusercontent.com/09dd3a00e719f37e836a42bef682198da4f6439a3928da57bb3d83f09c0addcd/68747470733a2f2f6c6963656e7365627574746f6e732e6e65742f702f7a65726f2f312e302f38387833312e706e67" alt="CC0" data-canonical-src="https://licensebuttons.net/p/zero/1.0/88x31.png" style="max-width: 100%;"></a></p>
+<p dir="auto">To the extent possible under law, Lewis Ellis has waived all copyright and related or neighboring rights to this work.</p>
+</article></div>

@@ -1,0 +1,374 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Deno <a href="https://awesome.re" rel="nofollow"><img src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-deno-" class="anchor" aria-label="Permalink: Awesome Deno " href="#awesome-deno-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://deno.land" rel="nofollow"><img src="deno-logo.png" align="right" width="100" style="max-width: 100%;"></a></p>
+<p dir="auto">Deno is a simple, modern and secure runtime for JavaScript and TypeScript that uses V8 and is built in Rust.</p>
+<p dir="auto">This list is a collection of the best Deno modules and resources.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#docs">Docs</a>
+<ul dir="auto">
+<li><a href="#official-docs">Official Docs</a></li>
+<li><a href="#external-docs">External Docs</a></li>
+</ul>
+</li>
+<li><a href="#modules">Modules</a>
+<ul dir="auto">
+<li><a href="#automation">Automation</a></li>
+<li><a href="#cli-utils">CLI utils</a></li>
+<li><a href="#cloud-apis">Cloud APIs</a></li>
+<li><a href="#database">Database</a></li>
+<li><a href="#editor-framework">Editor framework</a></li>
+<li><a href="#frontend-framework">Frontend framework</a></li>
+<li><a href="#game-engine">Game engine</a></li>
+<li><a href="#logging">Logging</a></li>
+<li><a href="#mail">Mail</a></li>
+<li><a href="#markdown">Markdown</a></li>
+<li><a href="#static-site-generator">Static site generator</a></li>
+<li><a href="#social-platform-apis">Social Platform APIs</a></li>
+<li><a href="#template-engine">Template engine</a></li>
+<li><a href="#testing">Testing</a></li>
+<li><a href="#utils">Utils</a></li>
+<li><a href="#web-framework">Web framework</a></li>
+<li><a href="#web-utils">Web utils</a></li>
+<li><a href="#webview">Webview</a></li>
+</ul>
+</li>
+<li><a href="#registries">Registries</a></li>
+<li><a href="#showcases">Showcases</a></li>
+<li><a href="#tools">Tools</a></li>
+<li><a href="#integrations">Integrations</a></li>
+<li><a href="#articles">Articles</a></li>
+<li><a href="#blogsnewsletters">Blogs/Newsletters</a></li>
+<li><a href="#presentations">Presentations</a></li>
+<li><a href="#resources">Resources</a>
+<ul dir="auto">
+<li><a href="#books">Books</a></li>
+</ul>
+</li>
+<li><a href="#resources-in-other-languages">Resources in Other Languages</a>
+<ul dir="auto">
+<li><a href="#chinese">Chinese</a></li>
+<li><a href="#hebrew">Hebrew</a></li>
+<li><a href="#indonesian">Indonesian</a></li>
+<li><a href="#italian">Italian</a></li>
+<li><a href="#japanese">Japanese</a></li>
+<li><a href="#russian">Russian</a></li>
+<li><a href="#spanish">Spanish</a></li>
+<li><a href="#darija">Darija (Arabe marocain)</a></li>
+<li><a href="#kurdish-central">Kurdish (Central)</a></li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Docs</h2><a id="user-content-docs" class="anchor" aria-label="Permalink: Docs" href="#docs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Official Docs</h3><a id="user-content-official-docs" class="anchor" aria-label="Permalink: Official Docs" href="#official-docs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://docs.deno.com/api" rel="nofollow">Deno API Reference</a></li>
+<li><a href="https://docs.deno.com" rel="nofollow">Deno Manual</a></li>
+<li><a href="https://jsr.io/@std" rel="nofollow">Deno Standard Library</a></li>
+<li><a href="https://deno.com" rel="nofollow">Official Site</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">External Docs</h3><a id="user-content-external-docs" class="anchor" aria-label="Permalink: External Docs" href="#external-docs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://denolib.github.io/v8-docs/" rel="nofollow">V8 Docs for Deno</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Modules</h2><a id="user-content-modules" class="anchor" aria-label="Permalink: Modules" href="#modules"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Automation</h3><a id="user-content-automation" class="anchor" aria-label="Permalink: Automation" href="#automation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/zuke-build/zuke">zuke</a> - Code-first, strongly-typed build automation system where builds are defined as TypeScript classes.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">CLI utils</h3><a id="user-content-cli-utils" class="anchor" aria-label="Permalink: CLI utils" href="#cli-utils"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/cacjs/cac">cac</a> - Simple yet powerful framework for building command-line apps.</li>
+<li><a href="https://github.com/ameerthehacker/deno-cli-spinners">cli-spinner</a> - Show spinners in the terminal while running long tasks.</li>
+<li><a href="https://github.com/c4spar/cliffy">cliffy</a> - The complete solution for building interactive command-line tools.</li>
+<li><a href="https://github.com/jersou/clinfer">clinfer</a> - Automatically generate CLIs from JS objects, classes or ES modules.</li>
+<li><a href="https://github.com/AhmedOsman101/commit-sage-cli">commit-sage-cli</a> - Generates Conventional Commit messages with AI based on Git repository changes.</li>
+<li><a href="https://github.com/yargs/yargs">yargs</a> - The modern, pirate-themed successor to optimist.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Cloud APIs</h3><a id="user-content-cloud-apis" class="anchor" aria-label="Permalink: Cloud APIs" href="#cloud-apis"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://aws-api.danopia.deno.net/" rel="nofollow">aws-api</a> - From-scratch Typescript AWS API client built for Deno.</li>
+<li><a href="https://github.com/sieblyio/binance">binance</a> - Typed Binance REST API and WebSocket client with request signing, reconnects and resubscription, usable via <code>npm:binance</code>.</li>
+<li><a href="https://github.com/bompus/sigflint">sigflint</a> - AWS Signature Version 4 and SigV4a request signing with no dependencies, for use with <code>fetch</code>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Database</h3><a id="user-content-database" class="anchor" aria-label="Permalink: Database" href="#database"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://jsr.io/@iuioiua/redis" rel="nofollow">@iuioiua/redis</a> - Fast, lightweight Redis client built upon the Web Streams API.</li>
+<li><a href="https://github.com/denodrivers/mongo">deno_mongo</a> - MongoDB database driver.</li>
+<li><a href="https://github.com/zisam-glitch/kvdock">kvdock</a> - Zero-dependency key-value and multi-tier caching engine with native Deno KV support and single-flight stampede protection.</li>
+<li><a href="https://github.com/josh-hemphill/maxminddb-wasm">maxminddb</a> - A library that enables the usage of MaxmindDB geoIP database files</li>
+<li><a href="https://github.com/lmxrd/deno-nessie">nessie</a> - Create, migrate and rollback migrations for PostgreSQL, MySQL and SQLite.</li>
+<li><a href="https://github.com/denodrivers/postgres">postgres</a> - Driver for PostgreSQL database.</li>
+<li><a href="https://github.com/denodrivers/redis">redis</a> - An experimental implementation of redis client for deno.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Editor framework</h3><a id="user-content-editor-framework" class="anchor" aria-label="Permalink: Editor framework" href="#editor-framework"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/vim-denops/denops.vim">Denops</a> - 🐜 An ecosystem to write Vim/Neovim plugins with Deno.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Frontend framework</h3><a id="user-content-frontend-framework" class="anchor" aria-label="Permalink: Frontend framework" href="#frontend-framework"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/freshframework/fresh">fresh</a> - The next-gen web framework.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Game engine</h3><a id="user-content-game-engine" class="anchor" aria-label="Permalink: Game engine" href="#game-engine"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/load1n9/caviar">caviar</a> - ⚡ Blazing fast, modern, Game Engine powered by WebGPU for Deno and the browser</li>
+<li><a href="https://github.com/littledivy/deno_sdl2">sdl2</a> - SDL2 module for Deno</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Image</h3><a id="user-content-image" class="anchor" aria-label="Permalink: Image" href="#image"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/imagescript/ImageScript">ImageScript</a> - Image processing in pure TypeScript, from PNG to AVIF and JPEG XL.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Logging</h3><a id="user-content-logging" class="anchor" aria-label="Permalink: Logging" href="#logging"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/dahlia/logtape">LogTape</a> - Simple logging library with zero dependencies for Deno/Node.js/Bun/browsers.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Mail</h3><a id="user-content-mail" class="anchor" aria-label="Permalink: Mail" href="#mail"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/domaincanary/dmarc-rua">dmarc-rua</a> - Parse DMARC aggregate reports from XML, gzip, zip and report emails.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Markdown</h3><a id="user-content-markdown" class="anchor" aria-label="Permalink: Markdown" href="#markdown"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/tuures/LiteMarkup">LiteMarkup</a> - AST-first parser. Under 3 KB gzipped, zero dependencies.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Static site generator</h3><a id="user-content-static-site-generator" class="anchor" aria-label="Permalink: Static site generator" href="#static-site-generator"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/lumeland/lume">lume</a> - A static site generator similar to Jekyll or Eleventy with support for multiple file formats.</li>
+<li><a href="https://github.com/glastor-core/zerho">zerho</a> - High-performance documentation engine for Deno 2 and Edge runtimes with interactive playground, OpenAPI explorer, and native llms.txt support.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Social Platform APIs</h3><a id="user-content-social-platform-apis" class="anchor" aria-label="Permalink: Social Platform APIs" href="#social-platform-apis"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/uriva/alice-and-bot">Alice&amp;Bot</a> - Open-source, end-to-end encrypted messaging platform and SDK (<code>@alice-and-bot/core</code>) for humans and AI agents with keypair identities, group chats, webhooks, embeddable UI, and an MCP server.</li>
+<li><a href="https://github.com/sxnnyside-project/circe">Circe</a> - Inversion-of-control framework for discord.js bots with file-system routing, guards and Gateway or HTTP transport.</li>
+<li><a href="https://github.com/discordeno/discordeno">discordeno</a> - Discord API library for Deno</li>
+<li><a href="https://github.com/grammyjs/grammY">grammY</a> - Telegram Bot API framework for Deno.</li>
+<li><a href="https://github.com/MTKruto/MTKruto">MTKruto</a> - Deno-first, cross-runtime client library for Telegram's MTProto API.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Template engine</h3><a id="user-content-template-engine" class="anchor" aria-label="Permalink: Template engine" href="#template-engine"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/bgub/eta">eta</a> - Fast, lightweight, and configurable embedded template engine.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Testing</h3><a id="user-content-testing" class="anchor" aria-label="Permalink: Testing" href="#testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/keploy/keploy">keploy</a> - Record real traffic to generate integration tests and mock Postgres, Redis, and fetch calls.</li>
+<li><a href="https://github.com/izelnakri/qunitx">qunitx</a> - Zero dependency, fully customizable, mature, universal test API that can run interchangably in node.js, Deno &amp; browser, using default runtime test runners.</li>
+<li><a href="https://github.com/cmorten/superdeno">superdeno</a> - Super-agent driven library for testing Deno HTTP servers.</li>
+<li><a href="https://github.com/jupegarnica/tepi">tepi</a> - A .http Test Runner</li>
+<li><a href="https://github.com/jaenyf/time-provider">time-provider</a> - Injectable clock and timers with deterministic test runtimes, published on JSR.</li>
+<li><a href="https://github.com/unexpectedjs/unexpected">unexpected</a> - Extensible BDD assertion toolkit.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Utils</h3><a id="user-content-utils" class="anchor" aria-label="Permalink: Utils" href="#utils"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/neuledge/computed-types">computed_types</a> - Joi like validators for Typescript and Deno.</li>
+<li><a href="https://github.com/Hexagon/croner">croner</a> - Cron library with advanced scheduling features, well-documented API, and zero dependencies.</li>
+<li><a href="https://github.com/martsinlabs/csv-pipe">csv-pipe</a> - Typed, zero-dependency CSV parser and encoder for every runtime.</li>
+<li><a href="https://github.com/hviana/deno_kv_fs">deno_kv_fs</a> Deno KV file system, compatible with Deno deploy. Makes use of Web Streams API.</li>
+<li><a href="https://github.com/retraigo/duration.js">durationjs</a> - Get formatted time duration from a timestamp or a human-readable string.</li>
+<li><a href="https://github.com/materwelonDhruv/envapt">envapt</a> - Read environment variables as typed values with built-in converters, Standard Schema validation, and zero dependencies.</li>
+<li><a href="https://github.com/tillsanders/esm-itter">esm-itter</a> – A strongly typed fork of the popular EventEmitter3 with a focus on EcmaScript module syntax, TypeScript and modern tooling.</li>
+<li><a href="https://github.com/garronej/evt">evt</a> - Type safe replacement for EventEmitter.</li>
+<li><a href="https://github.com/icebob/fastest-validator">fastest-validator</a> - Schema validator for all javascript platforms</li>
+<li><a href="https://github.com/retraigo/fortuna">fortuna</a> - Weighted gacha system.</li>
+<li><a href="https://github.com/Masyaka/injecute">injecute</a> - Type-safe dependency injection container with explicit wiring and no decorators.</li>
+<li><a href="https://github.com/carmenaresearch/json-schema-for-llms">json-schema-for-llms</a> - Turn a JSON document too large for an LLM context window into a short JSON Schema with counts, ranges and example records.</li>
+<li><a href="https://github.com/OliverBrotchie/optionals">optionals</a> - Rust-like error handling and options with exhaustive pattern matching.</li>
+<li><a href="https://github.com/xorgram/pls">PLS</a> - Use 2 lines to persist localStorage in any database, including, but not limited to, MongoDB, PostgreSQL and Redis.</li>
+<li><a href="https://github.com/denorg/qrcode">qrcode</a> - QR code image generator for Deno.</li>
+<li><a href="https://github.com/a-synchronous/rubico">rubico</a> - 🏞 [a]synchronous function composition; it just works.</li>
+<li><a href="https://github.com/deno-web3/solc">solc</a> - 💎 Solidity bindings for Deno.</li>
+<li><a href="https://github.com/switcherapi/switcher-client-deno">switcher4deno</a> - Feature Flag Deno SDK client for Switcher-API.</li>
+<li><a href="https://github.com/bokuweb/wu-diff-js">wu-diff-js</a> - A diff library to compute differences between two slices using wu(the O(NP)) algorithm.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Validation</h3><a id="user-content-validation" class="anchor" aria-label="Permalink: Validation" href="#validation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/necoz-oss/is-kit">is-kit</a> - Build small, composable type guards with natural TypeScript narrowing and zero dependencies.</li>
+<li><a href="https://github.com/colinhacks/zod">zod</a> - TypeScript-first schema validation with static type inference.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Web framework</h3><a id="user-content-web-framework" class="anchor" aria-label="Permalink: Web framework" href="#web-framework"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/alosaur/alosaur">alosaur</a> - Alosaur - Deno web framework with many ES Decorators.</li>
+<li><a href="https://github.com/Savory/Danet">danet</a> - A Savory web framework for Deno heavily inspired by <a href="https://nestjs.com" rel="nofollow">Nest.js</a>.</li>
+<li><a href="https://github.com/drashland/drash">drash</a> - A REST microframework for Deno's HTTP server with zero dependencies.</li>
+<li><a href="https://github.com/hviana/faster">faster</a> - A fast and optimized middleware server with a set of useful middlwares.</li>
+<li><a href="https://github.com/hviana/faster_react">faster_react</a> - Full Stack web framework with React + Faster. Fully compatible with Deno Deploy.</li>
+<li><a href="https://github.com/honojs/hono">hono</a> - Ultrafast web framework for Cloudflare Workers, Deno, and Bun. Fast, but not only fast.</li>
+<li><a href="https://github.com/middleapi/orpc">orpc</a> - End-to-end typesafe APIs with RPC and OpenAPI support, without code generation.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Web utils</h3><a id="user-content-web-utils" class="anchor" aria-label="Permalink: Web utils" href="#web-utils"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/deno-libs/forwarded">forwarded</a> - Deno port of <code>forwarded</code> library.</li>
+<li><a href="https://github.com/deno-libs/gql">gql</a> - Universal GraphQL HTTP middleware.</li>
+<li><a href="https://github.com/deno-libs/graphql_tag">graphql-tag</a> - GraphQL schema AST from template literal.</li>
+<li><a href="https://github.com/thegruber/linkpeek">linkpeek</a> - Extract Open Graph, Twitter Card and JSON-LD link-preview metadata from a URL.</li>
+<li><a href="https://github.com/deno-libs/rpc">rpc</a> - JSONRPC server implementation for Deno.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Webview</h3><a id="user-content-webview" class="anchor" aria-label="Permalink: Webview" href="#webview"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/webview/webview_deno">webview</a> - Deno bindings for webview, a tiny library for creating web-based desktop GUIs.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Registries</h2><a id="user-content-registries" class="anchor" aria-label="Permalink: Registries" href="#registries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://deno.land/x/" rel="nofollow">deno.land/x/</a> - The official 3rd party module registry.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Showcases</h2><a id="user-content-showcases" class="anchor" aria-label="Permalink: Showcases" href="#showcases"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/chobbledotcom/tickets">Chobble Tickets</a> - Open source ticket sales system with encrypted attendee data and Stripe, Square, or SumUp payments.</li>
+<li><a href="https://github.com/Prolifode/deno_rest">Deno Rest</a> - A Boilerplate for deno RESTful apis.</li>
+<li><a href="https://github.com/ryo-ma/github-profile-trophy">GitHub Profile Trophy</a> - 🏆 Add dynamically generated GitHub Trophy on your readme</li>
+<li><a href="https://github.com/alexindigo/globnotes">globnotes</a> - Self-hosted Markdown note-taking app for Obsidian vaults and nested folders, with full-text search and sandboxed plugins.</li>
+<li><a href="https://github.com/glastor-core/medusa">Medusa Edge API Gateway</a> - Resilient Edge API Gateway and caching proxy on Deno Deploy with circuit breaker, single-flight deduplication, and Deno KV.</li>
+<li><a href="https://github.com/shopsavvy/deno-deploy-shopsavvy">ShopSavvy Deno Deploy</a> - Deno Deploy router with Hono for product search, real-time pricing, and price history.</li>
+<li><a href="https://deno.com/showcase" rel="nofollow">The Official Showcase</a> - The official showcase of Deno.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tools</h2><a id="user-content-tools" class="anchor" aria-label="Permalink: Tools" href="#tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/bare-devcontainer/templates/tree/main/src/deno">bare-devcontainer/templates</a> - Security-focused Deno dev container for JS/TS with hardened defaults and cached modules. The base image is available at <a href="https://github.com/bare-devcontainer/images/tree/main/src/deno">bare-devcontainer/images</a>.</li>
+<li><a href="https://github.com/ekaragodin/clone">clone</a> - A simple utility for the convenient clone.</li>
+<li><a href="https://github.com/siddiksawani/CompatLab">CompatLab</a> - Check npm package loading across pinned Deno, Node.js and Bun versions with shareable reports.</li>
+<li><a href="https://github.com/copilotzhq/copilotz">copilotz</a> - TypeScript runtime for apps used by people, the app's own agents and AI assistants over MCP, with one set of Actions, access rules and audit record for every caller.</li>
+<li><a href="https://github.com/garronej/denoify">denoify</a> - For NPM module authors that would like to support Deno but do not want to write and maintain a port.</li>
+<li><a href="https://github.com/joakimunge/denoliver">denoliver</a> - A simple, dependency free file server with live reload.</li>
+<li><a href="https://github.com/siokas/denomander">denomander</a> - Deno command-line interfaces inspired from commander.js.</li>
+<li><a href="https://github.com/egoist-labs/denopkg.com">denopkg</a> - An easier way to use code from GitHub in your Deno project.</li>
+<li><a href="https://github.com/denoland/deno_docker">deno_docker</a> - Latest dockerfiles and images for Deno - alpine, centos, debian, ubuntu.</li>
+<li><a href="https://github.com/denoland/dnt">dnt</a> - Deno to npm package build tool.</li>
+<li>dvm
+<ul dir="auto">
+<li><a href="https://github.com/asdf-community/asdf-deno">asdf-community/asdf-deno</a> - Deno plugin for <a href="https://asdf-vm.com/" rel="nofollow">asdf</a></li>
+<li><a href="https://github.com/justjavac/dvm">justjavac/dvm</a> - Deno Version Manager: manage multiple active Deno versions.</li>
+<li><a href="https://github.com/ghosind/dvm">ghosind/dvm</a> - A lightweight Deno Version Manager for Linux/MacOS.</li>
+</ul>
+</li>
+<li><a href="https://github.com/bevry/make-deno-edition">make-deno-edition</a> - Automatically makes package.json projects (such as npm packages and node.js modules) compatible with Deno.</li>
+<li><a href="https://github.com/glastor-core/nemesis">nemesis</a> - Automated DevSecOps auditing, repository hygiene, auto-fix, and compliance CLI built with Deno 2.</li>
+<li><a href="https://github.com/Hexagon/pup">pup</a> - Advanced process manager for Deno. With autorestart, fs watch, cron start, process telemetry, ipc, clustering, load balancer and more.</li>
+<li><a href="https://github.com/jersou/studio-pack-generator">studio-pack-generator</a> - Convert a folder or a RSS URL to Studio pack for Lunii device</li>
+<li><a href="https://github.com/denoland/vscode_deno">vscode-deno</a> - VS Code extension that provides Deno support using the <code>TypeScript Deno language service plugin</code>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Integrations</h2><a id="user-content-integrations" class="anchor" aria-label="Permalink: Integrations" href="#integrations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://docs.netlify.com/build/edge-functions/overview/" rel="nofollow">Netlify Edge Functions</a> - Edge Functions connect the Netlify platform and workflow.</li>
+<li><a href="https://www.prisma.io/docs/guides/integrations/deno" rel="nofollow">Prisma Postgres</a> - Managed Postgres database you can provision from a Deno Deploy project, with a free plan.</li>
+<li><a href="https://docs.slack.dev/tools/deno-slack-sdk/guides/creating-custom-functions/" rel="nofollow">Slack Custom Functions</a> - Build custom Run On Slack functions using Deno.</li>
+<li><a href="https://www.smallweb.run/" rel="nofollow">Smallweb</a> - A personal cloud contained in a single directory. You can customize the server behavior using Deno.</li>
+<li><a href="https://supabase.com/docs/guides/functions" rel="nofollow">Supabase Edge Functions</a> - Edge Functions are server-side TypeScript functions, distributed globally at the edge.</li>
+<li><a href="https://docs.astro.build/en/guides/deploy/deno/" rel="nofollow">Astro</a> - Deploy a server-side rendered Astro site to Deno Deploy.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Blogs/Newsletters</h2><a id="user-content-blogsnewsletters" class="anchor" aria-label="Permalink: Blogs/Newsletters" href="#blogsnewsletters"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://deno.com/blog" rel="nofollow">Deno Blog</a> - The official blog of the Deno Company.</li>
+<li><a href="https://deno.news" rel="nofollow">Deno News</a> - A newsletter of Deno articles, news and cool projects.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Articles</h2><a id="user-content-articles" class="anchor" aria-label="Permalink: Articles" href="#articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://medium.com/@kitsonk/develop-with-deno-and-visual-studio-code-225ce7c5b1ba" rel="nofollow">Develop with Deno and Visual Studio Code</a></li>
+<li><a href="https://43081j.com/2019/01/first-look-at-deno" rel="nofollow">First thoughts on Deno, the JavaScript/TypeScript run-time</a></li>
+<li><a href="https://dev.to/wuz/getting-started-with-deno-e1m" rel="nofollow">Getting started with Deno</a></li>
+<li><a href="https://dev.to/bnevilleoneill/what-s-deno-and-how-is-it-different-from-node-js-366g" rel="nofollow">What's Deno, and how is it different from Node.js?</a></li>
+<li><a href="https://dev.to/kryz/write-a-small-api-using-deno-1cl0" rel="nofollow">Write a small API using Deno</a></li>
+<li><a href="https://medium.com/google-cloud/deno-on-cloud-run-89ae64d1664d" rel="nofollow">Deno on Cloud Run</a></li>
+<li><a href="https://aralroca.com/blog/learn-deno-chat-app" rel="nofollow">Learn Deno: Chat app</a></li>
+<li><a href="https://dev.to/aralroca/from-node-to-deno-5gpn" rel="nofollow">From Node to Deno</a></li>
+<li><a href="https://dev.to/jeferson_sb/create-a-simple-note-taking-app-with-deno-3k7g" rel="nofollow">Create a simple Note-taking app with Deno</a></li>
+<li><a href="https://codeforgeek.com/building-api-server-using-deno-and-mysql/" rel="nofollow">Building API's using Deno, Oak and MYSQL</a></li>
+<li><a href="https://medium.com/javascript-in-plain-english/creating-your-first-news-cli-app-using-deno-e1470398c627" rel="nofollow">Create your first News CLI app using Deno</a></li>
+<li><a href="https://semaphoreci.com/blog/continuous-integration-with-deno" rel="nofollow">Continuous Integration with Deno</a></li>
+<li><a href="https://stefanbuck.com/blog/hidden-superpower-deno-xeval" rel="nofollow">The Hidden Superpower of Deno: xeval</a></li>
+<li><a href="https://sabe.io/tutorials/getting-started-with-deno" rel="nofollow">Getting Started with Deno</a></li>
+<li><a href="https://sabe.io/tutorials/how-to-deploy-deno-app-docker" rel="nofollow">How to deploy a Deno app using Docker</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Presentations</h2><a id="user-content-presentations" class="anchor" aria-label="Permalink: Presentations" href="#presentations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/watch?v=M3BM9TB-8yA" rel="nofollow">10 Things I Regret About Node.js - Ryan Dahl - JSConf EU 2018</a>
+<ul dir="auto">
+<li><a href="https://tinyclouds.org/jsconf2018.pdf" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+<li><a href="https://www.youtube.com/watch?v=FlTG0UXRAkE" rel="nofollow">JSDC 2018#A01 - Deno, A New Server-Side Runtime By Ryan Dahl</a></li>
+<li><a href="https://www.youtube.com/watch?v=z6JRlx5NC9E" rel="nofollow">Ryan Dahl. Deno, a new way to JavaScript. JS Fest 2019 Spring</a>
+<ul dir="auto">
+<li><a href="https://www.slideshare.net/JSFestUA/js-fest-2019-ryan-dahl-deno-a-new-way-to-javascript" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+<li><a href="https://www.youtube.com/watch?v=Aib1OZLy0_c" rel="nofollow">Rafał Pocztarski — From Node.js to Deno - JavaScript/TypeScript runtime built with V8 and Rust [EN]</a></li>
+<li><a href="https://www.youtube.com/watch?v=RAmqgbv247s" rel="nofollow">Ryan Dahl: A secure runtime for JavaScript and TypeScript | js.la April 2019</a>
+<ul dir="auto">
+<li><a href="https://docs.google.com/presentation/d/1CSQVTeH5tFzE4AZVXIpx9Xwew5YS-gxJZ03eRFtNeIc/edit" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+<li><a href="https://www.youtube.com/watch?v=HjdJzNoT_qg" rel="nofollow">Ryan Dahl: Deno, a new way to JavaScript - HolyJS 2019 Piter</a>
+<ul dir="auto">
+<li><a href="https://docs.google.com/presentation/d/1BjvZx5S8noVfFINptH4jfKfqh9jB9nXlFC0I3oIDtg4/edit" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+<li><a href="https://www.youtube.com/watch?v=aI5A9zvYSjk" rel="nofollow">Rafał Pocztarski - What is Deno? A new runtime for modern JavaScript and TypeScript backends for 2020s - Deno Warsaw</a></li>
+<li><a href="https://www.youtube.com/watch?v=LAtjnKLbPpw" rel="nofollow">Michał Sabiniarz - How to contribute to Deno? - Deno Warsaw</a></li>
+<li><a href="https://www.youtube.com/watch?v=qt7fbmypAFk" rel="nofollow">Bartek Iwańczuk - Deno internals, how modern runtime is built - Deno Warsaw</a>
+<ul dir="auto">
+<li><a href="https://docs.google.com/presentation/d/1LYNGpyjx9PemL-P__7hVC8mSqkX-jL8VQLMhCRehy00/edit?usp=sharing" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+<li><a href="https://www.youtube.com/watch?v=1gIiZfSbEAE" rel="nofollow">Ryan Dahl &amp; Kitson Kelly: Deno is a New Way to JavaScript - TSConf 2019</a></li>
+<li><a href="https://www.youtube.com/watch?v=puXyo1jGQys" rel="nofollow">Bert Belder - Deno - dotJS 2019</a></li>
+<li><a href="https://www.youtube.com/watch?v=2eRyZpX4qvI" rel="nofollow">Kitson P. Kelly - Deno, and The Future of JavaScript Runtimes - CityJS Conf 2020</a></li>
+<li><a href="https://www.youtube.com/watch?v=N0BRE-0n2cU" rel="nofollow">Matías Insaurralde - Deno: an experimental approach on V8 interoperability [EN subtitles] - NodeConf Argentina 2019</a>
+<ul dir="auto">
+<li><a href="https://speakerdeck.com/matiasinsaurralde/deno-an-experimental-approach-on-v8-interoperability" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Resources</h2><a id="user-content-resources" class="anchor" aria-label="Permalink: Resources" href="#resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Books</h3><a id="user-content-books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://bpbonline.com/products/modern-web-development-with-deno" rel="nofollow">Modern Web Development with Deno</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Resources in Other Languages</h2><a id="user-content-resources-in-other-languages" class="anchor" aria-label="Permalink: Resources in Other Languages" href="#resources-in-other-languages"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Chinese</h3><a id="user-content-chinese" class="anchor" aria-label="Permalink: Chinese" href="#chinese"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://juejin.im/post/5b14a390e51d4506c1300bbc" rel="nofollow">Deno 并不是下一代 Node.js</a></li>
+<li><a href="https://juejin.im/post/5b1245b3f265da6e4c6cf249" rel="nofollow">玩 Deno 遇到问题的解决方案</a></li>
+<li><a href="https://segmentfault.com/a/1190000015151287" rel="nofollow">让我们一起来学习别人学不动的 Deno</a></li>
+<li><a href="https://zhuanlan.zhihu.com/p/37637923" rel="nofollow">Design Mistakes in Node zh-CN</a></li>
+<li><a href="https://mp.weixin.qq.com/s/7XAiYw18c8YZc-fXk0-wrw" rel="nofollow">Node之父ry：Node中的设计错误</a></li>
+<li><a href="https://www.bilibili.com/video/av52038617" rel="nofollow">Node之父 - Deno，一个新的JS运行时</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Hebrew</h3><a id="user-content-hebrew" class="anchor" aria-label="Permalink: Hebrew" href="#hebrew"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/watch?v=9tJ_LkI6_qw" rel="nofollow">Deno intro in Hebrew (slides in English)</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Indonesian</h3><a id="user-content-indonesian" class="anchor" aria-label="Permalink: Indonesian" href="#indonesian"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://medium.com/@redhajuanda/berkenalan-dengan-dengan-deno-c48cdf3aa31e" rel="nofollow">Berkenalan dengan Deno</a></li>
+<li><a href="https://youtu.be/V_kpUTJSd9c" rel="nofollow">Perkenalan Deno dan Instalasi</a></li>
+<li><a href="https://t.me/deno_id" rel="nofollow">Deno Land Indonesia Telegram group</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Italian</h3><a id="user-content-italian" class="anchor" aria-label="Permalink: Italian" href="#italian"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.slideshare.net/FrancescoSciuti/deno-lanagramma-di-node" rel="nofollow">Deno - L'anagramma di Node</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Japanese</h3><a id="user-content-japanese" class="anchor" aria-label="Permalink: Japanese" href="#japanese"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://yosuke-furukawa.hatenablog.com/entry/2018/06/07/080335" rel="nofollow">Node.js における設計ミス By Ryan Dahl</a></li>
+<li><a href="https://gist.github.com/mizchi/31e5628751330b624a0e8ada9e739b1e">mizchi/deno_code_reading.md</a></li>
+<li><a href="https://speakerdeck.com/masashi/deno" rel="nofollow">Design Mistakes in Node &amp; Deno #kng5 / deno</a></li>
+<li><a href="https://blog.leko.jp/post/code-reading-of-deno-boot-process/" rel="nofollow">Dive into Deno：プロセス起動からTypeScriptが実行されるまで</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Russian</h3><a id="user-content-russian" class="anchor" aria-label="Permalink: Russian" href="#russian"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://t.me/denoland_ru" rel="nofollow">Telegram channel</a></li>
+<li><a href="https://t.me/denoland" rel="nofollow">Telegram chat</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Spanish</h3><a id="user-content-spanish" class="anchor" aria-label="Permalink: Spanish" href="#spanish"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://medium.com/javascript-espa%C3%B1ol/hola-deno-f31f9f6f2c84" rel="nofollow">Hola Deno! . 🦕</a></li>
+<li><a href="https://medium.com/@mpampols/as%C3%AD-puedes-crear-tu-primera-api-rest-con-deno-a9094ee5c0b2" rel="nofollow">Así puedes crear tu primera API REST con Deno</a></li>
+<li><a href="https://medium.com/@manurua/primeros-pasos-con-deno-el-nuevo-nodejs-desarrollado-con-rust-y-typescript-b9ac14f7d0c7" rel="nofollow">Primeros pasos con Deno 🦕 El sucesor de NodeJS desarrollado con Rust y TypeScript</a></li>
+<li><a href="https://dev.to/buttercubz/first-look-with-deno-spanish-30dh" rel="nofollow">Primer vistazo con deno</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Darija</h3><a id="user-content-darija" class="anchor" aria-label="Permalink: Darija" href="#darija"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/watch?v=Y_etUvzAa4s" rel="nofollow">A first look at Deno | BlaBlaConf 2021 🇲🇦</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Kurdish (Central)</h3><a id="user-content-kurdish-central" class="anchor" aria-label="Permalink: Kurdish (Central)" href="#kurdish-central"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://devs.krd/about-deno" rel="nofollow">A short introduction to Deno</a></li>
+</ul>
+</article></div>

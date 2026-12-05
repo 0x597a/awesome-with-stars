@@ -1,0 +1,193 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome HBase <a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-hbase-" class="anchor" aria-label="Permalink: Awesome HBase " href="#awesome-hbase-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="http://hbase.apache.org/" rel="nofollow"><img src="https://camo.githubusercontent.com/64544873594710099b588e5edb06cba3a0a820562a4c5fb25c34cac3f6557ced/68747470733a2f2f63646e2e7261776769742e636f6d2f7261796f6b6f74612f617765736f6d652d68626173652f63313937663431352f68626173655f6c6f676f5f776974685f6f7263612d322e706e67" align="right" width="150" data-canonical-src="https://cdn.rawgit.com/rayokota/awesome-hbase/c197f415/hbase_logo_with_orca-2.png" style="max-width: 100%;"></a></p>
+<p dir="auto">A curated list of awesome HBase projects and resources.</p>
+<p dir="auto"><a href="http://hbase.apache.org" rel="nofollow">HBase</a> is a distributed, scalable, big data store.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="#projects">Projects</a></p>
+<ul dir="auto">
+<li><a href="#clients">Clients</a></li>
+<li><a href="#cloud">Cloud</a></li>
+<li><a href="#frameworks">Frameworks</a>
+<ul dir="auto">
+<li><a href="#datasets">Datasets</a></li>
+<li><a href="#document">Document</a></li>
+<li><a href="#entityjpa">Entity/JPA</a></li>
+<li><a href="#geospatial">Geospatial</a></li>
+<li><a href="#graph">Graph</a></li>
+<li><a href="#sqlolap">SQL/OLAP</a></li>
+<li><a href="#time-series">Time Series</a></li>
+</ul>
+</li>
+<li><a href="#infrastructure">Infrastructure</a>
+<ul dir="auto">
+<li><a href="#secondary-indices">Secondary Indices</a></li>
+<li><a href="#transactions">Transactions</a></li>
+</ul>
+</li>
+<li><a href="#integrations">Integrations</a></li>
+<li><a href="#tools">Tools</a></li>
+<li><a href="#miscellaneous">Miscellaneous</a></li>
+</ul>
+</li>
+<li>
+<p dir="auto"><a href="#resources">Resources</a></p>
+<ul dir="auto">
+<li><a href="#books">Books</a></li>
+<li><a href="#papers">Papers</a></li>
+<li><a href="#community">Community</a></li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Projects</h2><a id="user-content-projects" class="anchor" aria-label="Permalink: Projects" href="#projects"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Clients</h3><a id="user-content-clients" class="anchor" aria-label="Permalink: Clients" href="#clients"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/OpenTSDB/asynchbase">asynchbase</a> - Fully asynchronous, non-blocking HBase client.</li>
+<li><a href="https://github.com/tsuna/gohbase">gohbase</a> - Pure Go client for HBase.</li>
+<li><a href="https://github.com/wbolster/happybase">happybase</a> - Python client for HBase.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Cloud</h3><a id="user-content-cloud" class="anchor" aria-label="Permalink: Cloud" href="#cloud"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://aws.amazon.com/emr/" rel="nofollow">Amazon EMR</a> - Amazon's Hadoop/HBase offering on AWS.</li>
+<li><a href="https://azure.microsoft.com/en-us/services/hdinsight/" rel="nofollow">Azure HDInsight</a> - Microsoft's Hadoop/HBase offering on Azure.</li>
+<li><a href="https://www.cloudera.com/products/product-components/cloudera-director.html" rel="nofollow">Cloudera Director</a> - Run Hadoop/HBase clusters on AWS, Azure or Google Cloud.</li>
+<li><a href="https://cloud.google.com/bigtable/" rel="nofollow">Google Cloud Bigtable</a> - High-performance NoSQL database service accessible via HBase client API.</li>
+<li><a href="https://hortonworks.com/open-source/cloudbreak/" rel="nofollow">Hortonworks Cloudbreak</a> - Provision Hadoop/HBase clusters on AWS, Azure, Google Cloud, or OpenStack.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Frameworks</h3><a id="user-content-frameworks" class="anchor" aria-label="Permalink: Frameworks" href="#frameworks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Datasets</h4><a id="user-content-datasets" class="anchor" aria-label="Permalink: Datasets" href="#datasets"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://kitesdk.org" rel="nofollow">Kite</a> - High-level data layer for Hadoop/HBase.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Document</h4><a id="user-content-document" class="anchor" aria-label="Permalink: Document" href="#document"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/rayokota/hdocdb">HDocDB</a> - HBase as a JSON document database.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Entity/JPA</h4><a id="user-content-entityjpa" class="anchor" aria-label="Permalink: Entity/JPA" href="#entityjpa"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.datanucleus.org" rel="nofollow">DataNucleus</a> - JPA persistence layer with support for HBase.</li>
+<li><a href="http://gora.apache.org" rel="nofollow">Gora</a> - Persistence library for big data with support for HBase.</li>
+<li><a href="https://github.com/flipkart-incubator/hbase-orm">HBase ORM</a> - A production-grade HBase ORM library.</li>
+<li><a href="https://github.com/rayokota/hentitydb">HEntityDB</a> - HBase as an entity database.</li>
+<li><a href="https://github.com/impetus-opensource/Kundera">Kundera</a> - JPA client with support for HBase.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Geospatial</h4><a id="user-content-geospatial" class="anchor" aria-label="Permalink: Geospatial" href="#geospatial"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://www.geomesa.org/" rel="nofollow">GeoMesa</a> - Spatial-temporal database with support for Accumulo, HBase, Cassandra, and Kafka.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Graph</h4><a id="user-content-graph" class="anchor" aria-label="Permalink: Graph" href="#graph"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/dbs-leipzig/gradoop">Gradoop</a> - Research framework for scalable graph analytics built on Flink and HBase.</li>
+<li><a href="https://github.com/rayokota/hgraphdb">HGraphDB</a> - HBase as a TinkerPop graph database.</li>
+<li><a href="https://github.com/apache/incubator-hugegraph">HugeGraph</a> - A graph database that supports more than 10+ billion data, high performance and scalability.</li>
+<li><a href="http://janusgraph.org/" rel="nofollow">JanusGraph</a> - Scalable graph database with support for Cassandra, HBase, Google Cloud Bigtable, and BerkeleyDB.</li>
+<li><a href="https://github.com/vesoft-inc/nebula">NebulaGraph</a> - A high performance distributed Graph database.</li>
+<li><a href="http://s2graph.incubator.apache.org" rel="nofollow">S2Graph</a> - High-performance distributed graph database built on HBase.</li>
+<li><a href="https://github.com/kakao/actionbase">Actionbase</a> - A database for user interactions (likes, views, follows) represented as graphs, with precomputed reads served in real-time.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">SQL/OLAP</h4><a id="user-content-sqlolap" class="anchor" aria-label="Permalink: SQL/OLAP" href="#sqlolap"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://antsdb.com/" rel="nofollow">AntsDB</a> - AntsDB is a low latency, high concurrency, MySQL compliant SQL layer for HBase.</li>
+<li><a href="https://esgyn.com/" rel="nofollow">EsgynDB</a> - Commercial SQL engine providing ACID transactions and BI analytics on top of Hadoop, based on Trafodian.</li>
+<li><a href="http://kylin.apache.org" rel="nofollow">Kylin</a> - Extreme OLAP engine for big data that stores data in HBase.</li>
+<li><a href="http://www.leanxcale.com" rel="nofollow">LeanXScale</a> - Commercial full ACID full SQL product built on Hadoop/HBase.</li>
+<li><a href="https://phoenix.apache.org" rel="nofollow">Phoenix</a> - SQL layer on top of HBase.</li>
+<li><a href="https://www.splicemachine.com" rel="nofollow">Splice Machine</a> - Commercial RDBMS built on top of HBase.</li>
+<li><a href="http://trafodion.apache.org" rel="nofollow">Trafodian</a> - Transactional SQL-on-Hadoop/HBase.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Time Series</h4><a id="user-content-time-series" class="anchor" aria-label="Permalink: Time Series" href="#time-series"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://axibase.com/products/axibase-time-series-database/" rel="nofollow">Axibase</a> - Distributed time series database built on HBase.</li>
+<li><a href="http://opentsdb.net" rel="nofollow">OpenTSDB</a> - Scalable time series database built on HBase.</li>
+<li><a href="http://www.warp10.io" rel="nofollow">Warp 10</a> - Time series database for sensor data.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Infrastructure</h3><a id="user-content-infrastructure" class="anchor" aria-label="Permalink: Infrastructure" href="#infrastructure"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Secondary Indices</h4><a id="user-content-secondary-indices" class="anchor" aria-label="Permalink: Secondary Indices" href="#secondary-indices"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Huawei-Hadoop/hindex">hindex</a> - Secondary index for HBase.</li>
+<li><a href="http://ngdata.github.io/hbase-indexer/" rel="nofollow">Lily HBase Indexer</a> - Quickly and easily search for content stored in HBase.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Transactions</h4><a id="user-content-transactions" class="anchor" aria-label="Permalink: Transactions" href="#transactions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/VCNC/haeinsa">Haeinsa</a> - Multi-row/multi-table transaction library for HBase.</li>
+<li><a href="https://github.com/algarecu/hbase-0.94.8-qod">HBase-QoD</a> - Vector-field consistency for HBase fine-grained transactional inter-DC replication.</li>
+<li><a href="https://github.com/apache/incubator-omid">Omid</a> - Transactional support for HBase.</li>
+<li><a href="http://tephra.incubator.apache.org" rel="nofollow">Tephra</a> - Globally consistent transactions on top of HBase.</li>
+<li><a href="https://github.com/XiaoMi/themis">Themis</a> - Cross-row/cross-table transactions on HBase based on Google's Percolator.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Integrations</h3><a id="user-content-integrations" class="anchor" aria-label="Permalink: Integrations" href="#integrations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/apache/apex-malhar/tree/master/contrib/src/test/java/org/apache/apex/malhar/contrib/hbase">Apex</a> - Apex-HBase connector.</li>
+<li><a href="https://github.com/apache/beam/tree/master/sdks/java/io/hbase">Beam</a> - Beam HBase integration.</li>
+<li><a href="http://camel.apache.org/hbase.html" rel="nofollow">Camel</a> - Camel HBase component.</li>
+<li><a href="https://github.com/Cascading/cascading.hbase">Cascading</a> - HBase adapters for Cascading.</li>
+<li><a href="https://github.com/sorenmacbeth/hbase-cascalog">Cascalog</a> - Wrapper around Cascading.HBase for use in Cascalog.</li>
+<li><a href="https://github.com/apache/crunch/tree/master/crunch-hbase">Crunch</a> - HBase adapters for Crunch.</li>
+<li><a href="https://drill.apache.org/docs/querying-hbase/" rel="nofollow">Drill</a> - HBase storage plugin for Drill.</li>
+<li><a href="https://github.com/mallocator/Elasticsearch-HBase-River">Elasticsearch</a> - Elasticsearch import river for HBase.</li>
+<li><a href="https://github.com/apache/flink/tree/master/flink-connectors/flink-connector-hbase-2.2">Flink</a> - Flink-HBase connector.</li>
+<li><a href="https://github.com/apache/incubator-gearpump/tree/master/external/hbase">Gearpump</a> - Gearpump integration for HBase.</li>
+<li><a href="https://github.com/apache/giraph/tree/trunk/giraph-hbase">Giraph</a> - Giraph input and output formats for HBase.</li>
+<li><a href="https://hawq.apache.org/docs/userguide/2.3.0.0-incubating/pxf/HBasePXF.html" rel="nofollow">HAWQ</a> - HAWQ PXF external tables on HBase.</li>
+<li><a href="https://cwiki.apache.org/confluence/display/Hive/HBaseIntegration" rel="nofollow">Hive</a> - Hive HBase integration.</li>
+<li><a href="https://www.cloudera.com/documentation/enterprise/latest/topics/impala_hbase.html" rel="nofollow">Impala</a> - Impala support for querying HBase tables.</li>
+<li><a href="https://github.com/apache/hbase-connectors/tree/master/kafka">Kafka</a> - HBase Kafka proxy.</li>
+<li><a href="https://github.com/apache/pig/tree/trunk/src/org/apache/pig/backend/hadoop/hbase">Pig</a> - Pig HBase integration.</li>
+<li><a href="https://github.com/analysys/presto-hbase-connector">Presto</a> - Presto-HBase connector.</li>
+<li><a href="http://pulsar.apache.org/docs/en/io-hbase/" rel="nofollow">Pulsar</a> - HBase connector for Pulsar.</li>
+<li><a href="https://cwiki.apache.org/confluence/display/RANGER/HBase+Plugin" rel="nofollow">Ranger</a> - HBase plugin for Apache Ranger.</li>
+<li><a href="https://github.com/hortonworks-spark/shc">Spark</a> - Spark-HBase connector.</li>
+<li><a href="https://projects.spring.io/spring-hadoop/" rel="nofollow">Spring for Apache Hadoop</a> - Spring-Hadoop integration, including HBase support.</li>
+<li><a href="https://github.com/apache/storm/tree/master/external/storm-hbase">Storm</a> - Storm/Trident integration for HBase.</li>
+<li><a href="https://tajo.apache.org/docs/current/hbase_integration.html" rel="nofollow">Tajo</a> - Tajo integration with HBase.</li>
+<li><a href="https://zeppelin.apache.org/docs/0.6.2/interpreter/hbase.html" rel="nofollow">Zeppelin</a> - HBase shell interpreter for Apache Zeppelin.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Tools</h3><a id="user-content-tools" class="anchor" aria-label="Permalink: Tools" href="#tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://ambari.apache.org" rel="nofollow">Ambari</a> - Software for provisioning, managing, and monitor Hadoop/HBase clusters.</li>
+<li><a href="https://www.cloudera.com/products/product-components/cloudera-manager.html" rel="nofollow">Cloudera Manager</a> - Tool for managing Hadoop/HBase in production.</li>
+<li><a href="http://www.dbschema.com/index.html" rel="nofollow">DbSchema</a> - Diagram-oriented database designer with support for HBase.</li>
+<li><a href="https://github.com/sentric/hannibal">Hannibal</a> - Tool to monitor and maintain HBase clusters.</li>
+<li><a href="https://github.com/NiceSystems/hrider">h-rider</a> - GUI for viewing and manipulating data in HBase.</li>
+<li><a href="http://gethue.com" rel="nofollow">Hue</a> - Smart analytics workbench that includes an HBase browser.</li>
+<li><a href="http://sematext.com/spm" rel="nofollow">Sematext SPM</a> - Tool for <a href="http://sematext.com/spm/integrations/hbase-monitoring" rel="nofollow">monitoring HBase</a>, HDFS, etc.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Miscellaneous</h3><a id="user-content-miscellaneous" class="anchor" aria-label="Permalink: Miscellaneous" href="#miscellaneous"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/HubSpot/hbase-support">HubSpot HBase support</a> - Configs and tools for HBase at HubSpot, including Hystrix integration and coprocessors.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Resources</h2><a id="user-content-resources" class="anchor" aria-label="Permalink: Resources" href="#resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Books</h3><a id="user-content-books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.manning.com/books/hbase-in-action" rel="nofollow">HBase in Action</a> - Experience-driven guide that shows you how to use HBase.</li>
+<li><a href="http://shop.oreilly.com/product/0636920014348.do" rel="nofollow">HBase: The Definitive Guide</a> - Comprehensive guide to HBase.</li>
+<li><a href="http://shop.oreilly.com/product/0636920035688.do" rel="nofollow">Architecting HBase Applications</a> - Includes HBase principles, cluster guidelines, and in-depth case studies.</li>
+<li><a href="https://www.packtpub.com/big-data-and-business-intelligence/hbase-administration-cookbook" rel="nofollow">HBase Administration Cookbook</a> - How to master HBase configuration and administration.</li>
+<li><a href="https://www.packtpub.com/big-data-and-business-intelligence/hbase-essentials" rel="nofollow">HBase Essentials</a> - A practical guide to using HBase.</li>
+<li><a href="https://www.packtpub.com/big-data-and-business-intelligence/hbase-design-patterns" rel="nofollow">HBase Design Patterns</a> - Successful patterns to develop scalable applications with HBase.</li>
+<li><a href="https://www.packtpub.com/big-data-and-business-intelligence/learning-hbase" rel="nofollow">Learning HBase</a> - Learn the fundamentals of HBase administration and development.</li>
+<li><a href="https://www.packtpub.com/big-data-and-business-intelligence/hbase-high-performance-cookbook" rel="nofollow">HBase High Performance Cookbook</a> - Exciting projects that teach you how to use HBase.</li>
+<li><a href="http://www.apress.com/us/book/9781484224236" rel="nofollow">Apache HBase Primer</a> - A compact guide to HBase essentials.</li>
+<li><a href="http://www.apress.com/us/book/9781484223697" rel="nofollow">Pro Apache Phoenix</a> - Basic and best practices for using Phoenix.</li>
+<li><a href="https://mitpress.mit.edu/9780262038393/mathematics-of-big-data/" rel="nofollow">Mathematics of Big Data</a> - The mathematical theory behind wide-column stores such as HBase.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Papers</h3><a id="user-content-papers" class="anchor" aria-label="Permalink: Papers" href="#papers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf" rel="nofollow">Bigtable: A Distributed Storage System for Structured Data</a> - The inspiration for HBase.</li>
+<li><a href="https://pdfs.semanticscholar.org/865a/215390cd49af9e4941e03107120e631dcaa0.pdf" rel="nofollow">Apache Hadoop Goes Realtime at Facebook</a> - How Facebook deployed HBase to production.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Community</h3><a id="user-content-community" class="anchor" aria-label="Permalink: Community" href="#community"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://blogs.apache.org/hbase/" rel="nofollow">Blog</a></li>
+<li><a href="http://hbase.apache.org/mail-lists.html" rel="nofollow">Mailing Lists</a></li>
+<li><a href="https://www.reddit.com/r/hbase/" rel="nofollow">Reddit</a></li>
+<li><a href="https://stackoverflow.com/questions/tagged/hbase" rel="nofollow">Stack Overflow</a></li>
+<li><a href="https://twitter.com/HBase" rel="nofollow">Twitter</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">License</h2><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">
+<a href="http://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow">
+<img src="https://camo.githubusercontent.com/dc2c2f88ed78e386298480df69d35199115edf5dcbcbebd7b221dea5e0dcad24/68747470733a2f2f6d6972726f72732e6372656174697665636f6d6d6f6e732e6f72672f70726573736b69742f627574746f6e732f38387833312f7376672f7075626c6963646f6d61696e2e737667" alt="Public Domain Mark" data-canonical-src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/publicdomain.svg" style="max-width: 100%;">
+</a>
+</p></article></div>

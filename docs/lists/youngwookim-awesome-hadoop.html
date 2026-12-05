@@ -1,494 +1,322 @@
-<!DOCTYPE html>
-<html lang="en-US">
-  <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>youngwookim/awesome-hadoop</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
 
-<!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Awesome Hadoop | Awesome Lists with GitHub stars</title>
-<meta name="generator" content="Jekyll v3.10.0">
-<meta property="og:title" content="Awesome Hadoop">
-<meta property="og:locale" content="en_US">
-<link rel="canonical" href="https://awesome.imyz.dev/lists/youngwookim-awesome-hadoop.html">
-<meta property="og:url" content="https://awesome.imyz.dev/lists/youngwookim-awesome-hadoop.html">
-<meta property="og:site_name" content="Awesome Lists with GitHub stars">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Awesome Hadoop">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","headline":"Awesome Hadoop","url":"https://awesome.imyz.dev/lists/youngwookim-awesome-hadoop.html"}</script>
-<!-- End Jekyll SEO tag -->
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
-    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
-
-<!-- Setup Google Analytics -->
-
-
-
-<!-- You can set your favicon here -->
-<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
-
-<!-- end custom head snippets -->
-
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      
-      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
-      
-
-      <h1 id="awesome-hadoop-">Awesome Hadoop <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer"></a>
-</h1>
-
-<p>A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspired by <a href="https://github.com/ziadoz/awesome-php">Awesome PHP <img src="https://img.shields.io/github/stars/ziadoz/awesome-php" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ziadoz/awesome-php" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, <a href="https://github.com/vinta/awesome-python">Awesome Python <img src="https://img.shields.io/github/stars/vinta/awesome-python" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vinta/awesome-python" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> and <a href="https://github.com/kahun/awesome-sysadmin">Awesome Sysadmin <img src="https://img.shields.io/github/stars/kahun/awesome-sysadmin" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/kahun/awesome-sysadmin" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></p>
-
-<ul>
-  <li>
-<a href="#awesome-hadoop">Awesome Hadoop</a>
-    <ul>
-      <li><a href="#hadoop">Hadoop</a></li>
-      <li><a href="#yarn">YARN</a></li>
-      <li><a href="#nosql">NoSQL</a></li>
-      <li><a href="#sql-on-hadoop">SQL on Hadoop</a></li>
-      <li><a href="#data-management">Data Management</a></li>
-      <li><a href="#workflow-lifecycle-and-governance">Workflow, Lifecycle and Governance</a></li>
-      <li><a href="#data-ingestion-and-integration">Data Ingestion and Integration</a></li>
-      <li><a href="#dsl">DSL</a></li>
-      <li><a href="#libraries-and-tools">Libraries and Tools</a></li>
-      <li><a href="#realtime-data-processing">Realtime Data Processing</a></li>
-      <li><a href="#distributed-computing-and-programming">Distributed Computing and Programming</a></li>
-      <li><a href="#packaging-provisioning-and-monitoring">Packaging, Provisioning and Monitoring</a></li>
-      <li><a href="#monitoring">Monitoring</a></li>
-      <li><a href="#search">Search</a></li>
-      <li><a href="#security">Security</a></li>
-      <li><a href="#benchmark">Benchmark</a></li>
-      <li><a href="#machine-learning-and-big-data-analytics">Machine learning and Big Data analytics</a></li>
-      <li><a href="#misc">Misc.</a></li>
-    </ul>
-  </li>
-  <li>
-<a href="#resources">Resources</a>
-    <ul>
-      <li><a href="#websites">Websites</a></li>
-      <li><a href="#presentations">Presentations</a></li>
-      <li><a href="#books">Books</a></li>
-      <li><a href="#hadoop-and-big-data-events">Hadoop and Big Data Events</a></li>
-    </ul>
-  </li>
-  <li><a href="#other-awesome-lists">Other Awesome Lists</a></li>
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto"><a id="awesome-hadoop-" class="anchor" aria-label="Permalink: Awesome Hadoop " href="#awesome-hadoop-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Awesome Hadoop <a href="https://github.com/sindresorhus/awesome"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a></h1></div>
+<p dir="auto">A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspired by <a href="https://github.com/ziadoz/awesome-php">Awesome PHP <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ziadoz/awesome-php"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ziadoz/awesome-php"></a>, <a href="https://github.com/vinta/awesome-python">Awesome Python <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vinta/awesome-python"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vinta/awesome-python"></a> and <a href="https://github.com/kahun/awesome-sysadmin">Awesome Sysadmin <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/kahun/awesome-sysadmin"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/kahun/awesome-sysadmin"></a></p>
+<ul dir="auto">
+<li><a href="#awesome-hadoop">Awesome Hadoop</a>
+<ul dir="auto">
+<li><a href="#hadoop">Hadoop</a></li>
+<li><a href="#yarn">YARN</a></li>
+<li><a href="#nosql">NoSQL</a></li>
+<li><a href="#sql-on-hadoop">SQL on Hadoop</a></li>
+<li><a href="#data-management">Data Management</a></li>
+<li><a href="#workflow-lifecycle-and-governance">Workflow, Lifecycle and Governance</a></li>
+<li><a href="#data-ingestion-and-integration">Data Ingestion and Integration</a></li>
+<li><a href="#dsl">DSL</a></li>
+<li><a href="#libraries-and-tools">Libraries and Tools</a></li>
+<li><a href="#realtime-data-processing">Realtime Data Processing</a></li>
+<li><a href="#distributed-computing-and-programming">Distributed Computing and Programming</a></li>
+<li><a href="#packaging-provisioning-and-monitoring">Packaging, Provisioning and Monitoring</a></li>
+<li><a href="#monitoring">Monitoring</a></li>
+<li><a href="#search">Search</a></li>
+<li><a href="#security">Security</a></li>
+<li><a href="#benchmark">Benchmark</a></li>
+<li><a href="#machine-learning-and-big-data-analytics">Machine learning and Big Data analytics</a></li>
+<li><a href="#misc">Misc.</a></li>
 </ul>
-
-<h2 id="hadoop">Hadoop</h2>
-
-<ul>
-  <li>
-<a href="http://hadoop.apache.org/">Apache Hadoop</a> - Apache Hadoop</li>
-  <li>
-<a href="http://hadoop.apache.org/ozone/">Apache Hadoop Ozone</a> - An Object Store for Apache Hadoop</li>
-  <li>
-<a href="http://tez.apache.org/">Apache Tez</a> - A Framework for YARN-based, Data Processing Applications In Hadoop</li>
-  <li>
-<a href="http://spatialhadoop.cs.umn.edu/">SpatialHadoop</a> - SpatialHadoop is a MapReduce extension to Apache Hadoop designed specially to work with spatial data.</li>
-  <li>
-<a href="http://esri.github.io/gis-tools-for-hadoop/">GIS Tools for Hadoop</a> - Big Data Spatial Analytics for the Hadoop Framework</li>
-  <li>
-<a href="https://github.com/elastic/elasticsearch-hadoop">Elasticsearch Hadoop <img src="https://img.shields.io/github/stars/elastic/elasticsearch-hadoop" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/elastic/elasticsearch-hadoop" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Elasticsearch real-time search and analytics natively integrated with Hadoop. Supports Map/Reduce, Cascading, Apache Hive and Apache Pig.</li>
-  <li>
-<a href="https://github.com/bwhite/hadoopy">hadoopy <img src="https://img.shields.io/github/stars/bwhite/hadoopy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bwhite/hadoopy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Python MapReduce library written in Cython.</li>
-  <li>
-<a href="https://github.com/Yelp/mrjob/">mrjob <img src="https://img.shields.io/github/stars/Yelp/mrjob" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Yelp/mrjob" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - mrjob is a Python 2.5+ package that helps you write and run Hadoop Streaming jobs.</li>
-  <li>
-<a href="http://pydoop.sourceforge.net/">pydoop</a> - Pydoop is a package that provides a Python API for Hadoop.</li>
-  <li>
-<a href="https://github.com/twitter/hdfs-du">hdfs-du <img src="https://img.shields.io/github/stars/twitter/hdfs-du" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/twitter/hdfs-du" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - HDFS-DU is an interactive visualization of the Hadoop distributed file system.</li>
-  <li>
-<a href="https://github.com/linkedin/white-elephant">White Elephant <img src="https://img.shields.io/github/stars/linkedin/white-elephant" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/linkedin/white-elephant" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Hadoop log aggregator and dashboard</li>
-  <li>
-<a href="https://github.com/Netflix/genie">Genie <img src="https://img.shields.io/github/stars/Netflix/genie" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Netflix/genie" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Genie provides REST-ful APIs to run Hadoop, Hive and Pig jobs, and to manage multiple Hadoop resources and perform job submissions across them.</li>
-  <li>
-<a href="http://kylin.incubator.apache.org/">Apache Kylin</a> - Apache Kylin is an open source Distributed Analytics Engine from eBay Inc. that provides SQL interface and multi-dimensional analysis (OLAP) on Hadoop supporting extremely large datasets</li>
-  <li>
-<a href="https://github.com/jondot/crunch">Crunch <img src="https://img.shields.io/github/stars/jondot/crunch" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jondot/crunch" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Go-based toolkit for ETL and feature extraction on Hadoop</li>
-  <li>
-<a href="http://ignite.apache.org/">Apache Ignite</a> - Distributed in-memory platform</li>
-</ul>
-
-<h2 id="yarn">YARN</h2>
-
-<ul>
-  <li>
-<a href="http://slider.incubator.apache.org/">Apache Slider</a> - Apache Slider is a project in incubation at the Apache Software Foundation with the goal of making it possible and easy to deploy existing applications onto a YARN cluster.</li>
-  <li>
-<a href="http://twill.incubator.apache.org/">Apache Twill</a> - Apache Twill is an abstraction over Apache Hadoop® YARN that reduces the complexity of developing distributed applications, allowing developers to focus more on their application logic.</li>
-  <li>
-<a href="https://github.com/alibaba/mpich2-yarn">mpich2-yarn <img src="https://img.shields.io/github/stars/alibaba/mpich2-yarn" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/alibaba/mpich2-yarn" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Running MPICH2 on Yarn</li>
-</ul>
-
-<h2 id="nosql">NoSQL</h2>
-<p><em>Next Generation Databases mostly addressing some of the points: being non-relational, distributed, open-source and horizontally scalable.</em></p>
-
-<ul>
-  <li>
-<a href="http://hbase.apache.org">Apache HBase</a> - Apache HBase</li>
-  <li>
-<a href="http://phoenix.apache.org/">Apache Phoenix</a> - A SQL skin over HBase supporting secondary indices</li>
-  <li>
-<a href="https://github.com/wbolster/happybase">happybase <img src="https://img.shields.io/github/stars/wbolster/happybase" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/wbolster/happybase" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A developer-friendly Python library to interact with Apache HBase.</li>
-  <li>
-<a href="https://github.com/sentric/hannibal">Hannibal <img src="https://img.shields.io/github/stars/sentric/hannibal" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sentric/hannibal" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Hannibal is tool to help monitor and maintain HBase-Clusters that are configured for manual splitting.</li>
-  <li>
-<a href="https://github.com/VCNC/haeinsa">Haeinsa <img src="https://img.shields.io/github/stars/VCNC/haeinsa" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/VCNC/haeinsa" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Haeinsa is linearly scalable multi-row, multi-table transaction library for HBase</li>
-  <li>
-<a href="https://github.com/Huawei-Hadoop/hindex">hindex <img src="https://img.shields.io/github/stars/Huawei-Hadoop/hindex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Huawei-Hadoop/hindex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Secondary Index for HBase</li>
-  <li>
-<a href="https://accumulo.apache.org/">Apache Accumulo</a> - The Apache Accumulo™ sorted, distributed key/value store is a robust, scalable, high performance data storage and retrieval system.</li>
-  <li>
-<a href="http://opentsdb.net/">OpenTSDB</a> - The Scalable Time Series Database</li>
-  <li><a href="http://cassandra.apache.org/">Apache Cassandra</a></li>
-</ul>
-
-<h2 id="sql-on-hadoop">SQL on Hadoop</h2>
-<p><em>SQL on Hadoop</em></p>
-
-<ul>
-  <li>
-<a href="http://hive.apache.org">Apache Hive</a> - The Apache Hive data warehouse software facilitates reading, writing, and managing large datasets residing in distributed storage using SQL</li>
-  <li>
-<a href="http://phoenix.apache.org">Apache Phoenix</a> A SQL skin over HBase supporting secondary indices</li>
-  <li>
-<a href="http://hawq.incubator.apache.org/">Apache HAWQ (incubating)</a> - Apache HAWQ is a Hadoop native SQL query engine that combines the key technological advantages of MPP database with the scalability and convenience of Hadoop</li>
-  <li>
-<a href="http://www.cascading.org/projects/lingual/">Lingual</a> - SQL interface for Cascading (MR/Tez job generator)</li>
-  <li>
-<a href="https://impala.apache.org/">Apache Impala</a> - Apache Impala is an open source massively parallel processing (MPP) SQL query engine for data stored in a computer cluster running Apache Hadoop. Impala has been described as the open-source equivalent of Google F1, which inspired its development in 2012.</li>
-  <li>
-<a href="https://prestodb.io/">Presto</a> - Distributed SQL Query Engine for Big Data. Open sourced by Facebook.</li>
-  <li>
-<a href="http://tajo.apache.org/">Apache Tajo</a> - Data warehouse system for Apache Hadoop</li>
-  <li>
-<a href="https://drill.apache.org/">Apache Drill</a> - Schema-free SQL Query Engine</li>
-  <li><a href="http://trafodion.apache.org/">Apache Trafodion</a></li>
-</ul>
-
-<h2 id="data-management">Data Management</h2>
-
-<ul>
-  <li>
-<a href="http://calcite.apache.org/">Apache Calcite</a> - A Dynamic Data Management Framework</li>
-  <li>
-<a href="http://atlas.incubator.apache.org/">Apache Atlas</a> - Metadata tagging &amp; lineage capture suppoting complex business data taxonomies</li>
-  <li>
-<a href="https://kudu.apache.org/">Apache Kudu</a> - Kudu provides a combination of fast inserts/updates and efficient columnar scans to enable multiple real-time analytic workloads across a single storage layer, complementing HDFS and Apache HBase.</li>
-  <li>
-<a href="https://github.com/confluentinc/schema-registry">Confluent Schema registry for Kafka <img src="https://img.shields.io/github/stars/confluentinc/schema-registry" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/confluentinc/schema-registry" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Schema Registry provides a serving layer for your metadata. It provides a RESTful interface for storing and retrieving Avro schemas.</li>
-  <li>
-<a href="https://github.com/hortonworks/registry">Hortonworks Schema Registry <img src="https://img.shields.io/github/stars/hortonworks/registry" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hortonworks/registry" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Schema Registry is a framework to build metadata repositories.</li>
-</ul>
-
-<h2 id="workflow-lifecycle-and-governance">Workflow, Lifecycle and Governance</h2>
-
-<ul>
-  <li>
-<a href="http://oozie.apache.org">Apache Oozie</a> - Apache Oozie</li>
-  <li><a href="http://azkaban.github.io/">Azkaban</a></li>
-  <li>
-<a href="http://falcon.apache.org/">Apache Falcon</a> - Data management and processing platform</li>
-  <li>
-<a href="http://nifi.apache.org/">Apache NiFi</a> - A dataflow system</li>
-  <li>
-<a href="https://github.com/apache/incubator-airflow">Apache AirFlow <img src="https://img.shields.io/github/stars/apache/incubator-airflow" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/apache/incubator-airflow" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Airflow is a workflow automation and scheduling system that can be used to author and manage data pipelines</li>
-  <li>
-<a href="http://luigi.readthedocs.org/en/latest/">Luigi</a> - Python package that helps you build complex pipelines of batch jobs</li>
-</ul>
-
-<h2 id="data-ingestion-and-integration">Data Ingestion and Integration</h2>
-
-<ul>
-  <li>
-<a href="http://flume.apache.org">Apache Flume</a> - Apache Flume</li>
-  <li>
-<a href="https://github.com/Netflix/suro">Suro <img src="https://img.shields.io/github/stars/Netflix/suro" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Netflix/suro" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Netflix’s distributed Data Pipeline</li>
-  <li>
-<a href="http://sqoop.apache.org">Apache Sqoop</a> - Apache Sqoop</li>
-  <li>
-<a href="http://kafka.apache.org/">Apache Kafka</a> - Apache Kafka</li>
-  <li>
-<a href="https://github.com/linkedin/gobblin">Gobblin from LinkedIn <img src="https://img.shields.io/github/stars/linkedin/gobblin" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/linkedin/gobblin" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Universal data ingestion framework for Hadoop</li>
-</ul>
-
-<h2 id="dsl">DSL</h2>
-
-<ul>
-  <li>
-<a href="http://pig.apache.org">Apache Pig</a> - Apache Pig</li>
-  <li>
-<a href="http://datafu.incubator.apache.org/">Apache DataFu</a> - A collection of libraries for working with large-scale data in Hadoop</li>
-  <li>
-<a href="https://github.com/thedatachef/varaha">vahara <img src="https://img.shields.io/github/stars/thedatachef/varaha" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/thedatachef/varaha" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Machine learning and natural language processing with Apache Pig</li>
-  <li>
-<a href="https://github.com/packetloop/packetpig">packetpig <img src="https://img.shields.io/github/stars/packetloop/packetpig" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/packetloop/packetpig" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open Source Big Data Security Analytics</li>
-  <li>
-<a href="https://github.com/mozilla-metrics/akela">akela <img src="https://img.shields.io/github/stars/mozilla-metrics/akela" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mozilla-metrics/akela" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Mozilla’s utility library for Hadoop, HBase, Pig, etc.</li>
-  <li>
-<a href="http://seqpig.sourceforge.net/">seqpig</a> - Simple and scalable scripting for large sequencing data set(ex: bioinfomation) in Hadoop</li>
-  <li>
-<a href="https://github.com/Netflix/Lipstick">Lipstick <img src="https://img.shields.io/github/stars/Netflix/Lipstick" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Netflix/Lipstick" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Pig workflow visualization tool. <a href="http://techblog.netflix.com/2013/06/introducing-lipstick-on-apache-pig.html">Introducing Lipstick on A(pache) Pig</a>
 </li>
-  <li>
-<a href="https://github.com/Netflix/PigPen">PigPen <img src="https://img.shields.io/github/stars/Netflix/PigPen" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Netflix/PigPen" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - PigPen is map-reduce for Clojure, or distributed Clojure. It compiles to Apache Pig, but you don’t need to know much about Pig to use it.</li>
+<li><a href="#resources">Resources</a>
+<ul dir="auto">
+<li><a href="#websites">Websites</a></li>
+<li><a href="#presentations">Presentations</a></li>
+<li><a href="#books">Books</a></li>
+<li><a href="#hadoop-and-big-data-events">Hadoop and Big Data Events</a></li>
 </ul>
-
-<h2 id="libraries-and-tools">Libraries and Tools</h2>
-
-<ul>
-  <li>
-<a href="http://kitesdk.org/">Kite Software Development Kit</a> - A set of libraries, tools, examples, and documentation</li>
-  <li>
-<a href="https://github.com/hortonworks/gohadoop">gohadoop <img src="https://img.shields.io/github/stars/hortonworks/gohadoop" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hortonworks/gohadoop" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Native go clients for Apache Hadoop YARN.</li>
-  <li>
-<a href="http://gethue.com/">Hue</a> - A Web interface for analyzing data with Apache Hadoop.</li>
-  <li>
-<a href="https://zeppelin.incubator.apache.org/">Apache Zeppelin</a> - A web-based notebook that enables interactive data analytics</li>
-  <li><a href="http://thrift.apache.org/">Apache Thrift</a></li>
-  <li>
-<a href="http://avro.apache.org/">Apache Avro</a> - Apache Avro is a data serialization system.</li>
-  <li>
-<a href="https://github.com/twitter/elephant-bird">Elephant Bird <img src="https://img.shields.io/github/stars/twitter/elephant-bird" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/twitter/elephant-bird" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Twitter’s collection of LZO and Protocol Buffer-related Hadoop, Pig, Hive, and HBase code.</li>
-  <li><a href="http://projects.spring.io/spring-hadoop/">Spring for Apache Hadoop</a></li>
-  <li><a href="https://github.com/colinmarc/hdfs">hdfs - A native go client for HDFS <img src="https://img.shields.io/github/stars/colinmarc/hdfs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/colinmarc/hdfs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-  <li>
-<a href="https://marketplace.eclipse.org/content/oozie-eclipse-plugin">Oozie Eclipse Plugin</a> - A graphical editor for editing Apache Oozie workflows inside Eclipse.</li>
-  <li>
-<a href="https://pypi.python.org/pypi/snakebite/">snakebite</a> - A pure python HDFS client</li>
-  <li>
-<a href="https://parquet.apache.org/">Apache Parquet</a> - Apache Parquet is a columnar storage format available to any project in the Hadoop ecosystem, regardless of the choice of data processing framework, data model or programming language.</li>
-  <li>
-<a href="https://superset.incubator.apache.org/">Apache Superset (incubating)</a> - Apache Superset (incubating) is a modern, enterprise-ready business intelligence web application</li>
-  <li>
-<a href="https://github.com/Landoop/schema-registry-ui">Schema Registry UI <img src="https://img.shields.io/github/stars/Landoop/schema-registry-ui" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Landoop/schema-registry-ui" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Web tool for the Confluent Schema Registry in order to create / view / search / evolve / view history &amp; configure Avro schemas of your Kafka cluster.</li>
+</li>
+<li><a href="#other-awesome-lists">Other Awesome Lists</a></li>
 </ul>
-
-<h2 id="realtime-data-processing">Realtime Data Processing</h2>
-
-<ul>
-  <li><a href="http://storm.apache.org/">Apache Storm</a></li>
-  <li><a href="http://samza.apache.org/">Apache Samza</a></li>
-  <li><a href="http://spark.apache.org/streaming/">Apache Spark</a></li>
-  <li>
-<a href="https://flink.apache.org">Apache Flink</a> - Apache Flink is a platform for efficient, distributed, general-purpose data processing. It supports exactly once stream processing.</li>
-  <li>
-<a href="http://pulsar.incubator.apache.org/">Apache Pulsar (incubating)</a> - Apache Pulsar (incubating) is a highly scalable, low latency messaging platform running on commodity hardware. It provides simple pub-sub semantics over topics, guaranteed at-least-once delivery of messages, automatic cursor management for subscribers, and cross-datacenter replication.</li>
-  <li>
-<a href="http://druid.incubator.apache.org/">Apache Druid (incubating)</a> - A high-performance, column-oriented, distributed data store.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="hadoop" class="anchor" aria-label="Permalink: Hadoop" href="#hadoop"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Hadoop</h2></div>
+<ul dir="auto">
+<li><a href="http://hadoop.apache.org/" rel="nofollow">Apache Hadoop</a> - Apache Hadoop</li>
+<li><a href="http://hadoop.apache.org/ozone/" rel="nofollow">Apache Hadoop Ozone</a> - An Object Store for Apache Hadoop</li>
+<li><a href="http://tez.apache.org/" rel="nofollow">Apache Tez</a> - A Framework for YARN-based, Data Processing Applications In Hadoop</li>
+<li><a href="http://spatialhadoop.cs.umn.edu/" rel="nofollow">SpatialHadoop</a> - SpatialHadoop is a MapReduce extension to Apache Hadoop designed specially to work with spatial data.</li>
+<li><a href="http://esri.github.io/gis-tools-for-hadoop/" rel="nofollow">GIS Tools for Hadoop</a> - Big Data Spatial Analytics for the Hadoop Framework</li>
+<li><a href="https://github.com/elastic/elasticsearch-hadoop">Elasticsearch Hadoop <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/elastic/elasticsearch-hadoop"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/elastic/elasticsearch-hadoop"></a> - Elasticsearch real-time search and analytics natively integrated with Hadoop. Supports Map/Reduce, Cascading, Apache Hive and Apache Pig.</li>
+<li><a href="https://github.com/bwhite/hadoopy">hadoopy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bwhite/hadoopy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bwhite/hadoopy"></a> - Python MapReduce library written in Cython.</li>
+<li><a href="https://github.com/Yelp/mrjob/">mrjob <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Yelp/mrjob"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Yelp/mrjob"></a> - mrjob is a Python 2.5+ package that helps you write and run Hadoop Streaming jobs.</li>
+<li><a href="http://pydoop.sourceforge.net/" rel="nofollow">pydoop</a> - Pydoop is a package that provides a Python API for Hadoop.</li>
+<li><a href="https://github.com/twitter/hdfs-du">hdfs-du <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/twitter/hdfs-du"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/twitter/hdfs-du"></a> - HDFS-DU is an interactive visualization of the Hadoop distributed file system.</li>
+<li><a href="https://github.com/linkedin/white-elephant">White Elephant <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/linkedin/white-elephant"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/linkedin/white-elephant"></a> - Hadoop log aggregator and dashboard</li>
+<li><a href="https://github.com/Netflix/genie">Genie <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Netflix/genie"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Netflix/genie"></a> - Genie provides REST-ful APIs to run Hadoop, Hive and Pig jobs, and to manage multiple Hadoop resources and perform job submissions across them.</li>
+<li><a href="http://kylin.incubator.apache.org/" rel="nofollow">Apache Kylin</a> - Apache Kylin is an open source Distributed Analytics Engine from eBay Inc. that provides SQL interface and multi-dimensional analysis (OLAP) on Hadoop supporting extremely large datasets</li>
+<li><a href="https://github.com/jondot/crunch">Crunch <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jondot/crunch"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jondot/crunch"></a> - Go-based toolkit for ETL and feature extraction on Hadoop</li>
+<li><a href="http://ignite.apache.org/" rel="nofollow">Apache Ignite</a> - Distributed in-memory platform</li>
 </ul>
-
-<h2 id="distributed-computing-and-programming">Distributed Computing and Programming</h2>
-
-<ul>
-  <li><a href="http://spark.apache.org/">Apache Spark</a></li>
-  <li>
-<a href="http://spark-packages.org/">Spark Packages</a> - A community index of packages for Apache Spark</li>
-  <li>
-<a href="https://sparkhub.databricks.com/">SparkHub</a> - A community site for Apache Spark</li>
-  <li><a href="http://crunch.apache.org">Apache Crunch</a></li>
-  <li>
-<a href="http://www.cascading.org/">Cascading</a> - Cascading is the proven application development platform for building data applications on Hadoop.</li>
-  <li>
-<a href="http://flink.apache.org/">Apache Flink</a> - Apache Flink is a platform for efficient, distributed, general-purpose data processing.</li>
-  <li>
-<a href="http://apex.incubator.apache.org/">Apache Apex (incubating)</a> - Enterprise-grade unified stream and batch processing engine.</li>
-  <li>
-<a href="https://livy.incubator.apache.org/">Apache Livy (incubating)</a> - Apache Livy (incubating) is web service that exposes a REST interface for managing long running Apache Spark contexts in your cluster. With Livy, new applications can be built on top of Apache Spark that require fine grained interaction with many Spark contexts.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="yarn" class="anchor" aria-label="Permalink: YARN" href="#yarn"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>YARN</h2></div>
+<ul dir="auto">
+<li><a href="http://slider.incubator.apache.org/" rel="nofollow">Apache Slider</a> - Apache Slider is a project in incubation at the Apache Software Foundation with the goal of making it possible and easy to deploy existing applications onto a YARN cluster.</li>
+<li><a href="http://twill.incubator.apache.org/" rel="nofollow">Apache Twill</a> - Apache Twill is an abstraction over Apache Hadoop® YARN that reduces the complexity of developing distributed applications, allowing developers to focus more on their application logic.</li>
+<li><a href="https://github.com/alibaba/mpich2-yarn">mpich2-yarn <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/alibaba/mpich2-yarn"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/alibaba/mpich2-yarn"></a> - Running MPICH2 on Yarn</li>
 </ul>
-
-<h2 id="packaging-provisioning-and-monitoring">Packaging, Provisioning and Monitoring</h2>
-
-<ul>
-  <li>
-<a href="http://bigtop.apache.org/">Apache Bigtop</a> - Apache Bigtop: Packaging and tests of the Apache Hadoop ecosystem</li>
-  <li>
-<a href="http://ambari.apache.org/">Apache Ambari</a> - Apache Ambari</li>
-  <li><a href="http://ganglia.sourceforge.net/">Ganglia Monitoring System</a></li>
-  <li>
-<a href="https://github.com/impetus-opensource/ankush">ankush <img src="https://img.shields.io/github/stars/impetus-opensource/ankush" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/impetus-opensource/ankush" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A big data cluster management tool that creates and manages clusters of different technologies.</li>
-  <li>
-<a href="http://zookeeper.apache.org/">Apache Zookeeper</a> - Apache Zookeeper</li>
-  <li>
-<a href="http://curator.apache.org/">Apache Curator</a> - ZooKeeper client wrapper and rich ZooKeeper framework</li>
-  <li>
-<a href="https://github.com/Netflix/inviso">inviso <img src="https://img.shields.io/github/stars/Netflix/inviso" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Netflix/inviso" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Inviso is a lightweight tool that provides the ability to search for Hadoop jobs, visualize the performance, and view cluster utilization.</li>
-  <li>
-<a href="https://logit.io/">Logit.io</a> - Send logs from Hadoop to Elasticsearch for monitoring and alerting.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="nosql" class="anchor" aria-label="Permalink: NoSQL" href="#nosql"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>NoSQL</h2></div>
+<p dir="auto"><em>Next Generation Databases mostly addressing some of the points: being non-relational, distributed, open-source and horizontally scalable.</em></p>
+<ul dir="auto">
+<li><a href="http://hbase.apache.org" rel="nofollow">Apache HBase</a> - Apache HBase</li>
+<li><a href="http://phoenix.apache.org/" rel="nofollow">Apache Phoenix</a> - A SQL skin over HBase supporting secondary indices</li>
+<li><a href="https://github.com/wbolster/happybase">happybase <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/wbolster/happybase"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/wbolster/happybase"></a> - A developer-friendly Python library to interact with Apache HBase.</li>
+<li><a href="https://github.com/sentric/hannibal">Hannibal <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sentric/hannibal"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sentric/hannibal"></a> - Hannibal is tool to help monitor and maintain HBase-Clusters that are configured for manual splitting.</li>
+<li><a href="https://github.com/VCNC/haeinsa">Haeinsa <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/VCNC/haeinsa"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/VCNC/haeinsa"></a> - Haeinsa is linearly scalable multi-row, multi-table transaction library for HBase</li>
+<li><a href="https://github.com/Huawei-Hadoop/hindex">hindex <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Huawei-Hadoop/hindex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Huawei-Hadoop/hindex"></a> - Secondary Index for HBase</li>
+<li><a href="https://accumulo.apache.org/" rel="nofollow">Apache Accumulo</a> - The Apache Accumulo™ sorted, distributed key/value store is a robust, scalable, high performance data storage and retrieval system.</li>
+<li><a href="http://opentsdb.net/" rel="nofollow">OpenTSDB</a> - The Scalable Time Series Database</li>
+<li><a href="http://cassandra.apache.org/" rel="nofollow">Apache Cassandra</a></li>
 </ul>
-
-<h2 id="search">Search</h2>
-
-<ul>
-  <li><a href="https://www.elastic.co/">ElasticSearch</a></li>
-  <li>
-<a href="http://lucene.apache.org/solr/">Apache Solr</a> - Apache Solr is an open source search platform built upon a Java library called Lucene.</li>
-  <li>
-<a href="https://github.com/LucidWorks/banana">Banana <img src="https://img.shields.io/github/stars/LucidWorks/banana" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/LucidWorks/banana" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Kibana port for Apache Solr</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="sql-on-hadoop" class="anchor" aria-label="Permalink: SQL on Hadoop" href="#sql-on-hadoop"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>SQL on Hadoop</h2></div>
+<p dir="auto"><em>SQL on Hadoop</em></p>
+<ul dir="auto">
+<li><a href="http://hive.apache.org" rel="nofollow">Apache Hive</a> - The Apache Hive data warehouse software facilitates reading, writing, and managing large datasets residing in distributed storage using SQL</li>
+<li><a href="http://phoenix.apache.org" rel="nofollow">Apache Phoenix</a> A SQL skin over HBase supporting secondary indices</li>
+<li><a href="http://hawq.incubator.apache.org/" rel="nofollow">Apache HAWQ (incubating)</a> - Apache HAWQ is a Hadoop native SQL query engine that combines the key technological advantages of MPP database with the scalability and convenience of Hadoop</li>
+<li><a href="http://www.cascading.org/projects/lingual/" rel="nofollow">Lingual</a> - SQL interface for Cascading (MR/Tez job generator)</li>
+<li><a href="https://impala.apache.org/" rel="nofollow">Apache Impala</a> - Apache Impala is an open source massively parallel processing (MPP) SQL query engine for data stored in a computer cluster running Apache Hadoop. Impala has been described as the open-source equivalent of Google F1, which inspired its development in 2012.</li>
+<li><a href="https://prestodb.io/" rel="nofollow">Presto</a> - Distributed SQL Query Engine for Big Data. Open sourced by Facebook.</li>
+<li><a href="http://tajo.apache.org/" rel="nofollow">Apache Tajo</a> - Data warehouse system for Apache Hadoop</li>
+<li><a href="https://drill.apache.org/" rel="nofollow">Apache Drill</a> - Schema-free SQL Query Engine</li>
+<li><a href="http://trafodion.apache.org/" rel="nofollow">Apache Trafodion</a></li>
 </ul>
-
-<h2 id="search-engine-framework">Search Engine Framework</h2>
-
-<ul>
-  <li>
-<a href="http://nutch.apache.org/">Apache Nutch</a> - Apache Nutch is a highly extensible and scalable open source web crawler software project.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="data-management" class="anchor" aria-label="Permalink: Data Management" href="#data-management"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Data Management</h2></div>
+<ul dir="auto">
+<li><a href="http://calcite.apache.org/" rel="nofollow">Apache Calcite</a> - A Dynamic Data Management Framework</li>
+<li><a href="http://atlas.incubator.apache.org/" rel="nofollow">Apache Atlas</a> - Metadata tagging &amp; lineage capture suppoting complex business data taxonomies</li>
+<li><a href="https://kudu.apache.org/" rel="nofollow">Apache Kudu</a> - Kudu provides a combination of fast inserts/updates and efficient columnar scans to enable multiple real-time analytic workloads across a single storage layer, complementing HDFS and Apache HBase.</li>
+<li><a href="https://github.com/confluentinc/schema-registry">Confluent Schema registry for Kafka <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/confluentinc/schema-registry"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/confluentinc/schema-registry"></a> - Schema Registry provides a serving layer for your metadata. It provides a RESTful interface for storing and retrieving Avro schemas.</li>
+<li><a href="https://github.com/hortonworks/registry">Hortonworks Schema Registry <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hortonworks/registry"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hortonworks/registry"></a> - Schema Registry is a framework to build metadata repositories.</li>
 </ul>
-
-<h2 id="security">Security</h2>
-
-<ul>
-  <li>
-<a href="http://ranger.incubator.apache.org/">Apache Ranger</a> - Ranger is a framework to enable, monitor and manage comprehensive data security across the Hadoop platform.</li>
-  <li>
-<a href="https://sentry.incubator.apache.org/">Apache Sentry</a> - An authorization module for Hadoop</li>
-  <li>
-<a href="https://knox.apache.org/">Apache Knox Gateway</a> - A REST API Gateway for interacting with Hadoop clusters.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="workflow-lifecycle-and-governance" class="anchor" aria-label="Permalink: Workflow, Lifecycle and Governance" href="#workflow-lifecycle-and-governance"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Workflow, Lifecycle and Governance</h2></div>
+<ul dir="auto">
+<li><a href="http://oozie.apache.org" rel="nofollow">Apache Oozie</a> - Apache Oozie</li>
+<li><a href="http://azkaban.github.io/" rel="nofollow">Azkaban</a></li>
+<li><a href="http://falcon.apache.org/" rel="nofollow">Apache Falcon</a> - Data management and processing platform</li>
+<li><a href="http://nifi.apache.org/" rel="nofollow">Apache NiFi</a> - A dataflow system</li>
+<li><a href="https://github.com/apache/incubator-airflow">Apache AirFlow <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/apache/incubator-airflow"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/apache/incubator-airflow"></a> - Airflow is a workflow automation and scheduling system that can be used to author and manage data pipelines</li>
+<li><a href="http://luigi.readthedocs.org/en/latest/" rel="nofollow">Luigi</a> - Python package that helps you build complex pipelines of batch jobs</li>
 </ul>
-
-<h2 id="benchmark">Benchmark</h2>
-
-<ul>
-  <li><a href="https://amplab.cs.berkeley.edu/benchmark/">Big Data Benchmark</a></li>
-  <li><a href="https://github.com/intel-hadoop/HiBench">HiBench <img src="https://img.shields.io/github/stars/intel-hadoop/HiBench" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/intel-hadoop/HiBench" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-  <li>
-<a href="https://github.com/brianfrankcooper/YCSB">YCSB <img src="https://img.shields.io/github/stars/brianfrankcooper/YCSB" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/brianfrankcooper/YCSB" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - The Yahoo! Cloud Serving Benchmark (YCSB) is an open-source specification and program suite for evaluating retrieval and maintenance capabilities of computer programs. It is often used to compare relative performance of NoSQL database management systems.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="data-ingestion-and-integration" class="anchor" aria-label="Permalink: Data Ingestion and Integration" href="#data-ingestion-and-integration"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Data Ingestion and Integration</h2></div>
+<ul dir="auto">
+<li><a href="http://flume.apache.org" rel="nofollow">Apache Flume</a> - Apache Flume</li>
+<li><a href="https://github.com/Netflix/suro">Suro <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Netflix/suro"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Netflix/suro"></a> - Netflix's distributed Data Pipeline</li>
+<li><a href="http://sqoop.apache.org" rel="nofollow">Apache Sqoop</a> - Apache Sqoop</li>
+<li><a href="http://kafka.apache.org/" rel="nofollow">Apache Kafka</a> - Apache Kafka</li>
+<li><a href="https://github.com/linkedin/gobblin">Gobblin from LinkedIn <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/linkedin/gobblin"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/linkedin/gobblin"></a> - Universal data ingestion framework for Hadoop</li>
 </ul>
-
-<h2 id="machine-learning-and-big-data-analytics">Machine learning and Big Data analytics</h2>
-
-<ul>
-  <li><a href="http://mahout.apache.org">Apache Mahout</a></li>
-  <li>
-<a href="https://github.com/OryxProject/oryx">Oryx 2 <img src="https://img.shields.io/github/stars/OryxProject/oryx" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/OryxProject/oryx" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Lambda architecture on Spark, Kafka for real-time large scale machine learning</li>
-  <li>
-<a href="https://spark.apache.org/mllib/">MLlib</a> - MLlib is Apache Spark’s scalable machine learning library.</li>
-  <li>
-<a href="http://www.r-project.org/">R</a> - R is a free software environment for statistical computing and graphics.</li>
-  <li>
-<a href="https://github.com/RevolutionAnalytics/RHadoop/wiki">RHadoop <img src="https://img.shields.io/github/stars/RevolutionAnalytics/RHadoop" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/RevolutionAnalytics/RHadoop" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> including RHDFS, RHBase, RMR2, plyrmr</li>
-  <li><a href="http://lens.apache.org/">Apache Lens</a></li>
-  <li>
-<a href="https://singa.incubator.apache.org/">Apache SINGA (incubating)</a> - SINGA is a general distributed deep learning platform for training big deep learning models over large datasets</li>
-  <li>
-<a href="https://bigdl-project.github.io/">BigDL</a> - BigDL is a distributed deep learning library for Apache Spark; with BigDL, users can write their deep learning applications as standard Spark programs, which can directly run on top of existing Spark or Hadoop clusters.</li>
-  <li>
-<a href="http://hivemall.incubator.apache.org/">Apache Hivemall (incubating)</a> - Apache Hivemall is a scalable machine learning library that runs on Apache Hive, Spark and Pig.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="dsl" class="anchor" aria-label="Permalink: DSL" href="#dsl"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>DSL</h2></div>
+<ul dir="auto">
+<li><a href="http://pig.apache.org" rel="nofollow">Apache Pig</a> - Apache Pig</li>
+<li><a href="http://datafu.incubator.apache.org/" rel="nofollow">Apache DataFu</a> - A collection of libraries for working with large-scale data in Hadoop</li>
+<li><a href="https://github.com/thedatachef/varaha">vahara <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/thedatachef/varaha"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/thedatachef/varaha"></a> - Machine learning and natural language processing with Apache Pig</li>
+<li><a href="https://github.com/packetloop/packetpig">packetpig <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/packetloop/packetpig"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/packetloop/packetpig"></a> - Open Source Big Data Security Analytics</li>
+<li><a href="https://github.com/mozilla-metrics/akela">akela <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mozilla-metrics/akela"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mozilla-metrics/akela"></a> - Mozilla's utility library for Hadoop, HBase, Pig, etc.</li>
+<li><a href="http://seqpig.sourceforge.net/" rel="nofollow">seqpig</a> - Simple and scalable scripting for large sequencing data set(ex: bioinfomation) in Hadoop</li>
+<li><a href="https://github.com/Netflix/Lipstick">Lipstick <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Netflix/Lipstick"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Netflix/Lipstick"></a> - Pig workflow visualization tool. <a href="http://techblog.netflix.com/2013/06/introducing-lipstick-on-apache-pig.html" rel="nofollow">Introducing Lipstick on A(pache) Pig</a></li>
+<li><a href="https://github.com/Netflix/PigPen">PigPen <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Netflix/PigPen"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Netflix/PigPen"></a> - PigPen is map-reduce for Clojure, or distributed Clojure. It compiles to Apache Pig, but you don't need to know much about Pig to use it.</li>
 </ul>
-
-<h2 id="misc">Misc.</h2>
-
-<ul>
-  <li>Hive Plugins</li>
-  <li>UDF
-    <ul>
-      <li>https://github.com/edwardcapriolo/hive_cassandra_udfs</li>
-      <li>https://github.com/livingsocial/HiveSwarm</li>
-      <li>https://github.com/ThinkBigAnalytics/Hive-Extensions-from-Think-Big-Analytics</li>
-      <li>https://github.com/twitter/elephant-bird - Twitter</li>
-      <li>https://github.com/lovelysystems/ls-hive</li>
-      <li>https://github.com/klout/brickhouse</li>
-    </ul>
-  </li>
-  <li>Storage Handler
-    <ul>
-      <li>https://github.com/dvasilen/Hive-Cassandra</li>
-      <li>https://github.com/yc-huang/Hive-mongo</li>
-      <li>https://github.com/balshor/gdata-storagehandler</li>
-      <li>https://github.com/chimpler/hive-solr</li>
-      <li>https://github.com/bfemiano/accumulo-hive-storage-manager</li>
-    </ul>
-  </li>
-  <li>Libraries and tools
-    <ul>
-      <li>https://github.com/forward3d/rbhive</li>
-      <li>https://github.com/synctree/activerecord-hive-adapter</li>
-      <li>https://github.com/hrp/sequel-hive-adapter</li>
-      <li>https://github.com/forward/node-hive</li>
-      <li>https://github.com/recruitcojp/WebHive</li>
-      <li>
-<a href="https://github.com/tagomoris/shib">shib <img src="https://img.shields.io/github/stars/tagomoris/shib" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tagomoris/shib" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - WebUI for query engines: Hive and Presto</li>
-      <li>https://github.com/dmorel/Thrift-API-HiveClient2 (Perl - HiveServer2)</li>
-      <li>
-<a href="https://github.com/dropbox/PyHive">PyHive <img src="https://img.shields.io/github/stars/dropbox/PyHive" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dropbox/PyHive" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Python interface to Hive and Presto</li>
-      <li>https://github.com/recruitcojp/OdbcHive</li>
-      <li>
-<a href="https://github.com/klarna/HiveRunner">HiveRunner <img src="https://img.shields.io/github/stars/klarna/HiveRunner" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/klarna/HiveRunner" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - An Open Source unit test framework for hadoop hive queries based on JUnit4</li>
-      <li>
-<a href="https://github.com/kawaa/Beetest">Beetest <img src="https://img.shields.io/github/stars/kawaa/Beetest" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/kawaa/Beetest" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A super simple utility for testing Apache Hive scripts locally for non-Java developers.</li>
-      <li>
-<a href="https://github.com/edwardcapriolo/hive_test">Hive_test <img src="https://img.shields.io/github/stars/edwardcapriolo/hive_test" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/edwardcapriolo/hive_test" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>- Unit test framework for hive and hive-service</li>
-    </ul>
-  </li>
-  <li>Flume Plugins
-    <ul>
-      <li><a href="https://github.com/leonlee/flume-ng-mongodb-sink">Flume MongoDB Sink <img src="https://img.shields.io/github/stars/leonlee/flume-ng-mongodb-sink" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/leonlee/flume-ng-mongodb-sink" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-      <li><a href="https://github.com/jcustenborder/flume-ng-rabbitmq">Flume RabbitMQ source and sink <img src="https://img.shields.io/github/stars/jcustenborder/flume-ng-rabbitmq" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jcustenborder/flume-ng-rabbitmq" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-      <li><a href="https://github.com/whitepages/flume-udp-source">Flume UDP Source <img src="https://img.shields.io/github/stars/whitepages/flume-udp-source" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/whitepages/flume-udp-source" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-      <li><a href="https://github.com/marksl/DotNetFlumeNG.Clients">.Net FlumeNG Clients <img src="https://img.shields.io/github/stars/marksl/DotNetFlumeNG.Clients" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/marksl/DotNetFlumeNG.Clients" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></li>
-    </ul>
-  </li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="libraries-and-tools" class="anchor" aria-label="Permalink: Libraries and Tools" href="#libraries-and-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Libraries and Tools</h2></div>
+<ul dir="auto">
+<li><a href="http://kitesdk.org/" rel="nofollow">Kite Software Development Kit</a> - A set of libraries, tools, examples, and documentation</li>
+<li><a href="https://github.com/hortonworks/gohadoop">gohadoop <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hortonworks/gohadoop"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hortonworks/gohadoop"></a> - Native go clients for Apache Hadoop YARN.</li>
+<li><a href="http://gethue.com/" rel="nofollow">Hue</a> - A Web interface for analyzing data with Apache Hadoop.</li>
+<li><a href="https://zeppelin.incubator.apache.org/" rel="nofollow">Apache Zeppelin</a> - A web-based notebook that enables interactive data analytics</li>
+<li><a href="http://thrift.apache.org/" rel="nofollow">Apache Thrift</a></li>
+<li><a href="http://avro.apache.org/" rel="nofollow">Apache Avro</a> - Apache Avro is a data serialization system.</li>
+<li><a href="https://github.com/twitter/elephant-bird">Elephant Bird <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/twitter/elephant-bird"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/twitter/elephant-bird"></a> - Twitter's collection of LZO and Protocol Buffer-related Hadoop, Pig, Hive, and HBase code.</li>
+<li><a href="http://projects.spring.io/spring-hadoop/" rel="nofollow">Spring for Apache Hadoop</a></li>
+<li><a href="https://github.com/colinmarc/hdfs">hdfs - A native go client for HDFS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/colinmarc/hdfs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/colinmarc/hdfs"></a></li>
+<li><a href="https://marketplace.eclipse.org/content/oozie-eclipse-plugin" rel="nofollow">Oozie Eclipse Plugin</a> - A graphical editor for editing Apache Oozie workflows inside Eclipse.</li>
+<li><a href="https://pypi.python.org/pypi/snakebite/" rel="nofollow">snakebite</a> - A pure python HDFS client</li>
+<li><a href="https://parquet.apache.org/" rel="nofollow">Apache Parquet</a> - Apache Parquet is a columnar storage format available to any project in the Hadoop ecosystem, regardless of the choice of data processing framework, data model or programming language.</li>
+<li><a href="https://superset.incubator.apache.org/" rel="nofollow">Apache Superset (incubating)</a> - Apache Superset (incubating) is a modern, enterprise-ready business intelligence web application</li>
+<li><a href="https://github.com/Landoop/schema-registry-ui">Schema Registry UI <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Landoop/schema-registry-ui"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Landoop/schema-registry-ui"></a> - Web tool for the Confluent Schema Registry in order to create / view / search / evolve / view history &amp; configure Avro schemas of your Kafka cluster.</li>
 </ul>
-
-<h1 id="resources">Resources</h1>
-<p>Various resources, such as books, websites and articles.</p>
-
-<h2 id="websites">Websites</h2>
-<p><em>Useful websites and articles</em></p>
-
-<ul>
-  <li><a href="http://www.hadoopweekly.com/">Hadoop Weekly</a></li>
-  <li><a href="http://hadoopecosystemtable.github.io/">The Hadoop Ecosystem Table</a></li>
-  <li>
-<a href="http://hadoopilluminated.com/">Hadoop illuminated</a> - Open Source Hadoop Book</li>
-  <li><a href="http://blogs.aws.amazon.com/bigdata/">AWS BigData Blog</a></li>
-  <li><a href="http://www.hadoop360.com/">Hadoop360</a></li>
-  <li><a href="https://www.datadoghq.com/blog/monitor-hadoop-metrics/">How to monitor Hadoop metrics</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="realtime-data-processing" class="anchor" aria-label="Permalink: Realtime Data Processing" href="#realtime-data-processing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Realtime Data Processing</h2></div>
+<ul dir="auto">
+<li><a href="http://storm.apache.org/" rel="nofollow">Apache Storm</a></li>
+<li><a href="http://samza.apache.org/" rel="nofollow">Apache Samza</a></li>
+<li><a href="http://spark.apache.org/streaming/" rel="nofollow">Apache Spark</a></li>
+<li><a href="https://flink.apache.org" rel="nofollow">Apache Flink</a> - Apache Flink is a platform for efficient, distributed, general-purpose data processing. It supports exactly once stream processing.</li>
+<li><a href="http://pulsar.incubator.apache.org/" rel="nofollow">Apache Pulsar (incubating)</a> - Apache Pulsar (incubating) is a highly scalable, low latency messaging platform running on commodity hardware. It provides simple pub-sub semantics over topics, guaranteed at-least-once delivery of messages, automatic cursor management for subscribers, and cross-datacenter replication.</li>
+<li><a href="http://druid.incubator.apache.org/" rel="nofollow">Apache Druid (incubating)</a> - A high-performance, column-oriented, distributed data store.</li>
 </ul>
-
-<h2 id="presentations">Presentations</h2>
-
-<ul>
-  <li><a href="http://www.slideshare.net/AdamKawa/hadoop-intheoryandpractice">Apache Hadoop In Theory And Practice</a></li>
-  <li><a href="http://www.slideshare.net/allenwittenauer/2013-hadoopsummitemea">Hadoop Operations at LinkedIn</a></li>
-  <li><a href="http://www.slideshare.net/allenwittenauer/2012-lihadoopperf">Hadoop Performance at LinkedIn</a></li>
-  <li><a href="http://www.slideshare.net/JanosMatyas/docker-based-hadoop-provisioning">Docker based Hadoop provisioning</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="distributed-computing-and-programming" class="anchor" aria-label="Permalink: Distributed Computing and Programming" href="#distributed-computing-and-programming"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Distributed Computing and Programming</h2></div>
+<ul dir="auto">
+<li><a href="http://spark.apache.org/" rel="nofollow">Apache Spark</a></li>
+<li><a href="http://spark-packages.org/" rel="nofollow">Spark Packages</a> - A community index of packages for Apache Spark</li>
+<li><a href="https://sparkhub.databricks.com/" rel="nofollow">SparkHub</a> - A community site for Apache Spark</li>
+<li><a href="http://crunch.apache.org" rel="nofollow">Apache Crunch</a></li>
+<li><a href="http://www.cascading.org/" rel="nofollow">Cascading</a> - Cascading is the proven application development platform for building data applications on Hadoop.</li>
+<li><a href="http://flink.apache.org/" rel="nofollow">Apache Flink</a> - Apache Flink is a platform for efficient, distributed, general-purpose data processing.</li>
+<li><a href="http://apex.incubator.apache.org/" rel="nofollow">Apache Apex (incubating)</a> - Enterprise-grade unified stream and batch processing engine.</li>
+<li><a href="https://livy.incubator.apache.org/" rel="nofollow">Apache Livy (incubating)</a> - Apache Livy (incubating) is web service that exposes a REST interface for managing long running Apache Spark contexts in your cluster. With Livy, new applications can be built on top of Apache Spark that require fine grained interaction with many Spark contexts.</li>
 </ul>
-
-<h2 id="books">Books</h2>
-
-<ul>
-  <li><a href="http://www.amazon.com/gp/product/1449311520/ref=as_li_ss_tl?ie=UTF8&amp;camp=1789&amp;creative=390957&amp;creativeASIN=1449311520&amp;linkCode=as2&amp;tag=matratsblo-20">Hadoop: The Definitive Guide</a></li>
-  <li><a href="http://www.amazon.com/gp/product/1449327052/ref=as_li_ss_tl?ie=UTF8&amp;camp=1789&amp;creative=390957&amp;creativeASIN=1449327052&amp;linkCode=as2&amp;tag=matratsblo-20">Hadoop Operations</a></li>
-  <li><a href="http://www.amazon.com/dp/0321934504?tag=matratsblo-20">Apache Hadoop Yarn</a></li>
-  <li><a href="http://shop.oreilly.com/product/0636920014348.do">HBase: The Definitive Guide</a></li>
-  <li><a href="http://shop.oreilly.com/product/0636920018087.do">Programming Pig</a></li>
-  <li><a href="http://shop.oreilly.com/product/0636920023555.do">Programming Hive</a></li>
-  <li><a href="http://www.manning.com/holmes2/">Hadoop in Practice, Second Edition</a></li>
-  <li><a href="http://www.manning.com/lam2/">Hadoop in Action, Second Edition</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="packaging-provisioning-and-monitoring" class="anchor" aria-label="Permalink: Packaging, Provisioning and Monitoring" href="#packaging-provisioning-and-monitoring"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Packaging, Provisioning and Monitoring</h2></div>
+<ul dir="auto">
+<li><a href="http://bigtop.apache.org/" rel="nofollow">Apache Bigtop</a> - Apache Bigtop: Packaging and tests of the Apache Hadoop ecosystem</li>
+<li><a href="http://ambari.apache.org/" rel="nofollow">Apache Ambari</a> - Apache Ambari</li>
+<li><a href="http://ganglia.sourceforge.net/" rel="nofollow">Ganglia Monitoring System</a></li>
+<li><a href="https://github.com/impetus-opensource/ankush">ankush <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/impetus-opensource/ankush"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/impetus-opensource/ankush"></a> - A big data cluster management tool that creates and manages clusters of different technologies.</li>
+<li><a href="http://zookeeper.apache.org/" rel="nofollow">Apache Zookeeper</a> - Apache Zookeeper</li>
+<li><a href="http://curator.apache.org/" rel="nofollow">Apache Curator</a> - ZooKeeper client wrapper and rich ZooKeeper framework</li>
+<li><a href="https://github.com/Netflix/inviso">inviso <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Netflix/inviso"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Netflix/inviso"></a> - Inviso is a lightweight tool that provides the ability to search for Hadoop jobs, visualize the performance, and view cluster utilization.</li>
+<li><a href="https://logit.io/" rel="nofollow">Logit.io</a> - Send logs from Hadoop to Elasticsearch for monitoring and alerting.</li>
 </ul>
-
-<h2 id="hadoop-and-big-data-events">Hadoop and Big Data Events</h2>
-<ul>
-  <li><a href="http://www.apachecon.com/">ApacheCon</a></li>
-  <li><a href="http://conferences.oreilly.com/strata">Strata + Hadoop World</a></li>
-  <li><a href="https://dataworkssummit.com/">DataWorks Summit</a></li>
-  <li><a href="https://databricks.com/sparkaisummit">Spark Summit</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="search" class="anchor" aria-label="Permalink: Search" href="#search"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Search</h2></div>
+<ul dir="auto">
+<li><a href="https://www.elastic.co/" rel="nofollow">ElasticSearch</a></li>
+<li><a href="http://lucene.apache.org/solr/" rel="nofollow">Apache Solr</a> - Apache Solr is an open source search platform built upon a Java library called Lucene.</li>
+<li><a href="https://github.com/LucidWorks/banana">Banana <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/LucidWorks/banana"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/LucidWorks/banana"></a> - Kibana port for Apache Solr</li>
 </ul>
-
-<h1 id="other-awesome-lists">Other Awesome Lists</h1>
-<p>Other amazingly awesome lists can be found in the <a href="https://github.com/bayandin/awesome-awesomeness">awesome-awesomeness <img src="https://img.shields.io/github/stars/bayandin/awesome-awesomeness" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bayandin/awesome-awesomeness" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> and <a href="https://github.com/sindresorhus/awesome">awesome <img src="https://img.shields.io/github/stars/sindresorhus/awesome" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sindresorhus/awesome" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> list.</p>
-
-
-      
-    </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
-    <script>anchors.add();</script>
-  </body>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="search-engine-framework" class="anchor" aria-label="Permalink: Search Engine Framework" href="#search-engine-framework"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Search Engine Framework</h2></div>
+<ul dir="auto">
+<li><a href="http://nutch.apache.org/" rel="nofollow">Apache Nutch</a> - Apache Nutch is a highly extensible and scalable open source web crawler software project.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="security" class="anchor" aria-label="Permalink: Security" href="#security"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Security</h2></div>
+<ul dir="auto">
+<li><a href="http://ranger.incubator.apache.org/" rel="nofollow">Apache Ranger</a> - Ranger is a framework to enable, monitor and manage comprehensive data security across the Hadoop platform.</li>
+<li><a href="https://sentry.incubator.apache.org/" rel="nofollow">Apache Sentry</a> - An authorization module for Hadoop</li>
+<li><a href="https://knox.apache.org/" rel="nofollow">Apache Knox Gateway</a> - A REST API Gateway for interacting with Hadoop clusters.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="benchmark" class="anchor" aria-label="Permalink: Benchmark" href="#benchmark"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Benchmark</h2></div>
+<ul dir="auto">
+<li><a href="https://amplab.cs.berkeley.edu/benchmark/" rel="nofollow">Big Data Benchmark</a></li>
+<li><a href="https://github.com/intel-hadoop/HiBench">HiBench <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/intel-hadoop/HiBench"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/intel-hadoop/HiBench"></a></li>
+<li><a href="https://github.com/brianfrankcooper/YCSB">YCSB <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/brianfrankcooper/YCSB"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/brianfrankcooper/YCSB"></a> - The Yahoo! Cloud Serving Benchmark (YCSB) is an open-source specification and program suite for evaluating retrieval and maintenance capabilities of computer programs. It is often used to compare relative performance of NoSQL database management systems.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="machine-learning-and-big-data-analytics" class="anchor" aria-label="Permalink: Machine learning and Big Data analytics" href="#machine-learning-and-big-data-analytics"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Machine learning and Big Data analytics</h2></div>
+<ul dir="auto">
+<li><a href="http://mahout.apache.org" rel="nofollow">Apache Mahout</a></li>
+<li><a href="https://github.com/OryxProject/oryx">Oryx 2 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/OryxProject/oryx"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/OryxProject/oryx"></a> - Lambda architecture on Spark, Kafka for real-time large scale machine learning</li>
+<li><a href="https://spark.apache.org/mllib/" rel="nofollow">MLlib</a> - MLlib is Apache Spark's scalable machine learning library.</li>
+<li><a href="http://www.r-project.org/" rel="nofollow">R</a> - R is a free software environment for statistical computing and graphics.</li>
+<li><a href="https://github.com/RevolutionAnalytics/RHadoop/wiki">RHadoop <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/RevolutionAnalytics/RHadoop"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/RevolutionAnalytics/RHadoop"></a> including RHDFS, RHBase, RMR2, plyrmr</li>
+<li><a href="http://lens.apache.org/" rel="nofollow">Apache Lens</a></li>
+<li><a href="https://singa.incubator.apache.org/" rel="nofollow">Apache SINGA (incubating)</a> - SINGA is a general distributed deep learning platform for training big deep learning models over large datasets</li>
+<li><a href="https://bigdl-project.github.io/" rel="nofollow">BigDL</a> - BigDL is a distributed deep learning library for Apache Spark; with BigDL, users can write their deep learning applications as standard Spark programs, which can directly run on top of existing Spark or Hadoop clusters.</li>
+<li><a href="http://hivemall.incubator.apache.org/" rel="nofollow">Apache Hivemall (incubating)</a> - Apache Hivemall is a scalable machine learning library that runs on Apache Hive, Spark and Pig.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="misc" class="anchor" aria-label="Permalink: Misc." href="#misc"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Misc.</h2></div>
+<ul dir="auto">
+<li>Hive Plugins</li>
+<li>UDF
+<ul dir="auto">
+<li><a href="https://github.com/edwardcapriolo/hive_cassandra_udfs">https://github.com/edwardcapriolo/hive_cassandra_udfs <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/edwardcapriolo/hive_cassandra_udfs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/edwardcapriolo/hive_cassandra_udfs"></a></li>
+<li><a href="https://github.com/livingsocial/HiveSwarm">https://github.com/livingsocial/HiveSwarm <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/livingsocial/HiveSwarm"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/livingsocial/HiveSwarm"></a></li>
+<li><a href="https://github.com/ThinkBigAnalytics/Hive-Extensions-from-Think-Big-Analytics">https://github.com/ThinkBigAnalytics/Hive-Extensions-from-Think-Big-Analytics <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ThinkBigAnalytics/Hive-Extensions-from-Think-Big-Analytics"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ThinkBigAnalytics/Hive-Extensions-from-Think-Big-Analytics"></a></li>
+<li><a href="https://github.com/twitter/elephant-bird">https://github.com/twitter/elephant-bird <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/twitter/elephant-bird"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/twitter/elephant-bird"></a> - Twitter</li>
+<li><a href="https://github.com/lovelysystems/ls-hive">https://github.com/lovelysystems/ls-hive <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/lovelysystems/ls-hive"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/lovelysystems/ls-hive"></a></li>
+<li><a href="https://github.com/klout/brickhouse">https://github.com/klout/brickhouse <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/klout/brickhouse"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/klout/brickhouse"></a></li>
+</ul>
+</li>
+<li>Storage Handler
+<ul dir="auto">
+<li><a href="https://github.com/dvasilen/Hive-Cassandra">https://github.com/dvasilen/Hive-Cassandra <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dvasilen/Hive-Cassandra"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dvasilen/Hive-Cassandra"></a></li>
+<li><a href="https://github.com/yc-huang/Hive-mongo">https://github.com/yc-huang/Hive-mongo <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/yc-huang/Hive-mongo"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/yc-huang/Hive-mongo"></a></li>
+<li><a href="https://github.com/balshor/gdata-storagehandler">https://github.com/balshor/gdata-storagehandler <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/balshor/gdata-storagehandler"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/balshor/gdata-storagehandler"></a></li>
+<li><a href="https://github.com/chimpler/hive-solr">https://github.com/chimpler/hive-solr <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/chimpler/hive-solr"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/chimpler/hive-solr"></a></li>
+<li><a href="https://github.com/bfemiano/accumulo-hive-storage-manager">https://github.com/bfemiano/accumulo-hive-storage-manager <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bfemiano/accumulo-hive-storage-manager"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bfemiano/accumulo-hive-storage-manager"></a></li>
+</ul>
+</li>
+<li>Libraries and tools
+<ul dir="auto">
+<li><a href="https://github.com/forward3d/rbhive">https://github.com/forward3d/rbhive <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/forward3d/rbhive"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/forward3d/rbhive"></a></li>
+<li><a href="https://github.com/synctree/activerecord-hive-adapter">https://github.com/synctree/activerecord-hive-adapter <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/synctree/activerecord-hive-adapter"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/synctree/activerecord-hive-adapter"></a></li>
+<li><a href="https://github.com/hrp/sequel-hive-adapter">https://github.com/hrp/sequel-hive-adapter <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hrp/sequel-hive-adapter"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hrp/sequel-hive-adapter"></a></li>
+<li><a href="https://github.com/forward/node-hive">https://github.com/forward/node-hive <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/forward/node-hive"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/forward/node-hive"></a></li>
+<li><a href="https://github.com/recruitcojp/WebHive">https://github.com/recruitcojp/WebHive <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/recruitcojp/WebHive"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/recruitcojp/WebHive"></a></li>
+<li><a href="https://github.com/tagomoris/shib">shib <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tagomoris/shib"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tagomoris/shib"></a> - WebUI for query engines: Hive and Presto</li>
+<li><a href="https://github.com/dmorel/Thrift-API-HiveClient2">https://github.com/dmorel/Thrift-API-HiveClient2 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dmorel/Thrift-API-HiveClient2"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dmorel/Thrift-API-HiveClient2"></a> (Perl - HiveServer2)</li>
+<li><a href="https://github.com/dropbox/PyHive">PyHive <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dropbox/PyHive"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dropbox/PyHive"></a> - Python interface to Hive and Presto</li>
+<li><a href="https://github.com/recruitcojp/OdbcHive">https://github.com/recruitcojp/OdbcHive <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/recruitcojp/OdbcHive"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/recruitcojp/OdbcHive"></a></li>
+<li><a href="https://github.com/klarna/HiveRunner">HiveRunner <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/klarna/HiveRunner"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/klarna/HiveRunner"></a> - An Open Source unit test framework for hadoop hive queries based on JUnit4</li>
+<li><a href="https://github.com/kawaa/Beetest">Beetest <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/kawaa/Beetest"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/kawaa/Beetest"></a> - A super simple utility for testing Apache Hive scripts locally for non-Java developers.</li>
+<li><a href="https://github.com/edwardcapriolo/hive_test">Hive_test <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/edwardcapriolo/hive_test"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/edwardcapriolo/hive_test"></a>- Unit test framework for hive and hive-service</li>
+</ul>
+</li>
+<li>Flume Plugins
+<ul dir="auto">
+<li><a href="https://github.com/leonlee/flume-ng-mongodb-sink">Flume MongoDB Sink <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/leonlee/flume-ng-mongodb-sink"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/leonlee/flume-ng-mongodb-sink"></a></li>
+<li><a href="https://github.com/jcustenborder/flume-ng-rabbitmq">Flume RabbitMQ source and sink <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jcustenborder/flume-ng-rabbitmq"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jcustenborder/flume-ng-rabbitmq"></a></li>
+<li><a href="https://github.com/whitepages/flume-udp-source">Flume UDP Source <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/whitepages/flume-udp-source"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/whitepages/flume-udp-source"></a></li>
+<li><a href="https://github.com/marksl/DotNetFlumeNG.Clients">.Net FlumeNG Clients <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/marksl/DotNetFlumeNG.Clients"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/marksl/DotNetFlumeNG.Clients"></a></li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto"><a id="resources" class="anchor" aria-label="Permalink: Resources" href="#resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Resources</h1></div>
+<p dir="auto">Various resources, such as books, websites and articles.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="websites" class="anchor" aria-label="Permalink: Websites" href="#websites"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Websites</h2></div>
+<p dir="auto"><em>Useful websites and articles</em></p>
+<ul dir="auto">
+<li><a href="http://www.hadoopweekly.com/" rel="nofollow">Hadoop Weekly</a></li>
+<li><a href="http://hadoopecosystemtable.github.io/" rel="nofollow">The Hadoop Ecosystem Table</a></li>
+<li><a href="http://hadoopilluminated.com/" rel="nofollow">Hadoop illuminated</a> - Open Source Hadoop Book</li>
+<li><a href="http://blogs.aws.amazon.com/bigdata/" rel="nofollow">AWS BigData Blog</a></li>
+<li><a href="http://www.hadoop360.com/" rel="nofollow">Hadoop360</a></li>
+<li><a href="https://www.datadoghq.com/blog/monitor-hadoop-metrics/" rel="nofollow">How to monitor Hadoop metrics</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="presentations" class="anchor" aria-label="Permalink: Presentations" href="#presentations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Presentations</h2></div>
+<ul dir="auto">
+<li><a href="http://www.slideshare.net/AdamKawa/hadoop-intheoryandpractice" rel="nofollow">Apache Hadoop In Theory And Practice</a></li>
+<li><a href="http://www.slideshare.net/allenwittenauer/2013-hadoopsummitemea" rel="nofollow">Hadoop Operations at LinkedIn</a></li>
+<li><a href="http://www.slideshare.net/allenwittenauer/2012-lihadoopperf" rel="nofollow">Hadoop Performance at LinkedIn</a></li>
+<li><a href="http://www.slideshare.net/JanosMatyas/docker-based-hadoop-provisioning" rel="nofollow">Docker based Hadoop provisioning</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Books</h2></div>
+<ul dir="auto">
+<li><a href="http://www.amazon.com/gp/product/1449311520/ref=as_li_ss_tl?ie=UTF8&amp;camp=1789&amp;creative=390957&amp;creativeASIN=1449311520&amp;linkCode=as2&amp;tag=matratsblo-20" rel="nofollow">Hadoop: The Definitive Guide</a></li>
+<li><a href="http://www.amazon.com/gp/product/1449327052/ref=as_li_ss_tl?ie=UTF8&amp;camp=1789&amp;creative=390957&amp;creativeASIN=1449327052&amp;linkCode=as2&amp;tag=matratsblo-20" rel="nofollow">Hadoop Operations</a></li>
+<li><a href="http://www.amazon.com/dp/0321934504?tag=matratsblo-20" rel="nofollow">Apache Hadoop Yarn</a></li>
+<li><a href="http://shop.oreilly.com/product/0636920014348.do" rel="nofollow">HBase: The Definitive Guide</a></li>
+<li><a href="http://shop.oreilly.com/product/0636920018087.do" rel="nofollow">Programming Pig</a></li>
+<li><a href="http://shop.oreilly.com/product/0636920023555.do" rel="nofollow">Programming Hive</a></li>
+<li><a href="http://www.manning.com/holmes2/" rel="nofollow">Hadoop in Practice, Second Edition</a></li>
+<li><a href="http://www.manning.com/lam2/" rel="nofollow">Hadoop in Action, Second Edition</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="hadoop-and-big-data-events" class="anchor" aria-label="Permalink: Hadoop and Big Data Events" href="#hadoop-and-big-data-events"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Hadoop and Big Data Events</h2></div>
+<ul dir="auto">
+<li><a href="http://www.apachecon.com/" rel="nofollow">ApacheCon</a></li>
+<li><a href="http://conferences.oreilly.com/strata" rel="nofollow">Strata + Hadoop World</a></li>
+<li><a href="https://dataworkssummit.com/" rel="nofollow">DataWorks Summit</a></li>
+<li><a href="https://databricks.com/sparkaisummit" rel="nofollow">Spark Summit</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto"><a id="other-awesome-lists" class="anchor" aria-label="Permalink: Other Awesome Lists" href="#other-awesome-lists"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Other Awesome Lists</h1></div>
+<p dir="auto">Other amazingly awesome lists can be found in the <a href="https://github.com/bayandin/awesome-awesomeness">awesome-awesomeness <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bayandin/awesome-awesomeness"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bayandin/awesome-awesomeness"></a> and <a href="https://github.com/sindresorhus/awesome">awesome <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sindresorhus/awesome"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sindresorhus/awesome"></a> list.</p>
+</article></div>
+</body>
 </html>

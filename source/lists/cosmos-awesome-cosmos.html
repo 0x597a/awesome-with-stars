@@ -1,0 +1,311 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text">
+<div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Cosmos <a href="https://awesome.re" rel="nofollow"><img src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-cosmos-" class="anchor" aria-label="Permalink: Awesome Cosmos " href="#awesome-cosmos-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<blockquote>
+<p dir="auto">A community curated list of awesome projects related to the Cosmos ecosystem</p>
+</blockquote>
+<p dir="auto">The Cosmos SDK is a modular framework for building blockchain applications in Go.
+Gaia, the implementation of the Cosmos Hub, is built with the Cosmos SDK.</p>
+<p dir="auto"><strong>Contributing:</strong>
+Please read the <a href="./CONTRIBUTING.md">Contributing guide</a>. Thank you to all our <a href="https://github.com/cosmos/awesome/graphs/contributors">contributors</a>.</p>
+<p dir="auto"><strong>Disclaimer: This community-maintained repo does not reflect the views of any official entity.</strong></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#core-components">Core Components</a></li>
+<li><a href="#documentation">Documentation</a></li>
+<li><a href="#client-libraries">Client Libraries</a>
+<ul dir="auto">
+<li><a href="#go">Go</a></li>
+<li><a href="#javascript">JavaScript</a></li>
+<li><a href="#python">Python</a></li>
+<li><a href="#rust">Rust</a></li>
+</ul>
+</li>
+<li><a href="#block-explorers">Block Explorers</a>
+<ul dir="auto">
+<li><a href="#visual-block-explorers">Visual Block Explorers</a></li>
+<li><a href="#terminal-block-explorers">Terminal Block Explorers</a></li>
+</ul>
+</li>
+<li><a href="#chain-registry">Chain Registry</a></li>
+<li><a href="#validators">Validators</a></li>
+<li><a href="#cosmos-sdk-modules">Cosmos SDK Modules</a></li>
+<li><a href="#monitoring">Monitoring</a></li>
+<li><a href="#indexers">Indexers</a></li>
+<li><a href="#frameworks">Frameworks</a></li>
+<li><a href="#virtual-machines">Virtual Machines</a></li>
+<li><a href="#ibc">IBC</a></li>
+<li><a href="#testing">Testing</a></li>
+<li><a href="#templates">Templates</a></li>
+<li><a href="#tools">Tools</a>
+<ul dir="auto">
+<li><a href="#cli">CLI</a></li>
+<li><a href="#gui">GUI</a></li>
+<li><a href="#bots">Bots</a></li>
+</ul>
+</li>
+<li><a href="#node-operations">Node Operations</a>
+<ul dir="auto">
+<li><a href="#utilities">Utilities</a></li>
+</ul>
+</li>
+<li><a href="#ecosystem">Ecosystem</a></li>
+<li><a href="#wallets">Wallets</a></li>
+<li><a href="#blogs">Blogs</a>
+<ul dir="auto">
+<li><a href="#articles">Articles</a></li>
+</ul>
+</li>
+<li><a href="#related">Related</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Core Components</h2><a id="user-content-core-components" class="anchor" aria-label="Permalink: Core Components" href="#core-components"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/cosmos/gaia">Cosmos Hub</a></li>
+</ul>
+
+<ul dir="auto">
+<li><a href="https://github.com/cosmos/cosmos-sdk/">Cosmos SDK</a></li>
+<li><a href="https://github.com/cosmos/ibc-go">IBC Go</a></li>
+<li><a href="https://github.com/cometbft/cometbft">CometBFT</a></li>
+<li><a href="https://github.com/CosmWasm/cosmwasm">CosmWasm</a></li>
+<li><a href="https://github.com/cosmos/cosmjs">CosmJS</a></li>
+</ul>
+
+<ul dir="auto">
+<li><a href="https://buf.build/cosmos" rel="nofollow">Protobuf</a></li>
+<li><a href="https://github.com/cosmos/iavl">IAVL</a></li>
+<li><a href="https://github.com/cosmos/ics23">ICS23</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Documentation</h2><a id="user-content-documentation" class="anchor" aria-label="Permalink: Documentation" href="#documentation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://tutorials.cosmos.network" rel="nofollow">Cosmos Developer Portal</a></li>
+<li><a href="https://ida.interchain.io/" rel="nofollow">Interchain Developer Academy</a></li>
+<li><a href="https://docs.cosmos.network/" rel="nofollow">Cosmos SDK</a></li>
+<li><a href="https://ibc.cosmos.com/" rel="nofollow">IBC</a></li>
+<li><a href="https://docs.cometbft.com/" rel="nofollow">CometBFT</a></li>
+<li><a href="https://hub.cosmos.network/" rel="nofollow">Cosmos Hub</a></li>
+<li><a href="https://docs.cosmwasm.com/docs/1.0/" rel="nofollow">CosmWasm</a></li>
+<li><a href="https://cosmology.tech/learn" rel="nofollow">Cosmology</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Client Libraries</h2><a id="user-content-client-libraries" class="anchor" aria-label="Permalink: Client Libraries" href="#client-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Go</h3><a id="user-content-go" class="anchor" aria-label="Permalink: Go" href="#go"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ignite/cli">Ignite CLI</a> - All-in-one platform to build, launch, and maintain any crypto application on a sovereign and secured blockchain. Quickly bootstraps a new Cosmos SDK blockchain with UI and support to create new and work conveniently with existing Cosmos SDK modules.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">JavaScript</h3><a id="user-content-javascript" class="anchor" aria-label="Permalink: JavaScript" href="#javascript"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/cosmos/cosmjs">cosmos/cosmjs</a> - The Cosmos JavaScript library.</li>
+<li><a href="https://github.com/osmosis-labs/telescope">telescope</a> - Typescript library generator built on top of CosmJS.</li>
+<li><a href="https://github.com/chainapsis/cosmosjs">chainapsis/cosmosjs</a> - Chainapsis Signing &amp; API Library.</li>
+<li><a href="https://github.com/cosmos-client/cosmos-client-ts">cosmos-client/cosmos-client-ts</a> - JavaScript / TypeScript client for Cosmos SDK blockchains.</li>
+<li><a href="https://github.com/cosmology-tech/chain-registry">cosmology-tech/chain-registry</a> - A npm package for the official Cosmos Chain Registry.</li>
+<li><a href="https://github.com/strangelove-ventures/graz">strangelove-ventures/graz</a> - Collection of React hooks to interact with wallets, signers, signing clients, etc.</li>
+<li><a href="https://github.com/cosmology-tech/create-cosmos-app">cosmology-tech/create-cosmos-app</a> - A npm package to bootstrap a Cosmos Web UI.</li>
+<li><a href="https://github.com/cosmology-tech/cosmos-kit">cosmology-tech/cosmos-kit</a> - A wallet connector for the Cosmos.</li>
+<li><a href="https://github.com/nabla-studio/quirks">nabla-studio/quirks</a> - A universal wallet adapter for your Cosmos dApps, that works on both mobile and browser.</li>
+<li><a href="https://github.com/toschdev/cosmos-bip44">toschdev/bip44</a> - Cosmos BIP44 implementation in JavaScript for development and education learning.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Python</h3><a id="user-content-python" class="anchor" aria-label="Permalink: Python" href="#python"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/fetchai/cosmpy">cosmpy</a> - A Python client library for interacting with blockchains based on the Cosmos SDK.</li>
+<li><a href="https://github.com/ChihuahuaChain/pyCosmicWrap/">pyCosmicWrap</a> - A python3 wrapper around Cosmos API/RPC.</li>
+<li><a href="https://github.com/ctrl-Felix/mospy">mospy</a> - A Python library to create and sign transactions for Cosmos SDK based coins.</li>
+<li><a href="https://github.com/ctrl-Felix/cosmospy-protobuf">cosmospy-protobuf</a> - A Python library containing all compiled protobuf files (works very good for grpc).</li>
+<li><a href="https://github.com/functionx/fx-py-sdk">fx-py-sdk</a> - The Cosmos Python client library.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Rust</h3><a id="user-content-rust" class="anchor" aria-label="Permalink: Rust" href="#rust"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/CosmWasm/cosmwasm">CosmWasm/cosmwasm</a> - WebAssembly Smart Contracts for the Cosmos SDK.</li>
+<li><a href="https://github.com/iqlusioninc/crates">iqlusioninc/stdtx</a> - A collection of open source Rust crates from iqlusion.</li>
+<li><a href="https://github.com/peggyjv/ocular">peggyjv/ocular</a> - A client library for Cosmos SDK chains focusing on pleasant UX.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Block Explorers</h2><a id="user-content-block-explorers" class="anchor" aria-label="Permalink: Block Explorers" href="#block-explorers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://atomscan.com" rel="nofollow">ATOMScan</a></li>
+<li><a href="https://bigdipper.live" rel="nofollow">Big Dipper</a> - <a href="https://github.com/forbole/big-dipper-2.0-cosmos">Source</a></li>
+<li><a href="https://ibc.iobscan.io/" rel="nofollow">IOBScan</a></li>
+<li><a href="https://www.mintscan.io" rel="nofollow">Mintscan</a>
+<ul dir="auto">
+<li><a href="https://cosmoshub-testnet.mintscan.io/cosmoshub-testnet" rel="nofollow">Mintscan for Cosmos Hub Testnet</a></li>
+</ul>
+</li>
+<li><a href="https://explorers.guru/" rel="nofollow">NG Explorers</a></li>
+<li><a href="https://ping.pub" rel="nofollow">Ping.pub</a> - <a href="https://github.com/ping-pub/explorer">Source</a></li>
+<li><a href="https://stake.id" rel="nofollow">Stake ID</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Visual Block Explorers</h3><a id="user-content-visual-block-explorers" class="anchor" aria-label="Permalink: Visual Block Explorers" href="#visual-block-explorers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">View Inter-Blockchain Communication (IBC) transfer activity. The map traces IBC transactions between different blockchains (called zones in the Cosmos Hub) to display accurate aggregate information about the pulse of the entire Cosmos ecosystem.</p>
+<ul dir="auto">
+<li><a href="https://mapofzones.com/?period=24" rel="nofollow">Map of Zones</a> - <a href="https://github.com/mapofzones">Source</a></li>
+<li><a href="https://hub.mintscan.io" rel="nofollow">Mintscan</a> - Interchain Explorer by Cosmostation.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Terminal Block Explorers</h3><a id="user-content-terminal-block-explorers" class="anchor" aria-label="Permalink: Terminal Block Explorers" href="#terminal-block-explorers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Explore Cosmos SDK blockchains via a terminal.</p>
+<ul dir="auto">
+<li><a href="https://github.com/cosmos/gex">gex</a> - GEX In-Terminal Explorer.</li>
+<li><a href="https://github.com/gsk967/cshtop">cshtop</a> - Cosmos htop , Blocks visualizer on terminal.</li>
+<li><a href="https://github.com/blockpane/pvtop">pvtop</a> - Consensus visualizer on terminal.</li>
+<li><a href="https://github.com/quokkastake/tmtop">tmtop</a> - Htop-like visualiser of consensus inspired by pvtop that allows showing upgrade info, working with consumer chains and non-Cosmos chains and way more.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Chain Registry</h2><a id="user-content-chain-registry" class="anchor" aria-label="Permalink: Chain Registry" href="#chain-registry"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">A registry containing standardized metadata from most Cosmos chains.</p>
+<ul dir="auto">
+<li><a href="https://github.com/cosmos/chain-registry/">cosmos/chain-registry</a></li>
+<li><a href="https://cosmos.directory" rel="nofollow">Cosmos directory</a> - <a href="https://github.com/eco-stake/cosmos-directory">Source</a></li>
+<li><a href="https://github.com/cosmology-tech/chain-registry">cosmology-tech/chain-registry</a> - A npm package for the official Cosmos Chain Registry.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Validators</h2><a id="user-content-validators" class="anchor" aria-label="Permalink: Validators" href="#validators"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Popular block explorers provide a list of active validators. The easiest entry point to view validator profiles is from a block explorer:</p>
+<ul dir="auto">
+<li><a href="https://www.mintscan.io/cosmos/validators" rel="nofollow">List on Mintscan</a></li>
+<li><a href="https://atomscan.com/validators" rel="nofollow">List on ATOMScan</a></li>
+<li><a href="https://cosmos.bigdipper.live/validators" rel="nofollow">List on BigDipper</a></li>
+<li><a href="https://pod.kujira.app/cosmoshub-4" rel="nofollow">List on Kujira POD</a></li>
+</ul>
+<p dir="auto">DYOR when choosing a validator. Consider delegating your tokens to validators outside of the top 20 to increase the decentralization of the network.
+This is also a good practice to avoid 0% commission validators and exchange validators.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Cosmos SDK Modules</h2><a id="user-content-cosmos-sdk-modules" class="anchor" aria-label="Permalink: Cosmos SDK Modules" href="#cosmos-sdk-modules"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The best place to find an accurate list of the Cosmos SDK modules is the project repository:</p>
+<ul dir="auto">
+<li>For a list of production-grade modules, see the <a href="https://docs.cosmos.network/main/modules/" rel="nofollow">List of Modules</a>.</li>
+<li>For a list of well-known third-party modules, see <a href="https://cosmod.xyz" rel="nofollow">Cosmod.xyz</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Monitoring</h2><a id="user-content-monitoring" class="anchor" aria-label="Permalink: Monitoring" href="#monitoring"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/SimplyVC/panic">PANIC Monitoring and Alerting For Blockchains</a> - An open source monitoring and alerting solution for Cosmos SDK, Substrate, and Chainlink-based nodes.</li>
+<li><a href="https://github.com/node-a-team/Cosmos-IE">Prometheus Exporter</a> - An integrated Prometheus exporter for the Cosmos SDK.</li>
+<li><a href="https://github.com/zhangyelong/cosmos-dashboard">Cosmos Chains Dashboard</a> - A Grafana dashboard to monitor Cosmos SDK and Tendermint-based blockchain nodes.</li>
+<li><a href="https://github.com/informalsystems/chainpulse">Chain Pulse</a> - Relayed IBC packets monitor with Prometheus exporter.</li>
+<li><a href="https://github.com/QuokkaStake/missed-blocks-checker">missed-blocks-checker</a> - Monitor validators' missed blocks on multiple Cosmos chains and send its notifications to Telegram.</li>
+<li><a href="https://t.me/NodesGuru_bot" rel="nofollow">Nodes Checker</a> - Check your nodes status online, receive instant notification if something is wrong with your validator node.</li>
+<li><a href="https://github.com/iqlusioninc/cosmon">Cosmon</a> - Observability tool for Cosmos and other Tendermint applications.</li>
+<li><a href="https://github.com/blockpane/tenderduty">Tenderduty</a> - Comprehensive monitoring tool for Tendermint chains. Its primary function is to alert a validator if they are missing blocks, and more.</li>
+<li><a href="https://github.com/ChihuahuaChain/UpgradesWatchdog">UpgradesWatchdog</a> - SoftwareUpgradeProposal &amp; GitHub Releases telegram monitoring tool.</li>
+<li><a href="https://github.com/QuokkaStake/cosmos-node-exporter.git">cosmos-node-exporter</a> - A Prometheus exporter to scrape data on your node sync status, Cosmovisor upgrades and GitHub version mismatches, useful for node operators and validators.</li>
+<li><a href="https://github.com/QuokkaStake/cosmos-wallets-exporter.git">cosmos-wallets-exporter</a> - A Prometheus exporter to scrape data on wallets balance, useful to get notified if your wallet balance is too low.</li>
+<li><a href="https://github.com/QuokkaStake/cosmos-validators-exporter.git">cosmos-validators-exporter</a> - A Prometheus exporter to scrape data about a validator (missed blocks, delegators count, total staked amount, rankings, etc.)</li>
+<li><a href="https://github.com/cosmostation/cvms">cosmos-validator-monitoring-service(CVMS)</a> - Integrated monitoring system for validators in the Cosmos app chain ecosystem.</li>
+<li><a href="https://github.com/QuokkaStake/cosmos-proposals-checker.git">cosmos-proposals-checker</a> - A bot that sends you a notification on multiple Cosmos chains if your wallet hasn't voted on any proposal.</li>
+<li><a href="https://github.com/QuokkaStake/cosmos-transactions-bot.git">cosmos-transactions-bot</a> - A bot that sends you notifications on any transactions you want to be subscribed to on multiple Cosmos chains.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Indexers</h2><a id="user-content-indexers" class="anchor" aria-label="Permalink: Indexers" href="#indexers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/cosmscan/cosmscan-go">Cosmscan</a> - An indexer engine for Cosmos chains.</li>
+<li><a href="https://github.com/Reecepbcups/interchain-indexer">interchain-indexer</a> - A cosmos blockchain indexer in Python.</li>
+<li><a href="https://github.com/DefiantLabs/cosmos-indexer">Cosmos Indexer</a> - A generalized DB schema indexer with correlation and direct database indexing in Go.</li>
+<li><a href="https://github.com/forbole/bdjuno">BDJuno</a> - All the chains' data that are queried from the RPC and gRPC endpoints are stored inside a PostgreSQL database on top of which GraphQL APIs can then be created using Hasura.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Frameworks</h2><a id="user-content-frameworks" class="anchor" aria-label="Permalink: Frameworks" href="#frameworks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/cosmos/cosmos-sdk/">Cosmos SDK</a> - A Framework for Building High Value Public Blockchains in Go.</li>
+<li><a href="https://github.com/nomic-io/orga">Orga</a> - ABCI framework for state machine transitions in Rust.</li>
+<li><a href="https://github.com/CosmosSwift">CosmosSwift</a> - Build blockchain applications in Swift on top of the Tendermint consensus.</li>
+<li><a href="https://github.com/devashishdxt/abci-rs">ABCI-RS</a> - Rust crate for creating ABCI applications.</li>
+<li><a href="https://github.com/cosmos/cosmos-rust/tree/main/cosmrs">CosmRS</a> - Framework for building Cosmos blockchain applications in Rust.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Virtual Machines</h2><a id="user-content-virtual-machines" class="anchor" aria-label="Permalink: Virtual Machines" href="#virtual-machines"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Modules or frameworks for virtual machines that run in the Cosmos SDK</p>
+<ul dir="auto">
+<li><a href="https://github.com/Agoric/agoric-sdk">Agoric SDK</a> - Agoric JavaScript Smart Contract Platform.</li>
+<li><a href="https://github.com/CosmWasm/cosmwasm">CosmWasm</a> - WASM Virtual Machine &amp; Rust Smart Contracts.</li>
+<li><a href="https://github.com/evmos/ethermint">Ethermint</a> - Ethereum Virtual Machine.</li>
+<li><a href="https://github.com/berachain/polaris">Polaris</a> - Modular Ethereum Virtual Machine.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">IBC</h2><a id="user-content-ibc" class="anchor" aria-label="Permalink: IBC" href="#ibc"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://ibcprotocol.dev/" rel="nofollow">IBCprotocol.dev</a> - IBC Protocol website.</li>
+<li><a href="https://github.com/cosmos/ibc/">Interchain Standards</a> - Interchain Standards (ICS) for the Cosmos network &amp; interchain ecosystem.</li>
+<li><a href="https://github.com/cosmos/ibc-go">cosmos/ibc-go</a> - Inter-Blockchain Communication protocol (IBC) implementation in Go.</li>
+<li><a href="https://github.com/cosmos/ibc-rs">cosmos/ibc-rs</a> - Rust implementation of the Inter-Blockchain Communication (IBC) protocol.</li>
+<li><a href="https://github.com/strangelove-ventures/interchaintest">interchaintest</a> - E2E testing framework for IBC Chains.</li>
+<li><a href="https://github.com/cosmos/relayer">cosmos/relayer</a> - IBC Relayer in Go.</li>
+<li><a href="https://github.com/informalsystems/hermes">informalsystems/hermes</a> - IBC Relayer in Rust.</li>
+<li><a href="https://github.com/confio/ts-relayer">confio/ts-relayer</a> - IBC Relayer in TypeScript.</li>
+<li><a href="https://github.com/Reecepbcups/local-interchain">local-interchain</a> - Quickly spin up a local IBC development environment on any operating system.</li>
+<li><a href="https://github.com/Cordtus/ibc-escrow">IBC-escrow-auditor</a> - Standalone tool to check and report on-chain token amounts against the IBC lockup account on counterparty chain.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Testing</h2><a id="user-content-testing" class="anchor" aria-label="Permalink: Testing" href="#testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/strangelove-ventures/interchaintest">interchaintest</a> - E2E testing framework for IBC Chains.</li>
+<li><a href="https://github.com/informalsystems/atomkraft-cosmos">atomkraft</a> - E2E testing framework of Cosmos SDK blockchains.</li>
+<li><a href="https://github.com/crypto-com/python-iavl">python-iavl</a> - IAVL inspection tool implemented in Python.</li>
+<li><a href="https://github.com/crypto-com/cosmos-sdk-codeql">cosmos-sdk-codeql</a> - CodeQL queries for common Cosmos SDK bugs.</li>
+<li><a href="https://github.com/informalsystems/tm-load-test">tm-load-test</a> - CometBFT load test application.</li>
+<li><a href="https://github.com/orijtech/cosmosloadtester">cosmosloadtester</a> - Load tester for Cosmos SDK blockchains.</li>
+<li><a href="https://github.com/informalsystems/CometMock">CometMock</a> - Drop-in replacement for CometBFT in end-to-end tests.</li>
+<li><a href="https://github.com/informalsystems/quint">quint</a> - Executable specification language with delightful tooling.</li>
+<li><a href="https://github.com/informalsystems/apalache">apalache</a> - APALACHE: symbolic model checker for TLA+ and Quint.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Templates</h2><a id="user-content-templates" class="anchor" aria-label="Permalink: Templates" href="#templates"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Templates to help you get started with building a Cosmos SDK blockchain.</p>
+<ul dir="auto">
+<li><a href="https://github.com/cli">ignite</a> - Quickly bootstrap a new Cosmos SDK blockchain with UI and support to create new and work conveniently with existing Cosmos SDK modules.</li>
+<li><a href="https://github.com/cosmosregistry/example">cosmosregistry/example</a> - Template and example repository of a Cosmos SDK module.</li>
+<li><a href="https://github.com/cosmosregistry/chain-minimal">cosmosregistry/chain-minimal</a> -  Template and example of a minimal Cosmos SDK blockchain.</li>
+<li><a href="https://github.com/rollchains/spawn">spawn</a> -  Generate a new Cosmos SDK blockchain with testing, GitHub integrations, and easy instant testnets.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tools</h2><a id="user-content-tools" class="anchor" aria-label="Permalink: Tools" href="#tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">CLI</h3><a id="user-content-cli" class="anchor" aria-label="Permalink: CLI" href="#cli"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/iqlusioninc/tmkms">tmkms</a> - Key Management System for Tendermint validators.</li>
+<li><a href="https://github.com/cosmos/cosmos-sdk/tree/main/cosmovisor#readme">cosmosvisor</a> - Automates Cosmos SDK application binary upgrades.</li>
+<li><a href="https://github.com/hukkinj1/cosmosvanity">cosmosvanity</a> - CLI tool for generating Cosmos vanity addresses.</li>
+<li><a href="https://github.com/blockpane/findaccount">findaccount</a> - Helps identify if an account exists on multiple Cosmos chains with the same address.</li>
+<li><a href="https://github.com/strangelove-ventures/lens">lens</a> - CLI tool to interact with any Cosmos chain supporting the core Cosmos-SDK modules.</li>
+<li><a href="https://github.com/cosmology-tech/cosmology">cosmology</a> - CLI tool for making cryptocurrency trades, joining liquidity pools, and stake rewards on Osmosis.</li>
+<li><a href="https://github.com/informalsystems/multisig">multisig</a> - CLI tool for managing multisig accounts on Cosmos SDK chains.</li>
+<li><a href="https://github.com/hyphacoop/cosmos-genesis-tinkerer">cosmos-genesis-tinkerer</a> - CLI tool for modifying Cosmos genesis files.</li>
+<li><a href="https://github.com/Reecepbcups/airdrop-tools">airdrop-tools</a> - CLI scripts to help distribute a variety of tokens from multiple formats.</li>
+<li><a href="https://github.com/informalsystems/cosmos.nix">cosmos.nix</a> - <a href="https://nixos.org/" rel="nofollow">Nix</a> support for Cosmos and CosmWasm.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">GUI</h3><a id="user-content-gui" class="anchor" aria-label="Permalink: GUI" href="#gui"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://restake.app" rel="nofollow">REStake</a> - Auto-compounder app for Cosmos blockchains using Authz (<a href="https://github.com/eco-stake/restake">source</a>).</li>
+<li><a href="https://github.com/scalalang2/cosmfaucet">Cosmfaucet</a> - Self-hosted faucet service for Cosmos based blockchain.</li>
+<li><a href="https://cosmos-notifier.decrypto.online" rel="nofollow">Cosmos Notifier</a> - Governance notification tool for Telegram and Discord (<a href="https://github.com/shifty11/cosmos-notifier">source</a>).</li>
+<li><a href="https://go.skip.build" rel="nofollow">Skip:Go</a> - IBC token transfers, automated swapping and multi-hop routing (<a href="https://github.com/skip-mev/skip-go-app">source</a>).</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Bots</h3><a id="user-content-bots" class="anchor" aria-label="Permalink: Bots" href="#bots"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/0x4139/cosmos-discord-faucet">Cosmos Discord Faucet</a> - A configurable Discord faucet for Cosmos SDK blockchains.</li>
+<li><a href="https://github.com/okp4/discord-bot">Cosmos Discord Bot</a> - A general-purpose Discord bot for Cosmos SDK blockchains.</li>
+<li><a href="https://github.com/QuokkaStake/cosmos-proposals-checker.git">cosmos-proposals-checker</a> - A bot to notify you if your wallets didn't vote on proposal on multiple Cosmos SDK chains.</li>
+<li><a href="https://github.com/QuokkaStake/cosmos-transactions-bot.git">cosmos-transactions-bot</a> - Get notified about transactions matching the filters you want on multiple Cosmos SDK chains.</li>
+<li><a href="https://github.com/Reecepbcups/cosmos-balance-bot">cosmos-balance-bot</a> - Get notified about your wallet balance on multiple Cosmos SDK chains at a set interval.</li>
+<li><a href="https://github.com/Reecepbcups/validator-stats-notifs">validator-stats-notifications</a> - Discord announcements including ranking, delegations over time, and unique delegators.</li>
+<li><a href="https://github.com/Reecepbcups/stashh-bot">Secret Stashh NFT Bot</a> - A discord bot to get notified of sales, auctions, and purchases for a Secret Network NFT collection.</li>
+<li><a href="https://github.com/Reecepbcups/dao-treasury-bot">DAODAO Treasury Bot</a> - A discord bot that keeps up with a DAO's treasury fiat value.</li>
+<li><a href="https://github.com/Reecepbcups/cosmos-price-bot">Cosmos Price Bot</a> - A discord bot that nicknames to the USD price of any cosmos token via a DEX.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Node Operations</h2><a id="user-content-node-operations" class="anchor" aria-label="Permalink: Node Operations" href="#node-operations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Utilities</h3><a id="user-content-utilities" class="anchor" aria-label="Permalink: Utilities" href="#utilities"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Reecepbcups/cosmos-endpoint-cache">Cosmos Cache</a> - Optimize Cosmos queries by caching responses for predefined sets of time (regex).</li>
+<li><a href="https://github.com/strangelove-ventures/cosmos-operator">cosmos-operator</a> - Cosmos Operator is a kubernetes operator for managing cosmos nodes.</li>
+<li><a href="https://github.com/Cordtus/wallet_generator">Wallet-generator</a> - Manually generate a keypair + wallet addresses from mnemonic, pubkey + wallet addresses from privkey, or wallet addresses from pubkey. Accepts arbitrary HDpath (incl. cointype)</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Ecosystem</h2><a id="user-content-ecosystem" class="anchor" aria-label="Permalink: Ecosystem" href="#ecosystem"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The most up-to-date list of projects built using Cosmos SDK can be found on the <a href="https://cosmos.directory" rel="nofollow">Cosmos Directory</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Wallets</h2><a id="user-content-wallets" class="anchor" aria-label="Permalink: Wallets" href="#wallets"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">A list of wallets supporting Cosmos chains is <a href="https://cosmos.network/ecosystem/wallets" rel="nofollow">https://cosmos.network/ecosystem/wallets</a>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Blogs</h2><a id="user-content-blogs" class="anchor" aria-label="Permalink: Blogs" href="#blogs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">As the ecosystem grows, so does the content. DYOR and follow the projects you find interesting.</p>
+<p dir="auto"><strong>Disclaimer: This community-maintained repo does not reflect the views of any official entity.</strong></p>
+<ul dir="auto">
+<li><a href="https://cosmos.network/intro/" rel="nofollow">What is Cosmos?</a></li>
+<li><a href="https://blog.cosmos.network/" rel="nofollow">Cosmos Blog</a></li>
+<li><a href="https://interchain-io.medium.com" rel="nofollow">Interchain Foundation Blog</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Articles</h3><a id="user-content-articles" class="anchor" aria-label="Permalink: Articles" href="#articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://zerofruit.medium.com/cosmos-dev-series-cosmos-sdk-based-blockchain-upgrade-b5e99181554c" rel="nofollow">Cosmos Dev Series: Cosmos Blockchain Upgrade</a></li>
+<li><a href="https://cyber.orijtech.com/scsec/cosmos-hardening" rel="nofollow">Hardening guides</a></li>
+<li><a href="https://dev.to/kikiding/how-to-connect-your-frontend-to-cosmos-blockchain-5fcn" rel="nofollow">How to connect your frontend to Cosmos blockchain</a></li>
+<li><a href="https://github.com/crytic/building-secure-contracts/tree/master/not-so-smart-contracts/cosmos">(Not So) Smart Cosmos, examples of common Cosmos app vulnerabilities</a></li>
+<li><a href="https://cyber.orijtech.com/scsec/cosmos-go-coding-guide" rel="nofollow">Go coding guide</a></li>
+<li><a href="https://www.faulttolerant.xyz/2024-01-16-cosmos-security-1" rel="nofollow">The Cosmos Security Handbook - Part 1</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Related</h2><a id="user-content-related" class="anchor" aria-label="Permalink: Related" href="#related"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/InterWasm/cw-awesome">Awesome CosmWasm</a></li>
+</ul>
+</article></div>

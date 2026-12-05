@@ -1,0 +1,138 @@
+<div id="readme" class="md" data-path="readme.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Chrome DevTools <a href="https://awesome.re" rel="nofollow"><img src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-chrome-devtools-" class="anchor" aria-label="Permalink: Awesome Chrome DevTools " href="#awesome-chrome-devtools-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<blockquote>
+<p dir="auto">Awesome tooling and resources in the Chrome DevTools ecosystem</p>
+</blockquote>
+<p dir="auto">Tools, protocol drivers, trace viewers, and standalone frontends built around Chrome DevTools and the Chrome DevTools Protocol (CDP). Following the <a href="https://github.com/sindresorhus/awesome/blob/main/awesome.md">Awesome Manifesto</a>, we keep this list focused on what's genuinely useful rather than indexing everything in the space.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#learning">Learning</a></li>
+<li><a href="#tracing--profiling">Tracing &amp; Profiling</a></li>
+<li><a href="#chrome-devtools-protocol">Chrome DevTools Protocol</a></li>
+<li><a href="#using-devtools-frontend-with-other-platforms">Using DevTools frontend with other platforms</a></li>
+<li><a href="#devtools-extensions">DevTools Extensions</a></li>
+<li><a href="#alumni">Alumni</a></li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Learning</h2><a id="user-content-learning" class="anchor" aria-label="Permalink: Learning" href="#learning"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://umaar.com/dev-tips/" rel="nofollow">Dev Tips</a> - Large collection of tips as animated gifs.</li>
+<li><a href="https://devtoolstips.org/" rel="nofollow">DevTools Tips</a> - Collection of illustrated tips as mini tutorials.</li>
+<li><a href="https://codepo8.github.io/web-cheatcodes/" rel="nofollow">Web cheatcodes</a> - Browser developer tools for non-developers.</li>
+<li><a href="https://codepo8.github.io/dearconsole" rel="nofollow">Dear Console</a> - A collection of snippets to use in the browser console.</li>
+<li><a href="https://github.com/sparkyrider/chrome-secret-menus">Chrome Secret Menus</a> - Guide to Chrome's internal <code>chrome://</code> pages and diagnostic tools.</li>
+<li><a href="https://github.com/lala-hakobyan/front-end-debugging-handbook">Front-end Debugging Tools Handbook</a> - Practical guide to front-end debugging across DevTools, framework extensions, and IDEs.</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Tracing &amp; Profiling</h2><a id="user-content-tracing--profiling" class="anchor" aria-label="Permalink: Tracing &amp; Profiling" href="#tracing--profiling"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">DevTools Performance traces and V8 <code>.cpuprofile</code> logs are plain JSON under the hood, and a few standalone viewers do great things with them:</p>
+<ul dir="auto">
+<li><a href="https://trace.cafe/" rel="nofollow">trace.cafe</a> - Share and view web performance traces directly in the DevTools Performance panel (<a href="https://github.com/paulirish/trace.cafe">source</a>).</li>
+<li><a href="https://github.com/jlfwong/speedscope">speedscope</a> - Fast, interactive flamegraph viewer that imports Chrome <code>.cpuprofile</code> and timeline traces.</li>
+<li><a href="https://github.com/discoveryjs/cpupro">cpupro</a> - Deep V8/Chrome <code>.cpuprofile</code> analyzer with flamegraphs, call trees, and hot-spot diagnostics.</li>
+<li><a href="https://github.com/google/perfetto">Perfetto</a> - System profiling and trace analysis suite (<a href="https://ui.perfetto.dev/" rel="nofollow">ui.perfetto.dev</a>) with Chromium trace support and SQL trace querying.</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Chrome DevTools Protocol</h2><a id="user-content-chrome-devtools-protocol" class="anchor" aria-label="Permalink: Chrome DevTools Protocol" href="#chrome-devtools-protocol"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Pro-tip: flip on Chrome's built-in <a href="https://developer.chrome.com/docs/devtools/protocol-monitor" rel="nofollow">Protocol Monitor</a> (<code>More tools &gt; Protocol monitor</code>) to watch live CDP traffic and fire off raw commands right in the browser.</p>
+<ul dir="auto">
+<li><a href="https://github.com/chromedevtools/devtools-protocol">ChromeDevTools/devtools-protocol</a> - <strong>Canonical location of the protocol JSON</strong>, TypeScript types, and issue tracker for protocol bugs.</li>
+<li><a href="https://chromedevtools.github.io/devtools-protocol/" rel="nofollow">DevTools Protocol API Docs</a> - Browsable UI for exploring the protocol's domains, methods, and events.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Developing with the protocol</h3><a id="user-content-developing-with-the-protocol" class="anchor" aria-label="Permalink: Developing with the protocol" href="#developing-with-the-protocol"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/cyrus-and/chrome-remote-interface/wiki">chrome-remote-interface Wiki</a> - Handy recipes for common raw-CDP tasks.</li>
+<li><a href="https://github.com/wendigo/chrome-protocol-proxy">Chrome Protocol Proxy</a> - Proxy for inspecting and debugging CDP client traffic.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">The big two automation libraries</h3><a id="user-content-the-big-two-automation-libraries" class="anchor" aria-label="Permalink: The big two automation libraries" href="#the-big-two-automation-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/puppeteer/puppeteer">Puppeteer</a> - High-level Node.js API for controlling Chrome over CDP and WebDriver BiDi. See also <a href="https://github.com/transitive-bullshit/awesome-puppeteer">awesome-puppeteer</a>.</li>
+<li><a href="https://github.com/microsoft/playwright">Playwright</a> - Cross-browser automation for Chromium, Firefox, and WebKit across Node.js, Python, .NET, and Java. See also <a href="https://github.com/mxschmitt/awesome-playwright">awesome-playwright</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Libraries for driving the protocol (or a layer above)</h3><a id="user-content-libraries-for-driving-the-protocol-or-a-layer-above" class="anchor" aria-label="Permalink: Libraries for driving the protocol (or a layer above)" href="#libraries-for-driving-the-protocol-or-a-layer-above"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li>JavaScript/Node.js: <a href="https://github.com/cyrus-and/chrome-remote-interface">chrome-remote-interface</a> - Low-level CDP client</li>
+<li>Rust: <a href="https://github.com/mattsse/chromiumoxide">chromiumoxide</a> - Async/tokio library with generated types</li>
+<li>Rust: <a href="https://github.com/rust-headless-chrome/rust-headless-chrome">Rust Headless Chrome</a> - High-level headless Chrome client</li>
+<li>Java: <a href="https://github.com/kklisura/chrome-devtools-java-client">chrome-devtools-java-client</a> - Low-level protocol client</li>
+<li>Java: <a href="https://github.com/fanyong920/jvppeteer">jvppeteer</a> - Headless Chrome for Java</li>
+<li>Python: <a href="https://github.com/cdpdriver/zendriver">Zendriver</a> - Async CDP browser automation</li>
+<li>Python: <a href="https://github.com/hyperiongray/python-chrome-devtools-protocol">PyCDP</a> - Sans-IO wrappers (see also <a href="https://github.com/hyperiongray/trio-chrome-devtools-protocol">Trio driver</a>)</li>
+<li>Python: <a href="https://github.com/fake-name/ChromeController">ChromeController</a> - High-level browser mgmt</li>
+<li>Go: <a href="https://github.com/chromedp/chromedp">chromedp</a> - High-level actions and tasks</li>
+<li>Go: <a href="https://github.com/go-rod/rod">Rod</a> - High-level automation and scraping</li>
+<li>Go: <a href="https://github.com/mafredri/cdp">cdp</a> - Type-safe bindings for CDP</li>
+<li>C#/.NET: <a href="https://github.com/hardkoded/puppeteer-sharp">Puppeteer Sharp</a> - Puppeteer port</li>
+<li>C#/.NET: <a href="https://github.com/seclerp/dotnet-chrome-protocol">dotnet-chrome-protocol</a> - Runtime library and schema codegen</li>
+<li>Ruby: <a href="https://github.com/rubycdp/ferrum">Ferrum</a> - High-level API to control Chrome</li>
+<li>Ruby: <a href="https://github.com/rubycdp/cuprite">Cuprite</a> - Capybara driver</li>
+<li>Kotlin: <a href="https://github.com/joffrey-bion/chrome-devtools-kotlin">chrome-devtools-kotlin</a> - Coroutine-based client library</li>
+<li>Kotlin: <a href="https://github.com/cdpdriver/kdriver">kdriver</a> - High-level coroutine-based automation</li>
+<li>Clojure: <a href="https://github.com/tatut/clj-chrome-devtools">clj-chrome-devtools</a> - Autogenerated CDP wrapper</li>
+<li>Clojure: <a href="https://github.com/milankinen/cuic">cuic</a> - High-level UI test automation</li>
+<li>PHP: <a href="https://github.com/jakubkulhan/chrome-devtools-protocol">chrome-devtools-protocol</a> - Client library</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Agentic Browser Automation</h3><a id="user-content-agentic-browser-automation" class="anchor" aria-label="Permalink: Agentic Browser Automation" href="#agentic-browser-automation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<blockquote>
+<p dir="auto">We're <em>extremely</em> picky with this section. Everyone is wrapping a browser for agents right now—expect any PR adding another MCP server or agent CLI to be closed unless it has real traction and does something novel with CDP under the hood.</p>
+</blockquote>
+<ul dir="auto">
+<li><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">chrome-devtools-mcp</a> - Official MCP server for Chrome DevTools, which also includes a <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/chrome-devtools-cli/SKILL.md">CLI</a>.</li>
+<li><a href="https://github.com/agentrhq/webcmd">Webcmd</a> - Compiles site navigation into deterministic per-site CLI commands for AI agents.</li>
+<li><a href="https://github.com/omxyz/lumen">Lumen</a> - Vision-first browser agent with self-healing deterministic replay over CDP.</li>
+<li><a href="https://github.com/szymdzum/browser-debugger-cli">bdg</a> - Persistent background CDP session exposing DOM, network, console, and raw protocol methods as shell commands.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Browser Adapters</h3><a id="user-content-browser-adapters" class="anchor" aria-label="Permalink: Browser Adapters" href="#browser-adapters"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Nice-PLQ/devtools-remote-debugger">devtools-remote-debugger</a> - Debug a webpage remotely via a CDP agent implemented in client-side JS.</li>
+<li><a href="https://inspect.dev/" rel="nofollow">Inspect</a> - Use DevTools against iOS and Android browsers and WebViews. <strong>(closed source)</strong></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Using DevTools frontend with other platforms</h2><a id="user-content-using-devtools-frontend-with-other-platforms" class="anchor" aria-label="Permalink: Using DevTools frontend with other platforms" href="#using-devtools-frontend-with-other-platforms"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The DevTools UI is a web app speaking CDP over a WebSocket, so you can embed it or point it at Node, Ruby, mobile webviews, or custom runtimes (see <code>chrome://inspect</code> for built-in targets).</p>
+<ul dir="auto">
+<li><a href="https://github.com/ChromeDevTools/devtools-frontend">ChromeDevTools/devtools-frontend</a> - Canonical source repo for the Chrome DevTools UI (published to npm as <a href="https://www.npmjs.com/package/chrome-devtools-frontend" rel="nofollow">chrome-devtools-frontend</a>).</li>
+<li><a href="https://github.com/liriliri/chii">Chii</a> &amp; <a href="https://github.com/liriliri/eruda">Eruda</a> - Remote debugging server using the real <code>devtools-frontend</code> UI (<code>Chii</code>, a modern Weinre replacement) and in-page mobile DevTools console (<code>Eruda</code>).</li>
+<li><a href="https://github.com/microsoft/vscode-js-debug">vscode-js-debug</a> - Official DAP-compliant JavaScript and Chrome CDP debugger powering VS Code.</li>
+<li><a href="https://github.com/microsoft/vscode-edge-devtools">VS Code - Elements for Microsoft Edge</a> - Elements and Network panels embedded inside VS Code.</li>
+<li><a href="https://medium.com/@paul_irish/debugging-node-js-nightlies-with-chrome-devtools-7c4a1b95ae27" rel="nofollow">Debugging Node.js with Chrome DevTools</a> - Guide on debugging and profiling Node.js with <code>node --inspect</code>.</li>
+<li><a href="https://github.com/ruby/debug">ruby/debug</a> - Ruby's official debugger, which supports connecting Chrome DevTools over CDP (<code>rdbg --open=chrome</code>).</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">DevTools Extensions</h2><a id="user-content-devtools-extensions" class="anchor" aria-label="Permalink: DevTools Extensions" href="#devtools-extensions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi" rel="nofollow">React Developer Tools</a> - Inspect React component hierarchies, props, and profiler flamegraphs.</li>
+<li><a href="https://github.com/vuejs/devtools">Vue.js Developer Tools</a> - Inspect Vue.js components, state, and routing.</li>
+<li><a href="https://chromewebstore.google.com/detail/angular-devtools/ienfalfjdbdpebioblfackkekamfmbnh" rel="nofollow">Angular DevTools</a> - Component tree inspection and change-detection profiling for Angular.</li>
+<li><a href="https://chromewebstore.google.com/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd" rel="nofollow">Redux Devtools</a> - Time-travel debugging and action history for Redux.</li>
+<li><a href="https://chromewebstore.google.com/detail/ember-inspector/bmdblncegkenkacieihfhpjfppoconhi" rel="nofollow">Ember.js Inspector</a> - Inspect Ember.js objects, routes, and data.</li>
+<li><a href="https://chromewebstore.google.com/detail/web-component-devtools/gdniinfdlmmmjpnhgnkmfpffipenjljo" rel="nofollow">Web Component DevTools</a> - Inspect, modify, and observe custom elements and shadow DOM on the page.</li>
+<li><a href="https://chromewebstore.google.com/detail/clockwork/dmggabnehkmmfmdffgajcflpdjlnoemp?hl=en" rel="nofollow">Clockwork</a> - PHP application profiling and request inspection in DevTools.</li>
+<li><a href="https://chromewebstore.google.com/detail/railspanel/gjpfobpafnhjhbajcjgccbbdofdckggg?hl=en-US" rel="nofollow">RailsPanel</a> - Ruby on Rails request and SQL profiling panel.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Alumni</h2><a id="user-content-alumni" class="anchor" aria-label="Permalink: Alumni" href="#alumni"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Old projects, likely not maintained any longer… But still cool.</p>
+<ul dir="auto">
+<li><a href="https://github.com/GoogleChromeLabs/ndb">ndb</a> - Improved Node.js debugging experience built on the DevTools frontend.</li>
+<li><a href="https://github.com/sfninja/thetool">thetool</a> - CPU, memory, coverage, and type profiling for Node.js.</li>
+<li><a href="https://github.com/facebook/stetho">Facebook Stetho</a> - Native Android debugging with Chrome DevTools.</li>
+<li><a href="https://github.com/square/PonyDebugger">PonyDebugger</a> - Remote network and Core Data debugging for iOS apps via Chrome DevTools.</li>
+<li><a href="https://github.com/kdzwinel/betwixt">betwixt</a> - System-level network proxy inspected through a standalone DevTools Network panel.</li>
+<li><a href="https://github.com/binaryage/dirac">Dirac</a> - ClojureScript debugging with a custom DevTools fork.</li>
+<li><a href="https://github.com/Microsoft/vscode-chrome-debug/">VS Code - Debugger for Chrome</a> - Original Chrome debugger for VS Code (superseded by built-in <a href="https://github.com/microsoft/vscode-js-debug">vscode-js-debug</a>, which has a rich CDP/DAP implementation).</li>
+<li><a href="https://github.com/nojvek/noice-json-rpc">noice-json-rpc</a> - Proxy-based TypeScript/JS library exposing CDP domains directly as an API.</li>
+<li><a href="https://github.com/rialto-php/puphpeteer">PuPHPeteer</a> - PHP bridge to Node Puppeteer.</li>
+<li><a href="https://github.com/3Dparallax/insight/">Insight</a> - WebGL debugging toolkit for Chrome DevTools.</li>
+<li><a href="https://github.com/RemoteDebug/remotedebug-gateway">Remote Debug Gateway</a> - Connect a debugging client to multiple browsers at once.
+<ul dir="auto">
+<li>Multiuser DevTools: <a href="https://github.com/auchenberg/devtools-remote">DevTools Remote</a> - Remotely debug someone else's browser.</li>
+</ul>
+</li>
+<li><a href="https://github.com/christian-bromann/devtools-backend">DevTools Backend</a> - Standalone implementation of the Chrome DevTools backend to debug arbitrary web environments.</li>
+<li>Python CDP driver: <a href="https://github.com/fate0/pychrome">pychrome</a> - Low-level CDP transport handler.</li>
+<li><a href="https://github.com/google/ios-webkit-debug-proxy">ios-webkit-debug-proxy</a> - Exposes Mobile Safari &amp; UIWebView instances via CDP.
+<ul dir="auto">
+<li><a href="https://github.com/RemoteDebug/remotedebug-ios-webkit-adapter">Remote Debug iOS WebKit adapter</a> - Builds on <code>ios-webkit-debug-proxy</code> and translates WebKit's Remote Debugging Protocol to CDP.</li>
+</ul>
+</li>
+<li><a href="https://github.com/Microsoft/IEDiagnosticsAdapter">IE Diagnostics Adapter</a> - Protocol adapter translating IE 11 to CDP.</li>
+</ul>
+</article></div>

@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dahlia/awesome-sqlalchemy</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
+
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
+
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+<div id="readme" class="rst" data-path="README.rst"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto"><a id="awesome-sqlalchemy" class="anchor" aria-label="Permalink: Awesome SQLAlchemy" href="#awesome-sqlalchemy"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Awesome SQLAlchemy</h1></div>
+<a href="https://github.com/sindresorhus/awesome"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;">
+</a>
+<p dir="auto">A curated list of awesome extra libraries and resources for <a href="https://www.sqlalchemy.org/" rel="nofollow">SQLAlchemy</a>.  Inspired by
+<a href="https://github.com/vinta/awesome-python">awesome-python <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vinta/awesome-python"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vinta/awesome-python"></a>.  (See also other <a href="https://github.com/sindresorhus/awesome">awesome lists <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sindresorhus/awesome"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sindresorhus/awesome"></a>!)</p>
+<p dir="auto">Licensed under a <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">Creative Commons Attribution-ShareAlike 4.0 International
+License</a>.</p>
+<div id="table-of-contents" dir="auto">
+<p dir="auto">Table of Contents</p>
+<ul dir="auto">
+<li><a href="#data-structures" id="id3">Data Structures</a></li>
+<li><a href="#data-types" id="id4">Data Types</a></li>
+<li><a href="#database-migration-tools" id="id5">Database Migration Tools</a></li>
+<li><a href="#dialects" id="id6">Dialects</a></li>
+<li><a href="#documentation" id="id7">Documentation</a></li>
+<li><a href="#file-and-image-attachments" id="id8">File and Image Attachments</a></li>
+<li><a href="#forms-and-data-validations" id="id9">Forms and Data Validations</a></li>
+<li><a href="#full-text-searching" id="id10">Full-text Searching</a></li>
+<li><a href="#gis-and-spatial-databases" id="id11">GIS and Spatial Databases</a></li>
+<li><a href="#vector-search" id="id12">Vector Search</a></li>
+<li><a href="#internationalizations" id="id13">Internationalizations</a></li>
+<li><a href="#profilers" id="id14">Profilers</a></li>
+<li><a href="#query-helpers" id="id15">Query helpers</a></li>
+<li><a href="#recipes" id="id16">Recipes</a></li>
+<li><a href="#serialization-and-deserialization" id="id17">Serialization and deserialization</a></li>
+<li><a href="#testing" id="id18">Testing</a></li>
+<li><a href="#thin-abstractions" id="id19">Thin Abstractions</a></li>
+<li><a href="#vendor-specific-extensions" id="id20">Vendor-specific Extensions</a><ul dir="auto">
+<li><a href="#postgresql" id="id21">PostgreSQL</a></li>
+</ul>
+</li>
+<li><a href="#visualizations" id="id22">Visualizations</a></li>
+<li><a href="#web" id="id23">Web</a><ul dir="auto">
+<li><a href="#framework-integrations" id="id24">Framework Integrations</a></li>
+<li><a href="#other" id="id25">Other</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<a name="data-structures"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="data-structures" class="anchor" aria-label="Permalink: Data Structures" href="#data-structures"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Data Structures</h2></div>
+<dl>
+<dt><a href="https://github.com/BemiHQ/bemi-sqlalchemy">bemi-sqlalchemy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/BemiHQ/bemi-sqlalchemy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/BemiHQ/bemi-sqlalchemy"></a></dt>
+<dd><p dir="auto">Automatic data change tracking for SQLAlchemy.</p>
+<ul dir="auto">
+<li>Automatically tracks PostgreSQL changes with application-specific context</li>
+<li>Captures data changes with 100% reliability, even if executed through direct SQL outside the application</li>
+<li>Doesn't affect code runtime execution performance and database workload</li>
+<li>Works without changing table structures, rewriting the code, and creating heavy database triggers</li>
+<li>Integrates with FastAPI</li>
+</ul>
+</dd>
+<dt><a href="https://sqlalchemy-continuum.readthedocs.io/" rel="nofollow">SQLAlchemy-Continuum</a></dt>
+<dd><p dir="auto">Versioning and auditing extension for SQLAlchemy.</p>
+<ul dir="auto">
+<li>Creates versions for inserts, deletes and updates.</li>
+<li>Does not store updates which don't change anything.</li>
+<li>Supports alembic migrations.</li>
+<li>Can revert objects data as well as all object relations at given
+transaction even if the object was deleted.</li>
+<li>Transactions can be queried afterwards using SQLAlchemy query syntax.</li>
+<li>Query for changed records at given transaction.</li>
+<li>Temporal relationship reflection. Version object's relationship show
+the parent objects relationships as they where in that point in time.</li>
+<li>Supports native versioning for PostgreSQL database (trigger based
+versioning).</li>
+</ul>
+</dd>
+<dt><a href="https://sqlalchemy-mptt.readthedocs.io/" rel="nofollow">sqlalchemy_mptt</a></dt>
+<dd>Library for implementing MPTT (modified preorder tree traversal) with
+SQLAlchemy models and working with trees of model instances,
+like <a href="https://github.com/django-mptt/django-mptt/">django-mptt <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/django-mptt/django-mptt"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/django-mptt/django-mptt"></a>.</dd>
+<dt><a href="https://sqlalchemy-orm-tree.readthedocs.io/" rel="nofollow">SQLAlchemy-ORM-tree</a></dt>
+<dd>An implementation for SQLAlchemy-based applications of
+the nested-sets/modified-pre-order-tree-traversal technique for
+storing hierarchical data in a relational database.</dd>
+<dt><a href="https://github.com/okfn/vdm">vdm <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/okfn/vdm"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/okfn/vdm"></a></dt>
+<dd>Versioned domain model. Python library for revisioning/versioning of databases.</dd>
+</dl>
+<a name="data-types"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="data-types" class="anchor" aria-label="Permalink: Data Types" href="#data-types"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Data Types</h2></div>
+<dl>
+<dt><a href="https://github.com/spoqa/sqlalchemy-enum34">SQLAlchemy-Enum34 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/spoqa/sqlalchemy-enum34"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/spoqa/sqlalchemy-enum34"></a></dt>
+<dd>SQLAlchemy type to store standard <code>enum.Enum</code> values.</dd>
+<dt><a href="https://github.com/spoqa/sqlalchemy-utc">SQLAlchemy-Utc <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/spoqa/sqlalchemy-utc"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/spoqa/sqlalchemy-utc"></a></dt>
+<dd>SQLAlchemy type to store aware <code>datetime.datetime</code> values.</dd>
+<dt><a href="https://sqlalchemy-utils.readthedocs.io/" rel="nofollow">SQLAlchemy-Utils</a></dt>
+<dd><p dir="auto">Various utility functions, new data types and helpers for SQLAlchemy</p>
+<ul dir="auto">
+<li>Listeners</li>
+<li>Data types: {..., ChoiceType, CountryType, JSONType, URLType, UUIDType, ...}</li>
+<li>Range data types</li>
+<li>Aggregated attributes</li>
+<li>Generates decorator</li>
+<li>Generic relationships</li>
+<li>Database helpers: create_database, drop_database</li>
+<li>Foreign key helpers</li>
+<li>ORM helpers</li>
+<li>Utility classes</li>
+<li>Model mixins: Timestamp (created, updated times)</li>
+</ul>
+</dd>
+</dl>
+<a name="database-migration-tools"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="database-migration-tools" class="anchor" aria-label="Permalink: Database Migration Tools" href="#database-migration-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Database Migration Tools</h2></div>
+<dl>
+<dt><a href="https://alembic.readthedocs.io/" rel="nofollow">Alembic</a></dt>
+<dd>Alembic is a lightweight database migration tool for usage with the
+SQLAlchemy Database Toolkit for Python.</dd>
+<dt><a href="https://github.com/Mergifyio/alembic-git-revisions">alembic-git-revisions <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Mergifyio/alembic-git-revisions"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Mergifyio/alembic-git-revisions"></a></dt>
+<dd>Derives Alembic migration order from git commit history instead of a
+hardcoded <code>down_revision</code>, so migrations created on parallel branches
+never collide on merge and the <code>Multiple head revisions are present</code>
+error stops happening.</dd>
+<dt><a href="https://sqlalchemy-migrate.readthedocs.io/" rel="nofollow">sqlalchemy-migrate</a></dt>
+<dd>Inspired by Ruby on Rails' migrations, SQLAlchemy Migrate provides
+a way to deal with database schema changes in SQLAlchemy projects.</dd>
+</dl>
+<a name="dialects"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="dialects" class="anchor" aria-label="Permalink: Dialects" href="#dialects"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Dialects</h2></div>
+<p dir="auto"><a href="https://docs.sqlalchemy.org/en/latest/dialects/" rel="nofollow">https://docs.sqlalchemy.org/en/latest/dialects/</a></p>
+<dl>
+<dt><a href="https://github.com/binarydud/redshift_sqlalchemy">redshift_sqlalchemy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/binarydud/redshift_sqlalchemy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/binarydud/redshift_sqlalchemy"></a></dt>
+<dd><a href="https://aws.amazon.com/redshift/" rel="nofollow">Amazon Redshift</a> dialect for SQLAlchemy.</dd>
+<dt><a href="https://sphinxalchemy.readthedocs.io/" rel="nofollow">sphinxalchemy</a></dt>
+<dd>SQLAlchemy dialect for interfacing with <a href="https://sphinxsearch.com/" rel="nofollow">Sphinx</a> (search engine) via
+SphinxQL.</dd>
+<dt><a href="https://github.com/python-gino/gino">GINO <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/python-gino/gino"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/python-gino/gino"></a></dt>
+<dd>An asynchronous PostgreSQL dialect for <a href="https://github.com/MagicStack/asyncpg">asyncpg <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/MagicStack/asyncpg"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MagicStack/asyncpg"></a>, providing SQLAlchemy
+core support and its own asynchronous ORM interface.</dd>
+</dl>
+<a name="documentation"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="documentation" class="anchor" aria-label="Permalink: Documentation" href="#documentation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Documentation</h2></div>
+<ul dir="auto">
+<li><a href="https://docs.sqlalchemy.org/en/latest/" rel="nofollow">https://docs.sqlalchemy.org/en/latest/</a></li>
+<li><a href="https://docs.sqlalchemy.org/en/latest/intro.html" rel="nofollow">https://docs.sqlalchemy.org/en/latest/intro.html</a></li>
+<li><a href="https://docs.sqlalchemy.org/en/latest/core/tutorial.html" rel="nofollow">https://docs.sqlalchemy.org/en/latest/core/tutorial.html</a></li>
+<li><a href="https://docs.sqlalchemy.org/en/latest/orm/tutorial.html" rel="nofollow">https://docs.sqlalchemy.org/en/latest/orm/tutorial.html</a></li>
+<li><a href="https://docs.sqlalchemy.org/en/latest/glossary.html" rel="nofollow">https://docs.sqlalchemy.org/en/latest/glossary.html</a></li>
+</ul>
+<a name="file-and-image-attachments"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="file-and-image-attachments" class="anchor" aria-label="Permalink: File and Image Attachments" href="#file-and-image-attachments"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>File and Image Attachments</h2></div>
+<dl>
+<dt><a href="https://depot.readthedocs.io/" rel="nofollow">filedepot</a></dt>
+<dd>DEPOT is a framework for easily storing and serving files in web
+applications. Depot features simple integration with SQLAlchemy by providing
+customized model field types for storing files attached to your ORM
+document.</dd>
+<dt><a href="https://sqlalchemy-imageattach.readthedocs.io/" rel="nofollow">SQLAlchemy-ImageAttach</a></dt>
+<dd>SQLAlchemy-ImageAttach is a SQLAlchemy extension for attaching images
+to entity objects.</dd>
+<dt><a href="https://github.com/pylover/sqlalchemy-media">sqlalchemy-media <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/pylover/sqlalchemy-media"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/pylover/sqlalchemy-media"></a></dt>
+<dd>Based on SQLAlchemy-ImageAttach but using JSON type instead of relation,
+and SqlAlchemy's mutable facility, Also supports multiple stores per context.</dd>
+</dl>
+<a name="forms-and-data-validations"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="forms-and-data-validations" class="anchor" aria-label="Permalink: Forms and Data Validations" href="#forms-and-data-validations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Forms and Data Validations</h2></div>
+<dl>
+<dt><a href="https://github.com/stefanofontanelli/ColanderAlchemy">ColanderAlchemy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/stefanofontanelli/ColanderAlchemy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/stefanofontanelli/ColanderAlchemy"></a></dt>
+<dd><p dir="auto">ColanderAlchemy helps you to auto-generate <a href="https://docs.pylonsproject.org/projects/colander/" rel="nofollow">Colander</a> schemas that are based
+on SQLAlchemy mapped classes.</p>
+<p dir="auto">Such Colander schemas can be used with libraries like <a href="https://docs.pylonsproject.org/projects/deform/" rel="nofollow">Deform</a> and helps
+remove the need for duplication of schema definitions.</p>
+</dd>
+<dt><a href="https://flask-validator.readthedocs.io/" rel="nofollow">Flask-Validator</a></dt>
+<dd>Data validator for Flask and SQL-Alchemy, working at Model component
+with events, preventing invalid data in the columns.
+The extension works with event listeners from SQLAlchemy.</dd>
+<dt><a href="https://github.com/FormAlchemy/formalchemy">FormAlchemy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/FormAlchemy/formalchemy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/FormAlchemy/formalchemy"></a></dt>
+<dd>FormAlchemy eliminates boilerplate by autogenerating HTML input fields from a
+given model. FormAlchemy will try to figure out what kind of HTML code should
+be returned by introspecting the model's properties and generate ready-to-use
+HTML code that will fit the developer's application.</dd>
+<dt><a href="https://wtforms-alchemy.readthedocs.io/" rel="nofollow">WTForms-Alchemy</a></dt>
+<dd>WTForms-Alchemy is a <a href="https://wtforms.readthedocs.io/" rel="nofollow">WTForms</a> extension toolkit for easier creation of
+model based forms.  Strongly influenced by Django ModelForm.</dd>
+<dt><a href="https://sprox.org/" rel="nofollow">Sprox</a></dt>
+<dd>Sprox provides an easy way to create forms for web content which are:
+automatically generated, easy to customize, and validated. Sprox also
+has powerful tools to help you display your content the way you want
+to with table and record viewers. Sprox provides a way to fill your
+widgets, whether they are forms or other content with customizable data.</dd>
+</dl>
+<a name="full-text-searching"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="full-text-searching" class="anchor" aria-label="Permalink: Full-text Searching" href="#full-text-searching"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Full-text Searching</h2></div>
+<dl>
+<dt><a href="https://sqlalchemy-searchable.readthedocs.io/" rel="nofollow">SQLAlchemy-Searchable</a></dt>
+<dd>Full-text searchable models for SQLAlchemy. Only supports PostgreSQL.</dd>
+</dl>
+<dl>
+<dt><a href="https://github.com/mengzhuo/sqlalchemy-fulltext-search">SQLAlchemy-FullText-Search <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mengzhuo/sqlalchemy-fulltext-search"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mengzhuo/sqlalchemy-fulltext-search"></a></dt>
+<dd>Fulltext search support with MySQL &amp; SQLAlchemy.</dd>
+</dl>
+<a name="gis-and-spatial-databases"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="gis-and-spatial-databases" class="anchor" aria-label="Permalink: GIS and Spatial Databases" href="#gis-and-spatial-databases"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>GIS and Spatial Databases</h2></div>
+<dl>
+<dt><a href="https://geoalchemy.readthedocs.io/" rel="nofollow">GeoAlchemy</a></dt>
+<dd><p dir="auto">GeoAlchemy provides extensions to SQLAlchemy to work with spatial databases.</p>
+<p dir="auto">The current supported spatial database systems are <a href="https://postgis.net/" rel="nofollow">PostGIS</a>, <a href="https://www.gaia-gis.it/gaia-sins/" rel="nofollow">Spatialite</a>,
+MySQL, Oracle, and MS SQL Server 2008.</p>
+</dd>
+<dt><a href="https://geoalchemy-2.readthedocs.io/" rel="nofollow">GeoAlchemy 2</a></dt>
+<dd><p dir="auto">GeoAlchemy 2 provides extensions to SQLAlchemy for working with
+spatial databases.</p>
+<p dir="auto">GeoAlchemy 2 focuses on <a href="https://postgis.net/" rel="nofollow">PostGIS</a>.  PostGIS 1.5 and PostGIS 2 are supported.
+<a href="https://www.gaia-gis.it/gaia-sins/" rel="nofollow">Spatialite</a> is also supported, but using GeoAlchemy 2 with Spatialite
+requires some specific configuration on the application side.</p>
+<p dir="auto">GeoAlchemy 2 aims to be simpler than its predecessor, <a href="https://geoalchemy.readthedocs.io/" rel="nofollow">GeoAlchemy</a>.
+Simpler to use, and simpler to maintain.</p>
+</dd>
+</dl>
+<a name="vector-search"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="vector-search" class="anchor" aria-label="Permalink: Vector Search" href="#vector-search"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Vector Search</h2></div>
+<dl>
+<dt><a href="https://github.com/pgvector/pgvector-python">pgvector-python <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/pgvector/pgvector-python"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/pgvector/pgvector-python"></a></dt>
+<dd>pgvector-python extends sqlalchemy to natively work with pgvectors
+similarity queries.</dd>
+<dt><a href="https://github.com/timescale/pgai/blob/main/docs/vectorizer/python-integration.md">pgai <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/timescale/pgai"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/timescale/pgai"></a></dt>
+<dd>pgai allows to easily create vector embeddings for sqlalchemy models
+and takes care of any synchronization effort. Built on top of postgres
+and pgvector.</dd>
+</dl>
+<a name="internationalizations"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="internationalizations" class="anchor" aria-label="Permalink: Internationalizations" href="#internationalizations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Internationalizations</h2></div>
+<dl>
+<dt><a href="https://sqlalchemy-i18n.readthedocs.io/" rel="nofollow">SQLAlchemy-i18n</a></dt>
+<dd><p dir="auto">Internationalization extension for SQLAlchemy models.</p>
+<ul dir="auto">
+<li>Stores translations in separate tables.</li>
+<li>Reflects translation table structures based on
+parent model table structure.</li>
+<li>Supports forcing of given locale.</li>
+<li>Good performance (uses proxy dicts and other advanced SQLAlchemy
+concepts for performance optimization).</li>
+</ul>
+</dd>
+</dl>
+<a name="profilers"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="profilers" class="anchor" aria-label="Permalink: Profilers" href="#profilers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Profilers</h2></div>
+<dl>
+<dt><a href="https://github.com/flask-debugtoolbar/flask-debugtoolbar">flask_debugtoolbar <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/flask-debugtoolbar/flask-debugtoolbar"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/flask-debugtoolbar/flask-debugtoolbar"></a></dt>
+<dd>Debug toolbar with SQLAlchemy query information for Flask.</dd>
+<dt><a href="https://github.com/Pylons/pyramid_debugtoolbar">pyramid_debugtoolbar <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Pylons/pyramid_debugtoolbar"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Pylons/pyramid_debugtoolbar"></a></dt>
+<dd>Debug toolbar with SQLAlchemy query information for Pyramid.</dd>
+<dt><a href="https://github.com/inconshreveable/sqltap">SQLTap <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/inconshreveable/sqltap"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/inconshreveable/sqltap"></a></dt>
+<dd><p dir="auto">SQLTap is a library that allows you to profile and introspect the queries
+that your application makes using SQLAlchemy.</p>
+<p dir="auto">SQLTap helps you understand:</p>
+<ul dir="auto">
+<li>how many times a sql query is executed</li>
+<li>how much time your sql queries take</li>
+<li>where your application is issuing sql queries from</li>
+</ul>
+</dd>
+<dt><a href="https://github.com/jmcarp/nplusone">nplusone <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jmcarp/nplusone"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jmcarp/nplusone"></a></dt>
+<dd><p dir="auto">Auto-detect the n+1 queries problem in SQLAlchemy (and other Python ORMs)</p>
+<p dir="auto">nplusone detects unnecessary queries caused by lazy loading and unused eager loading.
+Integrates with Flask-SQLAlchemy.</p>
+</dd>
+</dl>
+<a name="query-helpers"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="query-helpers" class="anchor" aria-label="Permalink: Query helpers" href="#query-helpers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Query helpers</h2></div>
+<dl>
+<dt><a href="https://github.com/djrobstep/sqlakeyset">sqlakeyset <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/djrobstep/sqlakeyset"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/djrobstep/sqlakeyset"></a></dt>
+<dd><p dir="auto">This library implements keyset-based paging for SQLAlchemy (both ORM and core).</p>
+<p dir="auto">This library has been tested with PostgreSQL and MariaDB/MySQL.
+It should work with other SQLAlchemy-supported databases to provided they support <code>row(</code> syntax.</p>
+</dd>
+</dl>
+<a name="recipes"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="recipes" class="anchor" aria-label="Permalink: Recipes" href="#recipes"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Recipes</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/sqlalchemy/sqlalchemy/wiki/UsageRecipes">https://github.com/sqlalchemy/sqlalchemy/wiki/UsageRecipes <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sqlalchemy/sqlalchemy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sqlalchemy/sqlalchemy"></a></li>
+</ul>
+<a name="serialization-and-deserialization"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="serialization-and-deserialization" class="anchor" aria-label="Permalink: Serialization and deserialization" href="#serialization-and-deserialization"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Serialization and deserialization</h2></div>
+<dl>
+<dt><a href="https://marshmallow-sqlalchemy.readthedocs.io/" rel="nofollow">marshmallow-sqlalchemy</a></dt>
+<dd>SQLAlchemy integration with the <a href="https://marshmallow.readthedocs.io/" rel="nofollow">marshmallow</a> (de)serialization library.</dd>
+<dt><a href="https://github.com/samuelcolvin/pydantic">pydantic <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/samuelcolvin/pydantic"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/samuelcolvin/pydantic"></a></dt>
+<dd>Data parsing and validation using Python type hints</dd>
+<dt><a href="https://github.com/meyt/sqlalchemy-dict">sqlalchemy-dict <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/meyt/sqlalchemy-dict"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/meyt/sqlalchemy-dict"></a></dt>
+<dd>SQLAlchemy extension for interacting models with python dictionary.</dd>
+</dl>
+<a name="testing"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="testing" class="anchor" aria-label="Permalink: Testing" href="#testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Testing</h2></div>
+<dl>
+<dt><a href="https://github.com/uber/charlatan">charlatan <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/uber/charlatan"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/uber/charlatan"></a></dt>
+<dd>Fixtures management for SQLAlchemy and other systems.</dd>
+<dt><a href="https://github.com/FactoryBoy/factory_boy">factory_boy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/FactoryBoy/factory_boy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/FactoryBoy/factory_boy"></a></dt>
+<dd>Generate fake data and create random fixtures for testing in SQLAlchemy
+and many other Python ORM systems.</dd>
+<dt><a href="https://github.com/klen/mixer">mixer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/klen/mixer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/klen/mixer"></a></dt>
+<dd>Generate fake data and create random fixtures for testing in SQLAlchemy
+and many other Python ORM systems.</dd>
+<dt><a href="https://github.com/croc100/pytest-mrt">pytest-mrt <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/croc100/pytest-mrt"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/croc100/pytest-mrt"></a></dt>
+<dd>pytest plugin that tests whether Alembic migrations are safely reversible.
+Runs the actual upgrade/downgrade cycle with real data and does static
+analysis on migration files.</dd>
+</dl>
+<a name="thin-abstractions"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="thin-abstractions" class="anchor" aria-label="Permalink: Thin Abstractions" href="#thin-abstractions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Thin Abstractions</h2></div>
+<dl>
+<dt><a href="https://dataset.readthedocs.io/" rel="nofollow">Dataset</a></dt>
+<dd>Easy-to-use data handling for SQL data stores in Python with support for
+implicit table creation, bulk loading, and transaction. Dataset also
+includes support for freezing data to CSV and JSON flat files.</dd>
+<dt><a href="https://github.com/RDFLib/rdflib-sqlalchemy">rdflib-sqlalchemy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/RDFLib/rdflib-sqlalchemy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/RDFLib/rdflib-sqlalchemy"></a></dt>
+<dd><a href="https://github.com/RDFLib/rdflib">RDFLib <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/RDFLib/rdflib"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/RDFLib/rdflib"></a> store using SQLAlchemy dbapi as back-end.</dd>
+<dt><a href="https://pugsql.org/" rel="nofollow">PugSQL</a></dt>
+<dd>Loading and execution of parameterized queries stored in files.</dd>
+<dt><a href="https://sqlsoup.readthedocs.io/" rel="nofollow">SQLSoup</a></dt>
+<dd>SQLSoup provides a convenient way to map Python objects to
+relational database tables, with no declarative code of any kind.
+It's built on top of the SQLAlchemy ORM and provides a super-minimalistic
+interface to an existing database.</dd>
+<dt><a href="https://sqlmodel.tiangolo.com/" rel="nofollow">SQLModel</a></dt>
+<dd>SQLModel is a library for interacting with SQL databases from Python code, with Python objects.
+It is designed to be intuitive, easy to use, highly compatible, and robust. SQLModel is based
+on Python type annotations, and powered by Pydantic and SQLAlchemy.</dd>
+<dt><a href="https://totalhack.github.io/zillion/" rel="nofollow">Zillion</a></dt>
+<dd>Zillion is a free, open data warehousing and dimensional modeling tool that
+allows combining and analyzing data from multiple datasources through a
+simple API. It writes SQL so you don't have to, and it easily bolts onto
+existing database infrastructure via SQLAlchemy.</dd>
+</dl>
+<a name="vendor-specific-extensions"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="vendor-specific-extensions" class="anchor" aria-label="Permalink: Vendor-specific Extensions" href="#vendor-specific-extensions"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Vendor-specific Extensions</h2></div>
+<a name="postgresql"></a>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="postgresql" class="anchor" aria-label="Permalink: PostgreSQL" href="#postgresql"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>PostgreSQL</h3></div>
+<dl>
+<dt><a href="https://github.com/shawalli/flask-sqlalchemy-pgevents">Flask-SQLAlchemy-PGEvents <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/shawalli/flask-sqlalchemy-pgevents"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/shawalli/flask-sqlalchemy-pgevents"></a></dt>
+<dd>Flask extension that uses SQLAlchemy and
+<a href="https://github.com/shawalli/psycopg2-pgevents">psycopg2-pgevents <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/shawalli/psycopg2-pgevents"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/shawalli/psycopg2-pgevents"></a> to
+enable event listeners tied into database-layer triggers.</dd>
+<dt><a href="https://github.com/makmanalp/sqlalchemy-crosstab-postgresql">sqlalchemy-crosstab-postgresql <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/makmanalp/sqlalchemy-crosstab-postgresql"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/makmanalp/sqlalchemy-crosstab-postgresql"></a></dt>
+<dd>New grammar for SQLAlchemy to make handling the <code>crosstab()</code> tablefunc
+(i.e. pivot tables) in PostgreSQL easy peasy.</dd>
+<dt><a href="https://github.com/jmcarp/sqlalchemy-postgres-copy">sqlalchemy-postgres-copy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jmcarp/sqlalchemy-postgres-copy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jmcarp/sqlalchemy-postgres-copy"></a></dt>
+<dd>Wrapper for using PostgreSQL COPY with SQLAlchemy for efficient bulk data
+imports and exports.</dd>
+</dl>
+<a name="visualizations"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="visualizations" class="anchor" aria-label="Permalink: Visualizations" href="#visualizations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Visualizations</h2></div>
+<dl>
+<dt><a href="https://bitbucket.org/estin/sadisplay" rel="nofollow">sadisplay</a></dt>
+<dd>Simple package for describing SQLAlchemy schema and display raw database tables by reflecting feature.</dd>
+<dt><a href="https://github.com/fschulze/sqlalchemy_schemadisplay">sqlalchemy_schemadisplay <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fschulze/sqlalchemy_schemadisplay"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fschulze/sqlalchemy_schemadisplay"></a></dt>
+<dd>This module generates images from SQLAlchemy models.</dd>
+<dt><a href="https://github.com/Alexis-benoist/eralchemy">eralchemy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Alexis-benoist/eralchemy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Alexis-benoist/eralchemy"></a></dt>
+<dd>ERAlchemy generates Entity Relation (ER) diagram from databases or from SQLAlchemy models.</dd>
+<dt><a href="https://github.com/tedivm/paracelsus">paracelsus <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tedivm/paracelsus"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tedivm/paracelsus"></a></dt>
+<dd>CLI and Library that generates Mermaid and DOT Diagrams from SQLAlchemy models and injects them into documentation.</dd>
+</dl>
+<a name="web"></a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="web" class="anchor" aria-label="Permalink: Web" href="#web"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Web</h2></div>
+<a name="framework-integrations"></a>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="framework-integrations" class="anchor" aria-label="Permalink: Framework Integrations" href="#framework-integrations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Framework Integrations</h3></div>
+<dl>
+<dt><a href="https://github.com/iurisilvio/bottle-sqlalchemy">bottle-sqlalchemy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/iurisilvio/bottle-sqlalchemy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/iurisilvio/bottle-sqlalchemy"></a></dt>
+<dd>A <a href="https://bottlepy.org/" rel="nofollow">Bottle</a> plugin to manage SQLAlchemy session to your application.</dd>
+<dt><a href="https://github.com/jmcarp/filteralchemy">filteralchemy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jmcarp/filteralchemy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jmcarp/filteralchemy"></a></dt>
+<dd>Declarative query builder that auto-generates filter parameters from
+models and parses request parameters using <a href="https://marshmallow-sqlalchemy.readthedocs.io/" rel="nofollow">marshmallow-sqlalchemy</a>
+and <a href="https://github.com/marshmallow-code/webargs">webargs <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/marshmallow-code/webargs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/marshmallow-code/webargs"></a>.</dd>
+<dt><a href="https://pythonhosted.org/Flask-SQLAlchemy/" rel="nofollow">Flask-SQLAlchemy</a></dt>
+<dd>Flask-SQLAlchemy is an extension for <a href="https://palletsprojects.com/p/flask/" rel="nofollow">Flask</a> that adds support for
+SQLAlchemy to your application.</dd>
+<dt><a href="https://github.com/flask-admin/flask-admin">Flask-Admin <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/flask-admin/flask-admin"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/flask-admin/flask-admin"></a></dt>
+<dd>The admin interface framework for <a href="https://palletsprojects.com/p/flask/" rel="nofollow">Flask</a>.
+With scaffolding for SQLAlchemy, MongoEngine, pymongo and Peewee.</dd>
+<dt><a href="https://pyramid-sqlalchemy.readthedocs.io/" rel="nofollow">pyramid_sqlalchemy</a></dt>
+<dd>pyramid_sqlalchemy provides everything needed to use SQLAlchemy in
+<a href="https://trypyramid.com/" rel="nofollow">Pyramid</a> applications.</dd>
+<dt><a href="https://github.com/wylee/pyramid_restler">pyramid_restler <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/wylee/pyramid_restler"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/wylee/pyramid_restler"></a></dt>
+<dd>pyramid_restler is a somewhat-opinionated toolkit for building
+RESTful Web services and applications on top of the
+Pyramid framework (with SQLAlchemy models).</dd>
+<dt><a href="https://sacrud.readthedocs.io/" rel="nofollow">sacrud</a></dt>
+<dd>SACRUD will solve your problem of CRUD interface for SQLAlchemy,
+by providing extension for <a href="https://trypyramid.com/" rel="nofollow">Pyramid</a> (yet) or use it in pure form.
+Unlike classical CRUD interface, <a href="https://pyramid-sacrud.readthedocs.io/" rel="nofollow">pyramid_sacrud</a> allows override and
+flexibly customize interface (that is closer to <code>django.contrib.admin</code>).</dd>
+<dt><a href="https://github.com/jpscaletti/sqla-wrapper">SQLA-wrapper <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jpscaletti/sqla-wrapper"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jpscaletti/sqla-wrapper"></a></dt>
+<dd><p dir="auto">A light and framework-independent wrapper for SQLAlchemy that makes
+it really easy to setup and use.</p>
+<ul dir="auto">
+<li>Doesn't change the SQLAlchemy syntax.</li>
+<li>Can paginate the results of the queries.</li>
+<li>Support for multiple databases at the same time.</li>
+</ul>
+</dd>
+<dt><a href="https://pypi.org/project/zope.sqlalchemy/" rel="nofollow">zope.sqlalchemy</a></dt>
+<dd>The aim of this package is to unify the plethora of existing packages
+integrating SQLAlchemy with <a href="https://www.zope.org/" rel="nofollow">Zope</a>'s transaction management.
+As such it seeks only to provide a data manager and makes no attempt
+to define a zopeish way to configure engines.</dd>
+<dt><a href="https://github.com/krylosov-aa/context-async-sqlalchemy">context-async-sqlalchemy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/krylosov-aa/context-async-sqlalchemy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/krylosov-aa/context-async-sqlalchemy"></a></dt>
+<dd>Provides a convenient way to work with sessions in asynchronous applications using context.
+It handles the lifecycle management of the engine, sessions, and transactions.
+The main goal is to provide quick and easy access to a session,
+without worrying about opening or closing it when it’s not necessary.</dd>
+</dl>
+<a name="other"></a>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="other" class="anchor" aria-label="Permalink: Other" href="#other"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Other</h3></div>
+<dl>
+<dt><a href="https://github.com/Pylons/paginate_sqlalchemy">paginate_sqlalchemy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Pylons/paginate_sqlalchemy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Pylons/paginate_sqlalchemy"></a></dt>
+<dd>This module helps dividing large lists of items into pages.
+The user is shown one page at a time and can navigate to other pages.</dd>
+<dt><a href="https://github.com/jeffknupp/sandman2">sandman2 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jeffknupp/sandman2"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jeffknupp/sandman2"></a></dt>
+<dd>Generate a curl-able REST HTTP API with searching and filtering
+for all tables in a database and an admin UI with Flask-SQLAlchemy
+and HTTP Basic Authentication.</dd>
+<dt><a href="https://github.com/absent1706/sqlalchemy-mixins">sqlalchemy_mixins <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/absent1706/sqlalchemy-mixins"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/absent1706/sqlalchemy-mixins"></a></dt>
+<dd>A set of well-tested mixins that brings Active Record, Django-like queries, nested eager load and beauty __repr__ to your SQLAlchemy.</dd>
+</dl>
+
+</article></div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome CLI</h1><a id="user-content-awesome-cli" class="anchor" aria-label="Permalink: Awesome CLI" href="#awesome-cli"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Awesome CLI is a simple command line tool to give you a fancy command line interface to dive into <a href="https://github.com/sindresorhus/awesome">Awesome</a> lists.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="./assets/images/awesome-cli-banner.png"><img src="./assets/images/awesome-cli-banner.png" alt="AWESOME CLI" style="max-width: 100%;"></a></p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/umutphp/awesome-cli/workflows/Test%20&amp;%20Build/badge.svg"><img src="https://github.com/umutphp/awesome-cli/workflows/Test%20&amp;%20Build/badge.svg" alt="Build" style="max-width: 100%;"></a> <a target="_blank" rel="noopener noreferrer" href="https://github.com/umutphp/awesome-cli/workflows/WOSPM%20Checker/badge.svg"><img src="https://github.com/umutphp/awesome-cli/workflows/WOSPM%20Checker/badge.svg" alt="WOSPM Checker" style="max-width: 100%;"></a></p>
+<hr>
+
+
+<ul dir="auto">
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#how-to-use">How To Use</a>
+<ul dir="auto">
+<li><a href="#interactive-mode">Interactive Mode</a></li>
+<li><a href="#random-mode">Random Mode</a></li>
+<li><a href="#surprise-mode">Surprise Mode</a></li>
+</ul>
+</li>
+<li><a href="#how-to-install">How To Install</a>
+<ul dir="auto">
+<li><a href="#basic">Basic</a></li>
+<li><a href="#build-as-binary">Build as binary</a></li>
+<li><a href="#download-and-use-official-binary">Download and use official binary</a></li>
+<li><a href="#cli-options">CLI Options</a></li>
+<li><a href="#sample-execution">Sample Execution</a></li>
+</ul>
+</li>
+<li><a href="#how-to-contribute">How To Contribute</a></li>
+</ul>
+
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Introduction</h2><a id="user-content-introduction" class="anchor" aria-label="Permalink: Introduction" href="#introduction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The CLI starts with the root repository <a href="https://github.com/sindresorhus/awesome">sindresorhus/awesome</a> and guides to to the final repo according to your choices. It fetches Readme files of the repositories and parses them to create the select lists. So, the CLI needs a working network :). It also uses file caches to cache the Readme file contents. You can find the cache folder with name ".awesomecache" under your home folder.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="./assets/images/awesome-cli.gif"><img src="./assets/images/awesome-cli.gif" alt="Avesome-cli Sample" data-animated-image="" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">How To Use</h2><a id="user-content-how-to-use" class="anchor" aria-label="Permalink: How To Use" href="#how-to-use"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Interactive Mode</h3><a id="user-content-interactive-mode" class="anchor" aria-label="Permalink: Interactive Mode" href="#interactive-mode"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">In order to use awesome-cli interactively, just execute it without giving any option. You will walk through the categories and repositories by using "↓ ↑ → ←" buttons. Your choices will be saved to use them in <a href="#surprise-mode">surprise mode</a>.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="&gt; $ awesome-cli
+Use the arrow keys to navigate: ↓ ↑ → ← 
+? Select from 'Awesome' list: 
+  ▸ Platforms
+    Programming Languages
+    Front-End Development
+    Back-End Development
+    Computer Science
+    Big Data
+    Theory
+    Books
+    Editors
+↓   Gaming"><pre><span class="pl-k">&gt;</span> $ awesome-cli
+Use the arrow keys to navigate: ↓ ↑ → ← 
+<span class="pl-k">?</span> Select from <span class="pl-s"><span class="pl-pds">'</span>Awesome<span class="pl-pds">'</span></span> list: 
+  ▸ Platforms
+    Programming Languages
+    Front-End Development
+    Back-End Development
+    Computer Science
+    Big Data
+    Theory
+    Books
+    Editors
+↓   Gaming</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Random Mode</h3><a id="user-content-random-mode" class="anchor" aria-label="Permalink: Random Mode" href="#random-mode"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">You can use "random" option to go a random awesome repository under a random category.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="&gt; $ awesome-cli random
+awesome-cli Version 0.3.0
+✔ Programming Languages
+✔ Eta
+✔ Community
+✔ IRC
+https://kiwiirc.com/client/irc.freenode.net/#eta-lang"><pre><span class="pl-k">&gt;</span> $ awesome-cli random
+awesome-cli Version 0.3.0
+✔ Programming Languages
+✔ Eta
+✔ Community
+✔ IRC
+https://kiwiirc.com/client/irc.freenode.net/<span class="pl-c"><span class="pl-c">#</span>eta-lang</span></pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Surprise Mode</h3><a id="user-content-surprise-mode" class="anchor" aria-label="Permalink: Surprise Mode" href="#surprise-mode"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">When you use "surprise" option, awesome-cli will use your previous selections in <a href="#interactive-mode">interactive mode</a> to find a random repository for you.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="&gt; $ awesome-cli surprise
+awesome-cli Version 0.3.0
+✔ Back-End Development
+✔ Docker
+✔ Videos
+✔ From Local Docker Development to Production Deployments
+https://www.youtube.com/watch?v=7CZFpHUPqXw"><pre><span class="pl-k">&gt;</span> $ awesome-cli surprise
+awesome-cli Version 0.3.0
+✔ Back-End Development
+✔ Docker
+✔ Videos
+✔ From Local Docker Development to Production Deployments
+https://www.youtube.com/watch<span class="pl-k">?</span>v=7CZFpHUPqXw</pre></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">How To Install</h2><a id="user-content-how-to-install" class="anchor" aria-label="Permalink: How To Install" href="#how-to-install"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Basic</h3><a id="user-content-basic" class="anchor" aria-label="Permalink: Basic" href="#basic"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Follow the steps;</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="&gt; $ git clone git@github.com:umutphp/awesome-cli.git
+&gt; $ cd awesome-cli
+&gt; $ go run main.go"><pre><span class="pl-k">&gt;</span> $ git clone git@github.com:umutphp/awesome-cli.git
+<span class="pl-k">&gt;</span> $ <span class="pl-c1">cd</span> awesome-cli
+<span class="pl-k">&gt;</span> $ go run main.go</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Build as binary</h3><a id="user-content-build-as-binary" class="anchor" aria-label="Permalink: Build as binary" href="#build-as-binary"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Follow the steps;</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="&gt; $ git clone git@github.com:umutphp/awesome-cli.git
+&gt; $ cd awesome-cli
+&gt; $ sudo go build -o /usr/local/bin/awesome-cli .
+&gt; $ awesome-cli"><pre><span class="pl-k">&gt;</span> $ git clone git@github.com:umutphp/awesome-cli.git
+<span class="pl-k">&gt;</span> $ <span class="pl-c1">cd</span> awesome-cli
+<span class="pl-k">&gt;</span> $ sudo go build -o /usr/local/bin/awesome-cli <span class="pl-c1">.</span>
+<span class="pl-k">&gt;</span> $ awesome-cli</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Download and use official binary</h3><a id="user-content-download-and-use-official-binary" class="anchor" aria-label="Permalink: Download and use official binary" href="#download-and-use-official-binary"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Visit the <a href="https://github.com/umutphp/awesome-cli/releases/latest">latest release</a> page, download the zip correspondingly and extract the zip. You can used the binary in the zip file.</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="&gt; $ cp /path/to/zip/extract/awesome-cli /usr/local/bin/awesome-cli
+&gt; $ awesome-cli"><pre><span class="pl-k">&gt;</span> $ cp /path/to/zip/extract/awesome-cli /usr/local/bin/awesome-cli
+<span class="pl-k">&gt;</span> $ awesome-cli</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">CLI Options</h3><a id="user-content-cli-options" class="anchor" aria-label="Permalink: CLI Options" href="#cli-options"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">The CLI works in interactive mode without any given option. But, It can be also called some options described below;</p>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="&gt; $ awesome-cli help
+awesome-cli Version 0.6.0
+
+Options of awesome-cli:
+  help      To print this screen.
+  random    To go to a random awesome content.
+  surprise  To go to a surprise awesome content according to your previos choices.
+  profile   To see your previous choices.
+  reset     To clean your choices to start from the beginning.
+  update    Update awesome-cli to the latest version."><pre><span class="pl-k">&gt;</span> $ awesome-cli <span class="pl-c1">help</span>
+awesome-cli Version 0.6.0
+
+Options of awesome-cli:
+  <span class="pl-c1">help</span>      To print this screen.
+  random    To go to a random awesome content.
+  surprise  To go to a surprise awesome content according to your previos choices.
+  profile   To see your previous choices.
+  reset     To clean your choices to start from the beginning.
+  update    Update awesome-cli to the latest version.</pre></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Sample Execution</h3><a id="user-content-sample-execution" class="anchor" aria-label="Permalink: Sample Execution" href="#sample-execution"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="highlight highlight-source-shell notranslate position-relative overflow-auto" dir="auto" data-snippet-clipboard-copy-content="&gt; $ awesome-cli random
+awesome-cli Version 0.2.0
+✔ Platforms
+✔ Linux
+✔ Applications
+✔ Gedit
+https://wiki.gnome.org/Apps/Gedit"><pre><span class="pl-k">&gt;</span> $ awesome-cli random
+awesome-cli Version 0.2.0
+✔ Platforms
+✔ Linux
+✔ Applications
+✔ Gedit
+https://wiki.gnome.org/Apps/Gedit</pre></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">How To Contribute</h2><a id="user-content-how-to-contribute" class="anchor" aria-label="Permalink: How To Contribute" href="#how-to-contribute"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Please follow the instructions in <a href="CONTRIBUTING.md">CONTRIBUTING</a> file and beware of <a href="CODE_OF_CONDUCT">CODE_OF_CONDUCT</a>.</p>
+</article></div>

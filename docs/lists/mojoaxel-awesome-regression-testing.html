@@ -1,422 +1,313 @@
-<!DOCTYPE html>
-<html lang="en-US">
-  <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mojoaxel/awesome-regression-testing</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
 
-<!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Awesome Visual Regression Testing | Awesome Lists with GitHub stars</title>
-<meta name="generator" content="Jekyll v3.10.0">
-<meta property="og:title" content="Awesome Visual Regression Testing">
-<meta property="og:locale" content="en_US">
-<link rel="canonical" href="https://awesome.imyz.dev/lists/mojoaxel-awesome-regression-testing.html">
-<meta property="og:url" content="https://awesome.imyz.dev/lists/mojoaxel-awesome-regression-testing.html">
-<meta property="og:site_name" content="Awesome Lists with GitHub stars">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Awesome Visual Regression Testing">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","headline":"Awesome Visual Regression Testing","url":"https://awesome.imyz.dev/lists/mojoaxel-awesome-regression-testing.html"}</script>
-<!-- End Jekyll SEO tag -->
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
-    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
-
-<!-- Setup Google Analytics -->
-
-
-
-<!-- You can set your favicon here -->
-<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
-
-<!-- end custom head snippets -->
-
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      
-      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
-      
-
-      <h1 id="awesome-visual-regression-testing-">Awesome Visual Regression Testing <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer"></a>
-</h1>
-
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto"><a id="awesome-visual-regression-testing-" class="anchor" aria-label="Permalink: Awesome Visual Regression Testing " href="#awesome-visual-regression-testing-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Awesome Visual Regression Testing <a href="https://github.com/sindresorhus/awesome"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a></h1></div>
 <blockquote>
-  <p>Curated list of awesome visual regression testing resources.</p>
+<p dir="auto">Curated list of awesome visual regression testing resources.</p>
 </blockquote>
-
-<p>Regression testing is a type of software testing which verifies that software which was previously developed and tested still performs the same way after it was changed or interfaced with other software. The purpose of regression testing is to ensure that changes to the software have not introduced new faults.</p>
-
-<h2 id="foreword">Foreword</h2>
-
-<p>This is intended to be an <em>incomplete</em> list of resources about visual regression testing. It is not tailored to a specific area or role (Developer/QA/UX-Designer). Note that this is for all areas of regression software testing <em>after</em> the code in question is written. For a awesome list on general software testing see e.g. <a href="https://github.com/TheJambo/awesome-testing">awesome-testing <img src="https://img.shields.io/github/stars/TheJambo/awesome-testing" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/TheJambo/awesome-testing" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</p>
-
-<p>Finally, I’m sure everyone who reads this list has one thing they want to add. Please read the <a href=".github/CONTRIBUTING.md">How to Contribute</a> page and <strong>Feel free to add to the list!!</strong>. If you think this is helpful <strong>Please give a Star ⭐️</strong>.</p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#general-information">General information</a></li>
-  <li><a href="#browser-automation">Browser automation</a></li>
-  <li><a href="#tools-and-frameworks">Tools and frameworks</a></li>
-  <li><a href="#online-services">Online services</a></li>
-  <li><a href="#blog-posts">Blog posts</a></li>
-  <li><a href="#slideshows-talks-and-videos">Slideshows, talks and videos</a></li>
-  <li><a href="#deprecated">Deprecated</a></li>
-  <li>
-<a href="#Miscellaneous">Miscellaneous</a>
-    <ul>
-      <li><a href="#contributing">Contributing</a></li>
-      <li><a href="#code-of-conduct">Code of Conduct</a></li>
-      <li><a href="#license">License</a></li>
-    </ul>
-  </li>
+<p dir="auto">Regression testing is a type of software testing which verifies that software which was previously developed and tested still performs the same way after it was changed or interfaced with other software. The purpose of regression testing is to ensure that changes to the software have not introduced new faults.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="foreword" class="anchor" aria-label="Permalink: Foreword" href="#foreword"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Foreword</h2></div>
+<p dir="auto">This is intended to be an <em>incomplete</em> list of resources about visual regression testing. It is not tailored to a specific area or role (Developer/QA/UX-Designer). Note that this is for all areas of regression software testing <em>after</em> the code in question is written. For a awesome list on general software testing see e.g. <a href="https://github.com/TheJambo/awesome-testing">awesome-testing <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/TheJambo/awesome-testing"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/TheJambo/awesome-testing"></a>.</p>
+<p dir="auto">Finally, I'm sure everyone who reads this list has one thing they want to add. Please read the <a href=".github/CONTRIBUTING.md">How to Contribute</a> page and <strong>Feel free to add to the list!!</strong>. If you think this is helpful <strong>Please give a Star ⭐️</strong>.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Contents</h2></div>
+<ul dir="auto">
+<li><a href="#general-information">General information</a></li>
+<li><a href="#browser-automation">Browser automation</a></li>
+<li><a href="#tools-and-frameworks">Tools and frameworks</a></li>
+<li><a href="#online-services">Online services</a></li>
+<li><a href="#blog-posts">Blog posts</a></li>
+<li><a href="#slideshows-talks-and-videos">Slideshows, talks and videos</a></li>
+<li><a href="#deprecated">Deprecated</a></li>
+<li><a href="#Miscellaneous">Miscellaneous</a>
+<ul dir="auto">
+<li><a href="#contributing">Contributing</a></li>
+<li><a href="#code-of-conduct">Code of Conduct</a></li>
+<li><a href="#license">License</a></li>
 </ul>
-
-<h2 id="general-information">General information</h2>
-
-<ul>
-  <li><a href="https://gist.github.com/cvrebert/adf91e429906a4d746cd">Survey of screenshot-based CSS testing tools</a></li>
-  <li><a href="https://en.wikipedia.org/wiki/Regression_testing">Wikipedia: Regression testing</a></li>
-</ul>
-
-<h2 id="browser-automation">Browser automation</h2>
-
-<ul>
-  <li>
-<a href="https://www.cypress.io/">Cypress.io</a> - An automation framework that runs in-browser.</li>
-  <li>
-<a href="https://github.com/SeleniumHQ/selenium">Selenium <img src="https://img.shields.io/github/stars/SeleniumHQ/selenium" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Browser automation framework and ecosystem.</li>
-  <li>
-<a href="https://github.com/laurentj/slimerjs">SlimerJS <img src="https://img.shields.io/github/stars/laurentj/slimerjs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/laurentj/slimerjs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Scriptable browser like PhantomJS, based on Firefox.</li>
-  <li>
-<a href="https://github.com/webdriverio/webdriverio/">Webdriver.io <img src="https://img.shields.io/github/stars/webdriverio/webdriverio" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/webdriverio/webdriverio" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Node.js bindings implementation for the W3C WebDriver protocol.</li>
-</ul>
-
-<h2 id="tools-and-frameworks-a-z">Tools and frameworks (a-z↓)</h2>
-
-<ul>
-  <li>
-<a href="https://github.com/Cognifide/aet">AET <img src="https://img.shields.io/github/stars/Cognifide/aet" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Cognifide/aet" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Scalable testing tool providing visual regression testing, accessibility and performance validation, markup analysis and more.</li>
-  <li>
-<a href="https://github.com/newsuk/ayespy">AyeSpy <img src="https://img.shields.io/github/stars/newsuk/ayespy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/newsuk/ayespy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - 44 image comparisons in 90 seconds.</li>
-  <li>
-<a href="https://github.com/garris/BackstopJS">BackstopJS <img src="https://img.shields.io/github/stars/garris/BackstopJS" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/garris/BackstopJS" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Config-driven automated screenshot test framework.</li>
-  <li>
-<a href="https://basset.io">basset</a> - Open source platform for generating and reviewing visual differences. Supports multiple browsers, integrations for github and slack.</li>
-  <li>
-<a href="https://bitdive.io/">BitDive</a> - BitDive is a zero-code regression testing tool for Java/Kotlin applications. It captures real runtime behavior (methods, SQL, HTTP) and enables Live Context Replay with automatic mocking to detect semantic drift between versions.</li>
-  <li>
-<a href="https://bffless.app">BFFless</a> - Self-hosted platform for hosting and viewing visual regression screenshots from CI/CD pipelines with GitHub Actions integration.</li>
-  <li>
-<a href="https://github.com/xolvio/chimp">Chimp <img src="https://img.shields.io/github/stars/xolvio/chimp" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/xolvio/chimp" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Develop acceptance tests &amp; end-to-end tests with realtime feedback.</li>
-  <li>
-<a href="https://github.com/codeception/codeceptjs/">CodeceptJS <img src="https://img.shields.io/github/stars/codeception/codeceptjs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/codeception/codeceptjs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Modern Era Acceptance Testing Framework for NodeJS.</li>
-  <li>
-<a href="https://github.com/wKich/creevey">Creevey <img src="https://img.shields.io/github/stars/wKich/creevey" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/wKich/creevey" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Cross-browser visual testing with magic. Feature-rich tool with UI Runner, Tests Hot Reloading, Docker and Storybook integration.</li>
-  <li>
-<a href="https://github.com/cburgmer/csscritic">CSSCritic <img src="https://img.shields.io/github/stars/cburgmer/csscritic" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cburgmer/csscritic" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Lightweight CSS regression testing.</li>
-  <li>
-<a href="https://github.com/NimaSoroush/differencify">Differencify <img src="https://img.shields.io/github/stars/NimaSoroush/differencify" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/NimaSoroush/differencify" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A library for visual regression testing using <a href="https://github.com/GoogleChrome/puppeteer">Puppeteer <img src="https://img.shields.io/github/stars/GoogleChrome/puppeteer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/GoogleChrome/puppeteer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/neg-0/diffgoblin-action">DiffGoblin Action <img src="https://img.shields.io/github/stars/neg-0/diffgoblin-action" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/neg-0/diffgoblin-action" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - GitHub Action that screenshots two URLs and posts a visual diff as a PR comment. Zero config, no external service needed.</li>
-  <li>
-<a href="https://github.com/Cropster/ember-visual-test">ember-visual-test <img src="https://img.shields.io/github/stars/Cropster/ember-visual-test" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Cropster/ember-visual-test" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Simple visual regression testing for <a href="https://emberjs.com/">Ember</a>.</li>
-  <li>
-<a href="https://github.com/bitovi/funcunit">FuncUnit <img src="https://img.shields.io/github/stars/bitovi/funcunit" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bitovi/funcunit" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A functional test suite based on jQuery</li>
-  <li>
-<a href="https://github.com/OzorOwn/frostbyte-screenshot-action">Frostbyte Screenshot Action <img src="https://img.shields.io/github/stars/OzorOwn/frostbyte-screenshot-action" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/OzorOwn/frostbyte-screenshot-action" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - GitHub Action for automated website screenshots in CI/CD. API-based (no local browser), supports 5 viewports, full-page capture, dark mode.</li>
-  <li>
-<a href="https://github.com/galenframework/galen">Galen <img src="https://img.shields.io/github/stars/galenframework/galen" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/galenframework/galen" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Java framework based on <a href="https://github.com/SeleniumHQ/selenium">Selenium <img src="https://img.shields.io/github/stars/SeleniumHQ/selenium" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/gabrielrotbart/gatling">gatling <img src="https://img.shields.io/github/stars/gabrielrotbart/gatling" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/gabrielrotbart/gatling" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Integrated visual RSpec matcher which makes real visual testing easy (Ruby).</li>
-  <li>
-<a href="https://github.com/stefanjudis/grunt-photobox">grunt-photobox <img src="https://img.shields.io/github/stars/stefanjudis/grunt-photobox" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/stefanjudis/grunt-photobox" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Plugin to prevent your project of broken layout via screenshot photo sessions of your site.</li>
-  <li>
-<a href="https://github.com/happo/happo.io">Happo <img src="https://img.shields.io/github/stars/happo/happo.io" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/happo/happo.io" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual diffing in CI for user interfaces.</li>
-  <li>
-<a href="https://github.com/thingsinjars/Hardy">Hardy <img src="https://img.shields.io/github/stars/thingsinjars/Hardy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/thingsinjars/Hardy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Selenium-driven, cucumber-powered CSS testing.</li>
-  <li>
-<a href="https://github.com/americanexpress/jest-image-snapshot">jest-image-snapshot <img src="https://img.shields.io/github/stars/americanexpress/jest-image-snapshot" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/americanexpress/jest-image-snapshot" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Jest matcher that performs image comparisons using <a href="https://www.npmjs.com/package/pixelmatch">pixelmatch</a>
 </li>
-  <li>
-<a href="https://github.com/Hapag-Lloyd/jest-puppeteer-react">jest-puppeteer-react <img src="https://img.shields.io/github/stars/Hapag-Lloyd/jest-puppeteer-react" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Hapag-Lloyd/jest-puppeteer-react" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual regression testing with Jest and puppeteer for React components</li>
-  <li>
-<a href="http://karma-runner.github.io/latest/index.html">Karma</a> - A test runner by the AngularJS team, that fits all our needs.</li>
-  <li>
-<a href="https://github.com/las-team/lastest">Lastest <img src="https://img.shields.io/github/stars/las-team/lastest" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/las-team/lastest" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual regression testing platform built on Playwright with screenshot diffing, baseline review, and AI flake triage. Self-hostable via docker-compose or k8s.</li>
-  <li>
-<a href="https://github.com/oblador/loki">Loki <img src="https://img.shields.io/github/stars/oblador/loki" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/oblador/loki" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual regression testing for Storybook using Chrome in docker et al.</li>
-  <li>
-<a href="https://github.com/kdzwinel/Look-alike">Look-alike <img src="https://img.shields.io/github/stars/kdzwinel/Look-alike" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/kdzwinel/Look-alike" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Chrome Extension for taking and comparing screenshots.</li>
-  <li>
-<a href="https://github.com/lost-pixel/lost-pixel">Lost Pixel <img src="https://img.shields.io/github/stars/lost-pixel/lost-pixel" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/lost-pixel/lost-pixel" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Holistic visual regression testing for full pages, components (via Storybook and Ladle integration), and custom shots (e.g. via Cypress).</li>
-  <li>
-<a href="https://github.com/HuddleEng/Muppeteer">Muppeteer <img src="https://img.shields.io/github/stars/HuddleEng/Muppeteer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/HuddleEng/Muppeteer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual regression testing framework for Chrome using <a href="https://mochajs.org/">Mocha</a> and <a href="https://github.com/GoogleChrome/puppeteer">Puppeteer <img src="https://img.shields.io/github/stars/GoogleChrome/puppeteer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/GoogleChrome/puppeteer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/python-needle/needle">Needle <img src="https://img.shields.io/github/stars/python-needle/needle" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/python-needle/needle" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Needle is a tool for testing visuals with Selenium and nose (Python).</li>
-  <li>
-<a href="https://github.com/segmentio/nightmare">Nightmare <img src="https://img.shields.io/github/stars/segmentio/nightmare" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/segmentio/nightmare" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-level browser automation library based on Electron.</li>
-  <li>
-<a href="https://github.com/nightwatchjs/nightwatch">Nightwatch <img src="https://img.shields.io/github/stars/nightwatchjs/nightwatch" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nightwatchjs/nightwatch" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Automated testing and continuous integration framework based on Node.js and using the Webdriver protocol.</li>
-  <li>
-<a href="https://github.com/eWert-Online/osnap">OSnap <img src="https://img.shields.io/github/stars/eWert-Online/osnap" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/eWert-Online/osnap" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - The speedy and easy to use Snapshot Testing tool for your project (1200 snapshots will run in under 3 minutes).</li>
-  <li>
-<a href="https://github.com/microsoft/playwright">Playwright <img src="https://img.shields.io/github/stars/microsoft/playwright" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/microsoft/playwright" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Node library to automate Chromium, Firefox and WebKit with a single API.</li>
-  <li>
-<a href="https://github.com/angular/protractor">Protractor <img src="https://img.shields.io/github/stars/angular/protractor" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/angular/protractor" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - E2E test framework for Angular apps.</li>
-  <li>
-<a href="https://github.com/GoogleChrome/puppeteer">Puppeteer <img src="https://img.shields.io/github/stars/GoogleChrome/puppeteer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/GoogleChrome/puppeteer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Headless Google Chrome Node API.</li>
-  <li>
-<a href="https://www.drupal.org/project/qd_screenshottests">qd_screenshottests</a> - CasperJS-based UI regression and functional testing focused on Drupal 8 sites.</li>
-  <li>
-<a href="https://github.com/bokuweb/reg-cli">reg-cli <img src="https://img.shields.io/github/stars/bokuweb/reg-cli" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bokuweb/reg-cli" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual regression test tool which output easy-to-read single file html report.</li>
-  <li>
-<a href="https://github.com/reg-viz/reg-suit">reg-suit <img src="https://img.shields.io/github/stars/reg-viz/reg-suit" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/reg-viz/reg-suit" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual regression testing suite which compares images, stores snapshots, and notifies the difference to your GitHub repo.</li>
-  <li>
-<a href="https://github.com/Huddle/Resemble.js">ResembleJS <img src="https://img.shields.io/github/stars/Huddle/Resemble.js" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Huddle/Resemble.js" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Analyse and compare images with Javascript and HTML5.</li>
-  <li>
-<a href="https://github.com/selenide/selenide">Selenide <img src="https://img.shields.io/github/stars/selenide/selenide" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/selenide/selenide" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Framework powered by Selenium WebDriver for writing easy-to-read and easy-to-maintain automated tests in Java.</li>
-  <li>
-<a href="https://github.com/shoov/shoov">Shoov <img src="https://img.shields.io/github/stars/shoov/shoov" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/shoov/shoov" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - UI regression and functional testing focused on Drupal 7 sites.</li>
-  <li>
-<a href="https://github.com/wearefriday/spectre">Spectre <img src="https://img.shields.io/github/stars/wearefriday/spectre" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/wearefriday/spectre" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Provides image comparison capabilities and an admin interface for managing screenshots.</li>
-  <li>
-<a href="https://github.com/apiel/test-crawler">test-crawler <img src="https://img.shields.io/github/stars/apiel/test-crawler" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/apiel/test-crawler" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual regression testing, by crawling a website and providing snapshot comparison reports.</li>
-  <li>
-<a href="https://github.com/DevExpress/testcafe">TestCafe <img src="https://img.shields.io/github/stars/DevExpress/testcafe" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/DevExpress/testcafe" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Automated browser testing for the modern web development stack.</li>
-  <li>
-<a href="https://github.com/trytouca/trytouca">Touca <img src="https://img.shields.io/github/stars/trytouca/trytouca" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/trytouca/trytouca" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open source continuous regression testing without the hassle of managing snapshot files.</li>
-  <li>
-<a href="https://github.com/nathanmarks/vrtest">vrtest <img src="https://img.shields.io/github/stars/nathanmarks/vrtest" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nathanmarks/vrtest" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - JavaScript library for running visual regression tests on your components cross browser via selenium.</li>
-  <li>
-<a href="https://github.com/ennjin/wdio-visual-regression">wdio-visual-regression <img src="https://img.shields.io/github/stars/ennjin/wdio-visual-regression" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ennjin/wdio-visual-regression" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual regression tool for webdriver.io</li>
-  <li>
-<a href="https://github.com/angrykoala/wendigo">Wendigo <img src="https://img.shields.io/github/stars/angrykoala/wendigo" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/angrykoala/wendigo" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Test-oriented browser automation library based on Puppeteer.</li>
-  <li>
-<a href="https://github.com/BBC-News/wraith">Wraith <img src="https://img.shields.io/github/stars/BBC-News/wraith" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/BBC-News/wraith" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Easy to use ruby tool with docker support.</li>
-  <li>
-<a href="http://zombie.js.org/">Zombie.js</a> - Insanely fast, headless full-stack testing using Node.js.</li>
 </ul>
-
-<h2 id="online-services-a-z">Online services (a-z↓)</h2>
-
-<ul>
-  <li>
-<a href="https://applitools.com">applitools</a> - Cloud base visual tests.</li>
-  <li>
-<a href="https://argos-ci.com">Argos</a> - The open source visual testing platform for modern engineering teams.</li>
-  <li>
-<a href="https://axcept.io">Axcept</a> - Testing for the whole team. Up to 100 tests in parallel. Endpoint Mocking. Code Coverage.</li>
-  <li>
-<a href="http://browsershots.org">Browser Shots</a> - Screenshots only.</li>
-  <li>
-<a href="https://www.browserling.com">browserling</a> - LIVE interactive cross-browser testing.</li>
-  <li>
-<a href="https://www.browserstack.com">BrowserStack</a> - Free for Open Source. Supports <a href="https://github.com/SeleniumHQ/selenium/tree/master/javascript/node/selenium-webdriver">Selenium Webdriver <img src="https://img.shields.io/github/stars/SeleniumHQ/selenium" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://bugbug.io/">BugBug.io</a> - Lightweight test automation tool for web applications. Easy to learn and doesn’t require coding. It’s free, with unlimited tests. For an additional monthly fee, you also get cloud monitoring and CI/CD integration.</li>
-  <li>
-<a href="https://www.chromatic.com/">Chromatic</a> - Visual testing and UI review for component libraries. Cloud-based. <a href="https://youtu.be/6KDLJBcutQE">Video</a>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="general-information" class="anchor" aria-label="Permalink: General information" href="#general-information"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>General information</h2></div>
+<ul dir="auto">
+<li><a href="https://gist.github.com/cvrebert/adf91e429906a4d746cd">Survey of screenshot-based CSS testing tools</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Regression_testing" rel="nofollow">Wikipedia: Regression testing</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="browser-automation" class="anchor" aria-label="Permalink: Browser automation" href="#browser-automation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Browser automation</h2></div>
+<ul dir="auto">
+<li><a href="https://www.cypress.io/" rel="nofollow">Cypress.io</a> - An automation framework that runs in-browser.</li>
+<li><a href="https://github.com/SeleniumHQ/selenium">Selenium <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/SeleniumHQ/selenium"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium"></a> - Browser automation framework and ecosystem.</li>
+<li><a href="https://github.com/laurentj/slimerjs">SlimerJS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/laurentj/slimerjs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/laurentj/slimerjs"></a> - Scriptable browser like PhantomJS, based on Firefox.</li>
+<li><a href="https://github.com/webdriverio/webdriverio/">Webdriver.io <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/webdriverio/webdriverio"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/webdriverio/webdriverio"></a> - Node.js bindings implementation for the W3C WebDriver protocol.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="tools-and-frameworks-a-z" class="anchor" aria-label="Permalink: Tools and frameworks (a-z↓)" href="#tools-and-frameworks-a-z"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Tools and frameworks (a-z↓)</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/Cognifide/aet">AET <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Cognifide/aet"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Cognifide/aet"></a> - Scalable testing tool providing visual regression testing, accessibility and performance validation, markup analysis and more.</li>
+<li><a href="https://github.com/newsuk/ayespy">AyeSpy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/newsuk/ayespy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/newsuk/ayespy"></a> - 44 image comparisons in 90 seconds.</li>
+<li><a href="https://github.com/garris/BackstopJS">BackstopJS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/garris/BackstopJS"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/garris/BackstopJS"></a> - Config-driven automated screenshot test framework.</li>
+<li><a href="https://basset.io" rel="nofollow">basset</a> - Open source platform for generating and reviewing visual differences. Supports multiple browsers, integrations for github and slack.</li>
+<li><a href="https://bitdive.io/" rel="nofollow">BitDive</a> - BitDive is a zero-code regression testing tool for Java/Kotlin applications. It captures real runtime behavior (methods, SQL, HTTP) and enables Live Context Replay with automatic mocking to detect semantic drift between versions.</li>
+<li><a href="https://bffless.app" rel="nofollow">BFFless</a> - Self-hosted platform for hosting and viewing visual regression screenshots from CI/CD pipelines with GitHub Actions integration.</li>
+<li><a href="https://github.com/xolvio/chimp">Chimp <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/xolvio/chimp"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/xolvio/chimp"></a> - Develop acceptance tests &amp; end-to-end tests with realtime feedback.</li>
+<li><a href="https://github.com/codeception/codeceptjs/">CodeceptJS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/codeception/codeceptjs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/codeception/codeceptjs"></a> - Modern Era Acceptance Testing Framework for NodeJS.</li>
+<li><a href="https://github.com/wKich/creevey">Creevey <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/wKich/creevey"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/wKich/creevey"></a> - Cross-browser visual testing with magic. Feature-rich tool with UI Runner, Tests Hot Reloading, Docker and Storybook integration.</li>
+<li><a href="https://github.com/cburgmer/csscritic">CSSCritic <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cburgmer/csscritic"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cburgmer/csscritic"></a> - Lightweight CSS regression testing.</li>
+<li><a href="https://github.com/NimaSoroush/differencify">Differencify <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/NimaSoroush/differencify"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/NimaSoroush/differencify"></a> - A library for visual regression testing using <a href="https://github.com/GoogleChrome/puppeteer">Puppeteer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/GoogleChrome/puppeteer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/GoogleChrome/puppeteer"></a>.</li>
+<li><a href="https://github.com/neg-0/diffgoblin-action">DiffGoblin Action <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/neg-0/diffgoblin-action"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/neg-0/diffgoblin-action"></a> - GitHub Action that screenshots two URLs and posts a visual diff as a PR comment. Zero config, no external service needed.</li>
+<li><a href="https://github.com/Cropster/ember-visual-test">ember-visual-test <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Cropster/ember-visual-test"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Cropster/ember-visual-test"></a> - Simple visual regression testing for <a href="https://emberjs.com/" rel="nofollow">Ember</a>.</li>
+<li><a href="https://github.com/bitovi/funcunit">FuncUnit <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bitovi/funcunit"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bitovi/funcunit"></a> - A functional test suite based on jQuery</li>
+<li><a href="https://github.com/OzorOwn/frostbyte-screenshot-action">Frostbyte Screenshot Action <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/OzorOwn/frostbyte-screenshot-action"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/OzorOwn/frostbyte-screenshot-action"></a> - GitHub Action for automated website screenshots in CI/CD. API-based (no local browser), supports 5 viewports, full-page capture, dark mode.</li>
+<li><a href="https://github.com/galenframework/galen">Galen <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/galenframework/galen"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/galenframework/galen"></a> - Java framework based on <a href="https://github.com/SeleniumHQ/selenium">Selenium <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/SeleniumHQ/selenium"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium"></a>.</li>
+<li><a href="https://github.com/gabrielrotbart/gatling">gatling <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/gabrielrotbart/gatling"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/gabrielrotbart/gatling"></a> - Integrated visual RSpec matcher which makes real visual testing easy (Ruby).</li>
+<li><a href="https://github.com/stefanjudis/grunt-photobox">grunt-photobox <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/stefanjudis/grunt-photobox"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/stefanjudis/grunt-photobox"></a> - Plugin to prevent your project of broken layout via screenshot photo sessions of your site.</li>
+<li><a href="https://github.com/happo/happo.io">Happo <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/happo/happo.io"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/happo/happo.io"></a> - Visual diffing in CI for user interfaces.</li>
+<li><a href="https://github.com/thingsinjars/Hardy">Hardy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/thingsinjars/Hardy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/thingsinjars/Hardy"></a> - Selenium-driven, cucumber-powered CSS testing.</li>
+<li><a href="https://github.com/americanexpress/jest-image-snapshot">jest-image-snapshot <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/americanexpress/jest-image-snapshot"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/americanexpress/jest-image-snapshot"></a> - Jest matcher that performs image comparisons using <a href="https://www.npmjs.com/package/pixelmatch" rel="nofollow">pixelmatch</a></li>
+<li><a href="https://github.com/Hapag-Lloyd/jest-puppeteer-react">jest-puppeteer-react <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Hapag-Lloyd/jest-puppeteer-react"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Hapag-Lloyd/jest-puppeteer-react"></a> - Visual regression testing with Jest and puppeteer for React components</li>
+<li><a href="http://karma-runner.github.io/latest/index.html" rel="nofollow">Karma</a> - A test runner by the AngularJS team, that fits all our needs.</li>
+<li><a href="https://github.com/las-team/lastest">Lastest <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/las-team/lastest"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/las-team/lastest"></a> - Visual regression testing platform built on Playwright with screenshot diffing, baseline review, and AI flake triage. Self-hostable via docker-compose or k8s.</li>
+<li><a href="https://github.com/oblador/loki">Loki <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/oblador/loki"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/oblador/loki"></a> - Visual regression testing for Storybook using Chrome in docker et al.</li>
+<li><a href="https://github.com/kdzwinel/Look-alike">Look-alike <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/kdzwinel/Look-alike"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/kdzwinel/Look-alike"></a> - Chrome Extension for taking and comparing screenshots.</li>
+<li><a href="https://github.com/lost-pixel/lost-pixel">Lost Pixel <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/lost-pixel/lost-pixel"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/lost-pixel/lost-pixel"></a> - Holistic visual regression testing for full pages, components (via Storybook and Ladle integration), and custom shots (e.g. via Cypress).</li>
+<li><a href="https://github.com/HuddleEng/Muppeteer">Muppeteer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/HuddleEng/Muppeteer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/HuddleEng/Muppeteer"></a> - Visual regression testing framework for Chrome using <a href="https://mochajs.org/" rel="nofollow">Mocha</a> and <a href="https://github.com/GoogleChrome/puppeteer">Puppeteer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/GoogleChrome/puppeteer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/GoogleChrome/puppeteer"></a>.</li>
+<li><a href="https://github.com/python-needle/needle">Needle <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/python-needle/needle"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/python-needle/needle"></a> - Needle is a tool for testing visuals with Selenium and nose (Python).</li>
+<li><a href="https://github.com/segmentio/nightmare">Nightmare <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/segmentio/nightmare"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/segmentio/nightmare"></a> - High-level browser automation library based on Electron.</li>
+<li><a href="https://github.com/nightwatchjs/nightwatch">Nightwatch <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nightwatchjs/nightwatch"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nightwatchjs/nightwatch"></a> - Automated testing and continuous integration framework based on Node.js and using the Webdriver protocol.</li>
+<li><a href="https://github.com/eWert-Online/osnap">OSnap <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/eWert-Online/osnap"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/eWert-Online/osnap"></a> - The speedy and easy to use Snapshot Testing tool for your project (1200 snapshots will run in under 3 minutes).</li>
+<li><a href="https://github.com/microsoft/playwright">Playwright <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/microsoft/playwright"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/microsoft/playwright"></a> - Node library to automate Chromium, Firefox and WebKit with a single API.</li>
+<li><a href="https://github.com/angular/protractor">Protractor <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/angular/protractor"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/angular/protractor"></a> - E2E test framework for Angular apps.</li>
+<li><a href="https://github.com/GoogleChrome/puppeteer">Puppeteer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/GoogleChrome/puppeteer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/GoogleChrome/puppeteer"></a> - Headless Google Chrome Node API.</li>
+<li><a href="https://www.drupal.org/project/qd_screenshottests" rel="nofollow">qd_screenshottests</a> - CasperJS-based UI regression and functional testing focused on Drupal 8 sites.</li>
+<li><a href="https://github.com/bokuweb/reg-cli">reg-cli <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bokuweb/reg-cli"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bokuweb/reg-cli"></a> - Visual regression test tool which output easy-to-read single file html report.</li>
+<li><a href="https://github.com/reg-viz/reg-suit">reg-suit <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/reg-viz/reg-suit"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/reg-viz/reg-suit"></a> - Visual regression testing suite which compares images, stores snapshots, and notifies the difference to your GitHub repo.</li>
+<li><a href="https://github.com/Huddle/Resemble.js">ResembleJS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Huddle/Resemble.js"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Huddle/Resemble.js"></a> - Analyse and compare images with Javascript and HTML5.</li>
+<li><a href="https://github.com/selenide/selenide">Selenide <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/selenide/selenide"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/selenide/selenide"></a> - Framework powered by Selenium WebDriver for writing easy-to-read and easy-to-maintain automated tests in Java.</li>
+<li><a href="https://github.com/shoov/shoov">Shoov <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/shoov/shoov"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/shoov/shoov"></a> - UI regression and functional testing focused on Drupal 7 sites.</li>
+<li><a href="https://github.com/wearefriday/spectre">Spectre <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/wearefriday/spectre"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/wearefriday/spectre"></a> - Provides image comparison capabilities and an admin interface for managing screenshots.</li>
+<li><a href="https://github.com/apiel/test-crawler">test-crawler <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/apiel/test-crawler"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/apiel/test-crawler"></a> - Visual regression testing, by crawling a website and providing snapshot comparison reports.</li>
+<li><a href="https://github.com/DevExpress/testcafe">TestCafe <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/DevExpress/testcafe"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/DevExpress/testcafe"></a> - Automated browser testing for the modern web development stack.</li>
+<li><a href="https://github.com/trytouca/trytouca">Touca <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/trytouca/trytouca"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/trytouca/trytouca"></a> - Open source continuous regression testing without the hassle of managing snapshot files.</li>
+<li><a href="https://github.com/nathanmarks/vrtest">vrtest <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nathanmarks/vrtest"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nathanmarks/vrtest"></a> - JavaScript library for running visual regression tests on your components cross browser via selenium.</li>
+<li><a href="https://github.com/ennjin/wdio-visual-regression">wdio-visual-regression <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ennjin/wdio-visual-regression"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ennjin/wdio-visual-regression"></a> - Visual regression tool for webdriver.io</li>
+<li><a href="https://github.com/angrykoala/wendigo">Wendigo <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/angrykoala/wendigo"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/angrykoala/wendigo"></a> - Test-oriented browser automation library based on Puppeteer.</li>
+<li><a href="https://github.com/BBC-News/wraith">Wraith <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/BBC-News/wraith"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/BBC-News/wraith"></a> - Easy to use ruby tool with docker support.</li>
+<li><a href="http://zombie.js.org/" rel="nofollow">Zombie.js</a> - Insanely fast, headless full-stack testing using Node.js.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="online-services-a-z" class="anchor" aria-label="Permalink: Online services (a-z↓)" href="#online-services-a-z"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Online services (a-z↓)</h2></div>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://applitools.com" rel="nofollow">applitools</a> - Cloud base visual tests.</p>
 </li>
-  <li>
-<a href="https://crossbrowsertesting.com">CrossBrowserTesting</a> - Manual &amp; exploratory testing on 1500+ real browsers and mobile devices.</li>
-  <li>
-<a href="https://diffy.website">Diffy</a> - Cloud based visual regression tool that focuses on Drupal and WordPress. Full page screenshots and minimal number of false positives. Just provide URLs of your sites to get started. No coding required.</li>
-  <li>
-<a href="https://fluxguard.com">Fluxguard</a> - Screenshot pixel and DOM change comparisons and regressions.</li>
-  <li>
-<a href="https://ghostinspector.com">Ghost Inspector</a> - See <a href="https://vimeo.com/ghostinspector/intro">introduction video</a>.</li>
-  <li>
-<a href="https://happo.io/">Happo</a> - Cloud-based screenshot testing service with support for multiple browsers.</li>
-  <li>
-<a href="https://www.headspin.io/">HeadSpin</a> - HeadSpin’s Regression testing gives you a powerful comparison tool for analysing degradation across new app builds, OS releases, feature additions, locations, and more.</li>
-  <li>
-    <p><a href="https://keploy.io">Keploy</a> - Open-source regression testing tool that automatically generates test cases and mocks from real API calls.</p>
-  </li>
-  <li>
-<a href="https://www.lambdatest.com/">LambdaTest</a> - Perform Automated and Live Interactive Cross Browser Testing on 2000+ Real Browsers and Operating Systems Online.</li>
-  <li>
-<a href="https://meticulous.ai">Meticulous.ai</a> - Easily create frontend tests without writing code. Use Meticulous to record workflows on your web app. You can then replay those flows on new frontend code, and create a test by diffing two replays.</li>
-  <li>
-<a href="https://github.com/Mikuu/Micoo">Micoo <img src="https://img.shields.io/github/stars/Mikuu/Micoo" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Mikuu/Micoo" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open source service for all UI application visual regression solution</li>
-  <li>
-<a href="https://myvisreg.com">MyVisReg</a> – Run visual regression tests directly in your browser with no installs or setup.</li>
-  <li>
-<a href="https://pagebolt.dev">PageBolt</a> - Screenshot, video recording, PDF, and page inspection API with device emulation, ad blocking, and cookie banner removal.</li>
-  <li>
-<a href="https://percy.io">percy.io</a> - Continuous visual reviews for web apps.</li>
-  <li>
-<a href="https://pixeleye.io/home">Pixeleye</a> - Open-source, multi-browser visual review and testing platform with the option to self-host. It has first-class support for Storybook, Cypress, Playwright &amp; Puppeteer.</li>
-  <li>
-<a href="https://cypress.preflight.com">Preflight: Cypress Recorder</a> - Create AI-powered Cypress Tests/POM models in your browser and automate Email &amp; Visual testing for Cypress.</li>
-  <li>
-<a href="https://preflight.com">Preflight</a> - Easiest Visual regression testing and Automated Web Testing tool. (Limited) free use.</li>
-  <li>
-<a href="https://reflect.run">Reflect</a> - Visual regression testing and test automation tool.</li>
-  <li>
-<a href="https://screener.io">screener.io</a> - For React, looks open source.</li>
-  <li>
-<a href="http://screenster.io">screenster.io</a> - Cloud based automation testing platform for web and mobile UI.</li>
-  <li>
-<a href="https://github.com/sherlo-io/sherlo">Sherlo <img src="https://img.shields.io/github/stars/sherlo-io/sherlo" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sherlo-io/sherlo" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual testing platform for React Native Storybook. Captures screenshots on iOS and Android simulators in the cloud and detects visual changes automatically.</li>
-  <li>
-<a href="https://stateofpixel.com">stateofpixel</a> - Catch UI regressions before they merge. Your CI takes the screenshots with Playwright, Storybook or any tool that writes PNGs, and a person approves each change on the pull request. Open source and self-hostable.</li>
-  <li>
-<a href="https://www.testgrid.io/">TestGrid</a> - Perform End to End test automation be it cross browser testing, mobile app testing, performance testing or API testing on cloud or on-premise.</li>
-  <li>
-<a href="https://testingbot.com">TestingBot</a> - Provides +3600 browsers to run automated visual tests. Free for Open Source.</li>
-  <li>
-<a href="https://github.com/testomatio/reporter">Testomat.io Reporter <img src="https://img.shields.io/github/stars/testomatio/reporter" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/testomatio/reporter" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Allows to collect tests to a Test Case Management System (TCMS) like testomat.io and sync manual and automated tests in one place.</li>
-  <li>
-<a href="https://testrigor.com">testRigor</a> - E2E functional test automation tool for web, mobile, and desktop tests.</li>
-  <li>
-<a href="https://vidiff.com">Vidiff</a> - Cloud-based visual regression testing across stages.</li>
-  <li>
-<a href="https://visual-knight.io/">Visual Knight</a> - Cloud-based visual testing platform with realtime results for testing tools.</li>
-  <li>
-<a href="https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker">Visual Regression Tracker <img src="https://img.shields.io/github/stars/Visual-Regression-Tracker/Visual-Regression-Tracker" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Visual-Regression-Tracker/Visual-Regression-Tracker" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open Source selfhosted service for visual regression testing</li>
-  <li>
-<a href="https://www.viswiz.io">VisWiz.io</a> - Flexible visual regression testing service.</li>
-  <li>
-<a href="https://bleech.de/en/products/visual-regression-tests/">VRTs - Visual Regression Tests</a> – WordPress plugin auto-updating screenshots on content updates, preventing false positives.</li>
-  <li>
-<a href="https://wopee.io">Wopee.io</a> - Autonomous visual regression testing platform with AI-powered test agents. Integrates with Playwright, Cypress, and Robot Framework.</li>
+<li>
+<p dir="auto"><a href="https://argos-ci.com" rel="nofollow">Argos</a> - The open source visual testing platform for modern engineering teams.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://axcept.io" rel="nofollow">Axcept</a> - Testing for the whole team. Up to 100 tests in parallel. Endpoint Mocking. Code Coverage.</p>
+</li>
+<li>
+<p dir="auto"><a href="http://browsershots.org" rel="nofollow">Browser Shots</a> - Screenshots only.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.browserling.com" rel="nofollow">browserling</a> - LIVE interactive cross-browser testing.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.browserstack.com" rel="nofollow">BrowserStack</a> - Free for Open Source. Supports <a href="https://github.com/SeleniumHQ/selenium/tree/master/javascript/node/selenium-webdriver">Selenium Webdriver <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/SeleniumHQ/selenium"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium"></a>.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://bugbug.io/" rel="nofollow">BugBug.io</a> - Lightweight test automation tool for web applications. Easy to learn and doesn't require coding. It's free, with unlimited tests. For an additional monthly fee, you also get cloud monitoring and CI/CD integration.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.chromatic.com/" rel="nofollow">Chromatic</a> - Visual testing and UI review for component libraries. Cloud-based. <a href="https://youtu.be/6KDLJBcutQE" rel="nofollow">Video</a></p>
+</li>
+<li>
+<p dir="auto"><a href="https://crossbrowsertesting.com" rel="nofollow">CrossBrowserTesting</a> - Manual &amp; exploratory testing on 1500+ real browsers and mobile devices.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://diffy.website" rel="nofollow">Diffy</a> - Cloud based visual regression tool that focuses on Drupal and WordPress. Full page screenshots and minimal number of false positives. Just provide URLs of your sites to get started. No coding required.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://fluxguard.com" rel="nofollow">Fluxguard</a> - Screenshot pixel and DOM change comparisons and regressions.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://ghostinspector.com" rel="nofollow">Ghost Inspector</a> - See <a href="https://vimeo.com/ghostinspector/intro" rel="nofollow">introduction video</a>.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://happo.io/" rel="nofollow">Happo</a> - Cloud-based screenshot testing service with support for multiple browsers.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.headspin.io/" rel="nofollow">HeadSpin</a> - HeadSpin's Regression testing gives you a powerful comparison tool for analysing degradation across new app builds, OS releases, feature additions, locations, and more.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://keploy.io" rel="nofollow">Keploy</a> - Open-source regression testing tool that automatically generates test cases and mocks from real API calls.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.lambdatest.com/" rel="nofollow">LambdaTest</a> - Perform Automated and Live Interactive Cross Browser Testing on 2000+ Real Browsers and Operating Systems Online.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://meticulous.ai" rel="nofollow">Meticulous.ai</a> - Easily create frontend tests without writing code. Use Meticulous to record workflows on your web app. You can then replay those flows on new frontend code, and create a test by diffing two replays.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/Mikuu/Micoo">Micoo <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Mikuu/Micoo"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Mikuu/Micoo"></a> - Open source service for all UI application visual regression solution</p>
+</li>
+<li>
+<p dir="auto"><a href="https://myvisreg.com" rel="nofollow">MyVisReg</a> – Run visual regression tests directly in your browser with no installs or setup.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://pagebolt.dev" rel="nofollow">PageBolt</a> - Screenshot, video recording, PDF, and page inspection API with device emulation, ad blocking, and cookie banner removal.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://percy.io" rel="nofollow">percy.io</a> - Continuous visual reviews for web apps.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://pixeleye.io/home" rel="nofollow">Pixeleye</a> - Open-source, multi-browser visual review and testing platform with the option to self-host. It has first-class support for Storybook, Cypress, Playwright &amp; Puppeteer.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://cypress.preflight.com" rel="nofollow">Preflight: Cypress Recorder</a> - Create AI-powered Cypress Tests/POM models in your browser and automate Email &amp; Visual testing for Cypress.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://preflight.com" rel="nofollow">Preflight</a> - Easiest Visual regression testing and Automated Web Testing tool. (Limited) free use.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://reflect.run" rel="nofollow">Reflect</a> - Visual regression testing and test automation tool.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://screener.io" rel="nofollow">screener.io</a> - For React, looks open source.</p>
+</li>
+<li>
+<p dir="auto"><a href="http://screenster.io" rel="nofollow">screenster.io</a> - Cloud based automation testing platform for web and mobile UI.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/sherlo-io/sherlo">Sherlo <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sherlo-io/sherlo"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sherlo-io/sherlo"></a> - Visual testing platform for React Native Storybook. Captures screenshots on iOS and Android simulators in the cloud and detects visual changes automatically.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://stateofpixel.com" rel="nofollow">stateofpixel</a> - Catch UI regressions before they merge. Your CI takes the screenshots with Playwright, Storybook or any tool that writes PNGs, and a person approves each change on the pull request. Open source and self-hostable.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.testgrid.io/" rel="nofollow">TestGrid</a> - Perform End to End test automation be it cross browser testing, mobile app testing, performance testing or API testing on cloud or on-premise.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://testingbot.com" rel="nofollow">TestingBot</a> - Provides +3600 browsers to run automated visual tests. Free for Open Source.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/testomatio/reporter">Testomat.io Reporter <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/testomatio/reporter"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/testomatio/reporter"></a> - Allows to collect tests to a Test Case Management System (TCMS) like testomat.io and sync manual and automated tests in one place.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://testrigor.com" rel="nofollow">testRigor</a> - E2E functional test automation tool for web, mobile, and desktop tests.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://vidiff.com" rel="nofollow">Vidiff</a> - Cloud-based visual regression testing across stages.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://visual-knight.io/" rel="nofollow">Visual Knight</a> - Cloud-based visual testing platform with realtime results for testing tools.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker">Visual Regression Tracker <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Visual-Regression-Tracker/Visual-Regression-Tracker"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Visual-Regression-Tracker/Visual-Regression-Tracker"></a> - Open Source selfhosted service for visual regression testing</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.viswiz.io" rel="nofollow">VisWiz.io</a> - Flexible visual regression testing service.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://bleech.de/en/products/visual-regression-tests/" rel="nofollow">VRTs - Visual Regression Tests</a> – WordPress plugin auto-updating screenshots on content updates, preventing false positives.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://wopee.io" rel="nofollow">Wopee.io</a> - Autonomous visual regression testing platform with AI-powered test agents. Integrates with Playwright, Cypress, and Robot Framework.</p>
+</li>
 </ul>
-
-<h2 id="blog-posts--a-z">Blog posts  (a-z↓)</h2>
-
-<ul>
-  <li>
-<a href="https://www.metaltoad.com/blog/visual-regression-testing-backstopjs">Angela Riggs: Visual Regression Testing with BackstopJS</a> - Tutorial using BackstopJS.</li>
-  <li><a href="https://jakobzanker.de/blog/automated-screenshot-comparison-test-with-headless-chrome-in-bitbucket-pipeline/">Automated screenshot comparison tests with headless Chrome, Puppeteer and Pixelmatch, in Bitbucket pipeline</a></li>
-  <li><a href="https://meowni.ca/posts/2017-puppeteer-tests/">Automatic visual diffing with Puppeteer</a></li>
-  <li>
-<a href="https://medium.com/@kensoh/chromeless-chrominator-chromy-navalia-lambdium-ghostjs-autogcd-ef34bcd26907">Chromeless, Chrominator, Chromy, Navalia, Lambdium, GhostJS, AutoGCD</a> - Headless Chrome is shaking up traditional approaches to test automation.</li>
-  <li>
-<a href="https://codelift.ai/resources/tech-articles/introduction-diffy-visual-regression-testing">CodeLift: Introduction to Diffy for Visual Regression Testing</a> - Catch visual and functional issues before they reach production.</li>
-  <li>
-<a href="https://david-x.medium.com/the-state-of-visual-regression-testing-in-2022-5de10ffe8f6f">Everything you need to know about Visual Regression Testing in 2022</a> - Intro to visual regression testing with tools updated as of 2022.</li>
-  <li>
-<a href="https://css-tricks.com/automating-css-regression-testing/">Garris Shipon: Automating CSS Regression Testing</a> - Tutorial using BackstopJS.</li>
-  <li>
-<a href="https://davidwalsh.name/visual-regression-testing-angular-applications">Garris Shipon: Visual Regression Testing For Angular Applications</a> -  Tutorial using BackstopJS.</li>
-  <li>
-<a href="https://techblog.commercetools.com/keeping-a-react-design-system-consistent-f055160d5166">Keeping a React Design System consistent: using visual regression testing to save time and headaches</a> - Using percy, and jest puppeteer to visually test a React component library.</li>
-  <li>
-<a href="http://www.creativebloq.com/features/the-5-best-visual-regression-testing-tools">Kevin Lamping: The 5 best visual regression testing tools</a> - Compares: Wraith, PhantomCSS, Gemini, WebdriverCSS and Spectre.</li>
-  <li>
-<a href="https://medium.com/@nima.soroush.h/make-visual-regression-testing-easier-4a3dc7073737">Make visual regression testing easier</a> - Introduction to <a href="https://github.com/NimaSoroush/differencify">Differencify <img src="https://img.shields.io/github/stars/NimaSoroush/differencify" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/NimaSoroush/differencify" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> and how to use it.</li>
-  <li>
-<a href="https://www.sitepoint.com/visual-regression-testing-with-phantomcss">Pavels Jelisejevs: Visual Regression Testing with PhantomCSS</a> - Introduction to PhantomCSS.</li>
-  <li>
-<a href="https://medium.com/@philgourley/making-visual-regression-useful-acfae27e5031">Phillip Gourley: Making visual regression useful</a> - Why you should use BackstopJS.</li>
-  <li>
-<a href="https://idkshite.com/posts/compare-visual-changes">Poor man’s visual regression testing</a> - Improved manual visual regression testing with the PerfectPixel chrome plugin.</li>
-  <li>
-<a href="https://theheadless.dev">theheadless.dev</a> - Blog with practical guides and runnable examples on Playwright and Puppeteer.</li>
-  <li>
-<a href="https://mikuu.medium.com/ui-visual-regression-testing-with-micoo-12c7a4a036b9">UI Visual Regression Testing with Micoo</a> - Introduction about how to do visual regression testing with Micoo service</li>
-  <li>
-<a href="https://medium.com/@dalenguyen/visual-regression-test-with-webdriverio-webdrivercss-d7675a1812b2">Visual Regression Test with WebdriverIO &amp; WebdriverCSS</a> - Tutorial using WebdriverIO and WebdriverCSS with Spec Reporter</li>
-  <li>
-<a href="https://jameskiefer.com/posts/visual-regression-testing-for-hugo-with-github-ci-and-backstopjs/">Visual regression testing for Hugo with Github-CI and BackstopJS</a> - How to automate regression testing for Hugo with BackstopJS</li>
-  <li>
-<a href="https://github.com/novemberfiveco/visual-regression-testing-jest-chromeless">Visual regression testing using Jest, Chromeless and AWS Lambda <img src="https://img.shields.io/github/stars/novemberfiveco/visual-regression-testing-jest-chromeless" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/novemberfiveco/visual-regression-testing-jest-chromeless" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Tutorial using Chromeless and jest-image-snapshot.</li>
-  <li>
-<a href="https://www.viswiz.io/help/tutorials/puppeteer">Visual Regression Testing with Puppeteer &amp; Jest</a> - Tutorial to setup visual testing with Puppeteer, Jest and VisWiz.io.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="blog-posts--a-z" class="anchor" aria-label="Permalink: Blog posts  (a-z↓)" href="#blog-posts--a-z"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Blog posts  (a-z↓)</h2></div>
+<ul dir="auto">
+<li><a href="https://www.metaltoad.com/blog/visual-regression-testing-backstopjs" rel="nofollow">Angela Riggs: Visual Regression Testing with BackstopJS</a> - Tutorial using BackstopJS.</li>
+<li><a href="https://jakobzanker.de/blog/automated-screenshot-comparison-test-with-headless-chrome-in-bitbucket-pipeline/" rel="nofollow">Automated screenshot comparison tests with headless Chrome, Puppeteer and Pixelmatch, in Bitbucket pipeline</a></li>
+<li><a href="https://meowni.ca/posts/2017-puppeteer-tests/" rel="nofollow">Automatic visual diffing with Puppeteer</a></li>
+<li><a href="https://medium.com/@kensoh/chromeless-chrominator-chromy-navalia-lambdium-ghostjs-autogcd-ef34bcd26907" rel="nofollow">Chromeless, Chrominator, Chromy, Navalia, Lambdium, GhostJS, AutoGCD</a> - Headless Chrome is shaking up traditional approaches to test automation.</li>
+<li><a href="https://codelift.ai/resources/tech-articles/introduction-diffy-visual-regression-testing" rel="nofollow">CodeLift: Introduction to Diffy for Visual Regression Testing</a> - Catch visual and functional issues before they reach production.</li>
+<li><a href="https://david-x.medium.com/the-state-of-visual-regression-testing-in-2022-5de10ffe8f6f" rel="nofollow">Everything you need to know about Visual Regression Testing in 2022</a> - Intro to visual regression testing with tools updated as of 2022.</li>
+<li><a href="https://css-tricks.com/automating-css-regression-testing/" rel="nofollow">Garris Shipon: Automating CSS Regression Testing</a> - Tutorial using BackstopJS.</li>
+<li><a href="https://davidwalsh.name/visual-regression-testing-angular-applications" rel="nofollow">Garris Shipon: Visual Regression Testing For Angular Applications</a> -  Tutorial using BackstopJS.</li>
+<li><a href="https://techblog.commercetools.com/keeping-a-react-design-system-consistent-f055160d5166" rel="nofollow">Keeping a React Design System consistent: using visual regression testing to save time and headaches</a> - Using percy, and jest puppeteer to visually test a React component library.</li>
+<li><a href="http://www.creativebloq.com/features/the-5-best-visual-regression-testing-tools" rel="nofollow">Kevin Lamping: The 5 best visual regression testing tools</a> - Compares: Wraith, PhantomCSS, Gemini, WebdriverCSS and Spectre.</li>
+<li><a href="https://medium.com/@nima.soroush.h/make-visual-regression-testing-easier-4a3dc7073737" rel="nofollow">Make visual regression testing easier</a> - Introduction to <a href="https://github.com/NimaSoroush/differencify">Differencify <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/NimaSoroush/differencify"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/NimaSoroush/differencify"></a> and how to use it.</li>
+<li><a href="https://www.sitepoint.com/visual-regression-testing-with-phantomcss" rel="nofollow">Pavels Jelisejevs: Visual Regression Testing with PhantomCSS</a> - Introduction to PhantomCSS.</li>
+<li><a href="https://medium.com/@philgourley/making-visual-regression-useful-acfae27e5031" rel="nofollow">Phillip Gourley: Making visual regression useful</a> - Why you should use BackstopJS.</li>
+<li><a href="https://idkshite.com/posts/compare-visual-changes" rel="nofollow">Poor man's visual regression testing</a> - Improved manual visual regression testing with the PerfectPixel chrome plugin.</li>
+<li><a href="https://theheadless.dev" rel="nofollow">theheadless.dev</a> - Blog with practical guides and runnable examples on Playwright and Puppeteer.</li>
+<li><a href="https://mikuu.medium.com/ui-visual-regression-testing-with-micoo-12c7a4a036b9" rel="nofollow">UI Visual Regression Testing with Micoo</a> - Introduction about how to do visual regression testing with Micoo service</li>
+<li><a href="https://medium.com/@dalenguyen/visual-regression-test-with-webdriverio-webdrivercss-d7675a1812b2" rel="nofollow">Visual Regression Test with WebdriverIO &amp; WebdriverCSS</a> - Tutorial using WebdriverIO and WebdriverCSS with Spec Reporter</li>
+<li><a href="https://jameskiefer.com/posts/visual-regression-testing-for-hugo-with-github-ci-and-backstopjs/" rel="nofollow">Visual regression testing for Hugo with Github-CI and BackstopJS</a> - How to automate regression testing for Hugo with BackstopJS</li>
+<li><a href="https://github.com/novemberfiveco/visual-regression-testing-jest-chromeless">Visual regression testing using Jest, Chromeless and AWS Lambda <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/novemberfiveco/visual-regression-testing-jest-chromeless"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/novemberfiveco/visual-regression-testing-jest-chromeless"></a> - Tutorial using Chromeless and jest-image-snapshot.</li>
+<li><a href="https://www.viswiz.io/help/tutorials/puppeteer" rel="nofollow">Visual Regression Testing with Puppeteer &amp; Jest</a> - Tutorial to setup visual testing with Puppeteer, Jest and VisWiz.io.</li>
 </ul>
-
-<h2 id="slideshows-talks-and-videos--a-z">Slideshows, talks and videos  (a-z↓)</h2>
-
-<ul>
-  <li>
-<a href="https://youtu.be/gE_19L0l2q0">CSS Regression Testing with Wraith</a> - Screencast: Basic introduction to wraith, a screenshot comparison tool.</li>
-  <li>
-<a href="https://www.youtube.com/watch?v=BQqzfHQkREo&amp;ab_channel=Fireship">Cypress in 100 Seconds</a> - Introduction video by Fireship.</li>
-  <li>
-<a href="https://youtu.be/vTyoQuC0To8">Look-alike - visual regression testing tool</a> - Demo what the Look-alike Chrome extension is, how it works and how and why it was build.</li>
-  <li>
-<a href="https://youtu.be/AqQ2bNPtF60">Screencast on CSS critic - a lightweight testing framework for CSS</a> - How to write your first CSS test with CSS critic, make it pass, break it, and make it pass again.</li>
-  <li>
-<a href="https://youtu.be/Zy8y_dGzZXI">Screenster Tutorial</a> - Tutorial on how to create visual automated tests with Screenster.</li>
-  <li>
-<a href="https://speakerdeck.com/nikhilverma/visual-regression-testing-from-a-tool-to-a-process">Visual Regression Testing - from a tool to a process</a> by Nikhil Verma - How the Mobile Web team in Badoo converted and integrated PhantomCSS into their workflow and connected it to their CI process.</li>
-  <li>
-<a href="https://youtu.be/Vp8vnXMjIfw">Visual Regression Testing with PhantomCSS</a> - Talk by Jon Bellah on how to use PhantomCSS during wordpress development.</li>
-  <li>
-<a href="https://youtu.be/CBBiJ6YlXLc">Visual Regression Testing with Shoov</a> - How to setup shoov and get your first test written.</li>
-  <li>
-<a href="https://youtu.be/l8lGj8Zh0k4">Visual Regression Testing: Sanity Checks With BackstopJS</a> - Screencast with code demo and best practices.</li>
-  <li>
-<a href="https://www.youtube.com/watch?v=9sarjgIHF2g">Scaling up your Screenshot Testing, without the Friction</a> - Mobile focussed talk from Droidcon/Fluttercon India. Explains the bottlenecks with scaling up screenshot testing and how to solve them.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="slideshows-talks-and-videos--a-z" class="anchor" aria-label="Permalink: Slideshows, talks and videos  (a-z↓)" href="#slideshows-talks-and-videos--a-z"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Slideshows, talks and videos  (a-z↓)</h2></div>
+<ul dir="auto">
+<li><a href="https://youtu.be/gE_19L0l2q0" rel="nofollow">CSS Regression Testing with Wraith</a> - Screencast: Basic introduction to wraith, a screenshot comparison tool.</li>
+<li><a href="https://www.youtube.com/watch?v=BQqzfHQkREo&amp;ab_channel=Fireship" rel="nofollow">Cypress in 100 Seconds</a> - Introduction video by Fireship.</li>
+<li><a href="https://youtu.be/vTyoQuC0To8" rel="nofollow">Look-alike - visual regression testing tool</a> - Demo what the Look-alike Chrome extension is, how it works and how and why it was build.</li>
+<li><a href="https://youtu.be/AqQ2bNPtF60" rel="nofollow">Screencast on CSS critic - a lightweight testing framework for CSS</a> - How to write your first CSS test with CSS critic, make it pass, break it, and make it pass again.</li>
+<li><a href="https://youtu.be/Zy8y_dGzZXI" rel="nofollow">Screenster Tutorial</a> - Tutorial on how to create visual automated tests with Screenster.</li>
+<li><a href="https://speakerdeck.com/nikhilverma/visual-regression-testing-from-a-tool-to-a-process" rel="nofollow">Visual Regression Testing - from a tool to a process</a> by Nikhil Verma - How the Mobile Web team in Badoo converted and integrated PhantomCSS into their workflow and connected it to their CI process.</li>
+<li><a href="https://youtu.be/Vp8vnXMjIfw" rel="nofollow">Visual Regression Testing with PhantomCSS</a> - Talk by Jon Bellah on how to use PhantomCSS during wordpress development.</li>
+<li><a href="https://youtu.be/CBBiJ6YlXLc" rel="nofollow">Visual Regression Testing with Shoov</a> - How to setup shoov and get your first test written.</li>
+<li><a href="https://youtu.be/l8lGj8Zh0k4" rel="nofollow">Visual Regression Testing: Sanity Checks With BackstopJS</a> - Screencast with code demo and best practices.</li>
+<li><a href="https://www.youtube.com/watch?v=9sarjgIHF2g" rel="nofollow">Scaling up your Screenshot Testing, without the Friction</a> - Mobile focussed talk from Droidcon/Fluttercon India. Explains the bottlenecks with scaling up screenshot testing and how to solve them.</li>
 </ul>
-
-<h2 id="deprecated--a-z">Deprecated  (a-z↓)</h2>
-
-<p>The following projects are no longer maintained actively but are still worth mentioning because of their user base.</p>
-
-<ul>
-  <li>
-<a href="https://github.com/casperjs/casperjs">CasperJS <img src="https://img.shields.io/github/stars/casperjs/casperjs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/casperjs/casperjs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Navigation scripting and testing utility for PhantomJS and SlimerJS. (archived 2018)</li>
-  <li>
-<a href="https://github.com/graphcool/chromeless">Chromeless <img src="https://img.shields.io/github/stars/graphcool/chromeless" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/graphcool/chromeless" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Chrome automation made simple. Runs locally or headless on AWS Lambda. (archived 2018)</li>
-  <li>
-<a href="https://github.com/dalekjs/dalek">DalekJS <img src="https://img.shields.io/github/stars/dalekjs/dalek" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dalekjs/dalek" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Automated cross browser testing with JavaScript. No longer maintained since 4 Jun 2017.</li>
-  <li>
-<a href="https://github.com/bslatkin/dpxdt">dpxdt <img src="https://img.shields.io/github/stars/bslatkin/dpxdt" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bslatkin/dpxdt" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - End-to-end testing with Python.</li>
-  <li>
-<a href="https://github.com/gemini-testing/gemini">Gemini <img src="https://img.shields.io/github/stars/gemini-testing/gemini" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/gemini-testing/gemini" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Feature rich framework with support for <a href="https://github.com/SeleniumHQ/selenium">Selenium <img src="https://img.shields.io/github/stars/SeleniumHQ/selenium" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> and  <a href="https://github.com/casperjs/casperjs">CasperJS <img src="https://img.shields.io/github/stars/casperjs/casperjs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/casperjs/casperjs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>. Gemini is deprecated, use hermione instead.</li>
-  <li>
-<a href="https://github.com/facebookarchive/huxley">Huxley <img src="https://img.shields.io/github/stars/facebookarchive/huxley" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/facebookarchive/huxley" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Python framework based on <a href="https://github.com/SeleniumHQ/selenium/tree/master/javascript/node/selenium-webdriver">Selenium Webdriver <img src="https://img.shields.io/github/stars/SeleniumHQ/selenium" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/joelgriffith/navalia">Navalia <img src="https://img.shields.io/github/stars/joelgriffith/navalia" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/joelgriffith/navalia" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Browser Automation based on headless Chrome and GraphQL. (archived 2018)</li>
-  <li>
-<a href="https://github.com/mmacartney10/ocularjs">OcularJS <img src="https://img.shields.io/github/stars/mmacartney10/ocularjs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mmacartney10/ocularjs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - uses <a href="https://github.com/ariya/phantomjs">PhantomJS <img src="https://img.shields.io/github/stars/ariya/phantomjs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ariya/phantomjs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/Huddle/PhantomCSS">PhantomCSS <img src="https://img.shields.io/github/stars/Huddle/PhantomCSS" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Huddle/PhantomCSS" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual/CSS regression testing with PhantomJS or SlimerJS. No longer maintained since 22 Dec 2017.</li>
-  <li>
-<a href="https://github.com/Huddle/PhantomFlow">PhantomFlow <img src="https://img.shields.io/github/stars/Huddle/PhantomFlow" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Huddle/PhantomFlow" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Experimental approach to UI testing, based on Decision Trees.</li>
-  <li>
-<a href="https://github.com/ariya/phantomjs">PhantomJS <img src="https://img.shields.io/github/stars/ariya/phantomjs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ariya/phantomjs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Scriptable Headless WebKit. No longer maintained since 2 June 2018.</li>
-  <li>
-<a href="https://github.com/sdesalas/trifleJS">trifleJS <img src="https://img.shields.io/github/stars/sdesalas/trifleJS" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sdesalas/trifleJS" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Headless automation for Internet Explorer. (last update 2016)</li>
-  <li>
-<a href="https://github.com/xebia/VisualReview">Visual Review <img src="https://img.shields.io/github/stars/xebia/VisualReview" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/xebia/VisualReview" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A human-friendly tool for testing and reviewing visual regressions.</li>
-  <li>
-<a href="https://github.com/webdriverio/webdrivercss">WebdriverCSS <img src="https://img.shields.io/github/stars/webdriverio/webdrivercss" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/webdriverio/webdrivercss" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - WebdriverCSS sits on top of <a href="https://github.com/webdriverio/webdriverio/">Webdriver.io <img src="https://img.shields.io/github/stars/webdriverio/webdriverio" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/webdriverio/webdriverio" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> and hooks into <a href="https://github.com/SeleniumHQ/selenium">Selenium <img src="https://img.shields.io/github/stars/SeleniumHQ/selenium" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="deprecated--a-z" class="anchor" aria-label="Permalink: Deprecated  (a-z↓)" href="#deprecated--a-z"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Deprecated  (a-z↓)</h2></div>
+<p dir="auto">The following projects are no longer maintained actively but are still worth mentioning because of their user base.</p>
+<ul dir="auto">
+<li><a href="https://github.com/casperjs/casperjs">CasperJS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/casperjs/casperjs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/casperjs/casperjs"></a> - Navigation scripting and testing utility for PhantomJS and SlimerJS. (archived 2018)</li>
+<li><a href="https://github.com/graphcool/chromeless">Chromeless <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/graphcool/chromeless"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/graphcool/chromeless"></a> - Chrome automation made simple. Runs locally or headless on AWS Lambda. (archived 2018)</li>
+<li><a href="https://github.com/dalekjs/dalek">DalekJS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dalekjs/dalek"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dalekjs/dalek"></a> - Automated cross browser testing with JavaScript. No longer maintained since 4 Jun 2017.</li>
+<li><a href="https://github.com/bslatkin/dpxdt">dpxdt <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bslatkin/dpxdt"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bslatkin/dpxdt"></a> - End-to-end testing with Python.</li>
+<li><a href="https://github.com/gemini-testing/gemini">Gemini <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/gemini-testing/gemini"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/gemini-testing/gemini"></a> - Feature rich framework with support for <a href="https://github.com/SeleniumHQ/selenium">Selenium <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/SeleniumHQ/selenium"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium"></a> and  <a href="https://github.com/casperjs/casperjs">CasperJS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/casperjs/casperjs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/casperjs/casperjs"></a>. Gemini is deprecated, use hermione instead.</li>
+<li><a href="https://github.com/facebookarchive/huxley">Huxley <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/facebookarchive/huxley"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/facebookarchive/huxley"></a> - Python framework based on <a href="https://github.com/SeleniumHQ/selenium/tree/master/javascript/node/selenium-webdriver">Selenium Webdriver <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/SeleniumHQ/selenium"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium"></a>.</li>
+<li><a href="https://github.com/joelgriffith/navalia">Navalia <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/joelgriffith/navalia"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/joelgriffith/navalia"></a> - Browser Automation based on headless Chrome and GraphQL. (archived 2018)</li>
+<li><a href="https://github.com/mmacartney10/ocularjs">OcularJS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mmacartney10/ocularjs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mmacartney10/ocularjs"></a> - uses <a href="https://github.com/ariya/phantomjs">PhantomJS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ariya/phantomjs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ariya/phantomjs"></a>.</li>
+<li><a href="https://github.com/Huddle/PhantomCSS">PhantomCSS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Huddle/PhantomCSS"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Huddle/PhantomCSS"></a> - Visual/CSS regression testing with PhantomJS or SlimerJS. No longer maintained since 22 Dec 2017.</li>
+<li><a href="https://github.com/Huddle/PhantomFlow">PhantomFlow <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Huddle/PhantomFlow"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Huddle/PhantomFlow"></a> - Experimental approach to UI testing, based on Decision Trees.</li>
+<li><a href="https://github.com/ariya/phantomjs">PhantomJS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ariya/phantomjs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ariya/phantomjs"></a> - Scriptable Headless WebKit. No longer maintained since 2 June 2018.</li>
+<li><a href="https://github.com/sdesalas/trifleJS">trifleJS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sdesalas/trifleJS"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sdesalas/trifleJS"></a> - Headless automation for Internet Explorer. (last update 2016)</li>
+<li><a href="https://github.com/xebia/VisualReview">Visual Review <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/xebia/VisualReview"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/xebia/VisualReview"></a> - A human-friendly tool for testing and reviewing visual regressions.</li>
+<li><a href="https://github.com/webdriverio/webdrivercss">WebdriverCSS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/webdriverio/webdrivercss"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/webdriverio/webdrivercss"></a> - WebdriverCSS sits on top of <a href="https://github.com/webdriverio/webdriverio/">Webdriver.io <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/webdriverio/webdriverio"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/webdriverio/webdriverio"></a> and hooks into <a href="https://github.com/SeleniumHQ/selenium">Selenium <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/SeleniumHQ/selenium"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/SeleniumHQ/selenium"></a>.</li>
 </ul>
-
-<h2 id="miscellaneous">Miscellaneous</h2>
-
-<h3 id="contributing">Contributing</h3>
-
-<p>See the <a href=".github/CONTRIBUTING.md">Contribution Guide</a> for details on how to contribute.</p>
-
-<h3 id="code-of-conduct">Code of Conduct</h3>
-
-<p>See the <a href=".github/CODE-OF-CONDUCT.md">Code of Conduct</a> for details. Basically it comes down to:</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="miscellaneous" class="anchor" aria-label="Permalink: Miscellaneous" href="#miscellaneous"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Miscellaneous</h2></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="contributing" class="anchor" aria-label="Permalink: Contributing" href="#contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Contributing</h3></div>
+<p dir="auto">See the <a href=".github/CONTRIBUTING.md">Contribution Guide</a> for details on how to contribute.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="code-of-conduct" class="anchor" aria-label="Permalink: Code of Conduct" href="#code-of-conduct"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Code of Conduct</h3></div>
+<p dir="auto">See the <a href=".github/CODE-OF-CONDUCT.md">Code of Conduct</a> for details. Basically it comes down to:</p>
 <blockquote>
-  <p>In the interest of fostering an open and welcoming environment, we as
+<p dir="auto">In the interest of fostering an open and welcoming environment, we as
 contributors and maintainers pledge to making participation in our project and
 our community a harassment-free experience for everyone, regardless of age, body
 size, disability, ethnicity, gender identity and expression, level of experience,
 nationality, personal appearance, race, religion, or sexual identity and orientation.</p>
 </blockquote>
-
-<h3 id="license">License</h3>
-
-<p><a href="http://creativecommons.org/licenses/by-sa/4.0/"><img src="http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg" alt="CC-BY-SA" loading="lazy" referrerpolicy="no-referrer"></a></p>
-
-<p>This work is licensed under a <a href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
-License holders are <a href="https://github.com/mojoaxel/awesome-regression-testing/graphs/contributors">all contributors <img src="https://img.shields.io/github/stars/mojoaxel/awesome-regression-testing" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mojoaxel/awesome-regression-testing" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</p>
-
-
-      
-    </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
-    <script>anchors.add();</script>
-  </body>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>License</h3></div>
+<p dir="auto"><a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/a999a9fb693adfb40d28e49712bfe55fecc819eff6c03d59d2689e6a722658a2/687474703a2f2f6d6972726f72732e6372656174697665636f6d6d6f6e732e6f72672f70726573736b69742f627574746f6e732f38387833312f7376672f62792d73612e737667" alt="CC-BY-SA" data-canonical-src="http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg" style="max-width: 100%;"></a></p>
+<p dir="auto">This work is licensed under a <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+License holders are <a href="https://github.com/mojoaxel/awesome-regression-testing/graphs/contributors">all contributors <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mojoaxel/awesome-regression-testing"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mojoaxel/awesome-regression-testing"></a>.</p>
+</article></div>
+</body>
 </html>

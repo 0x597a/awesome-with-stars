@@ -1,625 +1,406 @@
-<!DOCTYPE html>
-<html lang="en-US">
-  <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>denolib/awesome-deno</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
 
-<!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Awesome Deno | Awesome Lists with GitHub stars</title>
-<meta name="generator" content="Jekyll v3.10.0">
-<meta property="og:title" content="Awesome Deno">
-<meta property="og:locale" content="en_US">
-<link rel="canonical" href="https://awesome.imyz.dev/lists/denolib-awesome-deno.html">
-<meta property="og:url" content="https://awesome.imyz.dev/lists/denolib-awesome-deno.html">
-<meta property="og:site_name" content="Awesome Lists with GitHub stars">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Awesome Deno">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","headline":"Awesome Deno","url":"https://awesome.imyz.dev/lists/denolib-awesome-deno.html"}</script>
-<!-- End Jekyll SEO tag -->
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
-    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
-
-<!-- Setup Google Analytics -->
-
-
-
-<!-- You can set your favicon here -->
-<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
-
-<!-- end custom head snippets -->
-
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      
-      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
-      
-
-      <h1 id="awesome-deno-">Awesome Deno <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer"></a>
-</h1>
-
-<p><a href="https://deno.land"><img src="https://github.com/denolib/awesome-deno/raw/HEAD/deno-logo.png" align="right" width="100" loading="lazy" referrerpolicy="no-referrer"></a></p>
-
-<p>Deno is a simple, modern and secure runtime for JavaScript and TypeScript that uses V8 and is built in Rust.</p>
-
-<p>This list is a collection of the best Deno modules and resources.</p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li>
-<a href="#docs">Docs</a>
-    <ul>
-      <li><a href="#official-docs">Official Docs</a></li>
-      <li><a href="#external-docs">External Docs</a></li>
-    </ul>
-  </li>
-  <li>
-<a href="#modules">Modules</a>
-    <ul>
-      <li><a href="#automation">Automation</a></li>
-      <li><a href="#cli-utils">CLI utils</a></li>
-      <li><a href="#cloud-apis">Cloud APIs</a></li>
-      <li><a href="#database">Database</a></li>
-      <li><a href="#editor-framework">Editor framework</a></li>
-      <li><a href="#frontend-framework">Frontend framework</a></li>
-      <li><a href="#game-engine">Game engine</a></li>
-      <li><a href="#logging">Logging</a></li>
-      <li><a href="#mail">Mail</a></li>
-      <li><a href="#markdown">Markdown</a></li>
-      <li><a href="#static-site-generator">Static site generator</a></li>
-      <li><a href="#social-platform-apis">Social Platform APIs</a></li>
-      <li><a href="#template-engine">Template engine</a></li>
-      <li><a href="#testing">Testing</a></li>
-      <li><a href="#utils">Utils</a></li>
-      <li><a href="#web-framework">Web framework</a></li>
-      <li><a href="#web-utils">Web utils</a></li>
-      <li><a href="#webview">Webview</a></li>
-    </ul>
-  </li>
-  <li><a href="#registries">Registries</a></li>
-  <li><a href="#showcases">Showcases</a></li>
-  <li><a href="#tools">Tools</a></li>
-  <li><a href="#integrations">Integrations</a></li>
-  <li><a href="#articles">Articles</a></li>
-  <li><a href="#blogsnewsletters">Blogs/Newsletters</a></li>
-  <li><a href="#presentations">Presentations</a></li>
-  <li>
-<a href="#resources">Resources</a>
-    <ul>
-      <li><a href="#books">Books</a></li>
-    </ul>
-  </li>
-  <li>
-<a href="#resources-in-other-languages">Resources in Other Languages</a>
-    <ul>
-      <li><a href="#chinese">Chinese</a></li>
-      <li><a href="#hebrew">Hebrew</a></li>
-      <li><a href="#indonesian">Indonesian</a></li>
-      <li><a href="#italian">Italian</a></li>
-      <li><a href="#japanese">Japanese</a></li>
-      <li><a href="#russian">Russian</a></li>
-      <li><a href="#spanish">Spanish</a></li>
-      <li><a href="#darija">Darija (Arabe marocain)</a></li>
-      <li><a href="#kurdish-central">Kurdish (Central)</a></li>
-    </ul>
-  </li>
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto"><a id="awesome-deno-" class="anchor" aria-label="Permalink: Awesome Deno " href="#awesome-deno-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Awesome Deno <a href="https://awesome.re" rel="nofollow"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/eb41c9cad317de8c90f68a4283b8030bac94ad6fbb94709fb45d041da349025b/68747470733a2f2f617765736f6d652e72652f62616467652e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge.svg" style="max-width: 100%;"></a></h1></div>
+<p dir="auto"><a href="https://deno.land" rel="nofollow"><img loading="lazy" referrerpolicy="no-referrer" src="https://github.com/denolib/awesome-deno/raw/HEAD/deno-logo.png" align="right" width="100" style="max-width: 100%;"></a></p>
+<p dir="auto">Deno is a simple, modern and secure runtime for JavaScript and TypeScript that uses V8 and is built in Rust.</p>
+<p dir="auto">This list is a collection of the best Deno modules and resources.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Contents</h2></div>
+<ul dir="auto">
+<li><a href="#docs">Docs</a>
+<ul dir="auto">
+<li><a href="#official-docs">Official Docs</a></li>
+<li><a href="#external-docs">External Docs</a></li>
 </ul>
-
-<h2 id="docs">Docs</h2>
-
-<h3 id="official-docs">Official Docs</h3>
-
-<ul>
-  <li><a href="https://docs.deno.com/api">Deno API Reference</a></li>
-  <li><a href="https://docs.deno.com">Deno Manual</a></li>
-  <li><a href="https://jsr.io/@std">Deno Standard Library</a></li>
-  <li><a href="https://deno.com">Official Site</a></li>
-</ul>
-
-<h3 id="external-docs">External Docs</h3>
-
-<ul>
-  <li><a href="https://denolib.github.io/v8-docs/">V8 Docs for Deno</a></li>
-</ul>
-
-<h2 id="modules">Modules</h2>
-
-<h3 id="automation">Automation</h3>
-<ul>
-  <li>
-<a href="https://github.com/zuke-build/zuke">zuke <img src="https://img.shields.io/github/stars/zuke-build/zuke" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/zuke-build/zuke" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Code-first, strongly-typed build automation system where builds are defined as TypeScript classes.</li>
-</ul>
-
-<h3 id="cli-utils">CLI utils</h3>
-<ul>
-  <li>
-<a href="https://github.com/cacjs/cac">cac <img src="https://img.shields.io/github/stars/cacjs/cac" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cacjs/cac" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Simple yet powerful framework for building command-line apps.</li>
-  <li>
-<a href="https://github.com/ameerthehacker/deno-cli-spinners">cli-spinner <img src="https://img.shields.io/github/stars/ameerthehacker/deno-cli-spinners" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ameerthehacker/deno-cli-spinners" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Show spinners in the terminal while running long tasks.</li>
-  <li>
-<a href="https://github.com/c4spar/cliffy">cliffy <img src="https://img.shields.io/github/stars/c4spar/cliffy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/c4spar/cliffy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - The complete solution for building interactive command-line tools.</li>
-  <li>
-<a href="https://github.com/jersou/clinfer">clinfer <img src="https://img.shields.io/github/stars/jersou/clinfer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jersou/clinfer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Automatically generate CLIs from JS objects, classes or ES modules.</li>
-  <li>
-<a href="https://github.com/AhmedOsman101/commit-sage-cli">commit-sage-cli <img src="https://img.shields.io/github/stars/AhmedOsman101/commit-sage-cli" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/AhmedOsman101/commit-sage-cli" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Generates Conventional Commit messages with AI based on Git repository changes.</li>
-  <li>
-<a href="https://github.com/yargs/yargs">yargs <img src="https://img.shields.io/github/stars/yargs/yargs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/yargs/yargs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - The modern, pirate-themed successor to optimist.</li>
-</ul>
-
-<h3 id="cloud-apis">Cloud APIs</h3>
-<ul>
-  <li>
-<a href="https://aws-api.danopia.deno.net/">aws-api</a> - From-scratch Typescript AWS API client built for Deno.</li>
-  <li>
-<a href="https://github.com/sieblyio/binance">binance <img src="https://img.shields.io/github/stars/sieblyio/binance" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sieblyio/binance" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Typed Binance REST API and WebSocket client with request signing, reconnects and resubscription, usable via <code class="language-plaintext highlighter-rouge">npm:binance</code>.</li>
-  <li>
-<a href="https://github.com/bompus/sigflint">sigflint <img src="https://img.shields.io/github/stars/bompus/sigflint" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bompus/sigflint" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - AWS Signature Version 4 and SigV4a request signing with no dependencies, for use with <code class="language-plaintext highlighter-rouge">fetch</code>.</li>
-</ul>
-
-<h3 id="database">Database</h3>
-<ul>
-  <li>
-<a href="https://jsr.io/@iuioiua/redis">@iuioiua/redis</a> - Fast, lightweight Redis client built upon the Web Streams API.</li>
-  <li>
-<a href="https://github.com/denodrivers/mongo">deno_mongo <img src="https://img.shields.io/github/stars/denodrivers/mongo" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/denodrivers/mongo" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - MongoDB database driver.</li>
-  <li>
-<a href="https://github.com/zisam-glitch/kvdock">kvdock <img src="https://img.shields.io/github/stars/zisam-glitch/kvdock" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/zisam-glitch/kvdock" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Zero-dependency key-value and multi-tier caching engine with native Deno KV support and single-flight stampede protection.</li>
-  <li>
-<a href="https://github.com/josh-hemphill/maxminddb-wasm">maxminddb <img src="https://img.shields.io/github/stars/josh-hemphill/maxminddb-wasm" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/josh-hemphill/maxminddb-wasm" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A library that enables the usage of MaxmindDB geoIP database files</li>
-  <li>
-<a href="https://github.com/lmxrd/deno-nessie">nessie <img src="https://img.shields.io/github/stars/lmxrd/deno-nessie" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/lmxrd/deno-nessie" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Create, migrate and rollback migrations for PostgreSQL, MySQL and SQLite.</li>
-  <li>
-<a href="https://github.com/denodrivers/postgres">postgres <img src="https://img.shields.io/github/stars/denodrivers/postgres" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/denodrivers/postgres" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Driver for PostgreSQL database.</li>
-  <li>
-<a href="https://github.com/denodrivers/redis">redis <img src="https://img.shields.io/github/stars/denodrivers/redis" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/denodrivers/redis" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - An experimental implementation of redis client for deno.</li>
-</ul>
-
-<h3 id="editor-framework">Editor framework</h3>
-
-<ul>
-  <li>
-<a href="https://github.com/vim-denops/denops.vim">Denops <img src="https://img.shields.io/github/stars/vim-denops/denops.vim" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/vim-denops/denops.vim" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - 🐜 An ecosystem to write Vim/Neovim plugins with Deno.</li>
-</ul>
-
-<h3 id="frontend-framework">Frontend framework</h3>
-<ul>
-  <li>
-<a href="https://github.com/freshframework/fresh">fresh <img src="https://img.shields.io/github/stars/freshframework/fresh" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/freshframework/fresh" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - The next-gen web framework.</li>
-</ul>
-
-<h3 id="game-engine">Game engine</h3>
-<ul>
-  <li>
-<a href="https://github.com/load1n9/caviar">caviar <img src="https://img.shields.io/github/stars/load1n9/caviar" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/load1n9/caviar" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - ⚡ Blazing fast, modern, Game Engine powered by WebGPU for Deno and the browser</li>
-  <li>
-<a href="https://github.com/littledivy/deno_sdl2">sdl2 <img src="https://img.shields.io/github/stars/littledivy/deno_sdl2" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/littledivy/deno_sdl2" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - SDL2 module for Deno</li>
-</ul>
-
-<h3 id="image">Image</h3>
-<ul>
-  <li>
-<a href="https://github.com/imagescript/ImageScript">ImageScript <img src="https://img.shields.io/github/stars/imagescript/ImageScript" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/imagescript/ImageScript" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Image processing in pure TypeScript, from PNG to AVIF and JPEG XL.</li>
-</ul>
-
-<h3 id="logging">Logging</h3>
-<ul>
-  <li>
-<a href="https://github.com/dahlia/logtape">LogTape <img src="https://img.shields.io/github/stars/dahlia/logtape" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dahlia/logtape" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Simple logging library with zero dependencies for Deno/Node.js/Bun/browsers.</li>
-</ul>
-
-<h3 id="mail">Mail</h3>
-<ul>
-  <li>
-<a href="https://github.com/domaincanary/dmarc-rua">dmarc-rua <img src="https://img.shields.io/github/stars/domaincanary/dmarc-rua" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/domaincanary/dmarc-rua" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Parse DMARC aggregate reports from XML, gzip, zip and report emails.</li>
-</ul>
-
-<h3 id="markdown">Markdown</h3>
-<ul>
-  <li>
-<a href="https://github.com/tuures/LiteMarkup">LiteMarkup <img src="https://img.shields.io/github/stars/tuures/LiteMarkup" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tuures/LiteMarkup" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - AST-first parser. Under 3 KB gzipped, zero dependencies.</li>
-</ul>
-
-<h3 id="static-site-generator">Static site generator</h3>
-<ul>
-  <li>
-<a href="https://github.com/lumeland/lume">lume <img src="https://img.shields.io/github/stars/lumeland/lume" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/lumeland/lume" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A static site generator similar to Jekyll or Eleventy with support for multiple file formats.</li>
-  <li>
-<a href="https://github.com/glastor-core/zerho">zerho <img src="https://img.shields.io/github/stars/glastor-core/zerho" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/glastor-core/zerho" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - High-performance documentation engine for Deno 2 and Edge runtimes with interactive playground, OpenAPI explorer, and native llms.txt support.</li>
-</ul>
-
-<h3 id="social-platform-apis">Social Platform APIs</h3>
-<ul>
-  <li>
-<a href="https://github.com/uriva/alice-and-bot">Alice&amp;Bot <img src="https://img.shields.io/github/stars/uriva/alice-and-bot" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/uriva/alice-and-bot" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open-source, end-to-end encrypted messaging platform and SDK (<code class="language-plaintext highlighter-rouge">@alice-and-bot/core</code>) for humans and AI agents with keypair identities, group chats, webhooks, embeddable UI, and an MCP server.</li>
-  <li>
-<a href="https://github.com/sxnnyside-project/circe">Circe <img src="https://img.shields.io/github/stars/sxnnyside-project/circe" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sxnnyside-project/circe" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Inversion-of-control framework for discord.js bots with file-system routing, guards and Gateway or HTTP transport.</li>
-  <li>
-<a href="https://github.com/discordeno/discordeno">discordeno <img src="https://img.shields.io/github/stars/discordeno/discordeno" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/discordeno/discordeno" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Discord API library for Deno</li>
-  <li>
-<a href="https://github.com/grammyjs/grammY">grammY <img src="https://img.shields.io/github/stars/grammyjs/grammY" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/grammyjs/grammY" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Telegram Bot API framework for Deno.</li>
-  <li>
-<a href="https://github.com/MTKruto/MTKruto">MTKruto <img src="https://img.shields.io/github/stars/MTKruto/MTKruto" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/MTKruto/MTKruto" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Deno-first, cross-runtime client library for Telegram’s MTProto API.</li>
-</ul>
-
-<h3 id="template-engine">Template engine</h3>
-<ul>
-  <li>
-<a href="https://github.com/bgub/eta">eta <img src="https://img.shields.io/github/stars/bgub/eta" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bgub/eta" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Fast, lightweight, and configurable embedded template engine.</li>
-</ul>
-
-<h3 id="testing">Testing</h3>
-<ul>
-  <li>
-<a href="https://github.com/keploy/keploy">keploy <img src="https://img.shields.io/github/stars/keploy/keploy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/keploy/keploy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Record real traffic to generate integration tests and mock Postgres, Redis, and fetch calls.</li>
-  <li>
-<a href="https://github.com/izelnakri/qunitx">qunitx <img src="https://img.shields.io/github/stars/izelnakri/qunitx" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/izelnakri/qunitx" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Zero dependency, fully customizable, mature, universal test API that can run interchangably in node.js, Deno &amp; browser, using default runtime test runners.</li>
-  <li>
-<a href="https://github.com/cmorten/superdeno">superdeno <img src="https://img.shields.io/github/stars/cmorten/superdeno" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/cmorten/superdeno" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Super-agent driven library for testing Deno HTTP servers.</li>
-  <li>
-<a href="https://github.com/jupegarnica/tepi">tepi <img src="https://img.shields.io/github/stars/jupegarnica/tepi" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jupegarnica/tepi" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A .http Test Runner</li>
-  <li>
-<a href="https://github.com/jaenyf/time-provider">time-provider <img src="https://img.shields.io/github/stars/jaenyf/time-provider" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jaenyf/time-provider" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Injectable clock and timers with deterministic test runtimes, published on JSR.</li>
-  <li>
-<a href="https://github.com/unexpectedjs/unexpected">unexpected <img src="https://img.shields.io/github/stars/unexpectedjs/unexpected" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/unexpectedjs/unexpected" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Extensible BDD assertion toolkit.</li>
-</ul>
-
-<h3 id="utils">Utils</h3>
-<ul>
-  <li>
-<a href="https://github.com/neuledge/computed-types">computed_types <img src="https://img.shields.io/github/stars/neuledge/computed-types" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/neuledge/computed-types" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Joi like validators for Typescript and Deno.</li>
-  <li>
-<a href="https://github.com/Hexagon/croner">croner <img src="https://img.shields.io/github/stars/Hexagon/croner" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Hexagon/croner" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Cron library with advanced scheduling features, well-documented API, and zero dependencies.</li>
-  <li>
-<a href="https://github.com/martsinlabs/csv-pipe">csv-pipe <img src="https://img.shields.io/github/stars/martsinlabs/csv-pipe" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/martsinlabs/csv-pipe" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Typed, zero-dependency CSV parser and encoder for every runtime.</li>
-  <li>
-<a href="https://github.com/hviana/deno_kv_fs">deno_kv_fs <img src="https://img.shields.io/github/stars/hviana/deno_kv_fs" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hviana/deno_kv_fs" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> Deno KV file system, compatible with Deno deploy. Makes use of Web Streams API.</li>
-  <li>
-<a href="https://github.com/retraigo/duration.js">durationjs <img src="https://img.shields.io/github/stars/retraigo/duration.js" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/retraigo/duration.js" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Get formatted time duration from a timestamp or a human-readable string.</li>
-  <li>
-<a href="https://github.com/materwelonDhruv/envapt">envapt <img src="https://img.shields.io/github/stars/materwelonDhruv/envapt" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/materwelonDhruv/envapt" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Read environment variables as typed values with built-in converters, Standard Schema validation, and zero dependencies.</li>
-  <li>
-<a href="https://github.com/tillsanders/esm-itter">esm-itter <img src="https://img.shields.io/github/stars/tillsanders/esm-itter" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tillsanders/esm-itter" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> – A strongly typed fork of the popular EventEmitter3 with a focus on EcmaScript module syntax, TypeScript and modern tooling.</li>
-  <li>
-<a href="https://github.com/garronej/evt">evt <img src="https://img.shields.io/github/stars/garronej/evt" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/garronej/evt" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Type safe replacement for EventEmitter.</li>
-  <li>
-<a href="https://github.com/icebob/fastest-validator">fastest-validator <img src="https://img.shields.io/github/stars/icebob/fastest-validator" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/icebob/fastest-validator" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Schema validator for all javascript platforms</li>
-  <li>
-<a href="https://github.com/retraigo/fortuna">fortuna <img src="https://img.shields.io/github/stars/retraigo/fortuna" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/retraigo/fortuna" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Weighted gacha system.</li>
-  <li>
-<a href="https://github.com/Masyaka/injecute">injecute <img src="https://img.shields.io/github/stars/Masyaka/injecute" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Masyaka/injecute" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Type-safe dependency injection container with explicit wiring and no decorators.</li>
-  <li>
-<a href="https://github.com/carmenaresearch/json-schema-for-llms">json-schema-for-llms <img src="https://img.shields.io/github/stars/carmenaresearch/json-schema-for-llms" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/carmenaresearch/json-schema-for-llms" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Turn a JSON document too large for an LLM context window into a short JSON Schema with counts, ranges and example records.</li>
-  <li>
-<a href="https://github.com/OliverBrotchie/optionals">optionals <img src="https://img.shields.io/github/stars/OliverBrotchie/optionals" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/OliverBrotchie/optionals" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Rust-like error handling and options with exhaustive pattern matching.</li>
-  <li>
-<a href="https://github.com/xorgram/pls">PLS <img src="https://img.shields.io/github/stars/xorgram/pls" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/xorgram/pls" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Use 2 lines to persist localStorage in any database, including, but not limited to, MongoDB, PostgreSQL and Redis.</li>
-  <li>
-<a href="https://github.com/denorg/qrcode">qrcode <img src="https://img.shields.io/github/stars/denorg/qrcode" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/denorg/qrcode" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - QR code image generator for Deno.</li>
-  <li>
-<a href="https://github.com/a-synchronous/rubico">rubico <img src="https://img.shields.io/github/stars/a-synchronous/rubico" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/a-synchronous/rubico" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - 🏞 [a]synchronous function composition; it just works.</li>
-  <li>
-<a href="https://github.com/deno-web3/solc">solc <img src="https://img.shields.io/github/stars/deno-web3/solc" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/deno-web3/solc" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - 💎 Solidity bindings for Deno.</li>
-  <li>
-<a href="https://github.com/switcherapi/switcher-client-deno">switcher4deno <img src="https://img.shields.io/github/stars/switcherapi/switcher-client-deno" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/switcherapi/switcher-client-deno" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Feature Flag Deno SDK client for Switcher-API.</li>
-  <li>
-<a href="https://github.com/bokuweb/wu-diff-js">wu-diff-js <img src="https://img.shields.io/github/stars/bokuweb/wu-diff-js" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bokuweb/wu-diff-js" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A diff library to compute differences between two slices using wu(the O(NP)) algorithm.</li>
-</ul>
-
-<h3 id="validation">Validation</h3>
-
-<ul>
-  <li>
-<a href="https://github.com/necoz-oss/is-kit">is-kit <img src="https://img.shields.io/github/stars/necoz-oss/is-kit" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/necoz-oss/is-kit" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Build small, composable type guards with natural TypeScript narrowing and zero dependencies.</li>
-  <li>
-<a href="https://github.com/colinhacks/zod">zod <img src="https://img.shields.io/github/stars/colinhacks/zod" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/colinhacks/zod" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - TypeScript-first schema validation with static type inference.</li>
-</ul>
-
-<h3 id="web-framework">Web framework</h3>
-<ul>
-  <li>
-<a href="https://github.com/alosaur/alosaur">alosaur <img src="https://img.shields.io/github/stars/alosaur/alosaur" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/alosaur/alosaur" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Alosaur - Deno web framework with many ES Decorators.</li>
-  <li>
-<a href="https://github.com/Savory/Danet">danet <img src="https://img.shields.io/github/stars/Savory/Danet" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Savory/Danet" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A Savory web framework for Deno heavily inspired by <a href="https://nestjs.com">Nest.js</a>.</li>
-  <li>
-<a href="https://github.com/drashland/drash">drash <img src="https://img.shields.io/github/stars/drashland/drash" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/drashland/drash" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A REST microframework for Deno’s HTTP server with zero dependencies.</li>
-  <li>
-<a href="https://github.com/hviana/faster">faster <img src="https://img.shields.io/github/stars/hviana/faster" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hviana/faster" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A fast and optimized middleware server with a set of useful middlwares.</li>
-  <li>
-<a href="https://github.com/hviana/faster_react">faster_react <img src="https://img.shields.io/github/stars/hviana/faster_react" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hviana/faster_react" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Full Stack web framework with React + Faster. Fully compatible with Deno Deploy.</li>
-  <li>
-<a href="https://github.com/honojs/hono">hono <img src="https://img.shields.io/github/stars/honojs/hono" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/honojs/hono" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Ultrafast web framework for Cloudflare Workers, Deno, and Bun. Fast, but not only fast.</li>
-  <li>
-<a href="https://github.com/middleapi/orpc">orpc <img src="https://img.shields.io/github/stars/middleapi/orpc" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/middleapi/orpc" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - End-to-end typesafe APIs with RPC and OpenAPI support, without code generation.</li>
-</ul>
-
-<h3 id="web-utils">Web utils</h3>
-<ul>
-  <li>
-<a href="https://github.com/deno-libs/forwarded">forwarded <img src="https://img.shields.io/github/stars/deno-libs/forwarded" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/deno-libs/forwarded" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Deno port of <code class="language-plaintext highlighter-rouge">forwarded</code> library.</li>
-  <li>
-<a href="https://github.com/deno-libs/gql">gql <img src="https://img.shields.io/github/stars/deno-libs/gql" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/deno-libs/gql" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Universal GraphQL HTTP middleware.</li>
-  <li>
-<a href="https://github.com/deno-libs/graphql_tag">graphql-tag <img src="https://img.shields.io/github/stars/deno-libs/graphql_tag" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/deno-libs/graphql_tag" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - GraphQL schema AST from template literal.</li>
-  <li>
-<a href="https://github.com/thegruber/linkpeek">linkpeek <img src="https://img.shields.io/github/stars/thegruber/linkpeek" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/thegruber/linkpeek" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Extract Open Graph, Twitter Card and JSON-LD link-preview metadata from a URL.</li>
-  <li>
-<a href="https://github.com/deno-libs/rpc">rpc <img src="https://img.shields.io/github/stars/deno-libs/rpc" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/deno-libs/rpc" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - JSONRPC server implementation for Deno.</li>
-</ul>
-
-<h3 id="webview">Webview</h3>
-<ul>
-  <li>
-<a href="https://github.com/webview/webview_deno">webview <img src="https://img.shields.io/github/stars/webview/webview_deno" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/webview/webview_deno" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Deno bindings for webview, a tiny library for creating web-based desktop GUIs.</li>
-</ul>
-
-<h2 id="registries">Registries</h2>
-
-<ul>
-  <li>
-<a href="https://deno.land/x/">deno.land/x/</a> - The official 3rd party module registry.</li>
-</ul>
-
-<h2 id="showcases">Showcases</h2>
-
-<ul>
-  <li>
-<a href="https://github.com/chobbledotcom/tickets">Chobble Tickets <img src="https://img.shields.io/github/stars/chobbledotcom/tickets" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/chobbledotcom/tickets" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open source ticket sales system with encrypted attendee data and Stripe, Square, or SumUp payments.</li>
-  <li>
-<a href="https://github.com/Prolifode/deno_rest">Deno Rest <img src="https://img.shields.io/github/stars/Prolifode/deno_rest" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Prolifode/deno_rest" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A Boilerplate for deno RESTful apis.</li>
-  <li>
-<a href="https://github.com/ryo-ma/github-profile-trophy">GitHub Profile Trophy <img src="https://img.shields.io/github/stars/ryo-ma/github-profile-trophy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ryo-ma/github-profile-trophy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - 🏆 Add dynamically generated GitHub Trophy on your readme</li>
-  <li>
-<a href="https://github.com/alexindigo/globnotes">globnotes <img src="https://img.shields.io/github/stars/alexindigo/globnotes" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/alexindigo/globnotes" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Self-hosted Markdown note-taking app for Obsidian vaults and nested folders, with full-text search and sandboxed plugins.</li>
-  <li>
-<a href="https://github.com/glastor-core/medusa">Medusa Edge API Gateway <img src="https://img.shields.io/github/stars/glastor-core/medusa" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/glastor-core/medusa" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Resilient Edge API Gateway and caching proxy on Deno Deploy with circuit breaker, single-flight deduplication, and Deno KV.</li>
-  <li>
-<a href="https://github.com/shopsavvy/deno-deploy-shopsavvy">ShopSavvy Deno Deploy <img src="https://img.shields.io/github/stars/shopsavvy/deno-deploy-shopsavvy" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/shopsavvy/deno-deploy-shopsavvy" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Deno Deploy router with Hono for product search, real-time pricing, and price history.</li>
-  <li>
-<a href="https://deno.com/showcase">The Official Showcase</a> - The official showcase of Deno.</li>
-</ul>
-
-<h2 id="tools">Tools</h2>
-
-<ul>
-  <li>
-<a href="https://github.com/bare-devcontainer/templates/tree/main/src/deno">bare-devcontainer/templates <img src="https://img.shields.io/github/stars/bare-devcontainer/templates" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bare-devcontainer/templates" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Security-focused Deno dev container for JS/TS with hardened defaults and cached modules. The base image is available at <a href="https://github.com/bare-devcontainer/images/tree/main/src/deno">bare-devcontainer/images <img src="https://img.shields.io/github/stars/bare-devcontainer/images" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bare-devcontainer/images" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/ekaragodin/clone">clone <img src="https://img.shields.io/github/stars/ekaragodin/clone" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ekaragodin/clone" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A simple utility for the convenient clone.</li>
-  <li>
-<a href="https://github.com/siddiksawani/CompatLab">CompatLab <img src="https://img.shields.io/github/stars/siddiksawani/CompatLab" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/siddiksawani/CompatLab" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Check npm package loading across pinned Deno, Node.js and Bun versions with shareable reports.</li>
-  <li>
-<a href="https://github.com/copilotzhq/copilotz">copilotz <img src="https://img.shields.io/github/stars/copilotzhq/copilotz" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/copilotzhq/copilotz" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - TypeScript runtime for apps used by people, the app’s own agents and AI assistants over MCP, with one set of Actions, access rules and audit record for every caller.</li>
-  <li>
-<a href="https://github.com/garronej/denoify">denoify <img src="https://img.shields.io/github/stars/garronej/denoify" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/garronej/denoify" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - For NPM module authors that would like to support Deno but do not want to write and maintain a port.</li>
-  <li>
-<a href="https://github.com/joakimunge/denoliver">denoliver <img src="https://img.shields.io/github/stars/joakimunge/denoliver" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/joakimunge/denoliver" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A simple, dependency free file server with live reload.</li>
-  <li>
-<a href="https://github.com/siokas/denomander">denomander <img src="https://img.shields.io/github/stars/siokas/denomander" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/siokas/denomander" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Deno command-line interfaces inspired from commander.js.</li>
-  <li>
-<a href="https://github.com/egoist-labs/denopkg.com">denopkg <img src="https://img.shields.io/github/stars/egoist-labs/denopkg.com" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/egoist-labs/denopkg.com" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - An easier way to use code from GitHub in your Deno project.</li>
-  <li>
-<a href="https://github.com/denoland/deno_docker">deno_docker <img src="https://img.shields.io/github/stars/denoland/deno_docker" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/denoland/deno_docker" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Latest dockerfiles and images for Deno - alpine, centos, debian, ubuntu.</li>
-  <li>
-<a href="https://github.com/denoland/dnt">dnt <img src="https://img.shields.io/github/stars/denoland/dnt" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/denoland/dnt" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Deno to npm package build tool.</li>
-  <li>dvm
-    <ul>
-      <li>
-<a href="https://github.com/asdf-community/asdf-deno">asdf-community/asdf-deno <img src="https://img.shields.io/github/stars/asdf-community/asdf-deno" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/asdf-community/asdf-deno" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Deno plugin for <a href="https://asdf-vm.com/">asdf</a>
 </li>
-      <li>
-<a href="https://github.com/justjavac/dvm">justjavac/dvm <img src="https://img.shields.io/github/stars/justjavac/dvm" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/justjavac/dvm" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Deno Version Manager: manage multiple active Deno versions.</li>
-      <li>
-<a href="https://github.com/ghosind/dvm">ghosind/dvm <img src="https://img.shields.io/github/stars/ghosind/dvm" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ghosind/dvm" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A lightweight Deno Version Manager for Linux/MacOS.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://github.com/bevry/make-deno-edition">make-deno-edition <img src="https://img.shields.io/github/stars/bevry/make-deno-edition" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bevry/make-deno-edition" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Automatically makes package.json projects (such as npm packages and node.js modules) compatible with Deno.</li>
-  <li>
-<a href="https://github.com/glastor-core/nemesis">nemesis <img src="https://img.shields.io/github/stars/glastor-core/nemesis" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/glastor-core/nemesis" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Automated DevSecOps auditing, repository hygiene, auto-fix, and compliance CLI built with Deno 2.</li>
-  <li>
-<a href="https://github.com/Hexagon/pup">pup <img src="https://img.shields.io/github/stars/Hexagon/pup" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Hexagon/pup" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Advanced process manager for Deno. With autorestart, fs watch, cron start, process telemetry, ipc, clustering, load balancer and more.</li>
-  <li>
-<a href="https://github.com/jersou/studio-pack-generator">studio-pack-generator <img src="https://img.shields.io/github/stars/jersou/studio-pack-generator" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jersou/studio-pack-generator" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Convert a folder or a RSS URL to Studio pack for Lunii device</li>
-  <li>
-<a href="https://github.com/denoland/vscode_deno">vscode-deno <img src="https://img.shields.io/github/stars/denoland/vscode_deno" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/denoland/vscode_deno" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - VS Code extension that provides Deno support using the <code class="language-plaintext highlighter-rouge">TypeScript Deno language service plugin</code>.</li>
+<li><a href="#modules">Modules</a>
+<ul dir="auto">
+<li><a href="#automation">Automation</a></li>
+<li><a href="#cli-utils">CLI utils</a></li>
+<li><a href="#cloud-apis">Cloud APIs</a></li>
+<li><a href="#database">Database</a></li>
+<li><a href="#editor-framework">Editor framework</a></li>
+<li><a href="#frontend-framework">Frontend framework</a></li>
+<li><a href="#game-engine">Game engine</a></li>
+<li><a href="#logging">Logging</a></li>
+<li><a href="#mail">Mail</a></li>
+<li><a href="#markdown">Markdown</a></li>
+<li><a href="#static-site-generator">Static site generator</a></li>
+<li><a href="#social-platform-apis">Social Platform APIs</a></li>
+<li><a href="#template-engine">Template engine</a></li>
+<li><a href="#testing">Testing</a></li>
+<li><a href="#utils">Utils</a></li>
+<li><a href="#web-framework">Web framework</a></li>
+<li><a href="#web-utils">Web utils</a></li>
+<li><a href="#webview">Webview</a></li>
 </ul>
-
-<h2 id="integrations">Integrations</h2>
-
-<ul>
-  <li>
-<a href="https://docs.netlify.com/build/edge-functions/overview/">Netlify Edge Functions</a> - Edge Functions connect the Netlify platform and workflow.</li>
-  <li>
-<a href="https://www.prisma.io/docs/guides/integrations/deno">Prisma Postgres</a> - Managed Postgres database you can provision from a Deno Deploy project, with a free plan.</li>
-  <li>
-<a href="https://docs.slack.dev/tools/deno-slack-sdk/guides/creating-custom-functions/">Slack Custom Functions</a> - Build custom Run On Slack functions using Deno.</li>
-  <li>
-<a href="https://www.smallweb.run/">Smallweb</a> - A personal cloud contained in a single directory. You can customize the server behavior using Deno.</li>
-  <li>
-<a href="https://supabase.com/docs/guides/functions">Supabase Edge Functions</a> - Edge Functions are server-side TypeScript functions, distributed globally at the edge.</li>
-  <li>
-<a href="https://docs.astro.build/en/guides/deploy/deno/">Astro</a> - Deploy a server-side rendered Astro site to Deno Deploy.</li>
+</li>
+<li><a href="#registries">Registries</a></li>
+<li><a href="#showcases">Showcases</a></li>
+<li><a href="#tools">Tools</a></li>
+<li><a href="#integrations">Integrations</a></li>
+<li><a href="#articles">Articles</a></li>
+<li><a href="#blogsnewsletters">Blogs/Newsletters</a></li>
+<li><a href="#presentations">Presentations</a></li>
+<li><a href="#resources">Resources</a>
+<ul dir="auto">
+<li><a href="#books">Books</a></li>
 </ul>
-
-<h2 id="blogsnewsletters">Blogs/Newsletters</h2>
-<ul>
-  <li>
-<a href="https://deno.com/blog">Deno Blog</a> - The official blog of the Deno Company.</li>
-  <li>
-<a href="https://deno.news">Deno News</a> - A newsletter of Deno articles, news and cool projects.</li>
+</li>
+<li><a href="#resources-in-other-languages">Resources in Other Languages</a>
+<ul dir="auto">
+<li><a href="#chinese">Chinese</a></li>
+<li><a href="#hebrew">Hebrew</a></li>
+<li><a href="#indonesian">Indonesian</a></li>
+<li><a href="#italian">Italian</a></li>
+<li><a href="#japanese">Japanese</a></li>
+<li><a href="#russian">Russian</a></li>
+<li><a href="#spanish">Spanish</a></li>
+<li><a href="#darija">Darija (Arabe marocain)</a></li>
+<li><a href="#kurdish-central">Kurdish (Central)</a></li>
 </ul>
-
-<h2 id="articles">Articles</h2>
-
-<ul>
-  <li><a href="https://medium.com/@kitsonk/develop-with-deno-and-visual-studio-code-225ce7c5b1ba">Develop with Deno and Visual Studio Code</a></li>
-  <li><a href="https://43081j.com/2019/01/first-look-at-deno">First thoughts on Deno, the JavaScript/TypeScript run-time</a></li>
-  <li><a href="https://dev.to/wuz/getting-started-with-deno-e1m">Getting started with Deno</a></li>
-  <li><a href="https://dev.to/bnevilleoneill/what-s-deno-and-how-is-it-different-from-node-js-366g">What’s Deno, and how is it different from Node.js?</a></li>
-  <li><a href="https://dev.to/kryz/write-a-small-api-using-deno-1cl0">Write a small API using Deno</a></li>
-  <li><a href="https://medium.com/google-cloud/deno-on-cloud-run-89ae64d1664d">Deno on Cloud Run</a></li>
-  <li><a href="https://aralroca.com/blog/learn-deno-chat-app">Learn Deno: Chat app</a></li>
-  <li><a href="https://dev.to/aralroca/from-node-to-deno-5gpn">From Node to Deno</a></li>
-  <li><a href="https://dev.to/jeferson_sb/create-a-simple-note-taking-app-with-deno-3k7g">Create a simple Note-taking app with Deno</a></li>
-  <li><a href="https://codeforgeek.com/building-api-server-using-deno-and-mysql/">Building API’s using Deno, Oak and MYSQL</a></li>
-  <li><a href="https://medium.com/javascript-in-plain-english/creating-your-first-news-cli-app-using-deno-e1470398c627">Create your first News CLI app using Deno</a></li>
-  <li><a href="https://semaphoreci.com/blog/continuous-integration-with-deno">Continuous Integration with Deno</a></li>
-  <li><a href="https://stefanbuck.com/blog/hidden-superpower-deno-xeval">The Hidden Superpower of Deno: xeval</a></li>
-  <li><a href="https://sabe.io/tutorials/getting-started-with-deno">Getting Started with Deno</a></li>
-  <li><a href="https://sabe.io/tutorials/how-to-deploy-deno-app-docker">How to deploy a Deno app using Docker</a></li>
+</li>
 </ul>
-
-<h2 id="presentations">Presentations</h2>
-
-<ul>
-  <li>
-<a href="https://www.youtube.com/watch?v=M3BM9TB-8yA">10 Things I Regret About Node.js - Ryan Dahl - JSConf EU 2018</a>
-    <ul>
-      <li><a href="https://tinyclouds.org/jsconf2018.pdf">Slides</a></li>
-    </ul>
-  </li>
-  <li><a href="https://www.youtube.com/watch?v=FlTG0UXRAkE">JSDC 2018#A01 - Deno, A New Server-Side Runtime By Ryan Dahl</a></li>
-  <li>
-<a href="https://www.youtube.com/watch?v=z6JRlx5NC9E">Ryan Dahl. Deno, a new way to JavaScript. JS Fest 2019 Spring</a>
-    <ul>
-      <li><a href="https://www.slideshare.net/JSFestUA/js-fest-2019-ryan-dahl-deno-a-new-way-to-javascript">Slides</a></li>
-    </ul>
-  </li>
-  <li><a href="https://www.youtube.com/watch?v=Aib1OZLy0_c">Rafał Pocztarski — From Node.js to Deno - JavaScript/TypeScript runtime built with V8 and Rust [EN]</a></li>
-  <li>
-    <table>
-      <tbody>
-        <tr>
-          <td>[Ryan Dahl: A secure runtime for JavaScript and TypeScript</td>
-          <td>js.la April 2019](https://www.youtube.com/watch?v=RAmqgbv247s)</td>
-        </tr>
-      </tbody>
-    </table>
-    <ul>
-      <li><a href="https://docs.google.com/presentation/d/1CSQVTeH5tFzE4AZVXIpx9Xwew5YS-gxJZ03eRFtNeIc/edit">Slides</a></li>
-    </ul>
-  </li>
-  <li>
-<a href="https://www.youtube.com/watch?v=HjdJzNoT_qg">Ryan Dahl: Deno, a new way to JavaScript - HolyJS 2019 Piter</a>
-    <ul>
-      <li><a href="https://docs.google.com/presentation/d/1BjvZx5S8noVfFINptH4jfKfqh9jB9nXlFC0I3oIDtg4/edit">Slides</a></li>
-    </ul>
-  </li>
-  <li><a href="https://www.youtube.com/watch?v=aI5A9zvYSjk">Rafał Pocztarski - What is Deno? A new runtime for modern JavaScript and TypeScript backends for 2020s - Deno Warsaw</a></li>
-  <li><a href="https://www.youtube.com/watch?v=LAtjnKLbPpw">Michał Sabiniarz - How to contribute to Deno? - Deno Warsaw</a></li>
-  <li>
-<a href="https://www.youtube.com/watch?v=qt7fbmypAFk">Bartek Iwańczuk - Deno internals, how modern runtime is built - Deno Warsaw</a>
-    <ul>
-      <li><a href="https://docs.google.com/presentation/d/1LYNGpyjx9PemL-P__7hVC8mSqkX-jL8VQLMhCRehy00/edit?usp=sharing">Slides</a></li>
-    </ul>
-  </li>
-  <li><a href="https://www.youtube.com/watch?v=1gIiZfSbEAE">Ryan Dahl &amp; Kitson Kelly: Deno is a New Way to JavaScript - TSConf 2019</a></li>
-  <li><a href="https://www.youtube.com/watch?v=puXyo1jGQys">Bert Belder - Deno - dotJS 2019</a></li>
-  <li><a href="https://www.youtube.com/watch?v=2eRyZpX4qvI">Kitson P. Kelly - Deno, and The Future of JavaScript Runtimes - CityJS Conf 2020</a></li>
-  <li>
-<a href="https://www.youtube.com/watch?v=N0BRE-0n2cU">Matías Insaurralde - Deno: an experimental approach on V8 interoperability [EN subtitles] - NodeConf Argentina 2019</a>
-    <ul>
-      <li><a href="https://speakerdeck.com/matiasinsaurralde/deno-an-experimental-approach-on-v8-interoperability">Slides</a></li>
-    </ul>
-  </li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="docs" class="anchor" aria-label="Permalink: Docs" href="#docs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Docs</h2></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="official-docs" class="anchor" aria-label="Permalink: Official Docs" href="#official-docs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Official Docs</h3></div>
+<ul dir="auto">
+<li><a href="https://docs.deno.com/api" rel="nofollow">Deno API Reference</a></li>
+<li><a href="https://docs.deno.com" rel="nofollow">Deno Manual</a></li>
+<li><a href="https://jsr.io/@std" rel="nofollow">Deno Standard Library</a></li>
+<li><a href="https://deno.com" rel="nofollow">Official Site</a></li>
 </ul>
-
-<h2 id="resources">Resources</h2>
-
-<h3 id="books">Books</h3>
-<ul>
-  <li><a href="https://bpbonline.com/products/modern-web-development-with-deno">Modern Web Development with Deno</a></li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="external-docs" class="anchor" aria-label="Permalink: External Docs" href="#external-docs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>External Docs</h3></div>
+<ul dir="auto">
+<li><a href="https://denolib.github.io/v8-docs/" rel="nofollow">V8 Docs for Deno</a></li>
 </ul>
-
-<h2 id="resources-in-other-languages">Resources in Other Languages</h2>
-
-<h3 id="chinese">Chinese</h3>
-
-<ul>
-  <li><a href="https://juejin.im/post/5b14a390e51d4506c1300bbc">Deno 并不是下一代 Node.js</a></li>
-  <li><a href="https://juejin.im/post/5b1245b3f265da6e4c6cf249">玩 Deno 遇到问题的解决方案</a></li>
-  <li><a href="https://segmentfault.com/a/1190000015151287">让我们一起来学习别人学不动的 Deno</a></li>
-  <li><a href="https://zhuanlan.zhihu.com/p/37637923">Design Mistakes in Node zh-CN</a></li>
-  <li><a href="https://mp.weixin.qq.com/s/7XAiYw18c8YZc-fXk0-wrw">Node之父ry：Node中的设计错误</a></li>
-  <li><a href="https://www.bilibili.com/video/av52038617">Node之父 - Deno，一个新的JS运行时</a></li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="modules" class="anchor" aria-label="Permalink: Modules" href="#modules"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Modules</h2></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="automation" class="anchor" aria-label="Permalink: Automation" href="#automation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Automation</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/zuke-build/zuke">zuke <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/zuke-build/zuke"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/zuke-build/zuke"></a> - Code-first, strongly-typed build automation system where builds are defined as TypeScript classes.</li>
 </ul>
-
-<h3 id="hebrew">Hebrew</h3>
-
-<ul>
-  <li><a href="https://www.youtube.com/watch?v=9tJ_LkI6_qw">Deno intro in Hebrew (slides in English)</a></li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="cli-utils" class="anchor" aria-label="Permalink: CLI utils" href="#cli-utils"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>CLI utils</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/cacjs/cac">cac <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cacjs/cac"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cacjs/cac"></a> - Simple yet powerful framework for building command-line apps.</li>
+<li><a href="https://github.com/ameerthehacker/deno-cli-spinners">cli-spinner <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ameerthehacker/deno-cli-spinners"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ameerthehacker/deno-cli-spinners"></a> - Show spinners in the terminal while running long tasks.</li>
+<li><a href="https://github.com/c4spar/cliffy">cliffy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/c4spar/cliffy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/c4spar/cliffy"></a> - The complete solution for building interactive command-line tools.</li>
+<li><a href="https://github.com/jersou/clinfer">clinfer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jersou/clinfer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jersou/clinfer"></a> - Automatically generate CLIs from JS objects, classes or ES modules.</li>
+<li><a href="https://github.com/AhmedOsman101/commit-sage-cli">commit-sage-cli <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/AhmedOsman101/commit-sage-cli"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/AhmedOsman101/commit-sage-cli"></a> - Generates Conventional Commit messages with AI based on Git repository changes.</li>
+<li><a href="https://github.com/yargs/yargs">yargs <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/yargs/yargs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/yargs/yargs"></a> - The modern, pirate-themed successor to optimist.</li>
 </ul>
-
-<h3 id="indonesian">Indonesian</h3>
-
-<ul>
-  <li><a href="https://medium.com/@redhajuanda/berkenalan-dengan-dengan-deno-c48cdf3aa31e">Berkenalan dengan Deno</a></li>
-  <li><a href="https://youtu.be/V_kpUTJSd9c">Perkenalan Deno dan Instalasi</a></li>
-  <li><a href="https://t.me/deno_id">Deno Land Indonesia Telegram group</a></li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="cloud-apis" class="anchor" aria-label="Permalink: Cloud APIs" href="#cloud-apis"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Cloud APIs</h3></div>
+<ul dir="auto">
+<li><a href="https://aws-api.danopia.deno.net/" rel="nofollow">aws-api</a> - From-scratch Typescript AWS API client built for Deno.</li>
+<li><a href="https://github.com/sieblyio/binance">binance <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sieblyio/binance"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sieblyio/binance"></a> - Typed Binance REST API and WebSocket client with request signing, reconnects and resubscription, usable via <code>npm:binance</code>.</li>
+<li><a href="https://github.com/bompus/sigflint">sigflint <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bompus/sigflint"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bompus/sigflint"></a> - AWS Signature Version 4 and SigV4a request signing with no dependencies, for use with <code>fetch</code>.</li>
 </ul>
-
-<h3 id="italian">Italian</h3>
-
-<ul>
-  <li><a href="https://www.slideshare.net/FrancescoSciuti/deno-lanagramma-di-node">Deno - L’anagramma di Node</a></li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="database" class="anchor" aria-label="Permalink: Database" href="#database"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Database</h3></div>
+<ul dir="auto">
+<li><a href="https://jsr.io/@iuioiua/redis" rel="nofollow">@iuioiua/redis</a> - Fast, lightweight Redis client built upon the Web Streams API.</li>
+<li><a href="https://github.com/denodrivers/mongo">deno_mongo <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/denodrivers/mongo"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/denodrivers/mongo"></a> - MongoDB database driver.</li>
+<li><a href="https://github.com/zisam-glitch/kvdock">kvdock <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/zisam-glitch/kvdock"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/zisam-glitch/kvdock"></a> - Zero-dependency key-value and multi-tier caching engine with native Deno KV support and single-flight stampede protection.</li>
+<li><a href="https://github.com/josh-hemphill/maxminddb-wasm">maxminddb <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/josh-hemphill/maxminddb-wasm"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/josh-hemphill/maxminddb-wasm"></a> - A library that enables the usage of MaxmindDB geoIP database files</li>
+<li><a href="https://github.com/lmxrd/deno-nessie">nessie <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/lmxrd/deno-nessie"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/lmxrd/deno-nessie"></a> - Create, migrate and rollback migrations for PostgreSQL, MySQL and SQLite.</li>
+<li><a href="https://github.com/denodrivers/postgres">postgres <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/denodrivers/postgres"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/denodrivers/postgres"></a> - Driver for PostgreSQL database.</li>
+<li><a href="https://github.com/denodrivers/redis">redis <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/denodrivers/redis"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/denodrivers/redis"></a> - An experimental implementation of redis client for deno.</li>
 </ul>
-
-<h3 id="japanese">Japanese</h3>
-
-<ul>
-  <li><a href="https://yosuke-furukawa.hatenablog.com/entry/2018/06/07/080335">Node.js における設計ミス By Ryan Dahl</a></li>
-  <li><a href="https://gist.github.com/mizchi/31e5628751330b624a0e8ada9e739b1e">mizchi/deno_code_reading.md</a></li>
-  <li><a href="https://speakerdeck.com/masashi/deno">Design Mistakes in Node &amp; Deno #kng5 / deno</a></li>
-  <li><a href="https://blog.leko.jp/post/code-reading-of-deno-boot-process/">Dive into Deno：プロセス起動からTypeScriptが実行されるまで</a></li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="editor-framework" class="anchor" aria-label="Permalink: Editor framework" href="#editor-framework"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Editor framework</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/vim-denops/denops.vim">Denops <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/vim-denops/denops.vim"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/vim-denops/denops.vim"></a> - 🐜 An ecosystem to write Vim/Neovim plugins with Deno.</li>
 </ul>
-
-<h3 id="russian">Russian</h3>
-
-<ul>
-  <li><a href="https://t.me/denoland_ru">Telegram channel</a></li>
-  <li><a href="https://t.me/denoland">Telegram chat</a></li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="frontend-framework" class="anchor" aria-label="Permalink: Frontend framework" href="#frontend-framework"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Frontend framework</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/freshframework/fresh">fresh <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/freshframework/fresh"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/freshframework/fresh"></a> - The next-gen web framework.</li>
 </ul>
-
-<h3 id="spanish">Spanish</h3>
-
-<ul>
-  <li><a href="https://medium.com/javascript-espa%C3%B1ol/hola-deno-f31f9f6f2c84">Hola Deno! . 🦕</a></li>
-  <li><a href="https://medium.com/@mpampols/as%C3%AD-puedes-crear-tu-primera-api-rest-con-deno-a9094ee5c0b2">Así puedes crear tu primera API REST con Deno</a></li>
-  <li><a href="https://medium.com/@manurua/primeros-pasos-con-deno-el-nuevo-nodejs-desarrollado-con-rust-y-typescript-b9ac14f7d0c7">Primeros pasos con Deno 🦕 El sucesor de NodeJS desarrollado con Rust y TypeScript</a></li>
-  <li><a href="https://dev.to/buttercubz/first-look-with-deno-spanish-30dh">Primer vistazo con deno</a></li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="game-engine" class="anchor" aria-label="Permalink: Game engine" href="#game-engine"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Game engine</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/load1n9/caviar">caviar <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/load1n9/caviar"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/load1n9/caviar"></a> - ⚡ Blazing fast, modern, Game Engine powered by WebGPU for Deno and the browser</li>
+<li><a href="https://github.com/littledivy/deno_sdl2">sdl2 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/littledivy/deno_sdl2"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/littledivy/deno_sdl2"></a> - SDL2 module for Deno</li>
 </ul>
-
-<h3 id="darija">Darija</h3>
-
-<ul>
-  <li>
-    <table>
-      <tbody>
-        <tr>
-          <td>[A first look at Deno</td>
-          <td>BlaBlaConf 2021 🇲🇦](https://www.youtube.com/watch?v=Y_etUvzAa4s)</td>
-        </tr>
-      </tbody>
-    </table>
-  </li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="image" class="anchor" aria-label="Permalink: Image" href="#image"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Image</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/imagescript/ImageScript">ImageScript <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/imagescript/ImageScript"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/imagescript/ImageScript"></a> - Image processing in pure TypeScript, from PNG to AVIF and JPEG XL.</li>
 </ul>
-
-<h3 id="kurdish-central">Kurdish (Central)</h3>
-
-<ul>
-  <li><a href="https://devs.krd/about-deno">A short introduction to Deno</a></li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="logging" class="anchor" aria-label="Permalink: Logging" href="#logging"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Logging</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/dahlia/logtape">LogTape <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dahlia/logtape"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dahlia/logtape"></a> - Simple logging library with zero dependencies for Deno/Node.js/Bun/browsers.</li>
 </ul>
-
-
-      
-    </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
-    <script>anchors.add();</script>
-  </body>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="mail" class="anchor" aria-label="Permalink: Mail" href="#mail"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Mail</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/domaincanary/dmarc-rua">dmarc-rua <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/domaincanary/dmarc-rua"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/domaincanary/dmarc-rua"></a> - Parse DMARC aggregate reports from XML, gzip, zip and report emails.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="markdown" class="anchor" aria-label="Permalink: Markdown" href="#markdown"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Markdown</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/tuures/LiteMarkup">LiteMarkup <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tuures/LiteMarkup"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tuures/LiteMarkup"></a> - AST-first parser. Under 3 KB gzipped, zero dependencies.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="static-site-generator" class="anchor" aria-label="Permalink: Static site generator" href="#static-site-generator"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Static site generator</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/lumeland/lume">lume <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/lumeland/lume"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/lumeland/lume"></a> - A static site generator similar to Jekyll or Eleventy with support for multiple file formats.</li>
+<li><a href="https://github.com/glastor-core/zerho">zerho <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/glastor-core/zerho"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/glastor-core/zerho"></a> - High-performance documentation engine for Deno 2 and Edge runtimes with interactive playground, OpenAPI explorer, and native llms.txt support.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="social-platform-apis" class="anchor" aria-label="Permalink: Social Platform APIs" href="#social-platform-apis"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Social Platform APIs</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/uriva/alice-and-bot">Alice&amp;Bot <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/uriva/alice-and-bot"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/uriva/alice-and-bot"></a> - Open-source, end-to-end encrypted messaging platform and SDK (<code>@alice-and-bot/core</code>) for humans and AI agents with keypair identities, group chats, webhooks, embeddable UI, and an MCP server.</li>
+<li><a href="https://github.com/sxnnyside-project/circe">Circe <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sxnnyside-project/circe"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sxnnyside-project/circe"></a> - Inversion-of-control framework for discord.js bots with file-system routing, guards and Gateway or HTTP transport.</li>
+<li><a href="https://github.com/discordeno/discordeno">discordeno <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/discordeno/discordeno"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/discordeno/discordeno"></a> - Discord API library for Deno</li>
+<li><a href="https://github.com/grammyjs/grammY">grammY <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/grammyjs/grammY"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/grammyjs/grammY"></a> - Telegram Bot API framework for Deno.</li>
+<li><a href="https://github.com/MTKruto/MTKruto">MTKruto <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/MTKruto/MTKruto"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MTKruto/MTKruto"></a> - Deno-first, cross-runtime client library for Telegram's MTProto API.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="template-engine" class="anchor" aria-label="Permalink: Template engine" href="#template-engine"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Template engine</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/bgub/eta">eta <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bgub/eta"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bgub/eta"></a> - Fast, lightweight, and configurable embedded template engine.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="testing" class="anchor" aria-label="Permalink: Testing" href="#testing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Testing</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/keploy/keploy">keploy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/keploy/keploy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/keploy/keploy"></a> - Record real traffic to generate integration tests and mock Postgres, Redis, and fetch calls.</li>
+<li><a href="https://github.com/izelnakri/qunitx">qunitx <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/izelnakri/qunitx"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/izelnakri/qunitx"></a> - Zero dependency, fully customizable, mature, universal test API that can run interchangably in node.js, Deno &amp; browser, using default runtime test runners.</li>
+<li><a href="https://github.com/cmorten/superdeno">superdeno <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cmorten/superdeno"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cmorten/superdeno"></a> - Super-agent driven library for testing Deno HTTP servers.</li>
+<li><a href="https://github.com/jupegarnica/tepi">tepi <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jupegarnica/tepi"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jupegarnica/tepi"></a> - A .http Test Runner</li>
+<li><a href="https://github.com/jaenyf/time-provider">time-provider <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jaenyf/time-provider"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jaenyf/time-provider"></a> - Injectable clock and timers with deterministic test runtimes, published on JSR.</li>
+<li><a href="https://github.com/unexpectedjs/unexpected">unexpected <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/unexpectedjs/unexpected"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/unexpectedjs/unexpected"></a> - Extensible BDD assertion toolkit.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="utils" class="anchor" aria-label="Permalink: Utils" href="#utils"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Utils</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/neuledge/computed-types">computed_types <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/neuledge/computed-types"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/neuledge/computed-types"></a> - Joi like validators for Typescript and Deno.</li>
+<li><a href="https://github.com/Hexagon/croner">croner <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Hexagon/croner"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Hexagon/croner"></a> - Cron library with advanced scheduling features, well-documented API, and zero dependencies.</li>
+<li><a href="https://github.com/martsinlabs/csv-pipe">csv-pipe <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/martsinlabs/csv-pipe"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/martsinlabs/csv-pipe"></a> - Typed, zero-dependency CSV parser and encoder for every runtime.</li>
+<li><a href="https://github.com/hviana/deno_kv_fs">deno_kv_fs <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hviana/deno_kv_fs"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hviana/deno_kv_fs"></a> Deno KV file system, compatible with Deno deploy. Makes use of Web Streams API.</li>
+<li><a href="https://github.com/retraigo/duration.js">durationjs <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/retraigo/duration.js"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/retraigo/duration.js"></a> - Get formatted time duration from a timestamp or a human-readable string.</li>
+<li><a href="https://github.com/materwelonDhruv/envapt">envapt <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/materwelonDhruv/envapt"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/materwelonDhruv/envapt"></a> - Read environment variables as typed values with built-in converters, Standard Schema validation, and zero dependencies.</li>
+<li><a href="https://github.com/tillsanders/esm-itter">esm-itter <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tillsanders/esm-itter"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tillsanders/esm-itter"></a> – A strongly typed fork of the popular EventEmitter3 with a focus on EcmaScript module syntax, TypeScript and modern tooling.</li>
+<li><a href="https://github.com/garronej/evt">evt <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/garronej/evt"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/garronej/evt"></a> - Type safe replacement for EventEmitter.</li>
+<li><a href="https://github.com/icebob/fastest-validator">fastest-validator <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/icebob/fastest-validator"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/icebob/fastest-validator"></a> - Schema validator for all javascript platforms</li>
+<li><a href="https://github.com/retraigo/fortuna">fortuna <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/retraigo/fortuna"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/retraigo/fortuna"></a> - Weighted gacha system.</li>
+<li><a href="https://github.com/Masyaka/injecute">injecute <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Masyaka/injecute"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Masyaka/injecute"></a> - Type-safe dependency injection container with explicit wiring and no decorators.</li>
+<li><a href="https://github.com/carmenaresearch/json-schema-for-llms">json-schema-for-llms <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/carmenaresearch/json-schema-for-llms"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/carmenaresearch/json-schema-for-llms"></a> - Turn a JSON document too large for an LLM context window into a short JSON Schema with counts, ranges and example records.</li>
+<li><a href="https://github.com/OliverBrotchie/optionals">optionals <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/OliverBrotchie/optionals"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/OliverBrotchie/optionals"></a> - Rust-like error handling and options with exhaustive pattern matching.</li>
+<li><a href="https://github.com/xorgram/pls">PLS <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/xorgram/pls"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/xorgram/pls"></a> - Use 2 lines to persist localStorage in any database, including, but not limited to, MongoDB, PostgreSQL and Redis.</li>
+<li><a href="https://github.com/denorg/qrcode">qrcode <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/denorg/qrcode"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/denorg/qrcode"></a> - QR code image generator for Deno.</li>
+<li><a href="https://github.com/a-synchronous/rubico">rubico <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/a-synchronous/rubico"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/a-synchronous/rubico"></a> - 🏞 [a]synchronous function composition; it just works.</li>
+<li><a href="https://github.com/deno-web3/solc">solc <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/deno-web3/solc"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/deno-web3/solc"></a> - 💎 Solidity bindings for Deno.</li>
+<li><a href="https://github.com/switcherapi/switcher-client-deno">switcher4deno <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/switcherapi/switcher-client-deno"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/switcherapi/switcher-client-deno"></a> - Feature Flag Deno SDK client for Switcher-API.</li>
+<li><a href="https://github.com/bokuweb/wu-diff-js">wu-diff-js <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bokuweb/wu-diff-js"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bokuweb/wu-diff-js"></a> - A diff library to compute differences between two slices using wu(the O(NP)) algorithm.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="validation" class="anchor" aria-label="Permalink: Validation" href="#validation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Validation</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/necoz-oss/is-kit">is-kit <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/necoz-oss/is-kit"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/necoz-oss/is-kit"></a> - Build small, composable type guards with natural TypeScript narrowing and zero dependencies.</li>
+<li><a href="https://github.com/colinhacks/zod">zod <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/colinhacks/zod"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/colinhacks/zod"></a> - TypeScript-first schema validation with static type inference.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="web-framework" class="anchor" aria-label="Permalink: Web framework" href="#web-framework"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Web framework</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/alosaur/alosaur">alosaur <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/alosaur/alosaur"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/alosaur/alosaur"></a> - Alosaur - Deno web framework with many ES Decorators.</li>
+<li><a href="https://github.com/Savory/Danet">danet <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Savory/Danet"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Savory/Danet"></a> - A Savory web framework for Deno heavily inspired by <a href="https://nestjs.com" rel="nofollow">Nest.js</a>.</li>
+<li><a href="https://github.com/drashland/drash">drash <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/drashland/drash"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/drashland/drash"></a> - A REST microframework for Deno's HTTP server with zero dependencies.</li>
+<li><a href="https://github.com/hviana/faster">faster <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hviana/faster"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hviana/faster"></a> - A fast and optimized middleware server with a set of useful middlwares.</li>
+<li><a href="https://github.com/hviana/faster_react">faster_react <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/hviana/faster_react"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/hviana/faster_react"></a> - Full Stack web framework with React + Faster. Fully compatible with Deno Deploy.</li>
+<li><a href="https://github.com/honojs/hono">hono <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/honojs/hono"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/honojs/hono"></a> - Ultrafast web framework for Cloudflare Workers, Deno, and Bun. Fast, but not only fast.</li>
+<li><a href="https://github.com/middleapi/orpc">orpc <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/middleapi/orpc"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/middleapi/orpc"></a> - End-to-end typesafe APIs with RPC and OpenAPI support, without code generation.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="web-utils" class="anchor" aria-label="Permalink: Web utils" href="#web-utils"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Web utils</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/deno-libs/forwarded">forwarded <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/deno-libs/forwarded"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/deno-libs/forwarded"></a> - Deno port of <code>forwarded</code> library.</li>
+<li><a href="https://github.com/deno-libs/gql">gql <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/deno-libs/gql"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/deno-libs/gql"></a> - Universal GraphQL HTTP middleware.</li>
+<li><a href="https://github.com/deno-libs/graphql_tag">graphql-tag <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/deno-libs/graphql_tag"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/deno-libs/graphql_tag"></a> - GraphQL schema AST from template literal.</li>
+<li><a href="https://github.com/thegruber/linkpeek">linkpeek <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/thegruber/linkpeek"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/thegruber/linkpeek"></a> - Extract Open Graph, Twitter Card and JSON-LD link-preview metadata from a URL.</li>
+<li><a href="https://github.com/deno-libs/rpc">rpc <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/deno-libs/rpc"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/deno-libs/rpc"></a> - JSONRPC server implementation for Deno.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="webview" class="anchor" aria-label="Permalink: Webview" href="#webview"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Webview</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/webview/webview_deno">webview <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/webview/webview_deno"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/webview/webview_deno"></a> - Deno bindings for webview, a tiny library for creating web-based desktop GUIs.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="registries" class="anchor" aria-label="Permalink: Registries" href="#registries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Registries</h2></div>
+<ul dir="auto">
+<li><a href="https://deno.land/x/" rel="nofollow">deno.land/x/</a> - The official 3rd party module registry.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="showcases" class="anchor" aria-label="Permalink: Showcases" href="#showcases"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Showcases</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/chobbledotcom/tickets">Chobble Tickets <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/chobbledotcom/tickets"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/chobbledotcom/tickets"></a> - Open source ticket sales system with encrypted attendee data and Stripe, Square, or SumUp payments.</li>
+<li><a href="https://github.com/Prolifode/deno_rest">Deno Rest <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Prolifode/deno_rest"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Prolifode/deno_rest"></a> - A Boilerplate for deno RESTful apis.</li>
+<li><a href="https://github.com/ryo-ma/github-profile-trophy">GitHub Profile Trophy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ryo-ma/github-profile-trophy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ryo-ma/github-profile-trophy"></a> - 🏆 Add dynamically generated GitHub Trophy on your readme</li>
+<li><a href="https://github.com/alexindigo/globnotes">globnotes <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/alexindigo/globnotes"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/alexindigo/globnotes"></a> - Self-hosted Markdown note-taking app for Obsidian vaults and nested folders, with full-text search and sandboxed plugins.</li>
+<li><a href="https://github.com/glastor-core/medusa">Medusa Edge API Gateway <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/glastor-core/medusa"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/glastor-core/medusa"></a> - Resilient Edge API Gateway and caching proxy on Deno Deploy with circuit breaker, single-flight deduplication, and Deno KV.</li>
+<li><a href="https://github.com/shopsavvy/deno-deploy-shopsavvy">ShopSavvy Deno Deploy <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/shopsavvy/deno-deploy-shopsavvy"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/shopsavvy/deno-deploy-shopsavvy"></a> - Deno Deploy router with Hono for product search, real-time pricing, and price history.</li>
+<li><a href="https://deno.com/showcase" rel="nofollow">The Official Showcase</a> - The official showcase of Deno.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="tools" class="anchor" aria-label="Permalink: Tools" href="#tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Tools</h2></div>
+<ul dir="auto">
+<li><a href="https://github.com/bare-devcontainer/templates/tree/main/src/deno">bare-devcontainer/templates <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bare-devcontainer/templates"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bare-devcontainer/templates"></a> - Security-focused Deno dev container for JS/TS with hardened defaults and cached modules. The base image is available at <a href="https://github.com/bare-devcontainer/images/tree/main/src/deno">bare-devcontainer/images <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bare-devcontainer/images"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bare-devcontainer/images"></a>.</li>
+<li><a href="https://github.com/ekaragodin/clone">clone <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ekaragodin/clone"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ekaragodin/clone"></a> - A simple utility for the convenient clone.</li>
+<li><a href="https://github.com/siddiksawani/CompatLab">CompatLab <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/siddiksawani/CompatLab"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/siddiksawani/CompatLab"></a> - Check npm package loading across pinned Deno, Node.js and Bun versions with shareable reports.</li>
+<li><a href="https://github.com/copilotzhq/copilotz">copilotz <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/copilotzhq/copilotz"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/copilotzhq/copilotz"></a> - TypeScript runtime for apps used by people, the app's own agents and AI assistants over MCP, with one set of Actions, access rules and audit record for every caller.</li>
+<li><a href="https://github.com/garronej/denoify">denoify <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/garronej/denoify"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/garronej/denoify"></a> - For NPM module authors that would like to support Deno but do not want to write and maintain a port.</li>
+<li><a href="https://github.com/joakimunge/denoliver">denoliver <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/joakimunge/denoliver"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/joakimunge/denoliver"></a> - A simple, dependency free file server with live reload.</li>
+<li><a href="https://github.com/siokas/denomander">denomander <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/siokas/denomander"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/siokas/denomander"></a> - Deno command-line interfaces inspired from commander.js.</li>
+<li><a href="https://github.com/egoist-labs/denopkg.com">denopkg <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/egoist-labs/denopkg.com"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/egoist-labs/denopkg.com"></a> - An easier way to use code from GitHub in your Deno project.</li>
+<li><a href="https://github.com/denoland/deno_docker">deno_docker <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/denoland/deno_docker"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/denoland/deno_docker"></a> - Latest dockerfiles and images for Deno - alpine, centos, debian, ubuntu.</li>
+<li><a href="https://github.com/denoland/dnt">dnt <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/denoland/dnt"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/denoland/dnt"></a> - Deno to npm package build tool.</li>
+<li>dvm
+<ul dir="auto">
+<li><a href="https://github.com/asdf-community/asdf-deno">asdf-community/asdf-deno <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/asdf-community/asdf-deno"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/asdf-community/asdf-deno"></a> - Deno plugin for <a href="https://asdf-vm.com/" rel="nofollow">asdf</a></li>
+<li><a href="https://github.com/justjavac/dvm">justjavac/dvm <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/justjavac/dvm"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/justjavac/dvm"></a> - Deno Version Manager: manage multiple active Deno versions.</li>
+<li><a href="https://github.com/ghosind/dvm">ghosind/dvm <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ghosind/dvm"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ghosind/dvm"></a> - A lightweight Deno Version Manager for Linux/MacOS.</li>
+</ul>
+</li>
+<li><a href="https://github.com/bevry/make-deno-edition">make-deno-edition <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bevry/make-deno-edition"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bevry/make-deno-edition"></a> - Automatically makes package.json projects (such as npm packages and node.js modules) compatible with Deno.</li>
+<li><a href="https://github.com/glastor-core/nemesis">nemesis <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/glastor-core/nemesis"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/glastor-core/nemesis"></a> - Automated DevSecOps auditing, repository hygiene, auto-fix, and compliance CLI built with Deno 2.</li>
+<li><a href="https://github.com/Hexagon/pup">pup <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Hexagon/pup"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Hexagon/pup"></a> - Advanced process manager for Deno. With autorestart, fs watch, cron start, process telemetry, ipc, clustering, load balancer and more.</li>
+<li><a href="https://github.com/jersou/studio-pack-generator">studio-pack-generator <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jersou/studio-pack-generator"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jersou/studio-pack-generator"></a> - Convert a folder or a RSS URL to Studio pack for Lunii device</li>
+<li><a href="https://github.com/denoland/vscode_deno">vscode-deno <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/denoland/vscode_deno"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/denoland/vscode_deno"></a> - VS Code extension that provides Deno support using the <code>TypeScript Deno language service plugin</code>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="integrations" class="anchor" aria-label="Permalink: Integrations" href="#integrations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Integrations</h2></div>
+<ul dir="auto">
+<li><a href="https://docs.netlify.com/build/edge-functions/overview/" rel="nofollow">Netlify Edge Functions</a> - Edge Functions connect the Netlify platform and workflow.</li>
+<li><a href="https://www.prisma.io/docs/guides/integrations/deno" rel="nofollow">Prisma Postgres</a> - Managed Postgres database you can provision from a Deno Deploy project, with a free plan.</li>
+<li><a href="https://docs.slack.dev/tools/deno-slack-sdk/guides/creating-custom-functions/" rel="nofollow">Slack Custom Functions</a> - Build custom Run On Slack functions using Deno.</li>
+<li><a href="https://www.smallweb.run/" rel="nofollow">Smallweb</a> - A personal cloud contained in a single directory. You can customize the server behavior using Deno.</li>
+<li><a href="https://supabase.com/docs/guides/functions" rel="nofollow">Supabase Edge Functions</a> - Edge Functions are server-side TypeScript functions, distributed globally at the edge.</li>
+<li><a href="https://docs.astro.build/en/guides/deploy/deno/" rel="nofollow">Astro</a> - Deploy a server-side rendered Astro site to Deno Deploy.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="blogsnewsletters" class="anchor" aria-label="Permalink: Blogs/Newsletters" href="#blogsnewsletters"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Blogs/Newsletters</h2></div>
+<ul dir="auto">
+<li><a href="https://deno.com/blog" rel="nofollow">Deno Blog</a> - The official blog of the Deno Company.</li>
+<li><a href="https://deno.news" rel="nofollow">Deno News</a> - A newsletter of Deno articles, news and cool projects.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="articles" class="anchor" aria-label="Permalink: Articles" href="#articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Articles</h2></div>
+<ul dir="auto">
+<li><a href="https://medium.com/@kitsonk/develop-with-deno-and-visual-studio-code-225ce7c5b1ba" rel="nofollow">Develop with Deno and Visual Studio Code</a></li>
+<li><a href="https://43081j.com/2019/01/first-look-at-deno" rel="nofollow">First thoughts on Deno, the JavaScript/TypeScript run-time</a></li>
+<li><a href="https://dev.to/wuz/getting-started-with-deno-e1m" rel="nofollow">Getting started with Deno</a></li>
+<li><a href="https://dev.to/bnevilleoneill/what-s-deno-and-how-is-it-different-from-node-js-366g" rel="nofollow">What's Deno, and how is it different from Node.js?</a></li>
+<li><a href="https://dev.to/kryz/write-a-small-api-using-deno-1cl0" rel="nofollow">Write a small API using Deno</a></li>
+<li><a href="https://medium.com/google-cloud/deno-on-cloud-run-89ae64d1664d" rel="nofollow">Deno on Cloud Run</a></li>
+<li><a href="https://aralroca.com/blog/learn-deno-chat-app" rel="nofollow">Learn Deno: Chat app</a></li>
+<li><a href="https://dev.to/aralroca/from-node-to-deno-5gpn" rel="nofollow">From Node to Deno</a></li>
+<li><a href="https://dev.to/jeferson_sb/create-a-simple-note-taking-app-with-deno-3k7g" rel="nofollow">Create a simple Note-taking app with Deno</a></li>
+<li><a href="https://codeforgeek.com/building-api-server-using-deno-and-mysql/" rel="nofollow">Building API's using Deno, Oak and MYSQL</a></li>
+<li><a href="https://medium.com/javascript-in-plain-english/creating-your-first-news-cli-app-using-deno-e1470398c627" rel="nofollow">Create your first News CLI app using Deno</a></li>
+<li><a href="https://semaphoreci.com/blog/continuous-integration-with-deno" rel="nofollow">Continuous Integration with Deno</a></li>
+<li><a href="https://stefanbuck.com/blog/hidden-superpower-deno-xeval" rel="nofollow">The Hidden Superpower of Deno: xeval</a></li>
+<li><a href="https://sabe.io/tutorials/getting-started-with-deno" rel="nofollow">Getting Started with Deno</a></li>
+<li><a href="https://sabe.io/tutorials/how-to-deploy-deno-app-docker" rel="nofollow">How to deploy a Deno app using Docker</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="presentations" class="anchor" aria-label="Permalink: Presentations" href="#presentations"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Presentations</h2></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/watch?v=M3BM9TB-8yA" rel="nofollow">10 Things I Regret About Node.js - Ryan Dahl - JSConf EU 2018</a>
+<ul dir="auto">
+<li><a href="https://tinyclouds.org/jsconf2018.pdf" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+<li><a href="https://www.youtube.com/watch?v=FlTG0UXRAkE" rel="nofollow">JSDC 2018#A01 - Deno, A New Server-Side Runtime By Ryan Dahl</a></li>
+<li><a href="https://www.youtube.com/watch?v=z6JRlx5NC9E" rel="nofollow">Ryan Dahl. Deno, a new way to JavaScript. JS Fest 2019 Spring</a>
+<ul dir="auto">
+<li><a href="https://www.slideshare.net/JSFestUA/js-fest-2019-ryan-dahl-deno-a-new-way-to-javascript" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+<li><a href="https://www.youtube.com/watch?v=Aib1OZLy0_c" rel="nofollow">Rafał Pocztarski — From Node.js to Deno - JavaScript/TypeScript runtime built with V8 and Rust [EN]</a></li>
+<li><a href="https://www.youtube.com/watch?v=RAmqgbv247s" rel="nofollow">Ryan Dahl: A secure runtime for JavaScript and TypeScript | js.la April 2019</a>
+<ul dir="auto">
+<li><a href="https://docs.google.com/presentation/d/1CSQVTeH5tFzE4AZVXIpx9Xwew5YS-gxJZ03eRFtNeIc/edit" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+<li><a href="https://www.youtube.com/watch?v=HjdJzNoT_qg" rel="nofollow">Ryan Dahl: Deno, a new way to JavaScript - HolyJS 2019 Piter</a>
+<ul dir="auto">
+<li><a href="https://docs.google.com/presentation/d/1BjvZx5S8noVfFINptH4jfKfqh9jB9nXlFC0I3oIDtg4/edit" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+<li><a href="https://www.youtube.com/watch?v=aI5A9zvYSjk" rel="nofollow">Rafał Pocztarski - What is Deno? A new runtime for modern JavaScript and TypeScript backends for 2020s - Deno Warsaw</a></li>
+<li><a href="https://www.youtube.com/watch?v=LAtjnKLbPpw" rel="nofollow">Michał Sabiniarz - How to contribute to Deno? - Deno Warsaw</a></li>
+<li><a href="https://www.youtube.com/watch?v=qt7fbmypAFk" rel="nofollow">Bartek Iwańczuk - Deno internals, how modern runtime is built - Deno Warsaw</a>
+<ul dir="auto">
+<li><a href="https://docs.google.com/presentation/d/1LYNGpyjx9PemL-P__7hVC8mSqkX-jL8VQLMhCRehy00/edit?usp=sharing" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+<li><a href="https://www.youtube.com/watch?v=1gIiZfSbEAE" rel="nofollow">Ryan Dahl &amp; Kitson Kelly: Deno is a New Way to JavaScript - TSConf 2019</a></li>
+<li><a href="https://www.youtube.com/watch?v=puXyo1jGQys" rel="nofollow">Bert Belder - Deno - dotJS 2019</a></li>
+<li><a href="https://www.youtube.com/watch?v=2eRyZpX4qvI" rel="nofollow">Kitson P. Kelly - Deno, and The Future of JavaScript Runtimes - CityJS Conf 2020</a></li>
+<li><a href="https://www.youtube.com/watch?v=N0BRE-0n2cU" rel="nofollow">Matías Insaurralde - Deno: an experimental approach on V8 interoperability [EN subtitles] - NodeConf Argentina 2019</a>
+<ul dir="auto">
+<li><a href="https://speakerdeck.com/matiasinsaurralde/deno-an-experimental-approach-on-v8-interoperability" rel="nofollow">Slides</a></li>
+</ul>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="resources" class="anchor" aria-label="Permalink: Resources" href="#resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Resources</h2></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Books</h3></div>
+<ul dir="auto">
+<li><a href="https://bpbonline.com/products/modern-web-development-with-deno" rel="nofollow">Modern Web Development with Deno</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="resources-in-other-languages" class="anchor" aria-label="Permalink: Resources in Other Languages" href="#resources-in-other-languages"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Resources in Other Languages</h2></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="chinese" class="anchor" aria-label="Permalink: Chinese" href="#chinese"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Chinese</h3></div>
+<ul dir="auto">
+<li><a href="https://juejin.im/post/5b14a390e51d4506c1300bbc" rel="nofollow">Deno 并不是下一代 Node.js</a></li>
+<li><a href="https://juejin.im/post/5b1245b3f265da6e4c6cf249" rel="nofollow">玩 Deno 遇到问题的解决方案</a></li>
+<li><a href="https://segmentfault.com/a/1190000015151287" rel="nofollow">让我们一起来学习别人学不动的 Deno</a></li>
+<li><a href="https://zhuanlan.zhihu.com/p/37637923" rel="nofollow">Design Mistakes in Node zh-CN</a></li>
+<li><a href="https://mp.weixin.qq.com/s/7XAiYw18c8YZc-fXk0-wrw" rel="nofollow">Node之父ry：Node中的设计错误</a></li>
+<li><a href="https://www.bilibili.com/video/av52038617" rel="nofollow">Node之父 - Deno，一个新的JS运行时</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="hebrew" class="anchor" aria-label="Permalink: Hebrew" href="#hebrew"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Hebrew</h3></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/watch?v=9tJ_LkI6_qw" rel="nofollow">Deno intro in Hebrew (slides in English)</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="indonesian" class="anchor" aria-label="Permalink: Indonesian" href="#indonesian"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Indonesian</h3></div>
+<ul dir="auto">
+<li><a href="https://medium.com/@redhajuanda/berkenalan-dengan-dengan-deno-c48cdf3aa31e" rel="nofollow">Berkenalan dengan Deno</a></li>
+<li><a href="https://youtu.be/V_kpUTJSd9c" rel="nofollow">Perkenalan Deno dan Instalasi</a></li>
+<li><a href="https://t.me/deno_id" rel="nofollow">Deno Land Indonesia Telegram group</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="italian" class="anchor" aria-label="Permalink: Italian" href="#italian"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Italian</h3></div>
+<ul dir="auto">
+<li><a href="https://www.slideshare.net/FrancescoSciuti/deno-lanagramma-di-node" rel="nofollow">Deno - L'anagramma di Node</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="japanese" class="anchor" aria-label="Permalink: Japanese" href="#japanese"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Japanese</h3></div>
+<ul dir="auto">
+<li><a href="https://yosuke-furukawa.hatenablog.com/entry/2018/06/07/080335" rel="nofollow">Node.js における設計ミス By Ryan Dahl</a></li>
+<li><a href="https://gist.github.com/mizchi/31e5628751330b624a0e8ada9e739b1e">mizchi/deno_code_reading.md</a></li>
+<li><a href="https://speakerdeck.com/masashi/deno" rel="nofollow">Design Mistakes in Node &amp; Deno #kng5 / deno</a></li>
+<li><a href="https://blog.leko.jp/post/code-reading-of-deno-boot-process/" rel="nofollow">Dive into Deno：プロセス起動からTypeScriptが実行されるまで</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="russian" class="anchor" aria-label="Permalink: Russian" href="#russian"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Russian</h3></div>
+<ul dir="auto">
+<li><a href="https://t.me/denoland_ru" rel="nofollow">Telegram channel</a></li>
+<li><a href="https://t.me/denoland" rel="nofollow">Telegram chat</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="spanish" class="anchor" aria-label="Permalink: Spanish" href="#spanish"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Spanish</h3></div>
+<ul dir="auto">
+<li><a href="https://medium.com/javascript-espa%C3%B1ol/hola-deno-f31f9f6f2c84" rel="nofollow">Hola Deno! . 🦕</a></li>
+<li><a href="https://medium.com/@mpampols/as%C3%AD-puedes-crear-tu-primera-api-rest-con-deno-a9094ee5c0b2" rel="nofollow">Así puedes crear tu primera API REST con Deno</a></li>
+<li><a href="https://medium.com/@manurua/primeros-pasos-con-deno-el-nuevo-nodejs-desarrollado-con-rust-y-typescript-b9ac14f7d0c7" rel="nofollow">Primeros pasos con Deno 🦕 El sucesor de NodeJS desarrollado con Rust y TypeScript</a></li>
+<li><a href="https://dev.to/buttercubz/first-look-with-deno-spanish-30dh" rel="nofollow">Primer vistazo con deno</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="darija" class="anchor" aria-label="Permalink: Darija" href="#darija"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Darija</h3></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/watch?v=Y_etUvzAa4s" rel="nofollow">A first look at Deno | BlaBlaConf 2021 🇲🇦</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="kurdish-central" class="anchor" aria-label="Permalink: Kurdish (Central)" href="#kurdish-central"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Kurdish (Central)</h3></div>
+<ul dir="auto">
+<li><a href="https://devs.krd/about-deno" rel="nofollow">A short introduction to Deno</a></li>
+</ul>
+</article></div>
+</body>
 </html>

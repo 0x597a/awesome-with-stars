@@ -1,0 +1,284 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome Bitcoin</h1><a id="user-content-awesome-bitcoin" class="anchor" aria-label="Permalink: Awesome Bitcoin" href="#awesome-bitcoin"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">A curated list of bitcoin services and tools for software developers
+<a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/750f4b25a13514f15c8cc53128965beb6b60345feb94872f79e021b6bb3795da/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width: 100%;"></a></p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">List of content</h2><a id="user-content-list-of-content" class="anchor" aria-label="Permalink: List of content" href="#list-of-content"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#utilities">Utilities</a></li>
+<li><a href="#blockchain-api-and-web-services">Blockchain API and Web services</a></li>
+<li><a href="#market-data-api">Market Data API</a></li>
+<li><a href="#wallets-api">Wallets API</a></li>
+<li><a href="#open-source-wallets">Open Source wallets</a></li>
+<li><a href="#privacy-projects">Privacy projects</a></li>
+<li><a href="#blockchain-explorers">Blockchain Explorers</a></li>
+<li><a href="#c-libraries">C Libraries</a></li>
+<li><a href="#c-libraries-1">C++ Libraries</a></li>
+<li><a href="#javascript-libraries">JavaScript Libraries</a></li>
+<li><a href="#php-libraries">PHP Libraries</a></li>
+<li><a href="#ruby-libraries">Ruby Libraries</a></li>
+<li><a href="#rust-libraries">Rust Libraries</a></li>
+<li><a href="#python-libraries">Python Libraries</a></li>
+<li><a href="#java-libraries">Java Libraries</a></li>
+<li><a href="#scala-libraries">Scala Libraries</a></li>
+<li><a href="#swift-libraries">Swift Libraries</a></li>
+<li><a href="#net-libraries">.Net Libraries</a></li>
+<li><a href="#haskell-libraries">Haskell Libraries</a></li>
+<li><a href="#playgrounds">Playgrounds</a></li>
+<li><a href="#blockchain-dump">Blockchain dump</a></li>
+<li><a href="#full-nodes">Full nodes</a></li>
+<li><a href="#read">Read</a></li>
+<li><a href="#course">Course</a></li>
+<li><a href="#additional-resources">Additional Resources</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Utilities</h2><a id="user-content-utilities" class="anchor" aria-label="Permalink: Utilities" href="#utilities"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/vulpemventures/nigiri/">Nigiri</a> - CLI to quickly fire up a a Bitcoin regtest box along with Electrs and Esplora. Includes faucet and push commands.</li>
+<li><a href="https://github.com/stevenroose/hal">hal</a> - Bitcoin CLI swiss-army-knife (based on rust-bitcoin).</li>
+<li><a href="https://bitkey.io" rel="nofollow">BitKey</a> - Live USB for airgapped transactions and Bitcoin swiss army knife.</li>
+<li><a href="https://github.com/boazeb/papervault">PaperVault</a> - Offline paper-based secret storage using AES-256-GCM and Shamir's Secret Sharing. Create printable encrypted backups of seed phrases with threshold key splitting.</li>
+<li><a href="https://github.com/richardkiss/pycoin">Pycoin</a> - Python-based Bitcoin and alt-coin utility library.</li>
+<li><a href="https://github.com/libbitcoin/libbitcoin-explorer">bx</a> - Bitcoin Command Line Tool.</li>
+<li><a href="https://github.com/tsileo/txwatcher">txwatcher</a> - A little Python utility that lets you monitor Bitcoin addresses through Blockchain Websocket API and perform custom callbacks.</li>
+<li><a href="https://github.com/prettymuchbryce/hellobitcoin">hellobitcoin</a> - A collection of simple programs which can generate bitcoin wallets, create and sign transactions, and send transactions over the bitcoin network.</li>
+<li><a href="https://yogh.io/landing/" rel="nofollow">Mining visualization</a></li>
+<li><a href="https://github.com/alexk111/HD-Wallet-Scanner">HD Wallet Scanner</a> - Find all used addresses in your Bitcoin HD wallets bypassing gap limits.</li>
+<li><a href="https://github.com/bitjson/qr-code"><code>&lt;qr-code&gt;</code></a> – A no-framework, no-dependencies, customizable, animate-able, SVG-based <code>&lt;qr-code&gt;</code> web component.</li>
+<li><a href="https://github.com/tombennet/bitcoin-serverless-donations">Bitcoin Serverless Donations</a> - Self-custodial serverless donation widget with address rotation derived from an XPUB.</li>
+<li><a href="https://github.com/douvy/btc-tooling">BTC Tooling</a> - Bitcoin dashboard with real-time price data, a chart, orderbook, market summary, Twitter/X insights, and halving countdown data. <a href="https://www.btctooling.com/" rel="nofollow">Live Demo</a></li>
+<li><a href="https://chartscout.io" rel="nofollow">Chartscout</a> - Real-time BTC chart pattern detection and trading alerts across multiple exchanges.</li>
+<li><a href="https://bitcoinbottom.app" rel="nofollow">Bitcoin Bottom Score</a> - Real-time Bitcoin cycle bottom probability tracker. Aggregates 25 on-chain and macro signals (MVRV Z-Score, Puell Multiple, Hash Ribbon, ETF flows) into a daily P(bottom) score. Free, updated twice daily.</li>
+<li><a href="https://github.com/paranoid-qrypto/btc-airgap-bridge">BTC Airgap Bridge</a> - 100% client-side tool for broadcasting signed Bitcoin transactions from air-gapped wallets.</li>
+<li><a href="https://github.com/8144225309/superscalar-mcp">SuperScalar MCP</a> - MCP server for SuperScalar Bitcoin Lightning channel factories — onboard N users in one shared UTXO, no soft fork required.</li>
+<li><a href="https://github.com/singularityjason/lightning-memory">Lightning Memory</a> - Open-source memory layer for AI agents in the Bitcoin/Lightning economy. L402 payment gateway, vendor reputation, spending anomaly detection.</li>
+<li><a href="https://cryptocalk.com" rel="nofollow">CryptoCalk</a> - Bitcoin profitability and on-chain calculators: ASIC/GPU mining ROI, hash rate converter, halving countdown, Mayer Multiple, Stock-to-Flow (S2F), Rainbow chart, profit/loss, DCA simulator, tax estimator, liquidation price. Client-side, no signup, available in 6 languages.</li>
+<li><a href="https://freedomclock.io" rel="nofollow">Freedom Clock</a> - Bitcoin-aware FIRE calculator with sell, borrow, and borrow-then-sell spend models. Converts savings and BTC holdings into years of financial freedom. Fully local, no account, MIT. Also an open-source e-ink desk device (~$30).</li>
+<li><a href="https://dont-trust-verify.com" rel="nofollow">dont-trust-verify</a> - Bitcoin-only client-side tools and self-custody education: 22 calculators, validators and decoders (BIP-39 validator, tx-stuck checker, fee estimator, wallet installer SHA-256 verifier, self-custody score quiz), plus primary-sourced guides and hardware wallet reviews. No signup, no tracking, EN + TH.</li>
+<li><a href="https://backpow.com/Bitcoin" rel="nofollow">BackPoW</a> - Solo block odds, cost of production and break-even electricity per rig, from live difficulty.</li>
+<li><a href="https://github.com/devdavidejesus/btc-toolkit">btc-toolkit</a> - Zero-dependency Python CLI to read and verify Bitcoin from the terminal: OP_RETURN messages and inscriptions, raw transaction decoding, offline address validation, and Merkle-proof verification against the block's proof of work. Install with pip, pipx, uv or Homebrew.</li>
+<li><a href="https://github.com/Kernel-Hunter/kandle">Kandle</a> - Open-source browser charting app for Bitcoin and other crypto, stocks and forex, with live exchange data, indicators, drawing tools, alerts, bar replay and scripted strategy backtests.</li>
+<li><a href="https://iriscan.app/" rel="nofollow">Iris</a> - Bitcoin address investigation: who funded an address, its counterparties and where the coins went, including through Wasabi, Whirlpool and JoinMarket CoinJoins, with a cited source for each label.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Blockchain API and Web services</h2><a id="user-content-blockchain-api-and-web-services" class="anchor" aria-label="Permalink: Blockchain API and Web services" href="#blockchain-api-and-web-services"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://3xpl.com/" rel="nofollow">3xpl.com</a> - Fastest ad-free universal block explorer.</li>
+<li><a href="https://bitquery.io/" rel="nofollow">Bitquery.io</a> - Bitquery provides blockchain data, offering real-time streaming APIs for 40+ chains, NFT APIs, and a money flow investigation tool.</li>
+<li><a href="https://block.io" rel="nofollow">block.io</a></li>
+<li><a href="https://blockchair.com/" rel="nofollow">blockchair.com</a> - Universal blockchain explorer and search engine.</li>
+<li><a href="https://www.blockcypher.com" rel="nofollow">BlockCypher</a></li>
+<li><a href="https://github.com/Blockstream/esplora">Esplora</a> - Self-hosted blockchain explorer.</li>
+<li><a href="https://github.com/bitpay/insight">Insight</a></li>
+<li><a href="https://chain.com" rel="nofollow">Chain.com</a></li>
+<li><a href="https://wallet.coinbase.com/" rel="nofollow">Coinbase Wallet</a></li>
+<li><a href="https://github.com/yasaricli/chainradar-api">Chainradar API</a> - Blockchain Explorer API for Chainradar.</li>
+<li><a href="https://github.com/alexk111/One-Time-Address">One-Time Address</a> - A better way to share your Bitcoin address.</li>
+<li><a href="https://cryptocurrencyalerting.com/blockchain-alerts.html" rel="nofollow">Cryptocurrency Alerting</a> - Bitcoin wallet monitoring and blockchain alerts.</li>
+<li><a href="https://particlenetwork.readme.io/reference/introduction-to-btc-connect" rel="nofollow">BTC Connect</a> - Unified Bitcoin Layer-1 and Layer-2 wallet connection and account abstraction.</li>
+<li><a href="https://tatum.io/blockchain-api" rel="nofollow">Tatum</a> - The blockchain development platform to build Web3 application. The go-to blockchain data API for Web3 developers.</li>
+<li><a href="https://mempool.space/docs/api/rest" rel="nofollow">mempool.space</a> - Open source and self hostable REST, WebSocket and Electrum RPC API</li>
+<li><a href="https://bitview.space/" rel="nofollow">Bitview</a> - An open source Bitcoin Core data extractor and visualizer (aka FOSS Glassnode)</li>
+<li><a href="https://www.gomaestro.org/" rel="nofollow">Maestro</a> - A high-performance Bitcoin RPC and UTXO indexer API that powers applications with real-time blockchain data, mempool monitoring, and event notifications.</li>
+<li><a href="https://onfinality.io/en/networks/bitcoin" rel="nofollow">OnFinality</a> - Bitcoin RPC endpoints and API access for dApps, wallets, analytics, and backend services.</li>
+<li><a href="https://rpc.luganodes.com" rel="nofollow">Luganodes RPC</a> - Bitcoin Core JSON-RPC endpoints on dedicated bare-metal infrastructure with a free tier.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Market Data API</h2><a id="user-content-market-data-api" class="anchor" aria-label="Permalink: Market Data API" href="#market-data-api"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://coingapradar.com" rel="nofollow">CoinGapRadar</a> - Real-time crypto premium tracker across 9 countries. Monitor kimchi premium and regional price gaps. Free, no signup.</li>
+<li><a href="https://docs.coinmetrics.io/" rel="nofollow">CoinMetrics.io</a> JSON REST API (free as well as paid) with access to market data. Also CSV data file download available.</li>
+<li><a href="https://api.coinpaprika.com" rel="nofollow">CoinPaprika</a> Free crypto market data API. 12,000+ coins, 350+ exchanges, tickers, OHLCV, historical prices. No API key for free tier.</li>
+<li><a href="https://messari.io/api" rel="nofollow">Messari.io</a> JSON REST API (free as well as paid) with access to market data, news, metrics, profile, etc.</li>
+<li><a href="https://www.prereason.com" rel="nofollow">PreReason</a> - Financial market context for AI agents across asset classes and regions, Bitcoin among them: briefings reasoned in advance, and the dated figures behind them, over MCP and REST.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Wallets API</h2><a id="user-content-wallets-api" class="anchor" aria-label="Permalink: Wallets API" href="#wallets-api"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://developers.bitgo.com" rel="nofollow">BitGo</a></li>
+<li><a href="https://developers.coinbase.com" rel="nofollow">Coinbase</a></li>
+<li><a href="https://www.blockchain.com/api" rel="nofollow">Blockchain.com</a></li>
+<li><a href="http://bip32.org" rel="nofollow">BIP32</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Open Source Wallets</h2><a id="user-content-open-source-wallets" class="anchor" aria-label="Permalink: Open Source Wallets" href="#open-source-wallets"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://bluewallet.io/" rel="nofollow">Blue Wallet</a></li>
+<li><a href="https://copay.io/" rel="nofollow">CoPay by BitPay</a></li>
+<li><a href="https://coinb.in" rel="nofollow">Coinb.in</a></li>
+<li><a href="https://coin.space/" rel="nofollow">Coin Wallet</a></li>
+<li><a href="https://electrum.org/" rel="nofollow">Electrum</a></li>
+<li><a href="https://blockstream.com/green/" rel="nofollow">Green</a></li>
+<li><a href="https://sparrowwallet.com/" rel="nofollow">Sparrow</a></li>
+<li><a href="https://wasabiwallet.io/" rel="nofollow">Wasabi Wallet</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Privacy projects</h2><a id="user-content-privacy-projects" class="anchor" aria-label="Permalink: Privacy projects" href="#privacy-projects"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/JoinMarket-Org/joinmarket-clientserver">Joinmarket</a> - Decentralized CoinJoin implementation</li>
+<li><a href="https://jamapp.org/" rel="nofollow">Jam</a> - User friendly frontend for Joinmarket</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Blockchain Explorers</h2><a id="user-content-blockchain-explorers" class="anchor" aria-label="Permalink: Blockchain Explorers" href="#blockchain-explorers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://3xpl.com/bitcoin" rel="nofollow">3xpl.com</a> - Fastest ad-free universal block explorer.</li>
+<li><a href="https://sochain.com/btc" rel="nofollow">SoChain</a> - Block explorer and API for Bitcoin, Litecoin, Dogecoin and Zcash.</li>
+<li><a href="https://blockchain.com" rel="nofollow">Blockchain.com</a></li>
+<li><a href="https://blockchair.com/bitcoin" rel="nofollow">Blockchair.com</a> - Universal blockchain explorer and search engine.</li>
+<li><a href="https://blockstream.info" rel="nofollow">Blockstream.info</a> - Blockchain explorer with API (mainnet, testnet and Liquid).</li>
+<li><a href="https://github.com/JornC/bitcoin-transaction-explorer">Bitcoin Transaction Explorer</a></li>
+<li><a href="https://blockexplorer.com" rel="nofollow">Blockexplorer.com</a></li>
+<li><a href="https://www.smartbit.com.au" rel="nofollow">Smartbit</a></li>
+<li><a href="https://mempool.space/" rel="nofollow">mempool.space</a> - Open source, self hostable blockchain, mempool and lightning network explorer</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">C Libraries</h2><a id="user-content-c-libraries" class="anchor" aria-label="Permalink: C Libraries" href="#c-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/bitcoin-core/secp256k1">libsecp256k1</a></li>
+<li><a href="https://github.com/shrec/UltrafastSecp256k1">UltrafastSecp256k1</a> - High-performance <code>secp256k1</code> engine with a stable C ABI, CPU, CUDA, OpenCL, embedded, and WebAssembly targets.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">C++ Libraries</h2><a id="user-content-c-libraries-1" class="anchor" aria-label="Permalink: C++ Libraries" href="#c-libraries-1"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://libbitcoin.org/" rel="nofollow">Libbitcoin</a></li>
+<li><a href="https://libbitcoin.info/" rel="nofollow">Libbitcoin</a> - A set of cross platform C++ libraries for building bitcoin applications</li>
+<li><a href="https://github.com/ElementsProject/libwally-core">libwally-core</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">JavaScript Libraries</h2><a id="user-content-javascript-libraries" class="anchor" aria-label="Permalink: JavaScript Libraries" href="#javascript-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/cryptocoinjs/awesome-cryptocoinjs">Awesome CryptoCoinJS</a></li>
+<li><a href="https://github.com/bitpay/bitcore/tree/v8.0.0/packages/bitcore-lib">Bitcore Library</a></li>
+<li><a href="https://github.com/bitcoinjs/bitcoinjs-lib">Bitcoinjs-lib</a></li>
+<li><a href="http://cryptocoinjs.com/#modules" rel="nofollow">Cryptocoin</a></li>
+<li><a href="https://github.com/blocktrail/blocktrail-sdk-nodejs">BlockTrail SDK NodeJS</a></li>
+<li><a href="https://github.com/bcoin-org/bcoin">bcoin</a> - Javascript bitcoin library for node.js and browsers.</li>
+<li><a href="https://libauth.org/" rel="nofollow">Libauth</a> – A lightweight, zero-dependency, JavaScript/TypeScript bitcoin library.</li>
+<li><a href="https://github.com/paulmillr/noble-curves">noble-curves</a> — audited implementation of secp256k1 + schnorr in pure typescript</li>
+<li><a href="https://github.com/paulmillr/noble-secp256k1">noble-secp256k1</a> — alternative implementation of secp256k1: size is only 4KB gzipped; lots of comments, very valuable for learning how algorithms work</li>
+<li><a href="https://github.com/paulmillr/scure-btc-signer">scure-btc-signer</a> — audited &amp; minimal library for creating, signing &amp; decoding Bitcoin transactions. With Schnorr, Taproot, UTXO &amp; PSBT.</li>
+<li><a href="https://github.com/ChrisCho-H/bitcoin-sdk-js">bitcoin-sdk-js</a> — Bitcoin TypeScript/JavaScript Library for NodeJS, Browser and Mobile. Segwit &amp; Taproot support.</li>
+<li><a href="https://github.com/forgesworn/toll-booth">toll-booth</a> - HTTP 402 payment middleware for Node.js; gates any API behind Lightning, Cashu, or stablecoin payments with five backend options.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">PHP Libraries</h2><a id="user-content-php-libraries" class="anchor" aria-label="Permalink: PHP Libraries" href="#php-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/coinspark/php-OP_RETURN">PHP-OP_RETURN</a></li>
+<li><a href="https://github.com/blocktrail/blocktrail-sdk-php">BlockTrail PHP SDK</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Ruby Libraries</h2><a id="user-content-ruby-libraries" class="anchor" aria-label="Permalink: Ruby Libraries" href="#ruby-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/lian/bitcoin-ruby">Bitcoin-ruby</a></li>
+<li><a href="https://github.com/chaintope/bitcoinrb">bitcoinrb</a> - Ruby bitcoin library including script interpreter.</li>
+<li><a href="https://github.com/azuchi/bech32rb">bech32rb</a> - Bech32 and Bech32m encode/decode library.</li>
+<li><a href="https://github.com/chaintope/bip-schnorrrb">bip-schnorrrb</a> - Schnorr signature library for Bitcoin.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Rust Libraries</h2><a id="user-content-rust-libraries" class="anchor" aria-label="Permalink: Rust Libraries" href="#rust-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://bitcoindevkit.org/" rel="nofollow">Bitcoin Dev Kit (BDK)</a> - With BDK, you can seamlessly build cross platform mobile wallets</li>
+<li><a href="https://github.com/rust-bitcoin/rust-bitcoin">Rust Bitcoin</a> - support for de/serialization, parsing and executing on data-structures and network messages.</li>
+<li><a href="https://lightningdevkit.org/" rel="nofollow">Lightning Dev Kit (LDK)</a> -  Complete Lightning implementation packaged as an SDK</li>
+<li><a href="https://github.com/ChrisCho-H/bithoven">Bithoven</a> -  A High-Level, Imperative Language for Bitcoin Smart Contracts, featuring an LR(1) parser with static analysis for compile-time safety.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Python Libraries</h2><a id="user-content-python-libraries" class="anchor" aria-label="Permalink: Python Libraries" href="#python-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/blocktrail/blocktrail-sdk-python">BlockTrail SDK Python</a></li>
+<li><a href="https://github.com/F483/btctxstore">btctxstore</a> - Simple library to store/retrieve information in bitcoin transactions using OP_RETURN.</li>
+<li><a href="https://github.com/vbuterin/pybitcointools">pybitcointools</a> - Python library for Bitcoin signatures and transactions from Vitalik Buterin. Project discontinued.</li>
+<li><a href="https://github.com/richardkiss/pycoin">pycoin</a> - Python library for Bitcoin keys, signatures, transactions. Includes full VM implementation and tools for manipulating keys (ku) and transactions (tx).</li>
+<li><a href="https://github.com/sr-gi/bitcoin_tools">bitcoin_tools</a> - Python library for building and analyzing transactions and scripts (both standard and custom). Comes along with a UTXO set analysis tool. Includes several examples and exhaustive documentation.</li>
+<li><a href="https://github.com/mohanson/pybtc">pybtc</a> - Python BTC is an experimental project that aims to provide human-friendly interfaces for common BTC operations.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Java Libraries</h2><a id="user-content-java-libraries" class="anchor" aria-label="Permalink: Java Libraries" href="#java-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<blockquote>
+<p dir="auto">Note that you can also use <a href="#scala-libraries">Scala libraries</a> in Java.</p>
+</blockquote>
+<ul dir="auto">
+<li><a href="https://bitcoinj.github.io" rel="nofollow">BitcoinJ</a></li>
+<li><a href="https://github.com/knowm/XChange">XChange</a> - Library that provides a simple and consistent API for interacting with 50+ Bitcoin currency exchanges.</li>
+<li><a href="https://github.com/theborakompanioni/bitcoin-spring-boot-starter">Bitcoin Spring Boot Starter</a> - Bitcoin integration for Spring Boot applications.</li>
+<li><a href="https://github.com/NostrGameEngine/bech32">bech32</a> - Bech32 and Bech32m encode/decode library.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Scala libraries</h2><a id="user-content-scala-libraries" class="anchor" aria-label="Permalink: Scala libraries" href="#scala-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<blockquote>
+<p dir="auto">Note that you can also use <a href="#java-libraries">Java libraries</a> in Scala.</p>
+</blockquote>
+<ul dir="auto">
+<li><a href="https://bitcoin-s.org" rel="nofollow">Bitcoin-S</a> - Scala/JVM toolkit for Bitcoin applications, includes Bitcoin data structures, transaction signing, strongly typed <code>bitcoind</code>/Eclair RPC clients, and more.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Swift libraries</h2><a id="user-content-swift-libraries" class="anchor" aria-label="Permalink: Swift libraries" href="#swift-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/GigaBitcoin/secp256k1.swift">secp256k1.swift</a> - Swift package for secp256k1 applications, includes Elliptic Curve operations, Schnorr, ZKP and more for Bitcoin.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">.Net Libraries</h2><a id="user-content-net-libraries" class="anchor" aria-label="Permalink: .Net Libraries" href="#net-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/MetacoSA/NBitcoin">NBitcoin</a> - Comprehensive Bitcoin library for the .NET framework.</li>
+<li><a href="https://github.com/cryptean/bitcoinlib">BitcoinLib</a> - The most complete, up-to-date, battle-tested .net Library and RPC Wrapper for Bitcoin and Altcoins in C#.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Haskell Libraries</h2><a id="user-content-haskell-libraries" class="anchor" aria-label="Permalink: Haskell Libraries" href="#haskell-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/haskoin/haskoin-core">Haskoin-core</a> - Haskoin Core is a library of Bitcoin and Bitcoin Cash functions written in Haskell.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Playgrounds</h2><a id="user-content-playgrounds" class="anchor" aria-label="Permalink: Playgrounds" href="#playgrounds"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.crmarsh.com/script-playground/" rel="nofollow">Script Playground</a></li>
+<li><a href="https://github.com/siminchen/bitcoinIDE">Bitcoin IDE</a> - Bitcoin Script for dummies.</li>
+<li><a href="https://github.com/kallewoof/btcdeb">Script Debugger</a></li>
+<li><a href="https://bitpay.github.io/bitcore-playground/app/" rel="nofollow">Bitcore Playground</a></li>
+<li><a href="https://iancoleman.io/bip39/" rel="nofollow">Mnemonic Code generator</a></li>
+<li><a href="https://github.com/anders94/blockchain-demo/">blockchain-demo</a> - A web-based demonstration of blockchain concepts.</li>
+<li><a href="https://github.com/liuhongchao/bitcoin4s">Bitcoin Script Debugger</a> - Visualize Bitcoin script execution for real transactions.</li>
+<li><a href="https://ide.bitauth.com/" rel="nofollow">Bitauth IDE</a> – An interactive development environment for Bitcoin contracts.</li>
+<li><a href="https://chainquery.com" rel="nofollow">ChainQuery Bitcoin RPC</a> - Run select bitcoin RPC API calls and read full RPC docs in your browser.</li>
+<li><a href="https://bithoven-lang.github.io/bithoven/ide/" rel="nofollow">Bithoven IDE</a> -  Web IDE for Bithoven, A High-Level, Imperative Language for Bitcoin Smart Contracts.</li>
+<li><a href="https://808bits.com/tools/raw-transaction-decoder/" rel="nofollow">Raw transaction decoder</a> - Paste a raw Bitcoin transaction (legacy, SegWit or Taproot) and see every byte named: scripts disassembled, addresses derived, witness and sequence fields explained. Runs in the browser, no server.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Blockchain dump</h2><a id="user-content-blockchain-dump" class="anchor" aria-label="Permalink: Blockchain dump" href="#blockchain-dump"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ladimolnar/BitcoinDatabaseGenerator">BitcoinDatabaseGenerator</a> - A high performance data transfer tool that can be used to copy data from Bitcoin Core blockchain files to a SQL Server database.</li>
+<li><a href="https://github.com/mcdee/blockparser">Blockparser+SQL</a> - Fast, quick and dirty bitcoin blockchain parser.</li>
+<li><a href="https://github.com/bitcoin-abe/bitcoin-abe">BitcoinABE</a> - Abe: block browser for Bitcoin and similar currencies.</li>
+<li><a href="https://github.com/bitauth/chaingraph/">Chaingraph</a> – A multi-node blockchain indexer and GraphQL API.</li>
+<li><a href="https://github.com/amenano/nodsig">nodsig</a> - Turns your node's blocks into sealed local artifacts: chain questions become offline lookups, and every answer carries a fingerprint anyone can recompute. Python stdlib only.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Full nodes</h2><a id="user-content-full-nodes" class="anchor" aria-label="Permalink: Full nodes" href="#full-nodes"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/btcsuite/btcd/">btcd</a> - Go-based full node since 2013.</li>
+<li><a href="https://github.com/mhanne/bitcoin-ruby-node">Bitcoin-ruby-node</a> - bitcoin node based on bitcoin-ruby-blockchain.</li>
+<li><a href="https://github.com/moneybutton/yours-bitcoin">Fullnode</a> - Javascript implementation of bitcoin.</li>
+<li><a href="https://github.com/bitpay/bitcore-node">Bitcore Node</a> - bitcoind linked to node.js by BitPay.</li>
+<li><a href="https://github.com/bitpay/bitcore">Bitcore</a> - Formerly just a Nodejs library, now a full node.</li>
+<li><a href="https://bitcoincore.org/" rel="nofollow">Bitcoin Core</a> - direct descendant of the original Bitcoin implementation in C++</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Read</h2><a id="user-content-read" class="anchor" aria-label="Permalink: Read" href="#read"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://medium.com/bitcoin-tech-talk/a-gentle-introduction-to-bitcoin-core-development-fdc95eaee6b8" rel="nofollow">A Gentle Introduction to Bitcoin Core Development</a></li>
+<li><a href="https://github.com/bitcoinbook/bitcoinbook">Mastering Bitcoin</a></li>
+<li><a href="https://www.manning.com/books/grokking-bitcoin" rel="nofollow">Grokking Bitcoin</a> - An in-depth technical book with rich illustrations.</li>
+<li><a href="https://adamdecaf.github.io/bitcoin-bips-book/" rel="nofollow">Bitcoin Book of BIPs</a> - Deployed and complete <a href="https://github.com/bitcoin/bips">BIPs</a>, grouped by theme. PDF, ePUB, and web.</li>
+<li><a href="https://bitcoin.stackexchange.com" rel="nofollow">Bitcoin Stackexchange</a></li>
+<li><a href="https://andrea.corbellini.name/2015/05/17/elliptic-curve-cryptography-a-gentle-introduction/" rel="nofollow">Elliptic Curve Cryptography A Gentle Introduction</a>.</li>
+<li><a href="https://github.com/bitcoin-studio/Bitcoin-Programming-with-BitcoinJS">Bitcoin Programming with BitcoinJS and Bitcoin Core CLI</a>.</li>
+<li><a href="https://github.com/chaincodelabs/bitcoin-curriculum">Bitcoin Protocol Development Curriculum - Chaincode Labs</a>.</li>
+<li><a href="https://github.com/chaincodelabs/lightning-curriculum">Lightning Network Protocol Development Curriculum - Chaincode Labs</a>.</li>
+<li><a href="https://btcinformation.org/en/developer-documentation" rel="nofollow">btcinformation.org / Developer Documentation</a> - Find useful resources, guides and reference material for developers.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Course</h2><a id="user-content-course" class="anchor" aria-label="Permalink: Course" href="#course"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="http://bitcoinbook.cs.princeton.edu/" rel="nofollow">Bitcoin &amp; Cryptocurrency</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Additional Resources</h2><a id="user-content-additional-resources" class="anchor" aria-label="Permalink: Additional Resources" href="#additional-resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://twitter.com/lopp/lists/bitcoin-developers" rel="nofollow">@lopp / Bitcoin Developers</a> - Software developers who have experience working on Bitcoin implementations or applications.</li>
+<li><a href="https://twitter.com/i/lists/981976067551490048" rel="nofollow">@lopp / Lightning Developers</a> - Software developers with experience working on LN implementations / applications.</li>
+<li><a href="https://docs.google.com/spreadsheets/d/1Z3Ofa4P8097VWV70Z_bMqIMladngvm-Ck24ot9TDNmw/" rel="nofollow">Practical Bitcoin Info - Google Sheets</a>.</li>
+<li><a href="https://www.youtube.com/watch?v=ZfFNce6CVsE" rel="nofollow">A brief history of Bitcoin development...</a></li>
+<li><a href="https://bitcoin-resources.com/" rel="nofollow">bitcoin-resources.com</a> Meta-list of Bitcoin resources, from books, articles, to podcasts.</li>
+<li><a href="https://www.lopp.net/bitcoin-information.html" rel="nofollow">Jameson Lopp Bitcoin Resource List</a> Very detailed curated Bitcoin resource list and meta-list by J. Lopp</li>
+<li><a href="https://svrgnty.com/" rel="nofollow">Svrgnty.com: Everything Bitcoin</a> A curated list of the best Bitcoin resources.</li>
+<li><a href="https://river.com/learn" rel="nofollow">River Learn</a> A collection of educational resources to learn about Bitcoin basics, investing, technology, and more.</li>
+<li><a href="https://bitcoincompanies.co/" rel="nofollow">BitcoinCompanies</a> - Corporate Bitcoin treasury map and leaderboard with claimed vs verified holdings.</li>
+<li><a href="https://learnmeabitcoin.com/" rel="nofollow">Learn me a Bitcoin - Greg Walker</a> - extensive learning resource for bitcoin developers</li>
+<li><a href="https://bennet.org/" rel="nofollow">Bennet.org</a> - Interactive technical guides for bitcoiners.</li>
+<li><a href="https://knowingbitcoin.com/" rel="nofollow">Knowing Bitcoin</a> - Comprehensive Bitcoin education with 214+ in-depth guides on Lightning Network, wallets, security, privacy, and nodes.</li>
+<li><a href="https://bitcoin.diy" rel="nofollow">Bitcoin.diy</a> - Bitcoin-only education and hardware wallet reviews, focused on self-custody for beginners and intermediate users.</li>
+<li><a href="https://www.learnbitcoin.com/" rel="nofollow">LearnBitcoin.com</a> - Bitcoin-only education: a guided six-chapter journey, 17 long-form rabbit holes, and a ~470-entry glossary, CC-BY-SA with no ads or affiliates.</li>
+<li><a href="https://bitcoin-institute.pages.dev" rel="nofollow">Bitcoin Institute</a> - Bilingual (EN/JP) archive of Satoshi Nakamoto primary sources: forum posts, emails, and mailing-list messages, each linked to its original source.</li>
+<li><a href="https://iotfinancial.net/" rel="nofollow">IoT Financial</a> - Free guides and open-formula tools for small companies holding bitcoin: allocation sizing, custody options and a treasury policy generator (UK and US).</li>
+<li><a href="https://walletinsights.io/en/security-incidents/" rel="nofollow">Hardware Wallet Security Incident Tracker</a> - Dated record of hardware wallet security incidents (vulnerabilities, supply-chain tampering, vendor data breaches), each with its sources, the affected models and whether it is fixed. Open data under CC BY 4.0.</li>
+</ul>
+<hr>
+<p dir="auto">Inspired by the <a href="https://github.com/sindresorhus/awesome">awesome</a> list thing.
+Created by BlockchainU fellows.</p>
+<hr>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">License</h3><a id="user-content-license" class="anchor" aria-label="Permalink: License" href="#license"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="nofollow"><img src="https://camo.githubusercontent.com/94756057a286dedff6fa38cfa32e1943f97ca16c6dadb8b299b1fa8108d775b0/68747470733a2f2f692e6372656174697665636f6d6d6f6e732e6f72672f702f7a65726f2f312e302f38387833312e706e67" alt="CC0" data-canonical-src="https://i.creativecommons.org/p/zero/1.0/88x31.png" style="max-width: 100%;"></a></p>
+<p dir="auto">To the extent possible under law, <a href="https://github.com/igorbarinov/">Igor Barinov</a> has waived all copyright and related or neighboring rights to this work.</p>
+</article></div>

@@ -1,650 +1,479 @@
-<!DOCTYPE html>
-<html lang="en-US">
-  <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>slevithan/awesome-regex</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
 
-<!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Awesome Lists with GitHub stars</title>
-<meta name="generator" content="Jekyll v3.10.0">
-<meta property="og:title" content="Awesome Lists with GitHub stars">
-<meta property="og:locale" content="en_US">
-<link rel="canonical" href="https://awesome.imyz.dev/lists/slevithan-awesome-regex.html">
-<meta property="og:url" content="https://awesome.imyz.dev/lists/slevithan-awesome-regex.html">
-<meta property="og:site_name" content="Awesome Lists with GitHub stars">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Awesome Lists with GitHub stars">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","headline":"Awesome Lists with GitHub stars","url":"https://awesome.imyz.dev/lists/slevithan-awesome-regex.html"}</script>
-<!-- End Jekyll SEO tag -->
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
-    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
-
-<!-- Setup Google Analytics -->
-
-
-
-<!-- You can set your favicon here -->
-<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
-
-<!-- end custom head snippets -->
-
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      
-      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
-      
-
-      <!--lint ignore awesome-heading-->
-<div align="center">
-
-[![Awesome Regex ![GitHub Repo Stars](https://img.shields.io/github/stars/slevithan/awesome-regex) ![GitHub last commit](https://img.shields.io/github/last-commit/slevithan/awesome-regex)](https://github.com/slevithan/awesome-regex/raw/HEAD/media/awesome-regex-banner.svg)](https://github.com/slevithan/awesome-regex)
-
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)  <sup>Shortcut URL: [`regex.cool`](https://regex.cool/)</sup>
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text">
+<div align="center" dir="auto">
+<p dir="auto"><a href="https://github.com/slevithan/awesome-regex"><img loading="lazy" referrerpolicy="no-referrer" src="https://github.com/slevithan/awesome-regex/raw/HEAD/media/awesome-regex-banner.svg" alt="Awesome Regex" style="max-width: 100%;"></a></p>
+<p dir="auto"><a href="https://awesome.re" rel="nofollow"><img loading="lazy" referrerpolicy="no-referrer" src="https://camo.githubusercontent.com/4725dfe70c0089d6362aae1e69a4a9ed46aa2b6400765e35df0f6b0b448083ff/68747470733a2f2f617765736f6d652e72652f62616467652d666c6174322e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge-flat2.svg" style="max-width: 100%;"></a>  <sup>Shortcut URL: <a href="https://regex.cool/" rel="nofollow"><code>regex.cool</code></a></sup></p>
 </div>
-
-<p>Awesome Regex curates the best regular expression tools, tutorials, libraries, and other resources, covering all major regex flavors.</p>
-
+<p dir="auto">Awesome Regex curates the best regular expression tools, tutorials, libraries, and other resources, covering all major regex flavors.</p>
 <blockquote>
-  <p>Regular expressions (regex or regexp) are a powerful and concise way to search, parse, and process text. They’re built into many programming languages, text editors, IDEs, database engines, word processors, and other tools.</p>
+<p dir="auto">Regular expressions (regex or regexp) are a powerful and concise way to search, parse, and process text. They're built into many programming languages, text editors, IDEs, database engines, word processors, and other tools.</p>
 </blockquote>
-
-<p>Contributions are welcome. Add links through pull requests (<a href="CONTRIBUTING.md">guidelines</a>).</p>
-
+<p dir="auto">Contributions are welcome. Add links through pull requests (<a href="CONTRIBUTING.md">guidelines</a>).</p>
 <details>
   <summary>📖 <b>Glossary</b></summary>
   <br>
-
-*A brief glossary of regular expression terms as used in this list.*
-
-- **Regex engine:** Software that interprets and executes regular expressions, either built into a programming language or as a standalone library.
-- **Regex flavor:** A unique set of regex syntax and behavior. Basic syntax is typically shared across flavors, but more advanced features often vary, sometimes in subtle or incompatible ways. A flavor might be shared across multiple implementations or programming languages.
-  - Ex: The “JavaScript” flavor is defined by the ECMAScript spec; implemented by multiple engines (V8, etc.).
-  - Ex: The “PCRE” flavor is the PCRE2 library, used by numerous programming languages and tools.
-  - Ex: Ruby swapped its regex implementation twice from version 1.8 → 1.9 → 2.0, so each used a distinct flavor. The Ruby 2.0+ flavor is referred to here as either “Ruby” or “Onigmo” (the underlying regex library).
-- **Non-backtracking engine:** A regex implementation that uses a non-backtracking algorithm and runs in linear time. This rules out worst case performance from superlinear backtracking, but it's slower with some patterns and precludes some useful features like backreferences.
+<p dir="auto"><em>A brief glossary of regular expression terms as used in this list.</em></p>
+<ul dir="auto">
+<li><strong>Regex engine:</strong> Software that interprets and executes regular expressions, either built into a programming language or as a standalone library.</li>
+<li><strong>Regex flavor:</strong> A unique set of regex syntax and behavior. Basic syntax is typically shared across flavors, but more advanced features often vary, sometimes in subtle or incompatible ways. A flavor might be shared across multiple implementations or programming languages.
+<ul dir="auto">
+<li>Ex: The “JavaScript” flavor is defined by the ECMAScript spec; implemented by multiple engines (V8, etc.).</li>
+<li>Ex: The “PCRE” flavor is the PCRE2 library, used by numerous programming languages and tools.</li>
+<li>Ex: Ruby swapped its regex implementation twice from version 1.8 → 1.9 → 2.0, so each used a distinct flavor. The Ruby 2.0+ flavor is referred to here as either “Ruby” or “Onigmo” (the underlying regex library).</li>
+</ul>
+</li>
+<li><strong>Non-backtracking engine:</strong> A regex implementation that uses a non-backtracking algorithm and runs in linear time. This rules out worst case performance from superlinear backtracking, but it's slower with some patterns and precludes some useful features like backreferences.</li>
+</ul>
 </details>
-
-<h3 id="featured-resource">Featured resource</h3>
-
-<p><a href="https://github.com/slevithan/regex"></a></p>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/slevithan/regex@6.1.0/media/logo-dark.svg"></source>
-    <img alt="Regex+ logo" height="100" width="225" align="right" src="https://cdn.jsdelivr.net/gh/slevithan/regex@6.1.0/media/logo.svg" loading="lazy" referrerpolicy="no-referrer">
-  </picture>
-<p>&lt;/a&gt;</p>
-
-<p><a href="https://github.com/slevithan/regex">Regex+ <img src="https://img.shields.io/github/stars/slevithan/regex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/slevithan/regex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> is a lightweight JavaScript library for more readable, high-performance, native JavaScript regexes with powerful features including free spacing, atomic groups, possessive quantifiers, subroutines, definition groups, and context-aware interpolation.</p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#testers">Testers</a></li>
-  <li><a href="#syntax-free-regex-builders">Syntax-free regex builders</a></li>
-  <li><a href="#visualizers">Visualizers</a></li>
-  <li><a href="#grep-like-tools">Grep-like tools</a></li>
-  <li><a href="#tutorials">Tutorials</a></li>
-  <li>
-<a href="#regex-engines">Regex engines</a>
-    <ul>
-      <li><a href="#documentation">Documentation</a></li>
-      <li><a href="#source-code">Source code</a></li>
-      <li><a href="#flavor-differences">Flavor differences</a></li>
-    </ul>
-  </li>
-  <li><a href="#performance">Performance</a></li>
-  <li><a href="#collections-of-patterns">Collections of patterns</a></li>
-  <li><a href="#javascript-regex-libraries">JavaScript regex libraries</a></li>
-  <li><a href="#javascript-regex-evolution">JavaScript regex evolution</a></li>
-  <li><a href="#books">Books</a></li>
-  <li><a href="#articles">Articles</a></li>
-  <li><a href="#communities">Communities</a></li>
-  <li><a href="#miscellaneous">Miscellaneous</a></li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="featured-resource" class="anchor" aria-label="Permalink: Featured resource" href="#featured-resource"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Featured resource</h3></div>
+<a href="https://github.com/slevithan/regex">
+  <themed-picture data-catalyst-inline="true"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://camo.githubusercontent.com/7a6f66b7b9cc91f049e10673e8280a95b3f0d48e53a0abe1e27a9fc898a9a3b1/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f736c6576697468616e2f726567657840362e312e302f6d656469612f6c6f676f2d6461726b2e737667" data-canonical-src="https://cdn.jsdelivr.net/gh/slevithan/regex@6.1.0/media/logo-dark.svg">
+    <img loading="lazy" referrerpolicy="no-referrer" alt="Regex+ logo" height="100" width="225" align="right" src="https://camo.githubusercontent.com/1948dd8f741d701809f9a1d312b3d40605fab4fffe8d4d3a71083611c97032ed/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f736c6576697468616e2f726567657840362e312e302f6d656469612f6c6f676f2e737667" data-canonical-src="https://cdn.jsdelivr.net/gh/slevithan/regex@6.1.0/media/logo.svg">
+  </picture></themed-picture>
+</a>
+<p dir="auto"><a href="https://github.com/slevithan/regex">Regex+ <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/slevithan/regex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/slevithan/regex"></a> is a lightweight JavaScript library for more readable, high-performance, native JavaScript regexes with powerful features including free spacing, atomic groups, possessive quantifiers, subroutines, definition groups, and context-aware interpolation.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Contents</h2></div>
+<ul dir="auto">
+<li><a href="#testers">Testers</a></li>
+<li><a href="#syntax-free-regex-builders">Syntax-free regex builders</a></li>
+<li><a href="#visualizers">Visualizers</a></li>
+<li><a href="#grep-like-tools">Grep-like tools</a></li>
+<li><a href="#tutorials">Tutorials</a></li>
+<li><a href="#regex-engines">Regex engines</a>
+<ul dir="auto">
+<li><a href="#documentation">Documentation</a></li>
+<li><a href="#source-code">Source code</a></li>
+<li><a href="#flavor-differences">Flavor differences</a></li>
 </ul>
-
-<h2 id="testers">Testers</h2>
-
-<p><em>For building, testing, and playing with regexes.</em></p>
-
-<ul>
-  <li>
-<a href="https://regex101.com/">regex101</a> - <strong>Best free and best web-based tester</strong>.
-    <ul>
-      <li>Flavors: Java, JavaScript, .NET, PCRE, RE2, Rust, and emulates Python.</li>
-      <li>Includes regex debugger (PCRE only).</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://www.regexbuddy.com/">RegexBuddy</a> (Windows, $40) - <strong>Best tester</strong>.
-    <ul>
-      <li>Flavors: Emulates hundreds of flavors/versions, with deep knowledge of differences.</li>
-      <li>Includes regex debugger.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://regexpilot.com/">RegexPilot</a> (macOS, $21) - <strong>Best Mac-native tester</strong>.
-    <ul>
-      <li>Flavors: JavaScript, Python (<code class="language-plaintext highlighter-rouge">re</code>, <code class="language-plaintext highlighter-rouge">regex</code>), Java, .NET, PCRE, Onigmo, RE2, Perl, Rust, ICU, Tcl, POSIX BRE/ERE.</li>
-    </ul>
-  </li>
+</li>
+<li><a href="#performance">Performance</a></li>
+<li><a href="#collections-of-patterns">Collections of patterns</a></li>
+<li><a href="#javascript-regex-libraries">JavaScript regex libraries</a></li>
+<li><a href="#javascript-regex-evolution">JavaScript regex evolution</a></li>
+<li><a href="#books">Books</a></li>
+<li><a href="#articles">Articles</a></li>
+<li><a href="#communities">Communities</a></li>
+<li><a href="#miscellaneous">Miscellaneous</a></li>
 </ul>
-
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="testers" class="anchor" aria-label="Permalink: Testers" href="#testers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Testers</h2></div>
+<p dir="auto"><em>For building, testing, and playing with regexes.</em></p>
+<ul dir="auto">
+<li><a href="https://regex101.com/" rel="nofollow">regex101</a> - <strong>Best free and best web-based tester</strong>.
+<ul dir="auto">
+<li>Flavors: Java, JavaScript, .NET, PCRE, RE2, Rust, and emulates Python.</li>
+<li>Includes regex debugger (PCRE only).</li>
+</ul>
+</li>
+<li><a href="https://www.regexbuddy.com/" rel="nofollow">RegexBuddy</a> (Windows, $40) - <strong>Best tester</strong>.
+<ul dir="auto">
+<li>Flavors: Emulates hundreds of flavors/versions, with deep knowledge of differences.</li>
+<li>Includes regex debugger.</li>
+</ul>
+</li>
+<li><a href="https://regexpilot.com/" rel="nofollow">RegexPilot</a> (macOS, $21) - <strong>Best Mac-native tester</strong>.
+<ul dir="auto">
+<li>Flavors: JavaScript, Python (<code>re</code>, <code>regex</code>), Java, .NET, PCRE, Onigmo, RE2, Perl, Rust, ICU, Tcl, POSIX BRE/ERE.</li>
+</ul>
+</li>
+</ul>
 <details>
   <summary>✳️ <b>Notable mentions</b></summary>
   <br>
-
-**More bests**
-
-- [RegExr](https://regexr.com/) \[[*GitHub* ![GitHub Repo Stars](https://img.shields.io/github/stars/gskinner/regexr) ![GitHub last commit](https://img.shields.io/github/last-commit/gskinner/regexr)](https://github.com/gskinner/regexr/)] - **Best open source tester**.
-  - Flavors: JavaScript, PCRE.
-  - Languages: 🇺🇸, 🇨🇳 ([fork](https://regexr-cn.com/)).
-- [RegexLearn](https://regexlearn.com/playground) \[[*GitHub* ![GitHub Repo Stars](https://img.shields.io/github/stars/aykutkardas/regexlearn.com) ![GitHub last commit](https://img.shields.io/github/last-commit/aykutkardas/regexlearn.com)](https://github.com/aykutkardas/regexlearn.com/blob/develop/src/pages/%5Blang%5D/playground.tsx)] - **Best multilingual tester** (JavaScript).
-  - Languages: 🇺🇸, 🇹🇷, 🇷🇺, 🇪🇸, 🇨🇳, 🇩🇪, 🇺🇦, 🇫🇷, 🇵🇱, 🇰🇷, 🇧🇷, 🇨🇿, 🇬🇪.
-- [regexplained](https://regexplained.com/) \[[*GitHub* ![GitHub Repo Stars](https://img.shields.io/github/stars/LeaVerou/regexplained) ![GitHub last commit](https://img.shields.io/github/last-commit/LeaVerou/regexplained)](https://github.com/LeaVerou/regexplained)] - **Best tester for presentations** (JavaScript).
-
-**Command line**
-
-- [pcre2test](https://pcre2project.github.io/pcre2/doc/pcre2test/) - Includes regex debugger. Flavor: PCRE.
-- [rxrx](https://metacpan.org/dist/Regexp-Debugger/view/bin/rxrx) - Includes regex debugger ([video intro](https://www.youtube.com/watch?v=zcSFIUiMgAs)). Flavor: Perl.
-
-**By flavor**
-
-- fancy-regex (Rust library): [fancy-regex playground](https://fancy-regex.github.io/fancy-regex/) \[[*GitHub* ![GitHub Repo Stars](https://img.shields.io/github/stars/fancy-regex/fancy-regex) ![GitHub last commit](https://img.shields.io/github/last-commit/fancy-regex/fancy-regex)](https://github.com/fancy-regex/fancy-regex/tree/main/playground)].
-- JavaScript: [RegViz](http://regviz.org/).
-- .NET: [Regex Storm](http://regexstorm.net/tester) \[[*GitHub* ![GitHub Repo Stars](https://img.shields.io/github/stars/lonekorean/regex-storm) ![GitHub last commit](https://img.shields.io/github/last-commit/lonekorean/regex-storm)](https://github.com/lonekorean/regex-storm)].
-- PCRE: [PHP Live Regex](https://www.phpliveregex.com/).
-- Python: [Pythex](https://pythex.org/).
-- Ruby: [Rubular](https://rubular.com/).
-- sed: [GNU sed REPL](https://sed.js.org/).
-- Swift: [Swift Regex](https://swiftregex.com/) \[[*GitHub* ![GitHub Repo Stars](https://img.shields.io/github/stars/swiftfiddle/swiftregex) ![GitHub last commit](https://img.shields.io/github/last-commit/swiftfiddle/swiftregex)](https://github.com/swiftfiddle/swiftregex)] - Includes regex debugger, DSL builder.
-
-**Multiple flavors**
-
-- [CyrilEx](https://extendsclass.com/regex-tester.html) \[[*GitHub* ![GitHub Repo Stars](https://img.shields.io/github/stars/cyrilbois/cyrilex) ![GitHub last commit](https://img.shields.io/github/last-commit/cyrilbois/cyrilex)](https://github.com/cyrilbois/cyrilex)] - Java, JavaScript, MySQL, PHP, Python, Ruby.
-- [Patterns](https://krillapps.com/patterns/) (macOS, $3) - Bash, Emacs, grep, Java, Oniguruma, PCRE, POSIX BRE, POSIX ERE, Ruby, sed.
-- [RegexPlanet](https://www.regexplanet.com/) \[[*GitHub*](https://github.com/regexplanet)] - Go, Java, JavaScript (Bun, Deno, Node.js), .NET, Perl, PHP, PostgreSQL, Python, Ruby, Rust, Swift, Tcl, XRegExp.
-</details>
-
-<h2 id="syntax-free-regex-builders">Syntax-free regex builders</h2>
-
-<p><em>Build regexes without writing regex syntax or code.</em></p>
-
-<ul>
-  <li>
-<a href="https://chat.openai.com/">ChatGPT</a> and other LLMs - Ex: <em>“create a regex that matches <code class="language-plaintext highlighter-rouge">X</code> and explain it step by step”</em>.</li>
-  <li>
-<a href="https://www.regexmagic.com/">RegexMagic</a> (Windows, $40) - Generate regexes using samples and rules.
-    <ul>
-      <li>Flavors: Emulates hundreds of flavors/versions.</li>
-    </ul>
-  </li>
+<p dir="auto"><strong>More bests</strong></p>
+<ul dir="auto">
+<li><a href="https://regexr.com/" rel="nofollow">RegExr</a> [<a href="https://github.com/gskinner/regexr/"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/gskinner/regexr"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/gskinner/regexr"></a>] - <strong>Best open source tester</strong>.
+<ul dir="auto">
+<li>Flavors: JavaScript, PCRE.</li>
+<li>Languages: 🇺🇸, 🇨🇳 (<a href="https://regexr-cn.com/" rel="nofollow">fork</a>).</li>
 </ul>
-
+</li>
+<li><a href="https://regexlearn.com/playground" rel="nofollow">RegexLearn</a> [<a href="https://github.com/aykutkardas/regexlearn.com/blob/develop/src/pages/%5Blang%5D/playground.tsx"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/aykutkardas/regexlearn.com"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/aykutkardas/regexlearn.com"></a>] - <strong>Best multilingual tester</strong> (JavaScript).
+<ul dir="auto">
+<li>Languages: 🇺🇸, 🇹🇷, 🇷🇺, 🇪🇸, 🇨🇳, 🇩🇪, 🇺🇦, 🇫🇷, 🇵🇱, 🇰🇷, 🇧🇷, 🇨🇿, 🇬🇪.</li>
+</ul>
+</li>
+<li><a href="https://regexplained.com/" rel="nofollow">regexplained</a> [<a href="https://github.com/LeaVerou/regexplained"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/LeaVerou/regexplained"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/LeaVerou/regexplained"></a>] - <strong>Best tester for presentations</strong> (JavaScript).</li>
+</ul>
+<p dir="auto"><strong>Command line</strong></p>
+<ul dir="auto">
+<li><a href="https://pcre2project.github.io/pcre2/doc/pcre2test/" rel="nofollow">pcre2test</a> - Includes regex debugger. Flavor: PCRE.</li>
+<li><a href="https://metacpan.org/dist/Regexp-Debugger/view/bin/rxrx" rel="nofollow">rxrx</a> - Includes regex debugger (<a href="https://www.youtube.com/watch?v=zcSFIUiMgAs" rel="nofollow">video intro</a>). Flavor: Perl.</li>
+</ul>
+<p dir="auto"><strong>By flavor</strong></p>
+<ul dir="auto">
+<li>fancy-regex (Rust library): <a href="https://fancy-regex.github.io/fancy-regex/" rel="nofollow">fancy-regex playground</a> [<a href="https://github.com/fancy-regex/fancy-regex/tree/main/playground"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fancy-regex/fancy-regex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fancy-regex/fancy-regex"></a>].</li>
+<li>JavaScript: <a href="http://regviz.org/" rel="nofollow">RegViz</a>.</li>
+<li>.NET: <a href="http://regexstorm.net/tester" rel="nofollow">Regex Storm</a> [<a href="https://github.com/lonekorean/regex-storm"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/lonekorean/regex-storm"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/lonekorean/regex-storm"></a>].</li>
+<li>PCRE: <a href="https://www.phpliveregex.com/" rel="nofollow">PHP Live Regex</a>.</li>
+<li>Python: <a href="https://pythex.org/" rel="nofollow">Pythex</a>.</li>
+<li>Ruby: <a href="https://rubular.com/" rel="nofollow">Rubular</a>.</li>
+<li>sed: <a href="https://sed.js.org/" rel="nofollow">GNU sed REPL</a>.</li>
+<li>Swift: <a href="https://swiftregex.com/" rel="nofollow">Swift Regex</a> [<a href="https://github.com/swiftfiddle/swiftregex"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/swiftfiddle/swiftregex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/swiftfiddle/swiftregex"></a>] - Includes regex debugger, DSL builder.</li>
+</ul>
+<p dir="auto"><strong>Multiple flavors</strong></p>
+<ul dir="auto">
+<li><a href="https://extendsclass.com/regex-tester.html" rel="nofollow">CyrilEx</a> [<a href="https://github.com/cyrilbois/cyrilex"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/cyrilbois/cyrilex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cyrilbois/cyrilex"></a>] - Java, JavaScript, MySQL, PHP, Python, Ruby.</li>
+<li><a href="https://krillapps.com/patterns/" rel="nofollow">Patterns</a> (macOS, $3) - Bash, Emacs, grep, Java, Oniguruma, PCRE, POSIX BRE, POSIX ERE, Ruby, sed.</li>
+<li><a href="https://www.regexplanet.com/" rel="nofollow">RegexPlanet</a> [<a href="https://github.com/regexplanet"><em>GitHub</em></a>] - Go, Java, JavaScript (Bun, Deno, Node.js), .NET, Perl, PHP, PostgreSQL, Python, Ruby, Rust, Swift, Tcl, XRegExp.</li>
+</ul>
+</details>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="syntax-free-regex-builders" class="anchor" aria-label="Permalink: Syntax-free regex builders" href="#syntax-free-regex-builders"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Syntax-free regex builders</h2></div>
+<p dir="auto"><em>Build regexes without writing regex syntax or code.</em></p>
+<ul dir="auto">
+<li><a href="https://chat.openai.com/" rel="nofollow">ChatGPT</a> and other LLMs - Ex: <em>"create a regex that matches <code>X</code> and explain it step by step"</em>.</li>
+<li><a href="https://www.regexmagic.com/" rel="nofollow">RegexMagic</a> (Windows, $40) - Generate regexes using samples and rules.
+<ul dir="auto">
+<li>Flavors: Emulates hundreds of flavors/versions.</li>
+</ul>
+</li>
+</ul>
 <details>
   <summary>✳️ <b>Notable mentions</b></summary>
   <br>
-
-- [Regex Generator](https://regex-generator.olafneumann.org/) \[[*GitHub* ![GitHub Repo Stars](https://img.shields.io/github/stars/noxone/regex-generator) ![GitHub last commit](https://img.shields.io/github/last-commit/noxone/regex-generator)](https://github.com/noxone/regex-generator)] - Generate simple regexes from a sample text.
-- [Regex.ai](https://regex.ai/) - Mark samples in a text and use AI to generate potential regexes.
-</details>
-
-<h2 id="visualizers">Visualizers</h2>
-
-<p><em>Visualize how your regular expressions are structured or operate.</em></p>
-
-<ul>
-  <li>
-<a href="https://regex-vis.com/">Regex Vis</a> [<a href="https://github.com/Bowen7/regex-vis"><em>GitHub</em> <img src="https://img.shields.io/github/stars/Bowen7/regex-vis" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Bowen7/regex-vis" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>] - Create railroad diagrams, with visual editor. Flavor: JavaScript.
-    <ul>
-      <li>Languages: 🇺🇸, 🇨🇳.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://jex.im/regulex/">Regulex</a> [<a href="https://github.com/CJex/regulex"><em>GitHub</em> <img src="https://img.shields.io/github/stars/CJex/regulex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/CJex/regulex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>] - Create railroad diagrams. Flavor: JavaScript.</li>
-  <li>
-<a href="https://www.nodexr.net/">Nodexr</a> [<a href="https://github.com/Jcparkyn/nodexr"><em>GitHub</em> <img src="https://img.shields.io/github/stars/Jcparkyn/nodexr" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Jcparkyn/nodexr" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>] - Graphical editor with visual hierarchy. Flavor: .NET.</li>
+<ul dir="auto">
+<li><a href="https://regex-generator.olafneumann.org/" rel="nofollow">Regex Generator</a> [<a href="https://github.com/noxone/regex-generator"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/noxone/regex-generator"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/noxone/regex-generator"></a>] - Generate simple regexes from a sample text.</li>
+<li><a href="https://regex.ai/" rel="nofollow">Regex.ai</a> - Mark samples in a text and use AI to generate potential regexes.</li>
 </ul>
-
+</details>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="visualizers" class="anchor" aria-label="Permalink: Visualizers" href="#visualizers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Visualizers</h2></div>
+<p dir="auto"><em>Visualize how your regular expressions are structured or operate.</em></p>
+<ul dir="auto">
+<li><a href="https://regex-vis.com/" rel="nofollow">Regex Vis</a> [<a href="https://github.com/Bowen7/regex-vis"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Bowen7/regex-vis"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Bowen7/regex-vis"></a>] - Create railroad diagrams, with visual editor. Flavor: JavaScript.
+<ul dir="auto">
+<li>Languages: 🇺🇸, 🇨🇳.</li>
+</ul>
+</li>
+<li><a href="https://jex.im/regulex/" rel="nofollow">Regulex</a> [<a href="https://github.com/CJex/regulex"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/CJex/regulex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/CJex/regulex"></a>] - Create railroad diagrams. Flavor: JavaScript.</li>
+<li><a href="https://www.nodexr.net/" rel="nofollow">Nodexr</a> [<a href="https://github.com/Jcparkyn/nodexr"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Jcparkyn/nodexr"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Jcparkyn/nodexr"></a>] - Graphical editor with visual hierarchy. Flavor: .NET.</li>
+</ul>
 <details>
   <summary>✳️ <b>Notable mentions</b></summary>
   <br>
-
-- [Regex Nodes](https://johannesvollmer.com/regex-nodes/) \[[*GitHub* ![GitHub Repo Stars](https://img.shields.io/github/stars/johannesvollmer/regex-nodes) ![GitHub last commit](https://img.shields.io/github/last-commit/johannesvollmer/regex-nodes)](https://github.com/johannesvollmer/regex-nodes)] - Graphical editor with visual hierarchy. Flavor: JavaScript.
-- [Debuggex](https://www.debuggex.com/) - Create railroad diagrams. Flavors: JavaScript, PCRE, Python.
-- [Regexper](https://regexper.com/) \[[*GitLab*](https://gitlab.com/javallone/regexper-static)] - Create railroad diagrams. Flavor: JavaScript.
+<ul dir="auto">
+<li><a href="https://johannesvollmer.com/regex-nodes/" rel="nofollow">Regex Nodes</a> [<a href="https://github.com/johannesvollmer/regex-nodes"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/johannesvollmer/regex-nodes"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/johannesvollmer/regex-nodes"></a>] - Graphical editor with visual hierarchy. Flavor: JavaScript.</li>
+<li><a href="https://www.debuggex.com/" rel="nofollow">Debuggex</a> - Create railroad diagrams. Flavors: JavaScript, PCRE, Python.</li>
+<li><a href="https://regexper.com/" rel="nofollow">Regexper</a> [<a href="https://gitlab.com/javallone/regexper-static" rel="nofollow"><em>GitLab</em></a>] - Create railroad diagrams. Flavor: JavaScript.</li>
+</ul>
 </details>
-
-<h2 id="grep-like-tools">Grep-like tools</h2>
-
-<p><em>Search and replace through files.</em></p>
-
-<h3 id="command-line">Command line</h3>
-
-<ul>
-  <li>
-<a href="https://github.com/BurntSushi/ripgrep">ripgrep <img src="https://img.shields.io/github/stars/BurntSushi/ripgrep" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/BurntSushi/ripgrep" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Better and faster grep. Recursively searches directories while respecting gitignore rules and skipping hidden/binary files.
-    <ul>
-      <li>Flavors: Rust (default), PCRE.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://github.com/yaa110/nomino">nomino <img src="https://img.shields.io/github/stars/yaa110/nomino" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/yaa110/nomino" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Rename files uses regexes.
-    <ul>
-      <li>Flavor: Rust.</li>
-    </ul>
-  </li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="grep-like-tools" class="anchor" aria-label="Permalink: Grep-like tools" href="#grep-like-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Grep-like tools</h2></div>
+<p dir="auto"><em>Search and replace through files.</em></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="command-line" class="anchor" aria-label="Permalink: Command line" href="#command-line"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Command line</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/BurntSushi/ripgrep">ripgrep <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/BurntSushi/ripgrep"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/BurntSushi/ripgrep"></a> - Better and faster grep. Recursively searches directories while respecting gitignore rules and skipping hidden/binary files.
+<ul dir="auto">
+<li>Flavors: Rust (default), PCRE.</li>
 </ul>
-
-<p>➕ <strong>See also:</strong> <a href="https://beyondgrep.com/feature-comparison/">Feature comparison of grep-like tools</a>.</p>
-
-<h3 id="gui">GUI</h3>
-
-<ul>
-  <li>
-<a href="https://www.abareplace.com/">Aba Search and Replace</a> (Windows, $30) - Displays matches as you type.</li>
-  <li>
-<a href="https://www.powergrep.com/">PowerGREP</a> (Windows, $159) - Can search through archives, binary files, PDFs, docs/sheets, emails, etc., via its GUI or the command line.
-    <ul>
-      <li>Flavors: Emulates hundreds of flavors/versions.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://github.com/microsoft/PowerToys">PowerRename <img src="https://img.shields.io/github/stars/microsoft/PowerToys" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/microsoft/PowerToys" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> (Windows) - Rename files using regexes.</li>
+</li>
+<li><a href="https://github.com/yaa110/nomino">nomino <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/yaa110/nomino"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/yaa110/nomino"></a> - Rename files uses regexes.
+<ul dir="auto">
+<li>Flavor: Rust.</li>
 </ul>
-
-<h2 id="tutorials">Tutorials</h2>
-
-<p><em>Learn how to use regular expressions.</em></p>
-
-<h3 id="traditional">Traditional</h3>
-
-<ul>
-  <li>
-<a href="https://www.regular-expressions.info/">Regular-Expressions.info</a> - Covers numerous regex flavors.</li>
-  <li>
-<a href="https://javascript.info/regular-expressions">The Modern JavaScript Tutorial: Regular expressions</a> [<a href="https://github.com/javascript-tutorial/en.javascript.info"><em>GitHub</em> <img src="https://img.shields.io/github/stars/javascript-tutorial/en.javascript.info" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/javascript-tutorial/en.javascript.info" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>] - Guide to using regexes in JavaScript.
-    <ul>
-      <li>Languages: 🇺🇸, 🇪🇸, 🇫🇷, 🇮🇹, 🇯🇵, 🇷🇺, 🇺🇦, 🇨🇳 (partial for <a href="https://javascript.info/translate">others</a>).</li>
-    </ul>
-  </li>
+</li>
 </ul>
-
+<p dir="auto">➕ <strong>See also:</strong> <a href="https://beyondgrep.com/feature-comparison/" rel="nofollow">Feature comparison of grep-like tools</a>.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="gui" class="anchor" aria-label="Permalink: GUI" href="#gui"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>GUI</h3></div>
+<ul dir="auto">
+<li><a href="https://www.abareplace.com/" rel="nofollow">Aba Search and Replace</a> (Windows, $30) - Displays matches as you type.</li>
+<li><a href="https://www.powergrep.com/" rel="nofollow">PowerGREP</a> (Windows, $159) - Can search through archives, binary files, PDFs, docs/sheets, emails, etc., via its GUI or the command line.
+<ul dir="auto">
+<li>Flavors: Emulates hundreds of flavors/versions.</li>
+</ul>
+</li>
+<li><a href="https://github.com/microsoft/PowerToys">PowerRename <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/microsoft/PowerToys"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/microsoft/PowerToys"></a> (Windows) - Rename files using regexes.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="tutorials" class="anchor" aria-label="Permalink: Tutorials" href="#tutorials"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Tutorials</h2></div>
+<p dir="auto"><em>Learn how to use regular expressions.</em></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="traditional" class="anchor" aria-label="Permalink: Traditional" href="#traditional"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Traditional</h3></div>
+<ul dir="auto">
+<li><a href="https://www.regular-expressions.info/" rel="nofollow">Regular-Expressions.info</a> - Covers numerous regex flavors.</li>
+<li><a href="https://javascript.info/regular-expressions" rel="nofollow">The Modern JavaScript Tutorial: Regular expressions</a> [<a href="https://github.com/javascript-tutorial/en.javascript.info"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/javascript-tutorial/en.javascript.info"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/javascript-tutorial/en.javascript.info"></a>] - Guide to using regexes in JavaScript.
+<ul dir="auto">
+<li>Languages: 🇺🇸, 🇪🇸, 🇫🇷, 🇮🇹, 🇯🇵, 🇷🇺, 🇺🇦, 🇨🇳 (partial for <a href="https://javascript.info/translate" rel="nofollow">others</a>).</li>
+</ul>
+</li>
+</ul>
 <details>
   <summary>✳️ <b>Notable mentions</b></summary>
   <br>
-
-- [RexEgg](https://rexegg.com/) - Detailed tutorial with advanced topics.
-- [learnbyexample](https://learnbyexample.github.io/books/) \[[*GitHub*](https://github.com/learnbyexample)] - Ebooks on regexes ([JavaScript](https://learnbyexample.github.io/learn_js_regexp/), [Python](https://learnbyexample.github.io/py_regular_expressions/), [Ruby](https://learnbyexample.github.io/Ruby_Regexp/)) and command line text processing.
-- [Regular Expressions for Regular Folk](https://refrf.dev/) \[[*GitHub* ![GitHub Repo Stars](https://img.shields.io/github/stars/shreyasminocha/regex-for-regular-folk) ![GitHub last commit](https://img.shields.io/github/last-commit/shreyasminocha/regex-for-regular-folk)](https://github.com/shreyasminocha/regex-for-regular-folk)] - Visual, example-based ebook for beginners.
+<ul dir="auto">
+<li><a href="https://rexegg.com/" rel="nofollow">RexEgg</a> - Detailed tutorial with advanced topics.</li>
+<li><a href="https://learnbyexample.github.io/books/" rel="nofollow">learnbyexample</a> [<a href="https://github.com/learnbyexample"><em>GitHub</em></a>] - Ebooks on regexes (<a href="https://learnbyexample.github.io/learn_js_regexp/" rel="nofollow">JavaScript</a>, <a href="https://learnbyexample.github.io/py_regular_expressions/" rel="nofollow">Python</a>, <a href="https://learnbyexample.github.io/Ruby_Regexp/" rel="nofollow">Ruby</a>) and command line text processing.</li>
+<li><a href="https://refrf.dev/" rel="nofollow">Regular Expressions for Regular Folk</a> [<a href="https://github.com/shreyasminocha/regex-for-regular-folk"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/shreyasminocha/regex-for-regular-folk"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/shreyasminocha/regex-for-regular-folk"></a>] - Visual, example-based ebook for beginners.</li>
+</ul>
 </details>
-
-<h3 id="with-interactive-exercises">With interactive exercises</h3>
-
-<ul>
-  <li>
-<a href="https://regexlearn.com/">RegexLearn</a> [<a href="https://github.com/aykutkardas/regexlearn.com"><em>GitHub</em> <img src="https://img.shields.io/github/stars/aykutkardas/regexlearn.com" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/aykutkardas/regexlearn.com" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>] - Interactive tutorial and practice problems.
-    <ul>
-      <li>Languages: 🇺🇸, 🇹🇷, 🇷🇺, 🇪🇸, 🇨🇳, 🇩🇪, 🇺🇦, 🇫🇷, 🇵🇱, 🇰🇷, 🇧🇷, 🇨🇿, 🇬🇪.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://regexone.com/">RegexOne</a> - Interactive tutorial and practice problems.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="with-interactive-exercises" class="anchor" aria-label="Permalink: With interactive exercises" href="#with-interactive-exercises"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>With interactive exercises</h3></div>
+<ul dir="auto">
+<li><a href="https://regexlearn.com/" rel="nofollow">RegexLearn</a> [<a href="https://github.com/aykutkardas/regexlearn.com"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/aykutkardas/regexlearn.com"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/aykutkardas/regexlearn.com"></a>] - Interactive tutorial and practice problems.
+<ul dir="auto">
+<li>Languages: 🇺🇸, 🇹🇷, 🇷🇺, 🇪🇸, 🇨🇳, 🇩🇪, 🇺🇦, 🇫🇷, 🇵🇱, 🇰🇷, 🇧🇷, 🇨🇿, 🇬🇪.</li>
 </ul>
-
-<h3 id="videos">Videos</h3>
-
-<ul>
-  <li>
-<a href="https://www.youtube.com/watch?v=M7vDtxaD7ZU"><em>Demystifying Regular Expressions</em></a> - Great presentation for beginners, by Lea Verou at HolyJS 2017 (1hr 12m).</li>
-  <li>
-<a href="https://www.youtube.com/watch?v=rhzKDrUiJVk"><em>Learn Regular Expressions In 20 Minutes</em></a> - Live syntax walkthrough in a regex tester, by Kyle Cook.</li>
-  <li>Many options for video courses are available on <a href="https://www.udemy.com/topic/regular-expressions/">Udemy</a> ($).</li>
+</li>
+<li><a href="https://regexone.com/" rel="nofollow">RegexOne</a> - Interactive tutorial and practice problems.</li>
 </ul>
-
-<h2 id="regex-engines">Regex engines</h2>
-
-<p><em>Major regex implementations, built into programming languages or as standalone libraries.</em></p>
-
-<h3 id="documentation">Documentation</h3>
-
-<p><em>Official regex references and guides.</em></p>
-
-<h4 id="regex-flavors">Regex flavors</h4>
-
-<ul>
-  <li>Boost.Regex: <a href="https://boost.org/libs/regex">Manual</a>.</li>
-  <li>C++: <a href="https://en.cppreference.com/w/cpp/regex">Regular expressions library</a>.</li>
-  <li>Hyperscan: <a href="https://www.hyperscan.io/">Introduction</a>.</li>
-  <li>ICU: <a href="https://unicode-org.github.io/icu/userguide/strings/regexp.html">Regular Expressions</a>.</li>
-  <li>Java: <a href="https://docs.oracle.com/en/java/javase/22/docs/api/java.base/java/util/regex/Pattern.html">Pattern</a>, <a href="https://docs.oracle.com/en/java/javase/22/docs/api/java.base/java/util/regex/package-summary.html">API</a>.</li>
-  <li>JavaScript: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp">RegExp</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions">Reference</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions">Guide</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Cheatsheet">Cheatsheet</a>.</li>
-  <li>.NET: <a href="https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expressions">Overview</a>, <a href="https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference">Language</a>, <a href="https://learn.microsoft.com/en-us/dotnet/api/system.text.regularexpressions">API</a>.</li>
-  <li>Onigmo: <a href="https://github.com/k-takata/Onigmo/blob/master/doc/RE">RE <img src="https://img.shields.io/github/stars/k-takata/Onigmo" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/k-takata/Onigmo" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>Oniguruma: <a href="https://github.com/kkos/oniguruma/blob/master/doc/RE">RE <img src="https://img.shields.io/github/stars/kkos/oniguruma" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/kkos/oniguruma" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>PCRE2: <a href="https://pcre2project.github.io/pcre2/doc/pcre2pattern/">Pattern</a>, <a href="https://pcre2project.github.io/pcre2/doc/">API</a>.</li>
-  <li>Perl: <a href="https://perldoc.perl.org/perlre">Syntax</a>, <a href="https://perldoc.perl.org/perlretut">Tutorial</a>, <a href="https://perldoc.perl.org/perlrequick">Quick Start</a>.</li>
-  <li>Python: <a href="https://docs.python.org/library/re.html">re</a>.</li>
-  <li>RE2: <a href="https://github.com/google/re2/wiki/Syntax">Syntax <img src="https://img.shields.io/github/stars/google/re2" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/google/re2" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>Rust: <a href="https://docs.rs/regex">regex</a> - See also: <a href="https://docs.rs/regex-lite">regex-lite</a>.</li>
-  <li>Swift: <a href="https://developer.apple.com/documentation/swift/regex/">Regex</a> - See also: <a href="https://developer.apple.com/documentation/regexbuilder">RegexBuilder</a>, <a href="https://developer.apple.com/documentation/foundation/nsregularexpression">NSRegularExpression</a>.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="videos" class="anchor" aria-label="Permalink: Videos" href="#videos"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Videos</h3></div>
+<ul dir="auto">
+<li><a href="https://www.youtube.com/watch?v=M7vDtxaD7ZU" rel="nofollow"><em>Demystifying Regular Expressions</em></a> - Great presentation for beginners, by Lea Verou at HolyJS 2017 (1hr 12m).</li>
+<li><a href="https://www.youtube.com/watch?v=rhzKDrUiJVk" rel="nofollow"><em>Learn Regular Expressions In 20 Minutes</em></a> - Live syntax walkthrough in a regex tester, by Kyle Cook.</li>
+<li>Many options for video courses are available on <a href="https://www.udemy.com/topic/regular-expressions/" rel="nofollow">Udemy</a> ($).</li>
 </ul>
-
-<p>ℹ️ Raku (formerly Perl 6) reimagines regexes. See: <a href="https://docs.raku.org/language/grammars">Grammars</a> (<a href="https://docs.raku.org/language/grammar_tutorial">tutorial</a>), <a href="https://docs.raku.org/language/regexes">Regexes</a> (<a href="https://docs.raku.org/language/regexes-best-practices">best practices</a>).</p>
-
-<h4 id="without-own-flavor">Without own flavor</h4>
-
-<ul>
-  <li>Go: <a href="https://pkg.go.dev/regexp">regexp</a> - Flavor: RE2.</li>
-  <li>MySQL: <a href="https://dev.mysql.com/doc/refman/en/regexp.html">Regular Expressions</a> - Flavor: ICU.</li>
-  <li>PHP: <a href="https://www.php.net/manual/en/book.pcre.php">Regular Expressions</a> - Flavor: PCRE.</li>
-  <li>Ruby: <a href="https://docs.ruby-lang.org/en/master/Regexp.html">Regexp</a> - Flavor: Onigmo.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="regex-engines" class="anchor" aria-label="Permalink: Regex engines" href="#regex-engines"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Regex engines</h2></div>
+<p dir="auto"><em>Major regex implementations, built into programming languages or as standalone libraries.</em></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="documentation" class="anchor" aria-label="Permalink: Documentation" href="#documentation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Documentation</h3></div>
+<p dir="auto"><em>Official regex references and guides.</em></p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto"><a id="regex-flavors" class="anchor" aria-label="Permalink: Regex flavors" href="#regex-flavors"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Regex flavors</h4></div>
+<ul dir="auto">
+<li>Boost.Regex: <a href="https://boost.org/libs/regex" rel="nofollow">Manual</a>.</li>
+<li>C++: <a href="https://en.cppreference.com/w/cpp/regex" rel="nofollow">Regular expressions library</a>.</li>
+<li>Hyperscan: <a href="https://www.hyperscan.io/" rel="nofollow">Introduction</a>.</li>
+<li>ICU: <a href="https://unicode-org.github.io/icu/userguide/strings/regexp.html" rel="nofollow">Regular Expressions</a>.</li>
+<li>Java: <a href="https://docs.oracle.com/en/java/javase/22/docs/api/java.base/java/util/regex/Pattern.html" rel="nofollow">Pattern</a>, <a href="https://docs.oracle.com/en/java/javase/22/docs/api/java.base/java/util/regex/package-summary.html" rel="nofollow">API</a>.</li>
+<li>JavaScript: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp" rel="nofollow">RegExp</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions" rel="nofollow">Reference</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions" rel="nofollow">Guide</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Cheatsheet" rel="nofollow">Cheatsheet</a>.</li>
+<li>.NET: <a href="https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expressions" rel="nofollow">Overview</a>, <a href="https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference" rel="nofollow">Language</a>, <a href="https://learn.microsoft.com/en-us/dotnet/api/system.text.regularexpressions" rel="nofollow">API</a>.</li>
+<li>Onigmo: <a href="https://github.com/k-takata/Onigmo/blob/master/doc/RE">RE <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/k-takata/Onigmo"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/k-takata/Onigmo"></a>.</li>
+<li>Oniguruma: <a href="https://github.com/kkos/oniguruma/blob/master/doc/RE">RE <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/kkos/oniguruma"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/kkos/oniguruma"></a>.</li>
+<li>PCRE2: <a href="https://pcre2project.github.io/pcre2/doc/pcre2pattern/" rel="nofollow">Pattern</a>, <a href="https://pcre2project.github.io/pcre2/doc/" rel="nofollow">API</a>.</li>
+<li>Perl: <a href="https://perldoc.perl.org/perlre" rel="nofollow">Syntax</a>, <a href="https://perldoc.perl.org/perlretut" rel="nofollow">Tutorial</a>, <a href="https://perldoc.perl.org/perlrequick" rel="nofollow">Quick Start</a>.</li>
+<li>Python: <a href="https://docs.python.org/library/re.html" rel="nofollow">re</a>.</li>
+<li>RE2: <a href="https://github.com/google/re2/wiki/Syntax">Syntax <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/google/re2"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/google/re2"></a>.</li>
+<li>Rust: <a href="https://docs.rs/regex" rel="nofollow">regex</a> - See also: <a href="https://docs.rs/regex-lite" rel="nofollow">regex-lite</a>.</li>
+<li>Swift: <a href="https://developer.apple.com/documentation/swift/regex/" rel="nofollow">Regex</a> - See also: <a href="https://developer.apple.com/documentation/regexbuilder" rel="nofollow">RegexBuilder</a>, <a href="https://developer.apple.com/documentation/foundation/nsregularexpression" rel="nofollow">NSRegularExpression</a>.</li>
 </ul>
-
-<h3 id="source-code">Source code</h3>
-
-<p><em>Read or contribute to the code behind major regex implementations.</em></p>
-
-<ul>
-  <li>
-<a href="https://github.com/boostorg/regex">Boost.Regex <img src="https://img.shields.io/github/stars/boostorg/regex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/boostorg/regex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - C++ regex library.</li>
-  <li>
-<a href="https://github.com/intel/hyperscan">Hyperscan <img src="https://img.shields.io/github/stars/intel/hyperscan" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/intel/hyperscan" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Intel’s high-performance library, used for <a href="https://en.wikipedia.org/wiki/Deep_packet_inspection">DPI</a>.</li>
-  <li>
-<a href="https://github.com/unicode-org/icu/blob/main/icu4c/source/i18n/regexcmp.cpp">ICU <img src="https://img.shields.io/github/stars/unicode-org/icu" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/unicode-org/icu" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Unicode org’s package with full Unicode support.</li>
-  <li>
-<a href="https://github.com/openjdk/jdk/tree/master/src/java.base/share/classes/java/util/regex">Java: java.util.regex <img src="https://img.shields.io/github/stars/openjdk/jdk" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/openjdk/jdk" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - JDK standard regexes.</li>
-  <li>JavaScript:
-    <ul>
-      <li>
-<a href="https://github.com/WebKit/WebKit/blob/main/Source/JavaScriptCore/runtime/RegExp.cpp">JavaScriptCore: RegExp <img src="https://img.shields.io/github/stars/WebKit/WebKit" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/WebKit/WebKit" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Regex engine used by Safari.</li>
-      <li>
-<a href="https://github.com/v8/v8/tree/main/src/regexp">V8: Irregexp <img src="https://img.shields.io/github/stars/v8/v8" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/v8/v8" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Regex engine used by Chrome, Edge, <a href="https://hacks.mozilla.org/2020/06/a-new-regexp-engine-in-spidermonkey/">Firefox</a>, etc.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://github.com/dotnet/runtime/tree/main/src/libraries/System.Text.RegularExpressions">.NET: System.Text.RegularExpressions <img src="https://img.shields.io/github/stars/dotnet/runtime" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dotnet/runtime" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Shared by all .NET languages (C#, VB, etc.).</li>
-  <li>
-<a href="https://github.com/k-takata/Onigmo">Onigmo <img src="https://img.shields.io/github/stars/k-takata/Onigmo" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/k-takata/Onigmo" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Forked from Oniguruma. Used by Ruby 2.0+.</li>
-  <li>
-<a href="https://github.com/kkos/oniguruma">Oniguruma <img src="https://img.shields.io/github/stars/kkos/oniguruma" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/kkos/oniguruma" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - C regex library used by Ruby 1.9, TextMate grammars, etc.</li>
-  <li>
-<a href="https://github.com/PCRE2Project/pcre2">PCRE2 <img src="https://img.shields.io/github/stars/PCRE2Project/pcre2" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/PCRE2Project/pcre2" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Popular C regex library used by PHP, R, etc.</li>
-  <li>
-<a href="https://github.com/Perl/perl5/blob/blead/regexp.h">Perl <img src="https://img.shields.io/github/stars/Perl/perl5" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Perl/perl5" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - See <a href="https://perldoc.perl.org/perlreguts">perlreguts</a>.</li>
-  <li>
-<a href="https://github.com/python/cpython/tree/main/Lib/re">Python: re <img src="https://img.shields.io/github/stars/python/cpython" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/python/cpython" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> and <a href="https://github.com/mrabarnett/mrab-regex">regex <img src="https://img.shields.io/github/stars/mrabarnett/mrab-regex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mrabarnett/mrab-regex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Standard and extended regex libraries.</li>
-  <li>
-<a href="https://github.com/google/re2">RE2 <img src="https://img.shields.io/github/stars/google/re2" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/google/re2" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Popular C++ regex library used by Go, etc. Non-backtracking engine.</li>
-  <li>
-<a href="https://github.com/rust-lang/regex">Rust: regex <img src="https://img.shields.io/github/stars/rust-lang/regex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/rust-lang/regex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Non-backtracking engine.</li>
+<p dir="auto">ℹ️ Raku (formerly Perl 6) reimagines regexes. See: <a href="https://docs.raku.org/language/grammars" rel="nofollow">Grammars</a> (<a href="https://docs.raku.org/language/grammar_tutorial" rel="nofollow">tutorial</a>), <a href="https://docs.raku.org/language/regexes" rel="nofollow">Regexes</a> (<a href="https://docs.raku.org/language/regexes-best-practices" rel="nofollow">best practices</a>).</p>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto"><a id="without-own-flavor" class="anchor" aria-label="Permalink: Without own flavor" href="#without-own-flavor"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Without own flavor</h4></div>
+<ul dir="auto">
+<li>Go: <a href="https://pkg.go.dev/regexp" rel="nofollow">regexp</a> - Flavor: RE2.</li>
+<li>MySQL: <a href="https://dev.mysql.com/doc/refman/en/regexp.html" rel="nofollow">Regular Expressions</a> - Flavor: ICU.</li>
+<li>PHP: <a href="https://www.php.net/manual/en/book.pcre.php" rel="nofollow">Regular Expressions</a> - Flavor: PCRE.</li>
+<li>Ruby: <a href="https://docs.ruby-lang.org/en/master/Regexp.html" rel="nofollow">Regexp</a> - Flavor: Onigmo.</li>
 </ul>
-
-<h3 id="flavor-differences">Flavor differences</h3>
-
-<p><em>Syntax and behavior differences between regex flavors.</em></p>
-
-<ul>
-  <li>Ron Buckton: <a href="https://rbuckton.github.io/regexp-features/">Regular Expression Feature Comparisons</a> [<a href="https://github.com/rbuckton/regexp-features"><em>GitHub</em> <img src="https://img.shields.io/github/stars/rbuckton/regexp-features" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/rbuckton/regexp-features" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>].</li>
-  <li>Regular-Expressions.info: <a href="https://www.regular-expressions.info/tools.html">Tools &amp; Languages</a>.</li>
-  <li>Steven Levithan: <a href="https://xregexp.com/syntax/named_capture_comparison/">Named capture</a>, <a href="https://stevenlevithan.com/regex/tests/lookbehind.html">Lookbehind</a>.</li>
-  <li>Wikipedia: <a href="https://en.wikipedia.org/wiki/Comparison_of_regular_expression_engines">Comparison of regular expression engines</a>.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="source-code" class="anchor" aria-label="Permalink: Source code" href="#source-code"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Source code</h3></div>
+<p dir="auto"><em>Read or contribute to the code behind major regex implementations.</em></p>
+<ul dir="auto">
+<li><a href="https://github.com/boostorg/regex">Boost.Regex <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/boostorg/regex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/boostorg/regex"></a> - C++ regex library.</li>
+<li><a href="https://github.com/intel/hyperscan">Hyperscan <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/intel/hyperscan"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/intel/hyperscan"></a> - Intel's high-performance library, used for <a href="https://en.wikipedia.org/wiki/Deep_packet_inspection" rel="nofollow">DPI</a>.</li>
+<li><a href="https://github.com/unicode-org/icu/blob/main/icu4c/source/i18n/regexcmp.cpp">ICU <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/unicode-org/icu"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/unicode-org/icu"></a> - Unicode org's package with full Unicode support.</li>
+<li><a href="https://github.com/openjdk/jdk/tree/master/src/java.base/share/classes/java/util/regex">Java: java.util.regex <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/openjdk/jdk"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/openjdk/jdk"></a> - JDK standard regexes.</li>
+<li>JavaScript:
+<ul dir="auto">
+<li><a href="https://github.com/WebKit/WebKit/blob/main/Source/JavaScriptCore/runtime/RegExp.cpp">JavaScriptCore: RegExp <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/WebKit/WebKit"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/WebKit/WebKit"></a> - Regex engine used by Safari.</li>
+<li><a href="https://github.com/v8/v8/tree/main/src/regexp">V8: Irregexp <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/v8/v8"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/v8/v8"></a> - Regex engine used by Chrome, Edge, <a href="https://hacks.mozilla.org/2020/06/a-new-regexp-engine-in-spidermonkey/" rel="nofollow">Firefox</a>, etc.</li>
 </ul>
-
-<h2 id="performance">Performance</h2>
-
-<p><em>Pattern and engine performance, benchmarks, and <a href="https://en.wikipedia.org/wiki/ReDoS">ReDoS</a> prevention.</em></p>
-
-<h3 id="crafting-efficient-regexes">Crafting efficient regexes</h3>
-
-<ul>
-  <li>
-<a href="https://www.regular-expressions.info/catastrophic.html">Runaway Regular Expressions: Catastrophic Backtracking</a> - Exploration and solutions for superlinear backtracking.</li>
-  <li>
-<a href="https://www.amazon.com/dp/059680279X/?tag=slev-20">Book: High Performance JavaScript</a> (2010) - <em>Chapter 5: Strings and Regular Expressions</em>.</li>
-  <li>
-<a href="https://www.amazon.com/Mastering-Regular-Expressions-Jeffrey-Friedl/dp/0596528124/?tag=slev-20">Book: Mastering Regular Expressions, 3rd Edition</a> (2006) - <em>Chapter 6: Crafting an Efficient Expression</em>.</li>
-  <li>
-<a href="https://blog.stevenlevithan.com/archives/greedy-lazy-performance">Performance of Greedy vs. Lazy Regex Quantifiers</a> - Illustrates the mechanics of backtracking.</li>
+</li>
+<li><a href="https://github.com/dotnet/runtime/tree/main/src/libraries/System.Text.RegularExpressions">.NET: System.Text.RegularExpressions <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/dotnet/runtime"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/dotnet/runtime"></a> - Shared by all .NET languages (C#, VB, etc.).</li>
+<li><a href="https://github.com/k-takata/Onigmo">Onigmo <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/k-takata/Onigmo"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/k-takata/Onigmo"></a> - Forked from Oniguruma. Used by Ruby 2.0+.</li>
+<li><a href="https://github.com/kkos/oniguruma">Oniguruma <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/kkos/oniguruma"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/kkos/oniguruma"></a> - C regex library used by Ruby 1.9, TextMate grammars, etc.</li>
+<li><a href="https://github.com/PCRE2Project/pcre2">PCRE2 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/PCRE2Project/pcre2"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/PCRE2Project/pcre2"></a> - Popular C regex library used by PHP, R, etc.</li>
+<li><a href="https://github.com/Perl/perl5/blob/blead/regexp.h">Perl <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/Perl/perl5"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/Perl/perl5"></a> - See <a href="https://perldoc.perl.org/perlreguts" rel="nofollow">perlreguts</a>.</li>
+<li><a href="https://github.com/python/cpython/tree/main/Lib/re">Python: re <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/python/cpython"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/python/cpython"></a> and <a href="https://github.com/mrabarnett/mrab-regex">regex <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mrabarnett/mrab-regex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mrabarnett/mrab-regex"></a> - Standard and extended regex libraries.</li>
+<li><a href="https://github.com/google/re2">RE2 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/google/re2"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/google/re2"></a> - Popular C++ regex library used by Go, etc. Non-backtracking engine.</li>
+<li><a href="https://github.com/rust-lang/regex">Rust: regex <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/rust-lang/regex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/rust-lang/regex"></a> - Non-backtracking engine.</li>
 </ul>
-
-<p>ℹ️ With backtracking engines, how you craft a regex can affect how fast it finds matches or reports failures.</p>
-
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="flavor-differences" class="anchor" aria-label="Permalink: Flavor differences" href="#flavor-differences"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Flavor differences</h3></div>
+<p dir="auto"><em>Syntax and behavior differences between regex flavors.</em></p>
+<ul dir="auto">
+<li>Ron Buckton: <a href="https://rbuckton.github.io/regexp-features/" rel="nofollow">Regular Expression Feature Comparisons</a> [<a href="https://github.com/rbuckton/regexp-features"><em>GitHub</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/rbuckton/regexp-features"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/rbuckton/regexp-features"></a>].</li>
+<li>Regular-Expressions.info: <a href="https://www.regular-expressions.info/tools.html" rel="nofollow">Tools &amp; Languages</a>.</li>
+<li>Steven Levithan: <a href="https://xregexp.com/syntax/named_capture_comparison/" rel="nofollow">Named capture</a>, <a href="https://stevenlevithan.com/regex/tests/lookbehind.html" rel="nofollow">Lookbehind</a>.</li>
+<li>Wikipedia: <a href="https://en.wikipedia.org/wiki/Comparison_of_regular_expression_engines" rel="nofollow">Comparison of regular expression engines</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="performance" class="anchor" aria-label="Permalink: Performance" href="#performance"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Performance</h2></div>
+<p dir="auto"><em>Pattern and engine performance, benchmarks, and <a href="https://en.wikipedia.org/wiki/ReDoS" rel="nofollow">ReDoS</a> prevention.</em></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="crafting-efficient-regexes" class="anchor" aria-label="Permalink: Crafting efficient regexes" href="#crafting-efficient-regexes"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Crafting efficient regexes</h3></div>
+<ul dir="auto">
+<li><a href="https://www.regular-expressions.info/catastrophic.html" rel="nofollow">Runaway Regular Expressions: Catastrophic Backtracking</a> - Exploration and solutions for superlinear backtracking.</li>
+<li><a href="https://www.amazon.com/dp/059680279X/?tag=slev-20" rel="nofollow">Book: High Performance JavaScript</a> (2010) - <em>Chapter 5: Strings and Regular Expressions</em>.</li>
+<li><a href="https://www.amazon.com/Mastering-Regular-Expressions-Jeffrey-Friedl/dp/0596528124/?tag=slev-20" rel="nofollow">Book: Mastering Regular Expressions, 3rd Edition</a> (2006) - <em>Chapter 6: Crafting an Efficient Expression</em>.</li>
+<li><a href="https://blog.stevenlevithan.com/archives/greedy-lazy-performance" rel="nofollow">Performance of Greedy vs. Lazy Regex Quantifiers</a> - Illustrates the mechanics of backtracking.</li>
+</ul>
+<p dir="auto">ℹ️ With backtracking engines, how you craft a regex can affect how fast it finds matches or reports failures.</p>
 <details>
   <summary>✳️ <b>Notable mentions</b></summary>
   <br>
-
-- [Performance of Regular Expressions](https://medium.com/textmaster-engineering/performance-of-regular-expressions-81371f569698) - On backtracking performance, with detailed examples.
+<ul dir="auto">
+<li><a href="https://medium.com/textmaster-engineering/performance-of-regular-expressions-81371f569698" rel="nofollow">Performance of Regular Expressions</a> - On backtracking performance, with detailed examples.</li>
+</ul>
 </details>
-
-<h3 id="regex-engine-optimization">Regex engine optimization</h3>
-
-<ul>
-  <li>
-<a href="https://swtch.com/~rsc/regexp/regexp1.html">Regular Expression Matching Can Be Simple And Fast</a> - On non-backtracking engines. A <a href="https://swtch.com/~rsc/regexp/regexp3.html">follow up</a> includes comparisons of RE2 and PCRE performance.</li>
-  <li>
-<a href="https://devblogs.microsoft.com/dotnet/regular-expression-improvements-in-dotnet-7/">Regular Expression Improvements in .NET 7</a> and <a href="https://devblogs.microsoft.com/dotnet/regex-performance-improvements-in-net-5/">.NET 5</a> - Includes detailed explanations of performance optimizations.</li>
-  <li>
-<a href="https://blog.burntsushi.net/ripgrep/">ripgrep is faster than {grep, …}</a> - Includes details about what makes ripgrep and Rust’s <code class="language-plaintext highlighter-rouge">regex</code> fast.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="regex-engine-optimization" class="anchor" aria-label="Permalink: Regex engine optimization" href="#regex-engine-optimization"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Regex engine optimization</h3></div>
+<ul dir="auto">
+<li><a href="https://swtch.com/~rsc/regexp/regexp1.html" rel="nofollow">Regular Expression Matching Can Be Simple And Fast</a> - On non-backtracking engines. A <a href="https://swtch.com/~rsc/regexp/regexp3.html" rel="nofollow">follow up</a> includes comparisons of RE2 and PCRE performance.</li>
+<li><a href="https://devblogs.microsoft.com/dotnet/regular-expression-improvements-in-dotnet-7/" rel="nofollow">Regular Expression Improvements in .NET 7</a> and <a href="https://devblogs.microsoft.com/dotnet/regex-performance-improvements-in-net-5/" rel="nofollow">.NET 5</a> - Includes detailed explanations of performance optimizations.</li>
+<li><a href="https://blog.burntsushi.net/ripgrep/" rel="nofollow">ripgrep is faster than {grep, …}</a> - Includes details about what makes ripgrep and Rust's <code>regex</code> fast.</li>
 </ul>
-
-<h3 id="benchmarking">Benchmarking</h3>
-
-<ul>
-  <li>Cross-engine benchmarking libraries: <a href="https://github.com/BurntSushi/rebar">rebar <img src="https://img.shields.io/github/stars/BurntSushi/rebar" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/BurntSushi/rebar" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, <a href="https://github.com/mariomka/regex-benchmark">regex-benchmark <img src="https://img.shields.io/github/stars/mariomka/regex-benchmark" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mariomka/regex-benchmark" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://www.boost.org/doc/libs/release/libs/regex/doc/html/boost_regex/background/performance.html">Boost.Regex: Performance</a> - Compares Boost, C++ <code class="language-plaintext highlighter-rouge">std::regex</code>, and others.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="benchmarking" class="anchor" aria-label="Permalink: Benchmarking" href="#benchmarking"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Benchmarking</h3></div>
+<ul dir="auto">
+<li>Cross-engine benchmarking libraries: <a href="https://github.com/BurntSushi/rebar">rebar <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/BurntSushi/rebar"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/BurntSushi/rebar"></a>, <a href="https://github.com/mariomka/regex-benchmark">regex-benchmark <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mariomka/regex-benchmark"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mariomka/regex-benchmark"></a>.</li>
+<li><a href="https://www.boost.org/doc/libs/release/libs/regex/doc/html/boost_regex/background/performance.html" rel="nofollow">Boost.Regex: Performance</a> - Compares Boost, C++ <code>std::regex</code>, and others.</li>
 </ul>
-
-<h3 id="redos-checkers">ReDoS checkers</h3>
-
-<ul>
-  <li>
-<a href="https://regex.rip/">regex.rip</a> - Test a regex for ReDoS vulnerability.</li>
-  <li>
-<a href="https://github.com/makenowjust-labs/recheck">recheck <img src="https://img.shields.io/github/stars/makenowjust-labs/recheck" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/makenowjust-labs/recheck" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> [<a href="https://makenowjust-labs.github.io/recheck/"><em>home</em></a>] - JavaScript and Scala library for detecting ReDoS vulnerability. Can be used as an ESLint plugin.</li>
-  <li>
-<a href="https://github.com/davisjam/vuln-regex-detector">vuln-regex-detector <img src="https://img.shields.io/github/stars/davisjam/vuln-regex-detector" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/davisjam/vuln-regex-detector" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Perl library for detecting ReDoS vulnerability.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="redos-checkers" class="anchor" aria-label="Permalink: ReDoS checkers" href="#redos-checkers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>ReDoS checkers</h3></div>
+<ul dir="auto">
+<li><a href="https://regex.rip/" rel="nofollow">regex.rip</a> - Test a regex for ReDoS vulnerability.</li>
+<li><a href="https://github.com/makenowjust-labs/recheck">recheck <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/makenowjust-labs/recheck"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/makenowjust-labs/recheck"></a> [<a href="https://makenowjust-labs.github.io/recheck/" rel="nofollow"><em>home</em></a>] - JavaScript and Scala library for detecting ReDoS vulnerability. Can be used as an ESLint plugin.</li>
+<li><a href="https://github.com/davisjam/vuln-regex-detector">vuln-regex-detector <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/davisjam/vuln-regex-detector"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/davisjam/vuln-regex-detector"></a> - Perl library for detecting ReDoS vulnerability.</li>
 </ul>
-
-<p>⚠️ These tools have limitations on supported syntax.</p>
-
-<h2 id="collections-of-patterns">Collections of patterns</h2>
-
-<p><em>Prewritten regexes for specific tasks.</em></p>
-
-<ul>
-  <li>
-<a href="https://www.amazon.com/Regular-Expressions-Cookbook-Solutions-Programming/dp/1449319432/?tag=slev-20">Book: Regular Expressions Cookbook, 2nd Edition</a> (2012) - High-quality solutions with detailed explanations.
-    <ul>
-      <li>Flavors: Java, JavaScript, .NET, PCRE, Perl, Python, Ruby, XRegExp.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://rgxdb.com/">Regex DB</a> - Solutions include basic descriptions and examples of matching and non-matching text.</li>
+<p dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> These tools have limitations on supported syntax.</p>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="collections-of-patterns" class="anchor" aria-label="Permalink: Collections of patterns" href="#collections-of-patterns"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Collections of patterns</h2></div>
+<p dir="auto"><em>Prewritten regexes for specific tasks.</em></p>
+<ul dir="auto">
+<li><a href="https://www.amazon.com/Regular-Expressions-Cookbook-Solutions-Programming/dp/1449319432/?tag=slev-20" rel="nofollow">Book: Regular Expressions Cookbook, 2nd Edition</a> (2012) - High-quality solutions with detailed explanations.
+<ul dir="auto">
+<li>Flavors: Java, JavaScript, .NET, PCRE, Perl, Python, Ruby, XRegExp.</li>
 </ul>
-
+</li>
+<li><a href="https://rgxdb.com/" rel="nofollow">Regex DB</a> - Solutions include basic descriptions and examples of matching and non-matching text.</li>
+</ul>
 <details>
-  <summary>⚠️ <b>Word of warning</b></summary>
+  <summary><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> <b>Word of warning</b></summary>
   <br>
-
-Many regexes found online are low quality. It's risky to use regexes you don't fully understand in code, since they might have false positives/negatives, be vulnerable to performance problems with certain target strings, or assume a different regex flavor.
+<p dir="auto">Many regexes found online are low quality. It's risky to use regexes you don't fully understand in code, since they might have false positives/negatives, be vulnerable to performance problems with certain target strings, or assume a different regex flavor.</p>
 </details>
-
-<h2 id="javascript-regex-libraries">JavaScript regex libraries</h2>
-
-<p><em>Open source JavaScript libraries for advanced regex use and processing.</em></p>
-
-<h3 id="alternative-regex-builders-and-engines">Alternative regex builders and engines</h3>
-
-<ul>
-  <li>
-<a href="https://github.com/slevithan/regex">Regex+ <img src="https://img.shields.io/github/stars/slevithan/regex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/slevithan/regex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A template tag for extended, readable, high-performance JavaScript regexes.</li>
-  <li>
-<a href="https://github.com/slevithan/oniguruma-to-es">Oniguruma-To-ES <img src="https://img.shields.io/github/stars/slevithan/oniguruma-to-es" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/slevithan/oniguruma-to-es" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Convert Oniguruma patterns to native JavaScript regexes.</li>
-  <li>Use other engines via WebAssembly: <a href="https://github.com/uhop/node-re2">node-re2 <img src="https://img.shields.io/github/stars/uhop/node-re2" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/uhop/node-re2" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> (RE2), <a href="https://github.com/2fd/rregex">rregex <img src="https://img.shields.io/github/stars/2fd/rregex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/2fd/rregex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> (Rust’s <code class="language-plaintext highlighter-rouge">regex</code>), <a href="https://github.com/microsoft/vscode-oniguruma">vscode-oniguruma <img src="https://img.shields.io/github/stars/microsoft/vscode-oniguruma" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/microsoft/vscode-oniguruma" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> (Oniguruma).</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="javascript-regex-libraries" class="anchor" aria-label="Permalink: JavaScript regex libraries" href="#javascript-regex-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>JavaScript regex libraries</h2></div>
+<p dir="auto"><em>Open source JavaScript libraries for advanced regex use and processing.</em></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="alternative-regex-builders-and-engines" class="anchor" aria-label="Permalink: Alternative regex builders and engines" href="#alternative-regex-builders-and-engines"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Alternative regex builders and engines</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/slevithan/regex">Regex+ <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/slevithan/regex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/slevithan/regex"></a> - A template tag for extended, readable, high-performance JavaScript regexes.</li>
+<li><a href="https://github.com/slevithan/oniguruma-to-es">Oniguruma-To-ES <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/slevithan/oniguruma-to-es"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/slevithan/oniguruma-to-es"></a> - Convert Oniguruma patterns to native JavaScript regexes.</li>
+<li>Use other engines via WebAssembly: <a href="https://github.com/uhop/node-re2">node-re2 <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/uhop/node-re2"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/uhop/node-re2"></a> (RE2), <a href="https://github.com/2fd/rregex">rregex <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/2fd/rregex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/2fd/rregex"></a> (Rust's <code>regex</code>), <a href="https://github.com/microsoft/vscode-oniguruma">vscode-oniguruma <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/microsoft/vscode-oniguruma"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/microsoft/vscode-oniguruma"></a> (Oniguruma).</li>
 </ul>
-
-<h3 id="abstracted-regex-syntax">Abstracted regex syntax</h3>
-
-<ul>
-  <li>
-<a href="https://github.com/yyytcool/rexx">Rexx <img src="https://img.shields.io/github/stars/yyytcool/rexx" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/yyytcool/rexx" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A template tag that uses structured syntax with variables and comments.</li>
-  <li>
-<a href="https://github.com/yoav-lavi/melody">Melody <img src="https://img.shields.io/github/stars/yoav-lavi/melody" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/yoav-lavi/melody" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> [<a href="https://yoav-lavi.github.io/melody/book/"><em>docs</em></a>] - A language that compiles to regexes.</li>
-  <li>Compose with functions: <a href="https://github.com/compose-regexp/compose-regexp.js">compose-regexp.js <img src="https://img.shields.io/github/stars/compose-regexp/compose-regexp.js" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/compose-regexp/compose-regexp.js" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, <a href="https://github.com/VerbalExpressions/JSVerbalExpressions">VerbalExpressions <img src="https://img.shields.io/github/stars/VerbalExpressions/JSVerbalExpressions" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/VerbalExpressions/JSVerbalExpressions" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> (implementations for <a href="https://verbalexpressions.github.io/">many languages</a>), <a href="https://github.com/unjs/magic-regexp">magic-regexp <img src="https://img.shields.io/github/stars/unjs/magic-regexp" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/unjs/magic-regexp" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> [<a href="https://regexp.dev/"><em>home</em></a>], <a href="https://github.com/francisrstokes/super-expressive">Super Expressive <img src="https://img.shields.io/github/stars/francisrstokes/super-expressive" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/francisrstokes/super-expressive" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> [<a href="https://nartc.github.io/ng-super-expressive/"><em>playground</em></a>].</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="abstracted-regex-syntax" class="anchor" aria-label="Permalink: Abstracted regex syntax" href="#abstracted-regex-syntax"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Abstracted regex syntax</h3></div>
+<ul dir="auto">
+<li><a href="https://github.com/yyytcool/rexx">Rexx <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/yyytcool/rexx"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/yyytcool/rexx"></a> - A template tag that uses structured syntax with variables and comments.</li>
+<li><a href="https://github.com/yoav-lavi/melody">Melody <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/yoav-lavi/melody"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/yoav-lavi/melody"></a> [<a href="https://yoav-lavi.github.io/melody/book/" rel="nofollow"><em>docs</em></a>] - A language that compiles to regexes.</li>
+<li>Compose with functions: <a href="https://github.com/compose-regexp/compose-regexp.js">compose-regexp.js <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/compose-regexp/compose-regexp.js"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/compose-regexp/compose-regexp.js"></a>, <a href="https://github.com/VerbalExpressions/JSVerbalExpressions">VerbalExpressions <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/VerbalExpressions/JSVerbalExpressions"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/VerbalExpressions/JSVerbalExpressions"></a> (implementations for <a href="https://verbalexpressions.github.io/" rel="nofollow">many languages</a>), <a href="https://github.com/unjs/magic-regexp">magic-regexp <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/unjs/magic-regexp"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/unjs/magic-regexp"></a> [<a href="https://regexp.dev/" rel="nofollow"><em>home</em></a>], <a href="https://github.com/francisrstokes/super-expressive">Super Expressive <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/francisrstokes/super-expressive"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/francisrstokes/super-expressive"></a> [<a href="https://nartc.github.io/ng-super-expressive/" rel="nofollow"><em>playground</em></a>].</li>
 </ul>
-
-<h3 id="regex-processors-utilities-and-more">Regex processors, utilities, and more</h3>
-
-<ul>
-  <li>AST builders: <a href="https://github.com/eslint-community/regexpp">regexpp <img src="https://img.shields.io/github/stars/eslint-community/regexpp" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/eslint-community/regexpp" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, <a href="https://github.com/DmitrySoshnikov/regexp-tree">regexp-tree <img src="https://img.shields.io/github/stars/DmitrySoshnikov/regexp-tree" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/DmitrySoshnikov/regexp-tree" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, <a href="https://github.com/jviereck/regjsparser">regjsparser <img src="https://img.shields.io/github/stars/jviereck/regjsparser" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jviereck/regjsparser" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>/<a href="https://github.com/bnjmnt4n/regjsgen">regjsgen <img src="https://img.shields.io/github/stars/bnjmnt4n/regjsgen" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/bnjmnt4n/regjsgen" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, <a href="https://github.com/fabiospampinato/regexp-simple-parser">regexp-simple-parser <img src="https://img.shields.io/github/stars/fabiospampinato/regexp-simple-parser" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/fabiospampinato/regexp-simple-parser" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.
-    <ul>
-      <li>AST explorers: <a href="https://astexplorer.net/#/gist/56d33dc28d07c7f57bdf5ca0f4061320/c6b67a829334151af01ba55960c653e4462df437">AST Explorer: RegExp</a>, <a href="https://leaysgur.github.io/js-regexp-ast-viewer/">JS RegExp AST Viewer</a>.</li>
-      <li>
-<a href="https://github.com/RunDevelopment/regexp-ast-analysis">regexp-ast-analysis <img src="https://img.shields.io/github/stars/RunDevelopment/regexp-ast-analysis" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/RunDevelopment/regexp-ast-analysis" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> [<a href="https://rundevelopment.github.io/regexp-ast-analysis/docs/latest/"><em>docs</em></a>] - Analyze AST nodes produced by regexpp.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://github.com/ota-meshi/eslint-plugin-regexp">eslint-plugin-regexp <img src="https://img.shields.io/github/stars/ota-meshi/eslint-plugin-regexp" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/ota-meshi/eslint-plugin-regexp" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> [<a href="https://ota-meshi.github.io/eslint-plugin-regexp/"><em>home</em></a>] - ESLint plugin for finding regex mistakes, etc.</li>
-  <li>
-<a href="https://github.com/arktypeio/arktype/tree/main/ark/regex">arkregex <img src="https://img.shields.io/github/stars/arktypeio/arktype" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/arktypeio/arktype" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - <code class="language-plaintext highlighter-rouge">RegExp</code>-equivalent constructor with TS types.</li>
-  <li>
-<a href="https://github.com/sindresorhus/super-regex">super-regex <img src="https://img.shields.io/github/stars/sindresorhus/super-regex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sindresorhus/super-regex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Add an execution timeout to regexes.</li>
-  <li>Partial regex matching: <a href="https://github.com/TomStrepsil/regex-partial-match">regex-partial-match <img src="https://img.shields.io/github/stars/TomStrepsil/regex-partial-match" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/TomStrepsil/regex-partial-match" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, <a href="https://github.com/nurulc/incr-regex-package">incr-regex-package <img src="https://img.shields.io/github/stars/nurulc/incr-regex-package" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nurulc/incr-regex-package" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/gruhn/regex-utils">regex-utils <img src="https://img.shields.io/github/stars/gruhn/regex-utils" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/gruhn/regex-utils" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Check regex equivalence, build regex intersections, and other utilities.</li>
-  <li>Generate strings that match a given regex: <a href="https://github.com/fent/randexp.js">randexp.js <img src="https://img.shields.io/github/stars/fent/randexp.js" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/fent/randexp.js" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, <a href="https://github.com/wimpyprogrammer/regex-to-strings">regex-to-strings <img src="https://img.shields.io/github/stars/wimpyprogrammer/regex-to-strings" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/wimpyprogrammer/regex-to-strings" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
-  <li>
-<a href="https://github.com/devongovett/regexgen">regexgen <img src="https://img.shields.io/github/stars/devongovett/regexgen" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/devongovett/regexgen" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Generate a regex that matches a set of strings.</li>
-  <li>
-<a href="https://github.com/slevithan/regex-colorizer">Regex Colorizer <img src="https://img.shields.io/github/stars/slevithan/regex-colorizer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/slevithan/regex-colorizer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> [<a href="https://slevithan.github.io/regex-colorizer/demo/"><em>home</em></a>] - Highlight regex syntax.</li>
-  <li>
-<a href="https://github.com/tayles/regex-to-mermaid">regex-to-mermaid <img src="https://img.shields.io/github/stars/tayles/regex-to-mermaid" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tayles/regex-to-mermaid" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Generate Mermaid diagrams to visualize regexes.</li>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="regex-processors-utilities-and-more" class="anchor" aria-label="Permalink: Regex processors, utilities, and more" href="#regex-processors-utilities-and-more"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Regex processors, utilities, and more</h3></div>
+<ul dir="auto">
+<li>AST builders: <a href="https://github.com/eslint-community/regexpp">regexpp <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/eslint-community/regexpp"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/eslint-community/regexpp"></a>, <a href="https://github.com/DmitrySoshnikov/regexp-tree">regexp-tree <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/DmitrySoshnikov/regexp-tree"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/DmitrySoshnikov/regexp-tree"></a>, <a href="https://github.com/jviereck/regjsparser">regjsparser <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/jviereck/regjsparser"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/jviereck/regjsparser"></a>/<a href="https://github.com/bnjmnt4n/regjsgen">regjsgen <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/bnjmnt4n/regjsgen"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/bnjmnt4n/regjsgen"></a>, <a href="https://github.com/fabiospampinato/regexp-simple-parser">regexp-simple-parser <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fabiospampinato/regexp-simple-parser"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fabiospampinato/regexp-simple-parser"></a>.
+<ul dir="auto">
+<li>AST explorers: <a href="https://astexplorer.net/#/gist/56d33dc28d07c7f57bdf5ca0f4061320/c6b67a829334151af01ba55960c653e4462df437" rel="nofollow">AST Explorer: RegExp</a>, <a href="https://leaysgur.github.io/js-regexp-ast-viewer/" rel="nofollow">JS RegExp AST Viewer</a>.</li>
+<li><a href="https://github.com/RunDevelopment/regexp-ast-analysis">regexp-ast-analysis <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/RunDevelopment/regexp-ast-analysis"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/RunDevelopment/regexp-ast-analysis"></a> [<a href="https://rundevelopment.github.io/regexp-ast-analysis/docs/latest/" rel="nofollow"><em>docs</em></a>] - Analyze AST nodes produced by regexpp.</li>
 </ul>
-
-<h2 id="javascript-regex-evolution">JavaScript regex evolution</h2>
-
-<p><em>The history of improvements to regular expressions in the JavaScript <a href="https://tc39.es/ecma262/multipage/">standard</a>. Starting with ES2018, includes links to the TC39 proposals where features were developed and discussed.</em></p>
-
-<ul>
-  <li>ES3 (1999) introduced regular expressions.</li>
-  <li>ES5 (2009) fixed unintuitive behavior by creating a new object every time regex literals are evaluated [<a href="https://whereswalden.com/2010/01/15/more-es5-incompatible-changes-regular-expressions-now-evaluate-to-a-new-object-not-the-same-object-each-time-theyre-encountered/"><em>explainer</em></a>], and allowed regex literals to use unescaped forward slashes within character classes (<code class="language-plaintext highlighter-rouge">/[/]/</code>).</li>
-  <li>ES6/ES2015 added: [<a href="https://2ality.com/2015/07/regexp-es6.html"><em>explainer</em></a>]
-    <ul>
-      <li>Flag <code class="language-plaintext highlighter-rouge">y</code> (<code class="language-plaintext highlighter-rouge">sticky</code>), which anchors matches to <code class="language-plaintext highlighter-rouge">lastIndex</code>.</li>
-      <li>Flag <code class="language-plaintext highlighter-rouge">u</code> (<code class="language-plaintext highlighter-rouge">unicode</code>) [<a href="https://mathiasbynens.be/notes/es6-unicode-regex"><em>explainer</em></a>] [<a href="https://github.com/tc39/ecma262/pull/525"><em>2016 spec fix</em> <img src="https://img.shields.io/github/stars/tc39/ecma262" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/ecma262" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>], which adds Unicode code point escapes via <code class="language-plaintext highlighter-rouge">\u{…}</code>, strict errors (for unreserved escapes, octal escapes, quantified lookahead, and unescaped special characters in some contexts), Unicode case-folding for flag <code class="language-plaintext highlighter-rouge">i</code>, and code point matching (with impact on quantifiers, character classes, ranges, and built-in sets).</li>
-      <li>Getter <code class="language-plaintext highlighter-rouge">RegExp.prototype.flags</code>, the ability to copy a regex using <code class="language-plaintext highlighter-rouge">RegExp</code> (optionally with new flags), and support for subclassing <code class="language-plaintext highlighter-rouge">RegExp</code> (along with <code class="language-plaintext highlighter-rouge">RegExp.prototype[Symbol.match</code>/<code class="language-plaintext highlighter-rouge">replace</code>/<code class="language-plaintext highlighter-rouge">search</code>/<code class="language-plaintext highlighter-rouge">split]</code> and <code class="language-plaintext highlighter-rouge">RegExp[Symbol.species]</code>).</li>
-    </ul>
-  </li>
-  <li>ES2018 added <a href="https://github.com/tc39/proposal-regexp-dotall-flag">flag <code class="language-plaintext highlighter-rouge">s</code> <img src="https://img.shields.io/github/stars/tc39/proposal-regexp-dotall-flag" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-dotall-flag" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> (<code class="language-plaintext highlighter-rouge">dotAll</code>), <a href="https://github.com/tc39/proposal-regexp-lookbehind">lookbehind <img src="https://img.shields.io/github/stars/tc39/proposal-regexp-lookbehind" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-lookbehind" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, <a href="https://github.com/tc39/proposal-regexp-named-groups">named capture <img src="https://img.shields.io/github/stars/tc39/proposal-regexp-named-groups" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-named-groups" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, and <a href="https://github.com/tc39/proposal-regexp-unicode-property-escapes">Unicode properties <img src="https://img.shields.io/github/stars/tc39/proposal-regexp-unicode-property-escapes" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-unicode-property-escapes" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> (via <code class="language-plaintext highlighter-rouge">\p{…}</code> and <code class="language-plaintext highlighter-rouge">\P{…}</code> which require flag <code class="language-plaintext highlighter-rouge">u</code>; see <a href="https://github.com/mathiasbynens/regexpu-core/blob/main/property-escapes.md">list <img src="https://img.shields.io/github/stars/mathiasbynens/regexpu-core" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/mathiasbynens/regexpu-core" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>).</li>
-  <li>ES2020 added string method <a href="https://github.com/tc39/proposal-string-matchall"><code class="language-plaintext highlighter-rouge">matchAll</code> <img src="https://img.shields.io/github/stars/tc39/proposal-string-matchall" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-string-matchall" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> (which returns an iterator), plus <code class="language-plaintext highlighter-rouge">RegExp.prototype[Symbol.matchAll]</code>.</li>
-  <li>ES2022 added <a href="https://github.com/tc39/proposal-regexp-match-indices">flag <code class="language-plaintext highlighter-rouge">d</code> <img src="https://img.shields.io/github/stars/tc39/proposal-regexp-match-indices" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-match-indices" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> (<code class="language-plaintext highlighter-rouge">hasIndices</code>), which provides start/end indices for matched substrings.</li>
-  <li>ES2024 added <a href="https://github.com/tc39/proposal-regexp-v-flag">flag <code class="language-plaintext highlighter-rouge">v</code> <img src="https://img.shields.io/github/stars/tc39/proposal-regexp-v-flag" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-v-flag" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> (<code class="language-plaintext highlighter-rouge">unicodeSets</code>) [<a href="https://v8.dev/features/regexp-v-flag"><em>explainer</em></a>] as an upgrade to flag <code class="language-plaintext highlighter-rouge">u</code>, which adds a set of multicharacter “properties of strings” to <code class="language-plaintext highlighter-rouge">\p{…}</code>, multicharacter elements within character classes via <code class="language-plaintext highlighter-rouge">\p{…}</code> and <code class="language-plaintext highlighter-rouge">\q{…|…}</code>, nested character classes, set operators <code class="language-plaintext highlighter-rouge">[…--…]</code> and <code class="language-plaintext highlighter-rouge">[…&amp;&amp;…]</code>, and different escaping rules within character classes. It also fixes case-insensitive matching for <code class="language-plaintext highlighter-rouge">\p</code> and <code class="language-plaintext highlighter-rouge">\P</code> within negated <code class="language-plaintext highlighter-rouge">[^…]</code>.</li>
-  <li>ES2025 added <a href="https://github.com/tc39/proposal-regexp-modifiers">modifiers <img src="https://img.shields.io/github/stars/tc39/proposal-regexp-modifiers" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-modifiers" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> like <code class="language-plaintext highlighter-rouge">(?ims:…)</code>, <a href="https://github.com/tc39/proposal-duplicate-named-capturing-groups">duplicate named capturing groups <img src="https://img.shields.io/github/stars/tc39/proposal-duplicate-named-capturing-groups" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-duplicate-named-capturing-groups" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> in separate alternation paths, and <a href="https://github.com/tc39/proposal-regex-escaping"><code class="language-plaintext highlighter-rouge">RegExp.escape</code> <img src="https://img.shields.io/github/stars/tc39/proposal-regex-escaping" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-regex-escaping" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+</li>
+<li><a href="https://github.com/ota-meshi/eslint-plugin-regexp">eslint-plugin-regexp <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/ota-meshi/eslint-plugin-regexp"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/ota-meshi/eslint-plugin-regexp"></a> [<a href="https://ota-meshi.github.io/eslint-plugin-regexp/" rel="nofollow"><em>home</em></a>] - ESLint plugin for finding regex mistakes, etc.</li>
+<li><a href="https://github.com/arktypeio/arktype/tree/main/ark/regex">arkregex <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/arktypeio/arktype"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/arktypeio/arktype"></a> - <code>RegExp</code>-equivalent constructor with TS types.</li>
+<li><a href="https://github.com/sindresorhus/super-regex">super-regex <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/sindresorhus/super-regex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/sindresorhus/super-regex"></a> - Add an execution timeout to regexes.</li>
+<li>Partial regex matching: <a href="https://github.com/TomStrepsil/regex-partial-match">regex-partial-match <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/TomStrepsil/regex-partial-match"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/TomStrepsil/regex-partial-match"></a>, <a href="https://github.com/nurulc/incr-regex-package">incr-regex-package <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/nurulc/incr-regex-package"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/nurulc/incr-regex-package"></a>.</li>
+<li><a href="https://github.com/gruhn/regex-utils">regex-utils <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/gruhn/regex-utils"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/gruhn/regex-utils"></a> - Check regex equivalence, build regex intersections, and other utilities.</li>
+<li>Generate strings that match a given regex: <a href="https://github.com/fent/randexp.js">randexp.js <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/fent/randexp.js"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/fent/randexp.js"></a>, <a href="https://github.com/wimpyprogrammer/regex-to-strings">regex-to-strings <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/wimpyprogrammer/regex-to-strings"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/wimpyprogrammer/regex-to-strings"></a>.</li>
+<li><a href="https://github.com/devongovett/regexgen">regexgen <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/devongovett/regexgen"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/devongovett/regexgen"></a> - Generate a regex that matches a set of strings.</li>
+<li><a href="https://github.com/slevithan/regex-colorizer">Regex Colorizer <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/slevithan/regex-colorizer"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/slevithan/regex-colorizer"></a> [<a href="https://slevithan.github.io/regex-colorizer/demo/" rel="nofollow"><em>home</em></a>] - Highlight regex syntax.</li>
+<li><a href="https://github.com/tayles/regex-to-mermaid">regex-to-mermaid <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tayles/regex-to-mermaid"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tayles/regex-to-mermaid"></a> - Generate Mermaid diagrams to visualize regexes.</li>
 </ul>
-
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="javascript-regex-evolution" class="anchor" aria-label="Permalink: JavaScript regex evolution" href="#javascript-regex-evolution"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>JavaScript regex evolution</h2></div>
+<p dir="auto"><em>The history of improvements to regular expressions in the JavaScript <a href="https://tc39.es/ecma262/multipage/" rel="nofollow">standard</a>. Starting with ES2018, includes links to the TC39 proposals where features were developed and discussed.</em></p>
+<ul dir="auto">
+<li>ES3 (1999) introduced regular expressions.</li>
+<li>ES5 (2009) fixed unintuitive behavior by creating a new object every time regex literals are evaluated [<a href="https://whereswalden.com/2010/01/15/more-es5-incompatible-changes-regular-expressions-now-evaluate-to-a-new-object-not-the-same-object-each-time-theyre-encountered/" rel="nofollow"><em>explainer</em></a>], and allowed regex literals to use unescaped forward slashes within character classes (<code>/[/]/</code>).</li>
+<li>ES6/ES2015 added: [<a href="https://2ality.com/2015/07/regexp-es6.html" rel="nofollow"><em>explainer</em></a>]
+<ul dir="auto">
+<li>Flag <code>y</code> (<code>sticky</code>), which anchors matches to <code>lastIndex</code>.</li>
+<li>Flag <code>u</code> (<code>unicode</code>) [<a href="https://mathiasbynens.be/notes/es6-unicode-regex" rel="nofollow"><em>explainer</em></a>] [<a href="https://github.com/tc39/ecma262/pull/525" data-hovercard-type="pull_request" data-hovercard-url="/tc39/ecma262/pull/525/hovercard"><em>2016 spec fix</em> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/ecma262"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/ecma262"></a>], which adds Unicode code point escapes via <code>\u{…}</code>, strict errors (for unreserved escapes, octal escapes, quantified lookahead, and unescaped special characters in some contexts), Unicode case-folding for flag <code>i</code>, and code point matching (with impact on quantifiers, character classes, ranges, and built-in sets).</li>
+<li>Getter <code>RegExp.prototype.flags</code>, the ability to copy a regex using <code>RegExp</code> (optionally with new flags), and support for subclassing <code>RegExp</code> (along with <code>RegExp.prototype[Symbol.match</code>/<code>replace</code>/<code>search</code>/<code>split]</code> and <code>RegExp[Symbol.species]</code>).</li>
+</ul>
+</li>
+<li>ES2018 added <a href="https://github.com/tc39/proposal-regexp-dotall-flag">flag <code>s</code> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-dotall-flag"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-dotall-flag"></a> (<code>dotAll</code>), <a href="https://github.com/tc39/proposal-regexp-lookbehind">lookbehind <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-lookbehind"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-lookbehind"></a>, <a href="https://github.com/tc39/proposal-regexp-named-groups">named capture <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-named-groups"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-named-groups"></a>, and <a href="https://github.com/tc39/proposal-regexp-unicode-property-escapes">Unicode properties <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-unicode-property-escapes"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-unicode-property-escapes"></a> (via <code>\p{…}</code> and <code>\P{…}</code> which require flag <code>u</code>; see <a href="https://github.com/mathiasbynens/regexpu-core/blob/main/property-escapes.md">list <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mathiasbynens/regexpu-core"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mathiasbynens/regexpu-core"></a>).</li>
+<li>ES2020 added string method <a href="https://github.com/tc39/proposal-string-matchall"><code>matchAll</code> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-string-matchall"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-string-matchall"></a> (which returns an iterator), plus <code>RegExp.prototype[Symbol.matchAll]</code>.</li>
+<li>ES2022 added <a href="https://github.com/tc39/proposal-regexp-match-indices">flag <code>d</code> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-match-indices"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-match-indices"></a> (<code>hasIndices</code>), which provides start/end indices for matched substrings.</li>
+<li>ES2024 added <a href="https://github.com/tc39/proposal-regexp-v-flag">flag <code>v</code> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-v-flag"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-v-flag"></a> (<code>unicodeSets</code>) [<a href="https://v8.dev/features/regexp-v-flag" rel="nofollow"><em>explainer</em></a>] as an upgrade to flag <code>u</code>, which adds a set of multicharacter "properties of strings" to <code>\p{…}</code>, multicharacter elements within character classes via <code>\p{…}</code> and <code>\q{…|…}</code>, nested character classes, set operators <code>[…--…]</code> and <code>[…&amp;&amp;…]</code>, and different escaping rules within character classes. It also fixes case-insensitive matching for <code>\p</code> and <code>\P</code> within negated <code>[^…]</code>.</li>
+<li>ES2025 added <a href="https://github.com/tc39/proposal-regexp-modifiers">modifiers <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-modifiers"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-modifiers"></a> like <code>(?ims:…)</code>, <a href="https://github.com/tc39/proposal-duplicate-named-capturing-groups">duplicate named capturing groups <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-duplicate-named-capturing-groups"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-duplicate-named-capturing-groups"></a> in separate alternation paths, and <a href="https://github.com/tc39/proposal-regex-escaping"><code>RegExp.escape</code> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regex-escaping"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regex-escaping"></a>.</li>
+</ul>
 <blockquote>
-  <p>Editions from ES2019 onward have added additional Unicode properties that can be used via <code class="language-plaintext highlighter-rouge">\p{…}</code> and <code class="language-plaintext highlighter-rouge">\P{…}</code>. ES2021 added string method <a href="https://github.com/tc39/proposal-string-replaceall"><code class="language-plaintext highlighter-rouge">replaceAll</code> <img src="https://img.shields.io/github/stars/tc39/proposal-string-replaceall" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/tc39/proposal-string-replaceall" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>, although the only difference from ES3’s <code class="language-plaintext highlighter-rouge">replace</code> when given a regex is that it throws if not using flag <code class="language-plaintext highlighter-rouge">g</code>.</p>
+<p dir="auto">Editions from ES2019 onward have added additional Unicode properties that can be used via <code>\p{…}</code> and <code>\P{…}</code>. ES2021 added string method <a href="https://github.com/tc39/proposal-string-replaceall"><code>replaceAll</code> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-string-replaceall"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-string-replaceall"></a>, although the only difference from ES3's <code>replace</code> when given a regex is that it throws if not using flag <code>g</code>.</p>
 </blockquote>
 <details>
   <summary>➕ <b>See also</b></summary>
   <br>
-
-- [*Regexes Got Good: The History And Future Of Regular Expressions In JavaScript*](https://www.smashingmagazine.com/2024/08/history-future-regular-expressions-javascript/)
-- Backcompat libraries: [regexpu ![GitHub Repo Stars](https://img.shields.io/github/stars/mathiasbynens/regexpu) ![GitHub last commit](https://img.shields.io/github/last-commit/mathiasbynens/regexpu)](https://github.com/mathiasbynens/regexpu), [regenerate ![GitHub Repo Stars](https://img.shields.io/github/stars/mathiasbynens/regenerate) ![GitHub last commit](https://img.shields.io/github/last-commit/mathiasbynens/regenerate)](https://github.com/mathiasbynens/regenerate) ([Unicode property sets ![GitHub Repo Stars](https://img.shields.io/github/stars/mathiasbynens/regenerate-unicode-properties) ![GitHub last commit](https://img.shields.io/github/last-commit/mathiasbynens/regenerate-unicode-properties)](https://github.com/mathiasbynens/regenerate-unicode-properties)).
-- Chrome's `l` (`linear`) regex flag, behind a V8 flag \[[*explainer*](https://v8.dev/blog/non-backtracking-regexp)] \[[*how to run*](https://www.chromium.org/developers/how-tos/run-chromium-with-flags/)].
-- [Can I use](https://caniuse.com/) - Up-to-date browser support tables for individual features.
+<ul dir="auto">
+<li><a href="https://www.smashingmagazine.com/2024/08/history-future-regular-expressions-javascript/" rel="nofollow"><em>Regexes Got Good: The History And Future Of Regular Expressions In JavaScript</em></a></li>
+<li>Backcompat libraries: <a href="https://github.com/mathiasbynens/regexpu">regexpu <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mathiasbynens/regexpu"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mathiasbynens/regexpu"></a>, <a href="https://github.com/mathiasbynens/regenerate">regenerate <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mathiasbynens/regenerate"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mathiasbynens/regenerate"></a> (<a href="https://github.com/mathiasbynens/regenerate-unicode-properties">Unicode property sets <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/mathiasbynens/regenerate-unicode-properties"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/mathiasbynens/regenerate-unicode-properties"></a>).</li>
+<li>Chrome's <code>l</code> (<code>linear</code>) regex flag, behind a V8 flag [<a href="https://v8.dev/blog/non-backtracking-regexp" rel="nofollow"><em>explainer</em></a>] [<a href="https://www.chromium.org/developers/how-tos/run-chromium-with-flags/" rel="nofollow"><em>how to run</em></a>].</li>
+<li><a href="https://caniuse.com/" rel="nofollow">Can I use</a> - Up-to-date browser support tables for individual features.</li>
+</ul>
 </details>
-
 <details>
   <summary>🔮 <b>Future: Active proposals</b></summary>
   <br>
-
-- [Extended mode and comments ![GitHub Repo Stars](https://img.shields.io/github/stars/tc39/proposal-regexp-x-mode) ![GitHub last commit](https://img.shields.io/github/last-commit/tc39/proposal-regexp-x-mode)](https://github.com/tc39/proposal-regexp-x-mode) (2021) - Flag `x` (`extended`) with insignificant whitespace and line comments (`#…`), plus inline comments via `(?#…)`.
-- [Atomic operators ![GitHub Repo Stars](https://img.shields.io/github/stars/tc39/proposal-regexp-atomic-operators) ![GitHub last commit](https://img.shields.io/github/last-commit/tc39/proposal-regexp-atomic-operators)](https://github.com/tc39/proposal-regexp-atomic-operators) (2021) - Atomic groups via `(?&gt;…)` and possessive quantifiers (ex: `*+`, `++`).
-- [Buffer boundaries ![GitHub Repo Stars](https://img.shields.io/github/stars/tc39/proposal-regexp-buffer-boundaries) ![GitHub last commit](https://img.shields.io/github/last-commit/tc39/proposal-regexp-buffer-boundaries)](https://github.com/tc39/proposal-regexp-buffer-boundaries) (2021) - Anchors `\A` and `\z`, not affected by flag `m`.
-- [\R escape ![GitHub Repo Stars](https://img.shields.io/github/stars/tc39/proposal-regexp-r-escape) ![GitHub last commit](https://img.shields.io/github/last-commit/tc39/proposal-regexp-r-escape)](https://github.com/tc39/proposal-regexp-r-escape) (2021) - Outside character classes, `\R` matches any line terminator.
-- [Restrict subclassing support in built-ins ![GitHub Repo Stars](https://img.shields.io/github/stars/tc39/proposal-rm-builtin-subclassing) ![GitHub last commit](https://img.shields.io/github/last-commit/tc39/proposal-rm-builtin-subclassing)](https://github.com/tc39/proposal-rm-builtin-subclassing) (2020) - Scaled back `RegExp` subclassing.
-- [Legacy RegExp features ![GitHub Repo Stars](https://img.shields.io/github/stars/tc39/proposal-regexp-legacy-features) ![GitHub last commit](https://img.shields.io/github/last-commit/tc39/proposal-regexp-legacy-features)](https://github.com/tc39/proposal-regexp-legacy-features) (2015) - Standardization of legacy features.
+<ul dir="auto">
+<li><a href="https://github.com/tc39/proposal-regexp-x-mode">Extended mode and comments <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-x-mode"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-x-mode"></a> (2021) - Flag <code>x</code> (<code>extended</code>) with insignificant whitespace and line comments (<code>#…</code>), plus inline comments via <code>(?#…)</code>.</li>
+<li><a href="https://github.com/tc39/proposal-regexp-atomic-operators">Atomic operators <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-atomic-operators"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-atomic-operators"></a> (2021) - Atomic groups via <code>(?&gt;…)</code> and possessive quantifiers (ex: <code>*+</code>, <code>++</code>).</li>
+<li><a href="https://github.com/tc39/proposal-regexp-buffer-boundaries">Buffer boundaries <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-buffer-boundaries"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-buffer-boundaries"></a> (2021) - Anchors <code>\A</code> and <code>\z</code>, not affected by flag <code>m</code>.</li>
+<li><a href="https://github.com/tc39/proposal-regexp-r-escape">\R escape <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-r-escape"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-r-escape"></a> (2021) - Outside character classes, <code>\R</code> matches any line terminator.</li>
+<li><a href="https://github.com/tc39/proposal-rm-builtin-subclassing">Restrict subclassing support in built-ins <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-rm-builtin-subclassing"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-rm-builtin-subclassing"></a> (2020) - Scaled back <code>RegExp</code> subclassing.</li>
+<li><a href="https://github.com/tc39/proposal-regexp-legacy-features">Legacy RegExp features <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/tc39/proposal-regexp-legacy-features"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/tc39/proposal-regexp-legacy-features"></a> (2015) - Standardization of legacy features.</li>
+</ul>
 </details>
-
-<h2 id="books">Books</h2>
-
-<p><em>A curated list of regex books.</em></p>
-
-<ul>
-  <li>
-<a href="https://www.amazon.com/dp/1449319432/?tag=slev-20"><em>Regular Expressions Cookbook, 2nd Edition</em></a> (2012) by Jan Goyvaerts and Steven Levithan - Regex tutorial with code samples for eight programming languages, 100+ regex recipes for practical problems, and a deep focus on cross-flavor differences.
-    <ul>
-      <li>Flavors: Java, JavaScript, .NET, PCRE, Perl, Python, Ruby, XRegExp.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://www.amazon.com/dp/0596528124/?tag=slev-20"><em>Mastering Regular Expressions, 3rd Edition</em></a> (2006) by Jeffrey Friedl - A computer science classic, best for people who already know the basics. Includes good coverage of crafting efficient regexes.
-    <ul>
-      <li>Flavors: Dedicated chapters on Java, .NET, Perl, and PHP (PCRE), with more limited coverage of Python, Tcl, command line tools, etc.</li>
-    </ul>
-  </li>
-  <li>
-<a href="https://www.amazon.com/dp/1449392687/?tag=slev-20"><em>Introducing Regular Expressions</em></a> (2012) by Michael Fitzgerald - An intro for programmers new to regular expressions that sticks to the basics.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Books</h2></div>
+<p dir="auto"><em>A curated list of regex books.</em></p>
+<ul dir="auto">
+<li><a href="https://www.amazon.com/dp/1449319432/?tag=slev-20" rel="nofollow"><em>Regular Expressions Cookbook, 2nd Edition</em></a> (2012) by Jan Goyvaerts and Steven Levithan - Regex tutorial with code samples for eight programming languages, 100+ regex recipes for practical problems, and a deep focus on cross-flavor differences.
+<ul dir="auto">
+<li>Flavors: Java, JavaScript, .NET, PCRE, Perl, Python, Ruby, XRegExp.</li>
 </ul>
-
-<h2 id="articles">Articles</h2>
-
-<p><em>A curated list of regex articles.</em></p>
-
-<ul>
-  <li>
-<a href="https://jasonhpriestley.com/regex"><em>The World’s Shortest Regex Compiler?</em></a> and a <a href="https://jasonhpriestley.com/regex-dfa">follow up</a> on optimization - Introduction to writing a non-backtracking regex engine (in JavaScript).</li>
-  <li>
-<a href="https://blog.stevenlevithan.com/archives/regex-legends"><em>Regex Legends: The People Behind the Magic</em></a> - Influential people behind the technology.</li>
+</li>
+<li><a href="https://www.amazon.com/dp/0596528124/?tag=slev-20" rel="nofollow"><em>Mastering Regular Expressions, 3rd Edition</em></a> (2006) by Jeffrey Friedl - A computer science classic, best for people who already know the basics. Includes good coverage of crafting efficient regexes.
+<ul dir="auto">
+<li>Flavors: Dedicated chapters on Java, .NET, Perl, and PHP (PCRE), with more limited coverage of Python, Tcl, command line tools, etc.</li>
 </ul>
-
-<h2 id="communities">Communities</h2>
-
-<p><em>Discuss, assist, and get help with regular expressions.</em></p>
-
-<ul>
-  <li><a href="https://www.reddit.com/r/regex/">Reddit: r/regex</a></li>
-  <li><a href="https://stackoverflow.com/questions/tagged/regex?tab=Votes">Stack Overflow: &amp;lsqb;regex&amp;rsqb;</a></li>
+</li>
+<li><a href="https://www.amazon.com/dp/1449392687/?tag=slev-20" rel="nofollow"><em>Introducing Regular Expressions</em></a> (2012) by Michael Fitzgerald - An intro for programmers new to regular expressions that sticks to the basics.</li>
 </ul>
-
-<h2 id="miscellaneous">Miscellaneous</h2>
-
-<p><em>Other interesting, fun, and useful stuff.</em></p>
-
-<ul>
-  <li>Quiz: <a href="https://regex101.com/quiz">regex101 Regex Quiz</a> - Requires sign-in.</li>
-  <li>Games: <a href="https://regexcrossword.com/">Regex Crossword</a>, <a href="https://regexle.com/">regexle</a>, <a href="https://thetypingoftheregex.com/">The Typing of the RegEX</a>, <a href="https://codepip.com/games/regex-machina/">Regex Machina</a> ($).</li>
-  <li>Comics: <a href="https://xkcd.com/208/">xkcd</a>, <a href="https://twitter.com/garabatokid/status/1147063121678389253">Garabato Kid</a>.</li>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="articles" class="anchor" aria-label="Permalink: Articles" href="#articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Articles</h2></div>
+<p dir="auto"><em>A curated list of regex articles.</em></p>
+<ul dir="auto">
+<li><a href="https://jasonhpriestley.com/regex" rel="nofollow"><em>The World's Shortest Regex Compiler?</em></a> and a <a href="https://jasonhpriestley.com/regex-dfa" rel="nofollow">follow up</a> on optimization - Introduction to writing a non-backtracking regex engine (in JavaScript).</li>
+<li><a href="https://blog.stevenlevithan.com/archives/regex-legends" rel="nofollow"><em>Regex Legends: The People Behind the Magic</em></a> - Influential people behind the technology.</li>
 </ul>
-
-<h2 id="about">About</h2>
-
-<p>Awesome Regex was created by <a href="https://github.com/slevithan">Steven Levithan</a> and <a href="https://github.com/slevithan/awesome-regex/graphs/contributors">contributors <img src="https://img.shields.io/github/stars/slevithan/awesome-regex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/slevithan/awesome-regex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</p>
-
-<h3 id="sponsors-and-backers">Sponsors and backers</h3>
-
-<p><a href="https://github.com/roboflow"><img src="https://github.com/roboflow.png" width="40" height="40" loading="lazy" referrerpolicy="no-referrer"></a></p>
-
-<h3 id="past-sponsors">Past sponsors</h3>
-
-<p><a href="https://github.com/antfu"><img src="https://github.com/antfu.png" width="40" height="40" loading="lazy" referrerpolicy="no-referrer"></a>
-<a href="https://github.com/brc-dd"><img src="https://github.com/brc-dd.png" width="40" height="40" loading="lazy" referrerpolicy="no-referrer"></a></p>
-
-<p>If you want to support this project, I’d love your help by contributing improvements, sharing it with others, or <a href="https://github.com/sponsors/slevithan">sponsoring <img src="https://img.shields.io/github/stars/sponsors/slevithan" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sponsors/slevithan" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> ongoing development.</p>
-
-<p>© 2024–present. CC BY 4.0.</p>
-
-
-      
-    </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
-    <script>anchors.add();</script>
-  </body>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="communities" class="anchor" aria-label="Permalink: Communities" href="#communities"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Communities</h2></div>
+<p dir="auto"><em>Discuss, assist, and get help with regular expressions.</em></p>
+<ul dir="auto">
+<li><a href="https://www.reddit.com/r/regex/" rel="nofollow">Reddit: r/regex</a></li>
+<li><a href="https://stackoverflow.com/questions/tagged/regex?tab=Votes" rel="nofollow">Stack Overflow: [regex]</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="miscellaneous" class="anchor" aria-label="Permalink: Miscellaneous" href="#miscellaneous"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Miscellaneous</h2></div>
+<p dir="auto"><em>Other interesting, fun, and useful stuff.</em></p>
+<ul dir="auto">
+<li>Quiz: <a href="https://regex101.com/quiz" rel="nofollow">regex101 Regex Quiz</a> - Requires sign-in.</li>
+<li>Games: <a href="https://regexcrossword.com/" rel="nofollow">Regex Crossword</a>, <a href="https://regexle.com/" rel="nofollow">regexle</a>, <a href="https://thetypingoftheregex.com/" rel="nofollow">The Typing of the RegEX</a>, <a href="https://codepip.com/games/regex-machina/" rel="nofollow">Regex Machina</a> ($).</li>
+<li>Comics: <a href="https://xkcd.com/208/" rel="nofollow">xkcd</a>, <a href="https://twitter.com/garabatokid/status/1147063121678389253" rel="nofollow">Garabato Kid</a>.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto"><a id="about" class="anchor" aria-label="Permalink: About" href="#about"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>About</h2></div>
+<p dir="auto">Awesome Regex was created by <a href="https://github.com/slevithan">Steven Levithan</a> and <a href="https://github.com/slevithan/awesome-regex/graphs/contributors">contributors <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/slevithan/awesome-regex"> <img loading="lazy" referrerpolicy="no-referrer" alt="GitHub last commit" src="https://img.shields.io/github/last-commit/slevithan/awesome-regex"></a>.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="sponsors-and-backers" class="anchor" aria-label="Permalink: Sponsors and backers" href="#sponsors-and-backers"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Sponsors and backers</h3></div>
+<p dir="auto"><a href="https://github.com/roboflow"><img loading="lazy" referrerpolicy="no-referrer" src="https://github.com/roboflow.png" width="40" height="40" style="max-width: 100%; height: auto; max-height: 40px;"></a></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto"><a id="past-sponsors" class="anchor" aria-label="Permalink: Past sponsors" href="#past-sponsors"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Past sponsors</h3></div>
+<p dir="auto"><a href="https://github.com/antfu"><img loading="lazy" referrerpolicy="no-referrer" src="https://github.com/antfu.png" width="40" height="40" style="max-width: 100%; height: auto; max-height: 40px;"></a>
+<a href="https://github.com/brc-dd"><img loading="lazy" referrerpolicy="no-referrer" src="https://github.com/brc-dd.png" width="40" height="40" style="max-width: 100%; height: auto; max-height: 40px;"></a></p>
+<p dir="auto">If you want to support this project, I'd love your help by contributing improvements, sharing it with others, or <a href="https://github.com/sponsors/slevithan">sponsoring</a> ongoing development.</p>
+<p dir="auto">© 2024–present. CC BY 4.0.</p>
+</article></div>
+</body>
 </html>

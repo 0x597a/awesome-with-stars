@@ -1,0 +1,387 @@
+<div id="readme" class="md" data-path="README.md"><article class="markdown-body entry-content container-lg" itemprop="text"><div class="markdown-heading" dir="auto"><h1 class="heading-element" dir="auto">Awesome OpenID Connect <a href="https://awesome.re" rel="nofollow"><img src="https://camo.githubusercontent.com/a81d5fa9d356b195b24fd4c8399db01964e2c675f29194fd7d7db4ee2bc2083e/68747470733a2f2f617765736f6d652e72652f62616467652d666c61742e737667" alt="Awesome" data-canonical-src="https://awesome.re/badge-flat.svg" style="max-width: 100%;"></a></h1><a id="user-content-awesome-openid-connect-" class="anchor" aria-label="Permalink: Awesome OpenID Connect " href="#awesome-openid-connect-"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<blockquote>
+<p dir="auto"><a href="https://openid.net/#introduction" rel="nofollow">OpenID Connect</a> is an authentication protocol and identity layer on top of OAuth 2.0 used in many SSO and adopted in many social logins (Apple, Facebook, Google, etc). Basically, it allows a user to authenticate to a service using an existing account from an OpenID Connect Provider (OP), sharing some identity information after the user consent, and get an access token to access resources on a Relying Party (RP) application.</p>
+</blockquote>
+<blockquote>
+<p dir="auto">Find this curated list of providers, services, libraries, and resources to adopt it and know more about existing and draft specs.</p>
+</blockquote>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contents</h2><a id="user-content-contents" class="anchor" aria-label="Permalink: Contents" href="#contents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="#openid-providers-op">OpenID Providers (OP)</a></li>
+<li><a href="#relying-parties-rp-libraries">Relying Parties (RP) Libraries</a>
+<ul dir="auto">
+<li><a href="#c">C</a></li>
+<li><a href="#c-1">C#</a></li>
+<li><a href="#dart">Dart</a></li>
+<li><a href="#erlang">Erlang</a></li>
+<li><a href="#golang">Golang</a></li>
+<li><a href="#java">Java</a></li>
+<li><a href="#javascript">JavaScript</a></li>
+<li><a href="#ocaml">OCaml</a></li>
+<li><a href="#php">PHP</a></li>
+<li><a href="#python">Python</a></li>
+<li><a href="#ruby">Ruby</a></li>
+<li><a href="#rust">Rust</a></li>
+</ul>
+</li>
+<li><a href="#relying-parties-rp-software-plugins">Relying Parties (RP) Software Plugins</a></li>
+<li><a href="#resources">Resources</a>
+<ul dir="auto">
+<li><a href="#flows--grant-types-specifications">Flows / Grant Types Specifications</a></li>
+<li><a href="#specifications">Specifications</a></li>
+<li><a href="#websites">Websites</a></li>
+<li><a href="#thematic-articles">Thematic Articles</a></li>
+<li><a href="#playgrounds">Playgrounds</a></li>
+<li><a href="#testing-utilities">Testing Utilities</a></li>
+<li><a href="#books">Books</a></li>
+</ul>
+</li>
+</ul>
+<hr>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">OpenID Providers (OP)</h2><a id="user-content-openid-providers-op" class="anchor" aria-label="Permalink: OpenID Providers (OP)" href="#openid-providers-op"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><em>OpenID Connect Providers as SaaS and Open Source solutions.</em></p>
+<ul dir="auto">
+<li>
+<p dir="auto"><a href="https://auth0.com/docs/authenticate/protocols/openid-connect-protocol" rel="nofollow">Auth0</a> - OpenID Connect and OAuth 2.0 service that is available on the cloud as a SaaS.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.authelia.com/" rel="nofollow">Authelia</a> - Open Source authentication, authorization server and portal fulfilling the identity and access management (IAM) role of information security in providing single sign-on (SSO).</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/goauthentik/authentik">Authentik</a> - Open Source Identity Provider focused on flexibility and versatility.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.authlete.com/" rel="nofollow">Authlete</a> - Set of APIs for developers to implement OAuth authorization servers and OpenID Connect identity providers.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://aws.amazon.com/cognito/" rel="nofollow">AWS Cognito</a> - Cognito by Amazon Web Services has OpenID Connect provider in addition to IAM capabilities.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://clerk.com/" rel="nofollow">Clerk</a> - Authentication with user management and OpenID Connect provider capabilities.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://cloudentity.com/" rel="nofollow">Cloudentity</a> - Cloud Identity and Authorization Platform with FAPI and eKYC support.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://connect2id.com/products/server" rel="nofollow">Connect2id</a> - OpenID Connect SSO and IdP server for enterprise.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://curity.io/product/" rel="nofollow">Curity Identity Server</a> - API Security solution that brings identity and API access management together.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://docs.descope.com/identity-federation/applications/oidc-apps" rel="nofollow">Descope</a> - OpenID Connect Provider and Identity Federation solution that provides drag and drop user authentication and authorization flows.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/dexidp/dex">Dex</a> - Provider that acts as a portal to other identity providers through "connectors." like LDAP, SAML, OIDC or established identity providers like GitHub, Google, and Active Directory.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://duendesoftware.com/products/identityserver" rel="nofollow">Duende IdentityServer</a> - ASP.NET Core OpenID Connect Provider solution.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://duo.com/" rel="nofollow">Duo</a> - OpenID Connect Provider and IdP solution developed by Cisco.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://frontegg.com/" rel="nofollow">FrontEgg</a> - A Customer Identity solution for SaaS platform with OpenID Connect Provider capability.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.keycloak.org/" rel="nofollow">Keycloak</a> - Open Source project powered by RedHat which provides user federation, strong authentication, user management, fine-grained authorization, and more.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://gluu.org/" rel="nofollow">Gluu</a> - OpenID Connect Provider and FAPI certified solution and integrated with IAM.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.gravitee.io/platform/access-management" rel="nofollow">Gravitee.io</a> - Open Source OpenID Connect/OAuth 2.0 provider aims to be a bridge between applications and identity providers to authenticate, authorize and getting information about user accounts.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://kinde.com" rel="nofollow">Kinde</a> - OpenID Connect and OAuth 2.0 service that is available on the cloud as a SaaS.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.loginradius.com/" rel="nofollow">LoginRadius</a> - A SaaS CIAM that can act as an OpenID Connect provider.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/logto-io/logto">Logto</a> - An Open-source solution designed for Customer Identity and Access Management (CIAM) and Workforce Identity Management with OpenID Connect based authentication.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.okta.com/" rel="nofollow">Okta</a> - Extensible solution that enables both customer and workforce identity with federation, single sign-on, API security and workflows for both cloud and on-prem solutions.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.microsoft.com/en-us/security/business/solutions/identity-access" rel="nofollow">Microsoft Entra ID</a> - Software component developed by Microsoft providing single sign-on access to systems and applications.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/mitreid-connect/OpenID-Connect-Java-Spring-Server">MITREid Connect</a> - Open Source OpenID Connect reference implementation in Java.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/openiddict/openiddict-core">OpenIddict</a> - .NET Open Source OpenID Connect Provider implementation with ASP.NET Core 2.1 (and higher) applications support.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.onelogin.com/" rel="nofollow">OneLogin</a> - SaaS Employee and Customer IAM solution with OpenID Connect Provider capabilities.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/ory/hydra">Ory Hydra</a> - Open Source OpenID Certified™ OpenID Connect and OAuth Provider.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/ory/polis">Ory Polis (formerly BoxyHQ Jackson)</a> - Open Source Enterprise SSO bridges or proxies a SAML login flow to OpenID Connect with also user directory sync capabilities.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/panva/node-oidc-provider">panva/node-oidc-provider</a> - Open Source and certified OpenID Connect provider implementation in Node.js with FAPI 1.0 and FAPI 2.0 support.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.pingidentity.com/en/platform/capabilities/authentication-authority/pingfederate.html" rel="nofollow">PingFederate</a> - Federation server that provides secure single sign-on, API security and provisioning for enterprise customers, partners, and employees.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/pocket-id/pocket-id">Pocket ID</a> - A simple OpenID Connect Provider that allows users to authenticate with their passkeys.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.broadcom.com/products/identity/siteminder" rel="nofollow">SiteMinder</a> - An IAM provided by Broadcom with OpenID Connect Provider support.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://ssojet.com" rel="nofollow">SSOJet</a> - A OpenID Connect based solution that seamlessly integrates enterprise SSO into your B2B SaaS.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://docs.scalekit.com/authenticate/sso/add-modular-sso/" rel="nofollow">Scalekit</a> - OpenID Connect provider for B2B applications, acting as the application's OpenID Provider (OP) for hosted enterprise SSO.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://developer.transmitsecurity.com/guides/user/auth_oidc/" rel="nofollow">Transmit Security</a> - A CIAM solution that supports an OpenID Connect-based integration.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://wso2.com/identity-server/" rel="nofollow">WSO2 Identity Server</a> - Identity Server which provides modern identity and access management capabilities that can be easily built into organization's customer experience (CX) applications.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://github.com/zitadel/zitadel">Zitadel</a> - Open Source Identity solution with OpenID Connect provider (OP) and SAMLv2 ready to use.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.alibabacloud.com/en/product/identity-as-a-service-idaas" rel="nofollow">Alibaba Cloud IDaaS</a> - Alibaba Cloud OpenID Connect Provider as a service.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.secureauth.com/" rel="nofollow">SecureAuth</a> - Identity security platform that provides OpenID Connect Provider capabilities.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://fusionauth.io/" rel="nofollow">FusionAuth</a> - Open Source Identity and Access Management (IAM) solution with OpenID Connect Provider capabilities.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.ibm.com/products/verify" rel="nofollow">IBM Verify</a> - OpenID Connect Provider and Identity as a Service (IDaaS) solution by IBM.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://mojoauth.com" rel="nofollow">MojoAuth</a> - An OpenID Connect-based passwordless authentication platform using passkeys, magic links, and OTPs.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.cyberark.com/" rel="nofollow">CyberArk Identity</a> - Identity security solution that provides OpenID Connect Provider capabilities.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.sailpoint.com/" rel="nofollow">SailPoint</a> - Enterprise identity security platform that provides OpenID Connect Provider capabilities.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4167c2d870b21014bbc5a10ce4041860.html" rel="nofollow">SAP Customer Identity</a> - SAP's OpenID Connect Provider and Identity as a Service (IDaaS) solution.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://workos.com/" rel="nofollow">WorkOS</a> - An identity management platform that enables organizations to provide secure access to their workforce, customers, and partners.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://gitlab.com/openid/conformance-suite" rel="nofollow">OpenID Foundation conformance suite</a> - Test conformance suite to obtains OpenID Foundation certification which covers OpenID Connect, FAPI1-Advanced, FAPI2, FAPI-CIBA and OpenID for Identity Assurance (ekyc).</p>
+</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Relying Parties (RP) Libraries</h2><a id="user-content-relying-parties-rp-libraries" class="anchor" aria-label="Permalink: Relying Parties (RP) Libraries" href="#relying-parties-rp-libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto"><em>Relying Parties (RP) Libraries for implementing OpenID Connect on a client application.</em></p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">C</h3><a id="user-content-c" class="anchor" aria-label="Permalink: C" href="#c"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/OpenIDC/liboauth2">liboauth2</a> - Generic library to build C-based OpenID Connect Provider and Relying Party.</li>
+<li><a href="https://github.com/OpenIDC/mod_auth_openidc">mod_auth_openidc</a> - OpenID Connect Relying Party certified implementation for Apache Server 2.x.</li>
+<li><a href="https://github.com/OpenIDC/ngx_oauth2_module">ngx_oauth2_module</a> - OpenID Connect Relying Party certified implementation for Nginx.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">C#</h3><a id="user-content-c-1" class="anchor" aria-label="Permalink: C#" href="#c-1"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/DuendeSoftware/foss">Duende.IdentityModel.OidcClient</a> - C# / .NET OpenID Connect relying party client certified library for native mobile/desktop applications.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Dart</h3><a id="user-content-dart" class="anchor" aria-label="Permalink: Dart" href="#dart"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/appsup-dart/openid_client">openid_client</a> - OpenID Connect Relying Party client library for Dart in Flutter, Web and Command Line.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Erlang</h3><a id="user-content-erlang" class="anchor" aria-label="Permalink: Erlang" href="#erlang"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/erlef/oidcc">oidcc</a> - Certified OpenID Connect Relying Party client library for Erlang and Elixir with FAPI support.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Golang</h3><a id="user-content-golang" class="anchor" aria-label="Permalink: Golang" href="#golang"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/coreos/go-oidc">coreos/go-oidc</a> - Go OpenID Connect client developed by CoreOS.</li>
+<li><a href="https://pkg.go.dev/golang.org/x/oauth2" rel="nofollow">golang.org/x/oauth2</a> - Official Golang client implementation for OAuth 2.0 spec with OpenID Connect support.</li>
+<li><a href="https://github.com/zitadel/oidc">zitadel/oidc</a> - OpenID Connect client and server library certified by the OpenID Foundation.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Java</h3><a id="user-content-java" class="anchor" aria-label="Permalink: Java" href="#java"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/googleapis/google-oauth-java-client">com.google.oauth-client/google-oauth-client</a> - OAuth Relying Party Java library written by Google for OAuth 2.0 with Android support.</li>
+<li><a href="https://mvnrepository.com/artifact/com.nimbusds/oauth2-oidc-sdk" rel="nofollow">com.nimbusds/oauth2-oidc-sdk</a> - Java SDK developed by connect2id with OpenID Connect, FAPI, Federation and eKYC / Identity Assurance extensions.</li>
+<li><a href="https://github.com/pac4j/pac4j">pac4j</a> - Framework-agnostic Java security engine with OpenID Federation support and adapters for Spring, Jakarta EE, Play, Vert.x and other web frameworks.</li>
+<li><a href="https://docs.spring.io/spring-security/reference/servlet/oauth2/login/index.html" rel="nofollow">Spring Security</a> - Java framework for securing Spring-based applications with OpenID Connect and OAuth 2.0 support.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">JavaScript</h3><a id="user-content-javascript" class="anchor" aria-label="Permalink: JavaScript" href="#javascript"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/panva/openid-client">openid-client</a> - OpenID Certified™ Relying Party (OpenID Connect/OAuth 2.0 Client) implementation for Node.js.</li>
+<li><a href="https://github.com/panva/oauth4webapi">oauth4webapi</a> - OAuth 2/OpenID Connect library for JavaScript Runtimes.</li>
+<li><a href="https://github.com/authts/oidc-client-ts">oidc-client-ts</a> - TypeScript OpenID Client and OAuth 2.0 client for browser-based applications.</li>
+</ul>
+<p dir="auto"><em>Libraries layer focused on specific framework integration</em></p>
+<ul dir="auto">
+<li><a href="https://github.com/better-auth/better-auth">Better Auth</a> - TypeScript Framework agnostic authentication library for SPAs and server-side applications.</li>
+<li><a href="https://github.com/nuxt-community/auth-module">nuxt-auth for Nuxt 2</a> - Zero-boilerplate authentication support for Nuxt.js 2.</li>
+<li><a href="https://github.com/sidebase/nuxt-auth">nuxt-auth for Nuxt3</a> - Nuxt 3 user authentication and sessions library. nuxt-auth wraps NextAuth.js.</li>
+<li><a href="https://github.com/damienbod/angular-auth-oidc-client">angular-auth-oidc-client</a> - Angular certified library with OAuth 2.0 and OpenID Connect flows, and Angular schematics.</li>
+<li><a href="https://github.com/manfredsteyer/angular-oauth2-oidc">angular-oauth2-oidc</a> - Library which bring support for OAuth 2.0 and OpenID Connect (OIDC) in Angular.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">OCaml</h3><a id="user-content-ocaml" class="anchor" aria-label="Permalink: OCaml" href="#ocaml"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ulrikstrid/ocaml-oidc">ocaml-oidc</a> - Certified OpenID Connect Relying Party implementation in OCaml.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">PHP</h3><a id="user-content-php" class="anchor" aria-label="Permalink: PHP" href="#php"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/laravel/socialite">Laravel Socialite</a> - Laravel wrapper around OAuth 1 &amp; OAuth 2 libraries with OpenID Connect support.</li>
+<li><a href="https://github.com/thephpleague/oauth2-client">thephpleague/oauth2-client</a> - Integration with OAuth 2.0 service providers for PHP.</li>
+<li><a href="https://symfony.com/doc/current/security/access_token.html#using-openid-connect-oidc" rel="nofollow">Symfony Security</a> - PHP Security component with OpenID Connect support.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Python</h3><a id="user-content-python" class="anchor" aria-label="Permalink: Python" href="#python"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/authlib/authlib">Authlib</a> - Python library in building OAuth and OpenID Connect servers and clients.</li>
+<li><a href="https://github.com/mozilla/mozilla-django-oidc/">mozilla-django-oidc</a> - A Django OpenID Connect relying party library maintained by Mozilla.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Ruby</h3><a id="user-content-ruby" class="anchor" aria-label="Permalink: Ruby" href="#ruby"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/nov/openid_connect">openid_connect</a> - Ruby OpenID Connect Relying party (RP) and Provider (OP) library.</li>
+<li><a href="https://github.com/omniauth/omniauth_openid_connect">omniauth_openid_connect</a> - OpenID Connect Strategy for Ruby OmniAuth library.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Rust</h3><a id="user-content-rust" class="anchor" aria-label="Permalink: Rust" href="#rust"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ramosbugs/openidconnect-rs">openidconnect</a> - OpenID Connect Relying party (RP) library for Rust.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Relying Parties (RP) Software Plugins</h2><a id="user-content-relying-parties-rp-software-plugins" class="anchor" aria-label="Permalink: Relying Parties (RP) Software Plugins" href="#relying-parties-rp-software-plugins"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://wordpress.org/plugins/miniorange-login-with-eve-online-google-facebook/" rel="nofollow">MiniOrange OAuth SSO</a> - Wordpress OAuth and OpenID Connect plugin developed and actively maintained by MiniOrange.</li>
+<li><a href="https://github.com/oauth2-proxy/oauth2-proxy">oauth2-proxy</a> - Reverse proxy adding OpenID Connect and OAuth 2.0 based authentication in front of any application.</li>
+<li><a href="https://github.com/zmartzone/lua-resty-openidc">lua-resty-openidc</a> - OpenID Connect Relying Party and OAuth 2.0 client Lua library for NGINX/OpenResty.</li>
+<li><a href="https://developer.konghq.com/plugins/openid-connect/" rel="nofollow">Kong OpenID Connect</a> - OpenID Connect Relying Party plugin for the Kong API Gateway.</li>
+<li><a href="https://apisix.apache.org/docs/apisix/plugins/openid-connect/" rel="nofollow">Apache APISIX openid-connect</a> - OpenID Connect Relying Party plugin for the Apache APISIX API Gateway.</li>
+<li><a href="https://github.com/lukaszraczylo/traefikoidc">traefikoidc</a> - OpenID Connect Relying Party middleware plugin for Traefik.</li>
+<li><a href="https://github.com/greenpau/caddy-security">caddy-security</a> - OpenID Connect Relying Party authentication plugin for the Caddy web server.</li>
+<li><a href="https://github.com/vouch/vouch-proxy">Vouch Proxy</a> - SSO solution using OpenID Connect for Nginx and Traefik reverse proxies.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Resources</h2><a id="user-content-resources" class="anchor" aria-label="Permalink: Resources" href="#resources"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Where to discover learning resources about OpenID Connect.</p>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Flows / Grant Types Specifications</h3><a id="user-content-flows--grant-types-specifications" class="anchor" aria-label="Permalink: Flows / Grant Types Specifications" href="#flows--grant-types-specifications"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://datatracker.ietf.org/doc/html/rfc6749?grant_type=authorization_code#section-1.3.1" rel="nofollow">authorization_code</a> - OAuth 2.0 Authorization Code Grant Type which fit well public client authorization like web apps.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc6749?grant_type=refresh_token#section-1.5" rel="nofollow">refresh_token</a> - OAuth 2.0 Refresh Token Grant Type used to exchange a refresh token against a short life access token and sometime a new refresh token as well.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc6749?grant_type=client_credentials#section-4.4" rel="nofollow">client_credentials</a> - OAuth 2.0 Client Credentials Grant providing a way to get token without user interaction which fit well machine to machine communications.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc6749?grant_type=implicit#section-4.2" rel="nofollow">implicit</a> - OAuth 2.0 Implicit Grant Type which is deprecated and should not be used anymore.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc6749?grant_type=password#section-4.3" rel="nofollow">password</a> - OAuth 2.0 Resource Owner Password Credentials Grant Type which is not recommended to use anymore.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc8628" rel="nofollow">urn:ietf:params:oauth:grant-type:device_code</a> - OAuth 2.0 Device Authorization Grant focused on interaction with user outside of a browser context like smart TVs.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7523" rel="nofollow">urn:ietf:params:oauth:grant-type:jwt-bearer</a> - JSON Web Token (JWT) Profile for OAuth 2.0 used to authorize a client to get an access token with another JWT issued by a trusted provider.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7522" rel="nofollow">urn:ietf:params:oauth:grant-type:saml2-bearer</a> - Security Assertion Markup Language (SAML) 2.0 Profile for OAuth 2.0 used to authorize a client to get an access token with a SAML assertion issued by a trusted provider.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc8693" rel="nofollow">urn:ietf:params:oauth:grant-type:token-exchange</a> - OAuth 2.0 Token Exchange is a Grant Type which provides a way to get tokens from another token and give the ability to add an actor claim.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7636" rel="nofollow">Proof Key for Code Exchange (PKCE) Extension</a> - Extension of the Authorization Code flow adding security layer against code interception attack.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Specifications</h3><a id="user-content-specifications" class="anchor" aria-label="Permalink: Specifications" href="#specifications"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Published</h4><a id="user-content-published" class="anchor" aria-label="Permalink: Published" href="#published"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://datatracker.ietf.org/doc/html/rfc8392" rel="nofollow">CBOR Web Token (CWT)</a> - CBOR format used for tokens in the context of OpenID Connect and OAuth 2.0.</li>
+<li><a href="https://openid.net/specs/openid-connect-core-1_0.html" rel="nofollow">OpenID Connect Core 1.0</a> - Defines the core OpenID Connect functionality: authentication built on top of OAuth 2.0 and the use of Claims to communicate information about the End-User. It also describes the security and privacy considerations for using OpenID Connect.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc6749" rel="nofollow">The OAuth 2.0 Authorization Framework</a> - Underlying OAuth 2.0 protocol OpenID Connect is based on.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7519" rel="nofollow">JSON Web Token (JWT)</a> - JWT specifications used for different tokens mentioned in OAuth 2.0 and OpenID Connect specifications.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc9068" rel="nofollow">JSON Web Token (JWT) Profile for OAuth 2.0 Access Tokens</a> - JWT format and validation specifications in the context of OAuth 2.0.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7517" rel="nofollow">JSON Web Key (JWK)</a> - JavaScript Object Notation (JSON) data structure that represents a cryptographic key provided by OpenID Connect Provider.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7516" rel="nofollow">JSON Web Encryption (JWE)</a> - Specifications for JWE which represents encrypted content using JSON-based data structures.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7515" rel="nofollow">JSON Web Signature (JWS)</a> - Specifications for JWS which represents content secured with digital signatures.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc6819" rel="nofollow">OAuth 2.0 Threat Model and Security Considerations</a> - Known threats using OAuth 2.0 / OpenID Connect and countermeasures.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc8176" rel="nofollow">OAuth 2.0 Authentication Method Reference Values</a> - List authentication method values for the AMR token claim.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc6750" rel="nofollow">OAuth 2.0 Authorization Framework: Bearer Token Usage</a> - Describes how to use bearer tokens in HTTP requests to access OAuth 2.0 protected resources.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc8252" rel="nofollow">OAuth 2.0 for Native Apps</a> - Security and usability best practice for OAuth usage in Native apps.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc9126" rel="nofollow">OAuth 2.0 Pushed Authorization Requests</a> - Pushed authorization request (PAR) allows clients to push the payload of an OAuth 2.0 authorization request to the authorization server via a direct request.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc8705" rel="nofollow">OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens</a> - Standardizes enhanced security options for OAuth 2.0 utilizing client-certificate-based mutual TLS (mTLS).</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc9101" rel="nofollow">OAuth 2.0 JWT-Secured Authorization Request (JAR)</a> - Allows to send request parameters in a JSON Web Token (JWT), which can be signed with JSON Web Signature (JWS) and encrypted with JSON Web Encryption (JWE) so that the integrity, source authentication, and confidentiality properties of the authorization request are attained.</li>
+<li><a href="https://openid.net/specs/openid-connect-discovery-1_0.html" rel="nofollow">OpenID Connect Discovery 1.0</a> - Mechanism for an OpenID Connect Relying Party to discover the End-User's OpenID Provider and obtain information needed to interact with it.</li>
+<li><a href="https://openid.net/specs/openid-connect-frontchannel-1_0.html" rel="nofollow">OpenID Connect Front-Channel Logout</a> - Logout mechanism that uses front-channel communication via the User Agent between the OpenID Connect provider (OP) and Relying Parties (RPs) being logged out that does not need an OpenID Provider iframe on Relying Party pages.</li>
+<li><a href="https://openid.net/specs/openid-connect-backchannel-1_0.html" rel="nofollow">OpenID Connect Back-Channel Logout</a> - Logout mechanism that uses direct back-channel communication between the OpenID Connect provider (OP) and Relying Parties (RPs) being logged out.</li>
+<li><a href="https://openid.net/specs/openid-connect-rpinitiated-1_0.html" rel="nofollow">OpenID Connect RP-Initiated Logout</a> - Defines how a Relying Party can requests that the OpenID Connect provider log out the End-User by redirecting the End-User's User Agent to the OP's Logout Endpoint.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc8414" rel="nofollow">OAuth 2.0 Authorization Server Metadata</a> - A metadata format that an OAuth 2.0 client can use to obtain the information needed to interact with an OAuth 2.0 authorization server.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7009" rel="nofollow">OAuth 2.0 Token Revocation</a> - Endpoint for OAuth authorization servers which allows clients to notify the authorization server that a previously obtained refresh or access token is no longer needed.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7591" rel="nofollow">OAuth 2.0 Dynamic Client Registration Protocol</a> - Defines how an OAuth 2.0 Relying Party (RP) can dynamically register with the OAuth 2.0 server provider.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc9449" rel="nofollow">OAuth 2.0 Demonstrating Proof of Possession (DPoP)</a> - Demonstrates proof of possession of the client's private key for OAuth 2.0.</li>
+<li><a href="https://openid.net/specs/openid-connect-registration-1_0.html" rel="nofollow">OpenID Connect Dynamic Client Registration</a> - Mechanism for sender-constraining OAuth 2.0 tokens via a proof-of-possession mechanism on the application level which allows for the detection of replay attacks with tokens.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7662" rel="nofollow">OAuth 2.0 Token Introspection</a> - Method for a protected resource to query an OAuth 2.0 authorization server to determine the active state of an OAuth 2.0 token and to determine meta-information about this token.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc9396" rel="nofollow">OAuth 2.0 Rich Authorization Requests (RAR)</a> - Extends OAuth 2.0 authorization requests with additional authorization_details parameter that allows clients to specify their fine-grained authorization requirements using the expressiveness of JSON data structures.</li>
+<li><a href="https://openid.net/specs/openid-financial-api-part-1-1_0.html" rel="nofollow">Financial-grade API Security Profile 1.0 - Part 1: Baseline</a> - Baseline security profile of OAuth that is suitable for protecting APIs with a moderate inherent risk in the context of Financial-grade APIs.</li>
+<li><a href="https://openid.net/specs/openid-financial-api-part-2-1_0.html" rel="nofollow">Financial-grade API Security Profile 1.0 - Part 2: Advanced</a> - Advanced security profile of OAuth that is suitable to be used for protecting APIs with high inherent risk in the context of Financial-grade APIs.</li>
+<li><a href="https://openid.net/specs/oauth-v2-jarm.html" rel="nofollow">JWT Secured Authorization Response Mode for OAuth 2.0 (JARM)</a> - JWT-based mode to encode OAuth authorization response parameters with additional claims used to further protect the transmission.</li>
+<li><a href="https://openid.net/specs/openid-connect-prompt-create-1_0.html" rel="nofollow">Initiating User Registration via OpenID Connect</a> - Specifications for initiating user registration via OpenID Connect and create prompt.</li>
+<li><a href="https://openid.net/specs/openid-connect-session-1_0.html" rel="nofollow">OpenID Connect Session Management</a> - Specifications about OpenID Connect session management.</li>
+<li><a href="https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html" rel="nofollow">OpenID Connect Client-Initiated Backchannel Authentication Flow - Core 1.0</a> - Specifications for Client-Initiated Backchannel Authentication (CIBA) flow.</li>
+<li><a href="https://openid.net/specs/openid-provider-authentication-policy-extension-1_0.html" rel="nofollow">OpenID Provider Authentication Policy Extension 1.0</a> - Specifications about a mechanism by which a Relying Party can request that particular authentication policies like multi-factor authentication be applied by the OpenID Provider.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc9701" rel="nofollow">JWT Response for OAuth Token Introspection</a> - A signed additional JSON Web Token (JWT) secured response for OAuth 2.0 Token Introspection.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc9728" rel="nofollow">OAuth 2.0 Protected Resource Metadata</a> - Metadata format that an OAuth 2.0 client or authorization server can use to obtain the information needed to interact with an OAuth 2.0 protected resource.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc9700" rel="nofollow">OAuth 2.0 Security Best Current Practice</a> - Best security practice when using OAuth 2.0 and OpenID Connect.</li>
+<li><a href="https://openid.net/specs/openid-connect-eap-acr-values-1_0.html" rel="nofollow">OpenID Connect Extended Authentication Profile (EAP) ACR Values 1.0</a> - Specifications for OpenID Connect Extended Authentication Profile (EAP) ACR Values which allows to request specific authentication methods and assurance levels.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc8707" rel="nofollow">Resource Indicators for OAuth 2.0</a> - A mechanism that allows an OAuth 2.0 client to indicate the resource server that it intends to access.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc9207" rel="nofollow">OAuth 2.0 Authorization Server Issuer Identification</a> - Defines a new iss parameter in the authorization response in order to identify the authorization server that issued the authorization response and mitigates mix-up attacks.</li>
+<li><a href="https://openid.net/specs/fapi-security-profile-2_0.html" rel="nofollow">FAPI 2.0 Security Profile</a> - New version of the FAPI security profile that is suitable for protecting APIs with a high inherent risk in the context of Financial-grade APIs.</li>
+<li><a href="https://openid.net/specs/fapi-attacker-model-2_0.html" rel="nofollow">FAPI 2.0 Attacker Model</a> - Security goals, attacker models and security mechanisms for Financial-grade APIs.</li>
+<li><a href="https://openid.net/specs/fapi-message-signing-2_0.html" rel="nofollow">FAPI 2.0 Message Signing</a> - API security profile for signing and verifying certain FAPI 2.0 Security Profile based requests and responses.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc7592" rel="nofollow">OAuth 2.0 Dynamic Client Registration Management Protocol</a> - Endpoints for management of OAuth 2.0 dynamic client registrations.</li>
+<li><a href="https://openid.net/specs/openid-federation-1_0.html" rel="nofollow">OpenID Connect Federation 1.0</a> - Specifications for putting in place bilateral federations between organizations.</li>
+<li><a href="https://openid.net/specs/authorization-api-1_0.html" rel="nofollow">OpenID AuthZEN Authorization API 1.0</a> - Standardized API for requesting access decisions from an authorization service in order to ease integration between services.</li>
+<li><a href="https://openid.net/specs/openid-sharedsignals-framework-1_0.html" rel="nofollow">OpenID Shared Signals Framework Specification 1.0</a> - Shared Signals Framework (SSF) enables sharing of signals and events between cooperating peers that enables multiple applications such as Risk Incident Sharing and Coordination (RISC) and the Continuous Access Evaluation Profile (CAEP).</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc10017" rel="nofollow">OAuth 2.0 for Browser-Based Applications</a> - Security and usability best practice for OAuth usage in Browser-based apps.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/rfc9901" rel="nofollow">Selective Disclosure for JWTs (SD-JWT)</a> - Specification for selective disclosure of JWT elements.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Draft</h4><a id="user-content-draft" class="anchor" aria-label="Permalink: Draft" href="#draft"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://datatracker.ietf.org/doc/html/draft-ietf-oauth-client-id-metadata-document-02" rel="nofollow">OAuth Client ID Metadata Document</a> - Mechanism through which an OAuth client can identify itself to authorization servers, without prior dynamic client registration or other existing registration.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/draft-ietf-spice-oidc-cwt-01.html" rel="nofollow">OpenID Connect Standard Claims Registration for CBOR Web Tokens</a> - Defines how to represent the OpenID Connect standard claims in CBOR Web Tokens (CWTs).</li>
+<li><a href="https://openid.net/specs/openid-financial-api-ciba.html" rel="nofollow">Financial-grade API: Client Initiated Backchannel Authentication Profile</a> - Financial services profile specifications for Client Initiated Backchannel Authentication (aka CIBA).</li>
+<li><a href="https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1" rel="nofollow">OAuth 2.1</a> - Consolidation of OAuth 2.0 specifications into a single document, removing deprecated features and clarifying best practices.</li>
+<li><a href="https://github.com/yaron-zehavi/oauth-app2app-browserless">OAuth 2.0 App2App Browserless Flow</a> - Describing a protocol enabling native navigation across apps performing authentication using the App2App pattern, without requiring a web browser.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/draft-ietf-oauth-attestation-based-client-auth" rel="nofollow">OAuth 2.0 Attestation-Based Client Authentication</a> - Extension to OAuth 2.0 enabling public clients to authenticate using key-bound attestations.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/draft-ietf-oauth-identity-assertion-authz-grant" rel="nofollow">Cross-App Access (XAA), formally known as the "Identity Assertion Authorization Grant"</a> - Enables AI agents and apps to securely access and act across multiple services with user consent using standardized and fine-grained OAuth permissions.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/draft-ietf-oauth-identity-chaining" rel="nofollow">OAuth Identity and Authorization Chaining Across Domains</a> - Preserves user identity, authorization context, and call-chain history across multiple services and trust domains using OAuth token exchange and JWT-based assertions.</li>
+<li><a href="https://datatracker.ietf.org/doc/html/draft-ietf-oauth-first-party-apps" rel="nofollow">OAuth 2.0 for First-Party Applications</a> - Defines the Authorization Challenge Endpoint to enable native applications to obtain user authorization through native user interfaces.</li>
+<li><a href="https://arxiv.org/html/2509.25974v1" rel="nofollow">OpenID Connect for Agents (OIDC-A) 1.0</a> - A research proposal (not a standard or IETF draft) extending OpenID Connect to support AI agent identity, attestation, delegation chains, and fine-grained authorization within the OAuth ecosystem.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Websites</h3><a id="user-content-websites" class="anchor" aria-label="Permalink: Websites" href="#websites"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://openid.net/" rel="nofollow">OpenID</a> - The OpenID Connect official website.</li>
+<li><a href="https://oauth.net/" rel="nofollow">OAuth</a> - The OAuth website maintained by Aaron Parecki which list different resources about the protocol.</li>
+<li><a href="https://blog.bytebytego.com/i/135955829/oauth-explained-with-simple-terms" rel="nofollow">ByteByteGo</a> - Oauth 2.0 explains using visual and simple terms.</li>
+<li><a href="https://aaronparecki.com/articles" rel="nofollow">Aaron Parecki</a> - OAuth WG Member blog posts about OAuth 2.0.</li>
+<li><a href="https://www.cerberauth.com/" rel="nofollow">CerberAuth</a> - A blog talking about OpenID Connect and OAuth 2.0.</li>
+<li><a href="https://nacho.cerberauth.com/" rel="nofollow">Nacho</a> - An OAuth 2.0 client creation helper helping to choose the right grant type depending on the application.</li>
+<li><a href="https://curity.io/resources/openid-connect/" rel="nofollow">Curity Resources</a> - Curity solution resources articles about OpenID Connect.</li>
+<li><a href="https://developer.okta.com/blog/tags/oidc/" rel="nofollow">Okta Blog</a> - Okta vendor blog posts about OAuth 2.0 and OpenID Connect.</li>
+<li><a href="https://medium.com/oauth-2" rel="nofollow">Medium OAuth 2.0</a> - Medium blog with learnings, patterns and ideas around use of OAuth 2.0.</li>
+<li><a href="https://self-issued.info/" rel="nofollow">Mike Jones: Self-Issued</a> - Mike Jones blog posts about OAuth 2.0 and OpenID Connect.</li>
+<li><a href="https://www.iamdevbox.com/" rel="nofollow">IAMDevBox</a> - Developer blog covering OAuth 2.0/2.1, OIDC, SAML, Keycloak, ForgeRock, and PingIdentity with hands-on tutorials and troubleshooting guides.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Thematic Articles</h3><a id="user-content-thematic-articles" class="anchor" aria-label="Permalink: Thematic Articles" href="#thematic-articles"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://aaronparecki.com/2025/04/03/15/oauth-for-model-context-protocol" rel="nofollow">OAuth for Model Context Protocol</a> - Aaron Parecki article about how OAuth works and how it should be used in the context of model context protocol (MCP) server.</li>
+<li><a href="https://portswigger.net/web-security/oauth" rel="nofollow">OAuth common vulnerabilities</a> - PortSwigger article about OAuth 2.0 common vulnerabilities and how to mitigate them.</li>
+<li><a href="https://www.iamdevbox.com/posts/mcp-oauth-21-authentication-how-ai-agents-securely-connect-to-tools/" rel="nofollow">MCP OAuth 2.1 Authentication: How AI Agents Securely Connect to Tools</a> - How the Model Context Protocol uses OAuth 2.1 with mandatory PKCE, RFC 8707 audience binding, and zero-configuration discovery for AI agent authentication.</li>
+<li><a href="https://eparon.me/posts/2026-02-28-oidc-gh-actions-p1/" rel="nofollow">GitHub Actions OIDC – Non-Human Identities and Secretless Authentication</a> - A two-part guide on moving from static secrets to OIDC-based identities in GitHub Actions, including a practical lab for protecting APIs.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Playgrounds</h3><a id="user-content-playgrounds" class="anchor" aria-label="Permalink: Playgrounds" href="#playgrounds"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.oauth.com/playground/" rel="nofollow">OAuth.com Playground</a> - OAuth 2.0 / OpenID Connect Playground with authorization flows and step by step of the process of obtaining an access token.</li>
+<li><a href="https://github.com/SecureAuthCorp/oauth2c">SecureAuthCorp/oauth2c</a> - OAuth 2.0 and OpenID Connect command line client for testing and exploring different flows.</li>
+<li><a href="https://oauth.tools/" rel="nofollow">Curity Playground</a> - Tools for exploring and testing OAuth and OpenID Connect flows.</li>
+<li><a href="https://mojoauth.com/oidc-playground/" rel="nofollow">MojoAuth: Passkey Playground</a> - Build and visualize OpenID Connect requests with this interactive tool. Configure parameters, generate request URLs, and decode JWT tokens.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Testing Utilities</h3><a id="user-content-testing-utilities" class="anchor" aria-label="Permalink: Testing Utilities" href="#testing-utilities"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://oauth.kogiqa.com/" rel="nofollow">OAuth Mock Server</a> - A free and open-source OAuth mock server that simulates the biggest providers just by replacing the URL. Useful for E2E testing.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Books</h3><a id="user-content-books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.oreilly.com/library/view/getting-started-with/9781449317843/" rel="nofollow">2012 - Getting Started with OAuth 2.0 by Ryan Boyd</a></li>
+<li><a href="https://www.amazon.com/OAuth-2-0-Simplified-Aaron-Parecki/dp/1387751514/" rel="nofollow">2018 - OAuth 2.0 Simplified by Aaron Parecki</a></li>
+<li><a href="https://www.amazon.com/Little-Book-OAuth-2-0-RFCs/dp/B084DFYJS1/" rel="nofollow">2020 - The Little Book of OAuth 2.0 RFCs by Aaron Parecki</a></li>
+<li><a href="https://www.amazon.com/Keycloak-Management-Applications-protocols-applications-ebook/dp/B092KP135B/" rel="nofollow">2021 - Keycloak - Identity and Access Management for Modern Applications: Harness the power of Keycloak, OpenID Connect, and OAuth 2.0 protocols to secure applications by Stian Thorgersen and Pedro Igor Silva</a></li>
+<li><a href="https://www.amazon.com/Solving-Identity-Management-Modern-Applications-ebook/dp/B0BMQHF83G/" rel="nofollow">2022 - Solving Identity Management in Modern Applications: Demystifying OAuth 2, OpenID Connect, and SAML 2 by Yvonne Wilson</a></li>
+</ul>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Contributing</h2><a id="user-content-contributing" class="anchor" aria-label="Permalink: Contributing" href="#contributing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<p dir="auto">Your contributions are always welcome! Please take a look at the <a href="https://github.com/cerberauth/awesome-openid-connect/blob/main/CONTRIBUTING.md">contribution guidelines</a> first.</p>
+</article></div>
