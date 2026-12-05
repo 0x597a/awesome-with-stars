@@ -34,39 +34,21 @@ jobs:
           git checkout 'gh-pages'
 
       - name: Update Awesome Lists
-        run: node index.ts repository
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -eux
+          rm -fr repository/docs
+          node index.ts repository
+          cp docs/CNAME repository/docs/CNAME
 
       - name: Git Commit & Push Awesome Lists
         run: |
           cd repository
+          # The Jekyll source this branch used to hold. Its .gitignore hides docs/.nojekyll.
+          git rm -r -q --ignore-unmatch README.md lists .ruby-version .gitignore
           git add .
           if ! git diff --cached --quiet; then
             git commit -m '[bot] Updated Awesome Lists'
-            git push
-          fi
-
-      - uses: ruby/setup-ruby@v1
-        with:
-          bundler-cache: true
-
-      - name: Build GitHub Pages
-        env:
-          BUNDLE_PATH: vendor/bundle
-          JEKYLL_ENV: production
-          JEKYLL_GITHUB_TOKEN: ${{ github.token }}
-          PAGES_REPO_NWO: ${{ github.repository }}
-        run: |
-          set -eux
-          bundle install
-          rm -fr repository/docs
-          bundle exec jekyll build --config _config.yml --source repository --destination repository/docs
-          cp docs/CNAME repository/docs/CNAME
-
-      - name: Git Commit & Push GitHub Pages
-        run: |
-          cd repository
-          git add docs
-          if ! git diff --cached --quiet; then
-            git commit -m '[bot] Updated GitHub Pages'
             git push
           fi

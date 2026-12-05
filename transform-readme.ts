@@ -3,41 +3,26 @@ interface Source {
   owner: string;
   name: string;
 }
-interface Readme extends Source {
-  markdown: string;
-}
 
-// text of a link; escaped characters such as \] are allowed
-const linkText = String.raw`(?:[^\\\]]|\\.)*?`;
-// optional link title: "title", 'title' or (title)
-const linkTitle = String.raw`(?:\s(?:(?<quote>["'])(?:[^\\]|\\.)*?\k<quote>|\((?:[^\\)]|\\.)*?\)))?`;
-
-// [text](https://github.com/owner/name… "title"), but not ![image](…)
-const githubLink = (owner: string) =>
+// <a href="https://github.com/owner/name…">text</a>, but not a link around an image
+const githubLink = (owner: string, rest: string) =>
   new RegExp(
-    String.raw`(?<!!)\[(?<text>${linkText})(?<target>\]\((?<url>(?:(?:https?:)?//)?github\.com/(?<owner>${owner})/(?<name>[^\s/?#)]+)[^\s)]*?)\s*${linkTitle}\))`,
+    String.raw`(?<open><a\s(?:[^>]*?\s)?href="(?<url>(?:https?:)?//github\.com/(?<owner>${owner})/(?<name>[^\s/?#"]+)${rest})"[^>]*>)(?<text>(?:(?!</a>|<img)[^])*)</a>`,
     "gi",
   );
-const ownerPattern = String.raw`[^\s/?#)]+?`;
-const anyGithubLink = githubLink(ownerPattern);
-// The root README also links to github.com/topics/…, which are not repositories.
-const repositoryLink = githubLink(`(?!topics)${ownerPattern}`);
+// github.com/topics/…, github.com/sponsors/… and the like are not repositories.
+const ownerPattern = String.raw`(?!(?:topics|sponsors|orgs|users|apps|marketplace|features|collections|blog)/)[^\s/?#"]+`;
+const anyGithubLink = githubLink(ownerPattern, String.raw`[^"]*`);
+// A list in the root README: a link to the repository itself, not to a file in it
+// (…/commits.atom).
+const repositoryLink = githubLink(ownerPattern, String.raw`/?(?:[?#][^"]*)?`);
 
 const badges =
-  "![GitHub Repo Stars](https://img.shields.io/github/stars/$<owner>/$<name>) ![GitHub last commit](https://img.shields.io/github/last-commit/$<owner>/$<name>)";
+  '<img alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/$<owner>/$<name>"> <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/$<owner>/$<name>">';
 
-// Each pattern captures the text around a URL as `before` and `after`, and the URL as `src`.
-const imagePatterns = [
-  // <img src="src">, best effort matching
-  /(?<before><img\s+.*?src\s*=\s*(?<quote>['"])?)(?<src>[^\s>]+|.*?)(?<after>\k<quote>.*?\/?>)/gi,
-  // ![alt](src "title")
-  new RegExp(
-    String.raw`(?<before>!\[${linkText}\]\(\s*)(?<src>[^\s]*?)(?<after>\s*${linkTitle}\))`,
-    "gi",
-  ),
-  // [key]: href "title"
-  new RegExp(String.raw`(?<before>\[${linkText}\]:\s)(?<src>[^\s]*)`, "gi"),
-];
+// <img src="src">, best effort matching
+const image =
+  /(?<before><img\s+.*?src\s*=\s*(?<quote>['"])?)(?<src>[^\s>]+|.*?)(?<after>\k<quote>.*?\/?>)/gi;
 
 const toAbsoluteUrl = (src: string, { owner, name }: Source) => {
   // The placeholder base tells relative URLs apart from absolute ones.
@@ -47,42 +32,97 @@ const toAbsoluteUrl = (src: string, { owner, name }: Source) => {
     .href;
 };
 
-// Jekyll reads a leading --- as front matter; an empty front matter block
-// before it keeps the original one as content.
-export const escapeFrontMatter = (markdown: string) => markdown.replace(/^---\n/, "---\n---\n");
-
 // Points relative image URLs at the files in the source repository.
-export const absolutizeImages = (markdown: string, source: Source) =>
-  imagePatterns.reduce(
-    (result, pattern) =>
-      result.replace(pattern, (...args) => {
-        const { before, src, after = "" } = args.at(-1) as Record<string, string>;
-        return src ? `${before}${toAbsoluteUrl(src, source)}${after}` : args[0];
-      }),
-    markdown,
+export const absolutizeImages = (html: string, source: Source) =>
+  html.replace(image, (...args) => {
+    const { before, src, after } = args.at(-1) as Record<string, string>;
+    return src ? `${before}${toAbsoluteUrl(src, source)}${after}` : args[0];
+  });
+
+// GitHub prefixes every id and anchor name with user-content- and relies on its own script
+// to resolve #fragment links to them; without the prefix they work anywhere.
+export const unprefixIds = (html: string) =>
+  html.replace(/(?<=\s(?:id="|name="|href="#))user-content-/g, "");
+
+// Workaround: github-markdown-css expects the link icon inside the heading, not after it.
+export const anchorsIntoHeadings = (html: string) =>
+  html.replace(
+    /(<h([1-6])\b[^>]*>)((?:(?!<\/h\2>)[^])*<\/h\2>)(<a\b[^>]*\sclass="anchor"[^>]*>(?:(?!<\/a>)[^])*<\/a>)/g,
+    "$1$4$3",
+  );
+
+// GitHub renders an uploaded attachment as a signed URL that expires after 5 minutes;
+// this is the permanent URL it redirects from.
+export const unsignAttachments = (html: string) =>
+  html.replace(
+    /https:\/\/private-user-images\.githubusercontent\.com\/\d+\/\d+-([0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})\.\w+\?jwt=[^"\s]*/g,
+    "https://github.com/user-attachments/assets/$1",
   );
 
 // Appends star and last-commit badges to the text of every GitHub repository link.
-export const addGithubBadges = (markdown: string) =>
-  markdown.replace(anyGithubLink, `[$<text> ${badges}$<target>`);
+export const addGithubBadges = (html: string) =>
+  html.replace(anyGithubLink, `$<open>$<text> ${badges}</a>`);
 
 // Repositories linked from the root README: the lists to fetch.
-export const extractRepositories = (markdown: string) =>
-  Array.from(markdown.matchAll(repositoryLink), (match) => ({
+export const extractRepositories = (html: string) =>
+  Array.from(html.matchAll(repositoryLink), (match) => ({
     owner: match.groups!.owner,
     name: match.groups!.name,
   }));
 
 // Root README links get badges and point to the local copy of each list;
-// the original link stays as *Origin*.
-export const linkToLists = (markdown: string, listsDirName: string) =>
-  markdown.replace(
+// the original link stays as Origin.
+export const linkToLists = (html: string, listsDirName: string) =>
+  html.replace(
     repositoryLink,
-    `[$<text> ${badges}](./${listsDirName}/$<owner>-$<name>.md) [*Origin*]($<url>)`,
+    `<a href="./${listsDirName}/$<owner>-$<name>.html">$<text> ${badges}</a> <a href="$<url>"><em>Origin</em></a>`,
   );
 
-export const transformRootReadme = (readme: Readme, listsDirName: string) =>
-  linkToLists(absolutizeImages(readme.markdown, readme), listsDirName);
+// Loading every badge of a page at once makes shields.io answer 429.
+export const lazyImages = (html: string) =>
+  html.replace(/<img\s/gi, '<img loading="lazy" referrerpolicy="no-referrer" ');
 
-export const transformListReadme = (readme: Readme) =>
-  addGithubBadges(absolutizeImages(escapeFrontMatter(readme.markdown), readme));
+// <style> is the usage snippet from github-markdown-css's README.
+const page = ({ owner, name }: Source, body: string) => `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${owner}/${name}</title>
+<link rel="stylesheet" href="https://sindresorhus.com/github-markdown-css/github-markdown.css">
+<style>
+	.markdown-body {
+		box-sizing: border-box;
+		min-width: 200px;
+		max-width: 980px;
+		margin: 0 auto;
+		padding: 45px;
+	}
+
+	@media (max-width: 767px) {
+		.markdown-body {
+			padding: 15px;
+		}
+	}
+
+	@media (prefers-color-scheme: dark) {
+		body {
+			background-color: #0d1117;
+		}
+	}
+</style>
+</head>
+<body>
+${body}
+</body>
+</html>
+`;
+
+const clean = (html: string, source: Source) =>
+  anchorsIntoHeadings(unsignAttachments(unprefixIds(absolutizeImages(html, source))));
+
+export const transformRootReadme = (html: string, source: Source, listsDirName: string) =>
+  page(source, lazyImages(linkToLists(clean(html, source), listsDirName)));
+
+export const transformListReadme = (html: string, source: Source) =>
+  page(source, lazyImages(addGithubBadges(clean(html, source))));

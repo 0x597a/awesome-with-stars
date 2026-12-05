@@ -2,7 +2,7 @@
 
 ![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/0x597a/awesome-with-stars/update.yml?label=Update&branch=main)
 
-See [GitHub Pages](https://0x597a.github.io/awesome-with-stars) or [branch `gh-pages`](https://github.com/0x597a/awesome-with-stars/tree/gh-pages#readme)(contents are auto-generated).
+See [GitHub Pages](https://0x597a.github.io/awesome-with-stars) (contents are auto-generated).
 
 [The Awesome List (sindresorhus/awesome) ![GitHub Repo stars](https://img.shields.io/github/stars/sindresorhus/awesome?style=social)](https://github.com/sindresorhus/awesome#readme) with showing number of GitHub stars for each tool or library.
 
