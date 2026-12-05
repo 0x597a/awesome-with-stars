@@ -42,11 +42,11 @@ jobs:
           node index.ts repository
           cp docs/CNAME repository/docs/CNAME
 
-      - name: Git Commit & Push Awesome Lists
+      - name: Git Commit & Push GitHub Pages
         run: |
           cd repository
           git add .
           if ! git diff --cached --quiet; then
-            git commit -m '[bot] Updated Awesome Lists'
+            git commit -m '[bot] Updated GitHub Pages'
             git push
           fi
