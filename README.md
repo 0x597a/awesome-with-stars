@@ -5,7 +5,3 @@
 See [GitHub Pages](https://0x597a.github.io/awesome-with-stars) (contents are auto-generated).
 
 [The Awesome List (sindresorhus/awesome) ![GitHub Repo stars](https://img.shields.io/github/stars/sindresorhus/awesome?style=social)](https://github.com/sindresorhus/awesome#readme) with showing number of GitHub stars for each tool or library.
-
-## Too Many Requests(429) or Server Error(5xx) on some pages
-
-It's caused by loading too many badges at once, this problem is fixed by adding [`loading=lazy`](https://web.dev/browser-level-image-lazy-loading/) on `<img>` in [GitHub Pages](https://0x597a.github.io/awesome-with-stars).
