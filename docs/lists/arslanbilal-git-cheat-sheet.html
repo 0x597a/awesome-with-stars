@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Git and Git Flow Cheat Sheet | Awesome Lists with GitHub stars</title>
+<meta name="generator" content="Jekyll v3.10.0">
+<meta property="og:title" content="Git and Git Flow Cheat Sheet">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://awesome.imyz.dev/lists/arslanbilal-git-cheat-sheet.html">
+<meta property="og:url" content="https://awesome.imyz.dev/lists/arslanbilal-git-cheat-sheet.html">
+<meta property="og:site_name" content="Awesome Lists with GitHub stars">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Git and Git Flow Cheat Sheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","headline":"Git and Git Flow Cheat Sheet","url":"https://awesome.imyz.dev/lists/arslanbilal-git-cheat-sheet.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
+      
+
+      <h1 id="git-and-git-flow-cheat-sheet">Git and Git Flow Cheat Sheet</h1>
+<p><a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer"></a></p>
+
+<p align="center">
+    <img alt="Git" src="https://github.com/arslanbilal/git-cheat-sheet/raw/HEAD/Img/git-logo.png" height="190" width="455" loading="lazy" referrerpolicy="no-referrer">
+</p>
+
+<hr>
+
+<h2 id="-about">📖 About</h2>
+
+<p>This comprehensive Git cheat sheet helps you master Git commands without memorizing everything. Whether you’re a beginner or an experienced developer, this guide provides quick reference to essential Git operations.</p>
+
+<p><strong>Contributions Welcome!</strong> Feel free to:</p>
+<ul>
+  <li>Fix grammar mistakes</li>
+  <li>Add new commands</li>
+  <li>Translate to your language</li>
+  <li>Improve explanations</li>
+</ul>
+
+<hr>
+<h2 id="-table-of-contents">📋 Table of Contents</h2>
+
+<ul>
+  <li><a href="#-setup">🔧 Setup</a></li>
+  <li><a href="#%EF%B8%8F-configuration-files">⚙️ Configuration Files</a></li>
+  <li><a href="#-create-repository">🆕 Create Repository</a></li>
+  <li><a href="#-local-changes">📝 Local Changes</a></li>
+  <li><a href="#-search">🔍 Search</a></li>
+  <li><a href="#-commit-history">📖 Commit History</a></li>
+  <li><a href="#-move--rename">📁 Move / Rename</a></li>
+  <li><a href="#-branches--tags">🌿 Branches &amp; Tags</a></li>
+  <li><a href="#-update--publish">🔄 Update &amp; Publish</a></li>
+  <li><a href="#-merge--rebase">🔀 Merge &amp; Rebase</a></li>
+  <li><a href="#%EF%B8%8F-undo">↩️ Undo</a></li>
+  <li><a href="#-git-flow">🌊 Git Flow</a></li>
+  <li><a href="#-other-languages">🌍 Other Languages</a></li>
+</ul>
+
+<hr>
+
+<h2 id="-setup">🔧 Setup</h2>
+
+<h3 id="view-configuration">View Configuration</h3>
+
+<p><strong>Show current configuration:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config <span class="nt">--list</span>
+</code></pre></div></div>
+
+<p><strong>Show repository configuration:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config <span class="nt">--local</span> <span class="nt">--list</span>
+</code></pre></div></div>
+
+<p><strong>Show global configuration:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config <span class="nt">--global</span> <span class="nt">--list</span>
+</code></pre></div></div>
+
+<p><strong>Show system configuration:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config <span class="nt">--system</span> <span class="nt">--list</span>
+</code></pre></div></div>
+
+<h3 id="user-configuration">User Configuration</h3>
+
+<p><strong>Set your name for version history:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config <span class="nt">--global</span> user.name <span class="s2">"[firstname lastname]"</span>
+</code></pre></div></div>
+
+<p><strong>Set your email address:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config <span class="nt">--global</span> user.email <span class="s2">"[valid-email]"</span>
+</code></pre></div></div>
+
+<h3 id="display--editor-settings">Display &amp; Editor Settings</h3>
+
+<p><strong>Enable automatic command line coloring:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config <span class="nt">--global</span> color.ui auto
+</code></pre></div></div>
+
+<p><strong>Set global editor for commits:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config <span class="nt">--global</span> core.editor vi
+</code></pre></div></div>
+
+<hr>
+
+<h2 id="️-configuration-files">⚙️ Configuration Files</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Scope</th>
+      <th>Location</th>
+      <th>Command Flag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Repository</strong></td>
+      <td><code class="language-plaintext highlighter-rouge">&lt;repo&gt;/.git/config</code></td>
+      <td><code class="language-plaintext highlighter-rouge">--local</code></td>
+    </tr>
+    <tr>
+      <td><strong>User</strong></td>
+      <td><code class="language-plaintext highlighter-rouge">~/.gitconfig</code></td>
+      <td><code class="language-plaintext highlighter-rouge">--global</code></td>
+    </tr>
+    <tr>
+      <td><strong>System</strong></td>
+      <td><code class="language-plaintext highlighter-rouge">/etc/gitconfig</code></td>
+      <td><code class="language-plaintext highlighter-rouge">--system</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<h2 id="-create-repository">🆕 Create Repository</h2>
+
+<h3 id="clone-existing-repository">Clone Existing Repository</h3>
+
+<p><strong>Via SSH:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git clone ssh://user@domain.com/repo.git
+</code></pre></div></div>
+
+<p><strong>Via HTTPS:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git clone https://domain.com/user/repo.git
+</code></pre></div></div>
+
+<h3 id="initialize-new-repository">Initialize New Repository</h3>
+
+<p><strong>Create repository in current directory:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git init
+</code></pre></div></div>
+
+<p><strong>Create repository in specific directory:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git init &lt;directory&gt;
+</code></pre></div></div>
+
+<hr>
+
+<h2 id="-local-changes">📝 Local Changes</h2>
+
+<h3 id="check-status--differences">Check Status &amp; Differences</h3>
+
+<p><strong>View working directory status:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git status
+</code></pre></div></div>
+
+<p><strong>Show changes to tracked files:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git diff
+</code></pre></div></div>
+
+<p><strong>Show changes in specific file:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git diff &lt;file&gt;
+</code></pre></div></div>
+
+<h3 id="staging-changes">Staging Changes</h3>
+
+<p><strong>Add all current changes:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git add <span class="nb">.</span>
+</code></pre></div></div>
+
+<p><strong>Add specific files:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git add &lt;filename1&gt; &lt;filename2&gt;
+</code></pre></div></div>
+
+<p><strong>Interactively add parts of a file:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git add <span class="nt">-p</span> &lt;file&gt;
+</code></pre></div></div>
+
+<h3 id="committing-changes">Committing Changes</h3>
+
+<p><strong>Commit all tracked file changes:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git commit <span class="nt">-a</span>
+</code></pre></div></div>
+
+<p><strong>Commit staged changes:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git commit
+</code></pre></div></div>
+
+<p><strong>Commit with message:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git commit <span class="nt">-m</span> <span class="s1">'message here'</span>
+</code></pre></div></div>
+
+<p><strong>Skip staging and commit with message:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git commit <span class="nt">-am</span> <span class="s1">'message here'</span>
+</code></pre></div></div>
+
+<p><strong>Commit with specific date:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git commit <span class="nt">--date</span><span class="o">=</span><span class="s2">"</span><span class="sb">`</span><span class="nb">date</span> <span class="nt">--date</span><span class="o">=</span><span class="s1">'n day ago'</span><span class="sb">`</span><span class="s2">"</span> <span class="nt">-am</span> <span class="s2">"&lt;Commit Message Here&gt;"</span>
+</code></pre></div></div>
+
+<h3 id="modify-last-commit">Modify Last Commit</h3>
+
+<blockquote>
+  <p>⚠️ <strong>Warning:</strong> Don’t amend published commits!</p>
+</blockquote>
+
+<p><strong>Amend last commit:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git commit <span class="nt">-a</span> <span class="nt">--amend</span>
+</code></pre></div></div>
+
+<p><strong>Amend without changing commit message:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git commit <span class="nt">--amend</span> <span class="nt">--no-edit</span>
+</code></pre></div></div>
+
+<p><strong>Change committer date:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">GIT_COMMITTER_DATE</span><span class="o">=</span><span class="s2">"date"</span> git commit <span class="nt">--amend</span>
+</code></pre></div></div>
+
+<p><strong>Change author date:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git commit <span class="nt">--amend</span> <span class="nt">--date</span><span class="o">=</span><span class="s2">"date"</span>
+</code></pre></div></div>
+
+<h3 id="stashing-changes">Stashing Changes</h3>
+
+<p><strong>Save current changes temporarily:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git stash
+</code></pre></div></div>
+
+<p><strong>Apply last stashed changes:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git stash apply
+</code></pre></div></div>
+
+<p><strong>Apply specific stash:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git stash apply stash@<span class="o">{</span>stash_number<span class="o">}</span>
+</code></pre></div></div>
+<blockquote>
+  <p>Use <code class="language-plaintext highlighter-rouge">git stash list</code> to see available stashes</p>
+</blockquote>
+
+<p><strong>Remove last stash:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git stash drop
+</code></pre></div></div>
+
+<p><strong>Move uncommitted changes to another branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git stash
+git checkout branch2
+git stash pop
+</code></pre></div></div>
+
+<hr>
+
+<h2 id="-search">🔍 Search</h2>
+
+<h3 id="text-search">Text Search</h3>
+
+<p><strong>Search for text in all files:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git <span class="nb">grep</span> <span class="s2">"Hello"</span>
+</code></pre></div></div>
+
+<p><strong>Search in specific version:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git <span class="nb">grep</span> <span class="s2">"Hello"</span> v2.5
+</code></pre></div></div>
+
+<h3 id="commit-search">Commit Search</h3>
+
+<p><strong>Find commits that introduced specific keyword:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git log <span class="nt">-S</span> <span class="s1">'keyword'</span>
+</code></pre></div></div>
+
+<p><strong>Search with regular expression:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git log <span class="nt">-S</span> <span class="s1">'keyword'</span> <span class="nt">--pickaxe-regex</span>
+</code></pre></div></div>
+
+<hr>
+
+<h2 id="-commit-history">📖 Commit History</h2>
+
+<h3 id="basic-history">Basic History</h3>
+
+<p><strong>Show all commits (detailed):</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git log
+</code></pre></div></div>
+
+<p><strong>Show commits (one line each):</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git log <span class="nt">--oneline</span>
+</code></pre></div></div>
+
+<p><strong>Show commits by specific author:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git log <span class="nt">--author</span><span class="o">=</span><span class="s2">"username"</span>
+</code></pre></div></div>
+
+<p><strong>Show changes for specific file:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git log <span class="nt">-p</span> &lt;file&gt;
+</code></pre></div></div>
+
+<h3 id="advanced-history">Advanced History</h3>
+
+<p><strong>Compare branches:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git log <span class="nt">--oneline</span> &lt;origin/master&gt;..&lt;remote/master&gt; <span class="nt">--left-right</span>
+</code></pre></div></div>
+
+<p><strong>Show who changed what and when:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git blame &lt;file&gt;
+</code></pre></div></div>
+
+<h3 id="reference-logs">Reference Logs</h3>
+
+<p><strong>Show reference log:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git reflog show
+</code></pre></div></div>
+
+<p><strong>Delete reference log:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git reflog delete
+</code></pre></div></div>
+
+<hr>
+
+<h2 id="-move--rename">📁 Move / Rename</h2>
+
+<p><strong>Rename a file:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git <span class="nb">mv </span>Index.txt Index.html
+</code></pre></div></div>
+
+<hr>
+
+<h2 id="-branches--tags">🌿 Branches &amp; Tags</h2>
+
+<h3 id="list-branches">List Branches</h3>
+
+<p><strong>List local branches:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git branch
+</code></pre></div></div>
+
+<p><strong>List all branches (local + remote):</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git branch <span class="nt">-a</span>
+</code></pre></div></div>
+
+<p><strong>List remote branches:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git branch <span class="nt">-r</span>
+</code></pre></div></div>
+
+<p><strong>List merged branches:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git branch <span class="nt">--merged</span>
+</code></pre></div></div>
+
+<h3 id="switch--create-branches">Switch &amp; Create Branches</h3>
+
+<p><strong>Switch to existing branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git checkout &lt;branch&gt;
+</code></pre></div></div>
+
+<p><strong>Create and switch to new branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git checkout <span class="nt">-b</span> &lt;branch&gt;
+</code></pre></div></div>
+
+<p><strong>Switch to previous branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git checkout -
+</code></pre></div></div>
+
+<p><strong>Create branch from existing branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git checkout <span class="nt">-b</span> &lt;new_branch&gt; &lt;existing_branch&gt;
+</code></pre></div></div>
+
+<p><strong>Create branch from specific commit:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git checkout &lt;commit-hash&gt; <span class="nt">-b</span> &lt;new_branch_name&gt;
+</code></pre></div></div>
+
+<p><strong>Create branch without switching:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git branch &lt;new-branch&gt;
+</code></pre></div></div>
+
+<p><strong>Create tracking branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git branch <span class="nt">--track</span> &lt;new-branch&gt; &lt;remote-branch&gt;
+</code></pre></div></div>
+
+<h3 id="branch-operations">Branch Operations</h3>
+
+<p><strong>Checkout single file from different branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git checkout &lt;branch&gt; <span class="nt">--</span> &lt;filename&gt;
+</code></pre></div></div>
+
+<p><strong>Apply specific commit from another branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git cherry-pick &lt;commit <span class="nb">hash</span><span class="o">&gt;</span>
+</code></pre></div></div>
+
+<p><strong>Rename current branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git branch <span class="nt">-m</span> &lt;new_branch_name&gt;
+</code></pre></div></div>
+
+<p><strong>Delete local branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git branch <span class="nt">-d</span> &lt;branch&gt;
+</code></pre></div></div>
+
+<p><strong>Force delete local branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git branch <span class="nt">-D</span> &lt;branch&gt;
+</code></pre></div></div>
+<blockquote>
+  <p>⚠️ <strong>Warning:</strong> You will lose unmerged changes!</p>
+</blockquote>
+
+<h3 id="tags">Tags</h3>
+
+<p><strong>Create tag at HEAD:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git tag &lt;tag-name&gt;
+</code></pre></div></div>
+
+<p><strong>Create annotated tag:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git tag <span class="nt">-a</span> &lt;tag-name&gt;
+</code></pre></div></div>
+
+<p><strong>Create tag with message:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git tag &lt;tag-name&gt; <span class="nt">-am</span> <span class="s1">'message here'</span>
+</code></pre></div></div>
+
+<p><strong>List all tags:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git tag
+</code></pre></div></div>
+
+<p><strong>List tags with messages:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git tag <span class="nt">-n</span>
+</code></pre></div></div>
+
+<hr>
+
+<h2 id="-update--publish">🔄 Update &amp; Publish</h2>
+
+<h3 id="remote-management">Remote Management</h3>
+
+<p><strong>List configured remotes:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git remote <span class="nt">-v</span>
+</code></pre></div></div>
+
+<p><strong>Show remote information:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git remote show &lt;remote&gt;
+</code></pre></div></div>
+
+<p><strong>Add new remote:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git remote add &lt;remote&gt; &lt;url&gt;
+</code></pre></div></div>
+
+<p><strong>Rename remote:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git remote rename &lt;remote&gt; &lt;new_remote&gt;
+</code></pre></div></div>
+
+<p><strong>Remove remote:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git remote <span class="nb">rm</span> &lt;remote&gt;
+</code></pre></div></div>
+<blockquote>
+  <p>ℹ️ <strong>Note:</strong> This only removes the remote reference locally, not the remote repository itself.</p>
+</blockquote>
+
+<h3 id="fetch--pull">Fetch &amp; Pull</h3>
+
+<p><strong>Download changes without merging:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git fetch &lt;remote&gt;
+</code></pre></div></div>
+
+<p><strong>Download and merge changes:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git pull &lt;remote&gt; &lt;branch&gt;
+</code></pre></div></div>
+
+<p><strong>Get changes from main branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git pull origin master
+</code></pre></div></div>
+
+<p><strong>Pull with rebase:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git pull <span class="nt">--rebase</span> &lt;remote&gt; &lt;branch&gt;
+</code></pre></div></div>
+
+<h3 id="push--publish">Push &amp; Publish</h3>
+
+<p><strong>Publish local changes:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git push &lt;remote&gt; &lt;branch&gt;
+</code></pre></div></div>
+
+<p><strong>Delete remote branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Git v1.7.0+</span>
+git push &lt;remote&gt; <span class="nt">--delete</span> &lt;branch&gt;
+
+<span class="c"># Git v1.5.0+</span>
+git push &lt;remote&gt; :&lt;branch&gt;
+</code></pre></div></div>
+
+<p><strong>Publish tags:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git push <span class="nt">--tags</span>
+</code></pre></div></div>
+
+<hr>
+
+<h2 id="-merge--rebase">🔀 Merge &amp; Rebase</h2>
+
+<h3 id="merge-operations">Merge Operations</h3>
+
+<p><strong>Merge branch into current HEAD:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git merge &lt;branch&gt;
+</code></pre></div></div>
+
+<p><strong>Configure merge tool globally:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config <span class="nt">--global</span> merge.tool meld
+</code></pre></div></div>
+
+<p><strong>Use configured merge tool:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git mergetool
+</code></pre></div></div>
+
+<h3 id="rebase-operations">Rebase Operations</h3>
+
+<blockquote>
+  <p>⚠️ <strong>Warning:</strong> Don’t rebase published commits!</p>
+</blockquote>
+
+<p><strong>Rebase current HEAD onto branch:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git rebase &lt;branch&gt;
+</code></pre></div></div>
+
+<p><strong>Abort rebase:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git rebase <span class="nt">--abort</span>
+</code></pre></div></div>
+
+<p><strong>Continue rebase after resolving conflicts:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git rebase <span class="nt">--continue</span>
+</code></pre></div></div>
+
+<h3 id="conflict-resolution">Conflict Resolution</h3>
+
+<p><strong>Mark file as resolved:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git add &lt;resolved-file&gt;
+</code></pre></div></div>
+
+<p><strong>Remove resolved file:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git <span class="nb">rm</span> &lt;resolved-file&gt;
+</code></pre></div></div>
+
+<h3 id="squashing-commits">Squashing Commits</h3>
+
+<p><strong>Interactive rebase for squashing:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git rebase <span class="nt">-i</span> &lt;commit-just-before-first&gt;
+</code></pre></div></div>
+
+<p><strong>Example squash configuration:</strong></p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code># Before
+pick &lt;commit_id&gt;
+pick &lt;commit_id2&gt;
+pick &lt;commit_id3&gt;
+
+# After (squash commit_id2 and commit_id3 into commit_id)
+pick &lt;commit_id&gt;
+squash &lt;commit_id2&gt;
+squash &lt;commit_id3&gt;
+</code></pre></div></div>
+
+<hr>
+
+<h2 id="️-undo">↩️ Undo</h2>
+
+<h3 id="discard-changes">Discard Changes</h3>
+
+<p><strong>Discard all local changes:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git reset <span class="nt">--hard</span> HEAD
+</code></pre></div></div>
+
+<p><strong>Unstage all files:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git reset HEAD
+</code></pre></div></div>
+
+<p><strong>Discard changes in specific file:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git checkout HEAD &lt;file&gt;
+</code></pre></div></div>
+
+<h3 id="reset-operations">Reset Operations</h3>
+
+<p><strong>Reset to previous commit (discard all changes):</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git reset <span class="nt">--hard</span> &lt;commit&gt;
+</code></pre></div></div>
+
+<p><strong>Reset to remote branch state:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git reset <span class="nt">--hard</span> &lt;remote/branch&gt;
+<span class="c"># Example: git reset --hard upstream/master</span>
+</code></pre></div></div>
+
+<p><strong>Reset preserving changes as unstaged:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git reset &lt;commit&gt;
+</code></pre></div></div>
+
+<p><strong>Reset preserving uncommitted local changes:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git reset <span class="nt">--keep</span> &lt;commit&gt;
+</code></pre></div></div>
+
+<h3 id="revert-commits">Revert Commits</h3>
+
+<p><strong>Revert commit (create new commit with opposite changes):</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git revert &lt;commit&gt;
+</code></pre></div></div>
+
+<h3 id="clean-ignored-files">Clean Ignored Files</h3>
+
+<p><strong>Remove accidentally committed files that should be ignored:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git <span class="nb">rm</span> <span class="nt">-r</span> <span class="nt">--cached</span> <span class="nb">.</span>
+git add <span class="nb">.</span>
+git commit <span class="nt">-m</span> <span class="s2">"remove ignored files"</span>
+</code></pre></div></div>
+
+<hr>
+
+<h2 id="-git-flow">🌊 Git Flow</h2>
+
+<p><strong>Improved Git-flow:</strong> <a href="https://github.com/petervanderdoes/gitflow-avh">git-flow-avh <img src="https://img.shields.io/github/stars/petervanderdoes/gitflow-avh" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/petervanderdoes/gitflow-avh" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a></p>
+
+<h3 id="-table-of-contents-1">📋 Table of Contents</h3>
+<ul>
+  <li><a href="#-setup-1">🔧 Setup</a></li>
+  <li><a href="#-getting-started">🚀 Getting Started</a></li>
+  <li><a href="#-features">✨ Features</a></li>
+  <li><a href="#-make-a-release">🎁 Make a Release</a></li>
+  <li><a href="#-hotfixes">🔥 Hotfixes</a></li>
+  <li><a href="#-commands-overview">📊 Commands Overview</a></li>
+</ul>
+
+<hr>
+
+<h3 id="-setup-1">🔧 Setup</h3>
+
+<blockquote>
+  <p><strong>Prerequisite:</strong> Working Git installation required. Git-flow works on macOS, Linux, and Windows.</p>
+</blockquote>
+
+<p><strong>macOS (Homebrew):</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>brew <span class="nb">install </span>git-flow-avh
+</code></pre></div></div>
+
+<p><strong>macOS (MacPorts):</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>port <span class="nb">install </span>git-flow
+</code></pre></div></div>
+
+<p><strong>Linux (Debian-based):</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">sudo </span>apt-get <span class="nb">install </span>git-flow
+</code></pre></div></div>
+
+<p><strong>Windows (Cygwin):</strong></p>
+<blockquote>
+  <p>Requires wget and util-linux</p>
+  <div class="language-bash highlighter-rouge">
+<div class="highlight"><pre class="highlight"><code>wget <span class="nt">-q</span> <span class="nt">-O</span> - <span class="nt">--no-check-certificate</span> https://raw.githubusercontent.com/petervanderdoes/gitflow/develop/contrib/gitflow-installer.sh <span class="nb">install</span> &lt;state&gt; | bash
+</code></pre></div>  </div>
+</blockquote>
+
+<hr>
+
+<h3 id="-getting-started">🚀 Getting Started</h3>
+
+<p>Git-flow needs initialization to customize your project setup.</p>
+
+<p><strong>Initialize (interactive):</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow init
+</code></pre></div></div>
+<blockquote>
+  <p>You’ll answer questions about branch naming conventions. Default values are recommended.</p>
+</blockquote>
+
+<p><strong>Initialize (use defaults):</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow init <span class="nt">-d</span>
+</code></pre></div></div>
+
+<hr>
+
+<h3 id="-features">✨ Features</h3>
+
+<p>Features are for developing new functionality for upcoming releases. They typically exist only in developer repositories.</p>
+
+<p><strong>Start new feature:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow feature start MYFEATURE
+</code></pre></div></div>
+<blockquote>
+  <p>Creates feature branch based on ‘develop’ and switches to it</p>
+</blockquote>
+
+<p><strong>Finish feature:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow feature finish MYFEATURE
+</code></pre></div></div>
+<blockquote>
+  <p>This will:</p>
+  <ol>
+    <li>Merge MYFEATURE into ‘develop’</li>
+    <li>Remove the feature branch</li>
+    <li>Switch back to ‘develop’</li>
+  </ol>
+</blockquote>
+
+<p><strong>Publish feature (for collaboration):</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow feature publish MYFEATURE
+</code></pre></div></div>
+
+<p><strong>Get published feature:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow feature pull origin MYFEATURE
+</code></pre></div></div>
+
+<p><strong>Track origin feature:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow feature track MYFEATURE
+</code></pre></div></div>
+
+<hr>
+
+<h3 id="-make-a-release">🎁 Make a Release</h3>
+
+<p>Releases support preparation of new production releases, allowing minor bug fixes and preparing meta-data.</p>
+
+<p><strong>Start release:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow release start RELEASE <span class="o">[</span>BASE]
+</code></pre></div></div>
+<blockquote>
+  <p>Creates release branch from ‘develop’. Optionally specify [BASE] commit SHA-1.</p>
+</blockquote>
+
+<p><strong>Publish release:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow release publish RELEASE
+</code></pre></div></div>
+
+<p><strong>Track remote release:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow release track RELEASE
+</code></pre></div></div>
+
+<p><strong>Finish release:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow release finish RELEASE
+</code></pre></div></div>
+<blockquote>
+  <p>This will:</p>
+  <ol>
+    <li>Merge release branch into ‘master’</li>
+    <li>Tag the release</li>
+    <li>Back-merge release into ‘develop’</li>
+    <li>Remove release branch</li>
+  </ol>
+</blockquote>
+
+<blockquote>
+  <p>💡 <strong>Don’t forget:</strong> Push your tags with <code class="language-plaintext highlighter-rouge">git push --tags</code></p>
+</blockquote>
+
+<hr>
+
+<h3 id="-hotfixes">🔥 Hotfixes</h3>
+
+<p>Hotfixes address critical issues in live production versions. They branch off from the corresponding tag on master.</p>
+
+<p><strong>Start hotfix:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow hotfix start VERSION <span class="o">[</span>BASENAME]
+</code></pre></div></div>
+
+<p><strong>Finish hotfix:</strong></p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git flow hotfix finish VERSION
+</code></pre></div></div>
+<blockquote>
+  <p>Merges back into both ‘develop’ and ‘master’, and tags the master merge</p>
+</blockquote>
+
+<hr>
+
+<h3 id="-commands-overview">📊 Commands Overview</h3>
+
+<p align="center">
+    <img alt="Git Flow Commands" src="https://github.com/arslanbilal/git-cheat-sheet/raw/HEAD/Img/git-flow-commands.png" height="270" width="460" loading="lazy" referrerpolicy="no-referrer">
+</p>
+
+<h3 id="-git-flow-schema">🌊 Git Flow Schema</h3>
+
+<p align="center">
+    <img alt="Git Flow Schema" src="https://github.com/arslanbilal/git-cheat-sheet/raw/HEAD/Img/git-flow-commands-without-flow.png" loading="lazy" referrerpolicy="no-referrer">
+</p>
+
+<hr>
+
+<h2 id="-other-languages">🌍 Other Languages</h2>
+
+<p>This cheat sheet is available in multiple languages:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Language</th>
+      <th>Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>🇸🇦 Arabic</td>
+      <td><a href="./other-sheets/git-cheat-sheet-ar.md">git-cheat-sheet-ar.md</a></td>
+    </tr>
+    <tr>
+      <td>🇧🇩 Bengali</td>
+      <td><a href="./other-sheets/git-cheat-sheet-bn.md">git-cheat-sheet-bn.md</a></td>
+    </tr>
+    <tr>
+      <td>🇧🇷 Brazilian Portuguese</td>
+      <td><a href="./other-sheets/git-cheat-sheet-pt_BR.md">git-cheat-sheet-pt_BR.md</a></td>
+    </tr>
+    <tr>
+      <td>🇨🇳 Chinese</td>
+      <td><a href="./other-sheets/git-cheat-sheet-zh.md">git-cheat-sheet-zh.md</a></td>
+    </tr>
+    <tr>
+      <td>🇩🇪 German</td>
+      <td><a href="./other-sheets/git-cheat-sheet-de.md">git-cheat-sheet-de.md</a></td>
+    </tr>
+    <tr>
+      <td>🇬🇷 Greek</td>
+      <td><a href="./other-sheets/git-cheat-sheet-el.md">git-cheat-sheet-el.md</a></td>
+    </tr>
+    <tr>
+      <td>🇮🇳 Hindi</td>
+      <td><a href="./other-sheets/git-cheat-sheet-hi.md">git-cheat-sheet-hi.md</a></td>
+    </tr>
+    <tr>
+      <td>🇰🇷 Korean</td>
+      <td><a href="./other-sheets/git-cheat-sheet-ko.md">git-cheat-sheet-ko.md</a></td>
+    </tr>
+    <tr>
+      <td>🇵🇱 Polish</td>
+      <td><a href="./other-sheets/git-cheat-sheet-pl.md">git-cheat-sheet-pl.md</a></td>
+    </tr>
+    <tr>
+      <td>🇪🇸 Spanish</td>
+      <td><a href="./other-sheets/git-cheat-sheet-es.md">git-cheat-sheet-es.md</a></td>
+    </tr>
+    <tr>
+      <td>🇹🇷 Turkish</td>
+      <td><a href="./other-sheets/git-cheat-sheet-tr.md">git-cheat-sheet-tr.md</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<h2 id="-contributing">🤝 Contributing</h2>
+
+<p>We welcome contributions! You can:</p>
+
+<ul>
+  <li>🐛 Report bugs or typos</li>
+  <li>✨ Add new Git commands</li>
+  <li>🌍 Translate to new languages</li>
+  <li>💡 Improve explanations</li>
+  <li>📝 Enhance formatting</li>
+</ul>
+
+<p><strong>How to contribute:</strong></p>
+<ol>
+  <li>Fork this repository</li>
+  <li>Create your feature branch (<code class="language-plaintext highlighter-rouge">git checkout -b feature/AmazingFeature</code>)</li>
+  <li>Commit your changes (<code class="language-plaintext highlighter-rouge">git commit -m 'Add some AmazingFeature'</code>)</li>
+  <li>Push to the branch (<code class="language-plaintext highlighter-rouge">git push origin feature/AmazingFeature</code>)</li>
+  <li>Open a Pull Request</li>
+</ol>
+
+<hr>
+
+<h2 id="-license">📄 License</h2>
+
+<p>This project is open source and available under the <a href="LICENSE">MIT License</a>.</p>
+
+<hr>
+
+<p align="center">
+    <b>⭐ Star this repository if you found it helpful!</b>
+</p>
+
+
+
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>

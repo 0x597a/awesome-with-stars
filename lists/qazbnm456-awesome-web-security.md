@@ -1,0 +1,910 @@
+# Awesome Web Security [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+
+[<img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" align="right" width="70">](https://www.w3.org/TR/html5/)
+
+> 🐶 Curated list of Web Security materials and resources.
+
+Needless to say, most websites suffer from various types of bugs which may eventually lead to vulnerabilities. Why would this happen so often? There can be many factors involved including misconfiguration, shortage of engineers' security skills, etc. To combat this, here is a curated list of Web Security materials and resources for learning cutting edge penetration techniques, and I highly encourage you to read this article "[So you want to be a web security researcher?](https://portswigger.net/blog/so-you-want-to-be-a-web-security-researcher)" first.
+
+*Please read the [contribution guidelines](CONTRIBUTING.md) before contributing.*
+
+---
+
+<p align="center"><b>🌈 Want to strengthen your penetration skills?</b><br>I would recommend playing some <a href="https://github.com/apsdehal/awesome-ctf" target="_blank">awesome-ctf</a>s.</p>
+
+---
+
+If you enjoy this awesome list and would like to support it, check out my [Patreon](https://www.patreon.com/boik) page :)<br>Also, don't forget to check out my [repos](https://github.com/qazbnm456) 🐾 or say *hi* on [X (formerly Twitter)](https://x.com/boik_su)!
+
+---
+
+### 🤖 Using an AI assistant?
+
+This list also ships as a Claude Code Skill so AI agents can query it at runtime — no stale snapshot, always reads the latest `data/index.json` from `master`.
+
+**Install** (one-liner, recommended):
+
+```bash
+npx skills add qazbnm456/awesome-web-security -a claude-code -g -y
+```
+
+Or inside [Claude Code](https://claude.com/claude-code), use the plugin marketplace:
+
+```text
+/plugin marketplace add qazbnm456/awesome-web-security
+/plugin install awesome-web-security
+```
+
+For [Codex ![GitHub Repo Stars](https://img.shields.io/github/stars/openai/codex) ![GitHub last commit](https://img.shields.io/github/last-commit/openai/codex)](https://github.com/openai/codex), swap `-a claude-code` → `-a codex`.
+
+Then ask any web-security question and the skill activates on topics like XSS, SQLi, SSRF, JWT, OAuth, recon, WAF evasion, deserialization, SAML, CTF write-ups, and more. See [`skills/awesome-web-security/SKILL.md`](skills/awesome-web-security/SKILL.md) for the full trigger list.
+
+
+## Contents
+
+- [Digests](#digests)
+- [Forums](#forums)
+- [Introduction](#intro)
+  - [XSS](#xss---cross-site-scripting)
+  - [Prototype Pollution](#prototype-pollution)
+  - [CSV Injection](#csv-injection)
+  - [SQL Injection](#sql-injection)
+  - [Command Injection](#command-injection)
+  - [ORM Injection](#orm-injection)
+  - [FTP Injection](#ftp-injection)
+  - [XXE](#xxe---xml-external-entity)
+  - [CSRF](#csrf---cross-site-request-forgery)
+  - [Clickjacking](#clickjacking)
+  - [SSRF](#ssrf---server-side-request-forgery)
+  - [Web Cache Poisoning](#web-cache-poisoning)
+  - [Relative Path Overwrite](#relative-path-overwrite)
+  - [Open Redirect](#open-redirect)
+  - [SAML](#saml)
+  - [Upload](#upload)
+  - [Rails](#rails)
+  - [AngularJS](#angularjs)
+  - [ReactJS](#reactjs)
+  - [SSL/TLS](#ssltls)
+  - [Webmail](#webmail)
+  - [NFS](#nfs)
+  - [AWS](#aws)
+  - [Azure](#azure)
+  - [Fingerprint](#fingerprint)
+  - [Sub Domain Enumeration](#sub-domain-enumeration)
+  - [Crypto](#crypto)
+  - [Web Shell](#web-shell)
+  - [OSINT](#osint)
+  - [DNS Rebinding](#dns-rebinding)
+  - [Deserialization](#deserialization)
+  - [OAuth](#oauth)
+  - [JWT](#jwt)
+- [Evasions](#evasions)
+  - [XXE](#evasions-xxe)
+  - [CSP](#evasions-csp)
+  - [WAF](#evasions-waf)
+  - [JSMVC](#evasions-jsmvc)
+  - [Authentication](#evasions-authentication)
+- [Tricks](#tricks)
+  - [CSRF](#tricks-csrf)
+  - [Clickjacking](#tricks-clickjacking)
+  - [Remote Code Execution](#tricks-rce)
+  - [XSS](#tricks-xss)
+  - [SQL Injection](#tricks-sql-injection)
+  - [NoSQL Injection](#tricks-nosql-injection)
+  - [FTP Injection](#tricks-ftp-injection)
+  - [XXE](#tricks-xxe)
+  - [SSRF](#tricks-ssrf)
+  - [Web Cache Poisoning](#tricks-web-cache-poisoning)
+  - [Header Injection](#tricks-header-injection)
+  - [URL](#tricks-url)
+  - [Deserialization](#tricks-deserialization)
+  - [OAuth](#tricks-oauth)
+  - [Others](#tricks-others)
+- [Browser Exploitation](#browser-exploitation)
+- [PoCs](#pocs)
+  - [Database](#pocs-database)
+- [Cheetsheets](#cheetsheets)
+- [Tools](#tools)
+  - [Auditing](#tools-auditing)
+  - [Command Injection](#tools-command-injection)
+  - [Reconnaissance](#tools-reconnaissance)
+    - [OSINT](#tools-osint)
+    - [Sub Domain Enumeration](#tools-sub-domain-enumeration)
+  - [Code Generating](#tools-code-generating)
+  - [Fuzzing](#tools-fuzzing)
+  - [Scanning](#tools-scanning)
+  - [Penetration Testing](#tools-penetration-testing)
+  - [Offensive](#tools-offensive)
+    - [XSS](#tools-xss)
+    - [SQL Injection](#tools-sql-injection)
+    - [Template Injection](#tools-template-injection)
+    - [XXE](#tools-xxe)
+    - [CSRF](#tools-csrf)
+    - [SSRF](#tools-ssrf)
+  - [Leaking](#tools-leaking)
+  - [Detecting](#tools-detecting)
+  - [Preventing](#tools-preventing)
+  - [Proxy](#tools-proxy)
+  - [Webshell](#tools-webshell)
+  - [Disassembler](#tools-disassembler)
+  - [Decompiler](#tools-decompiler)
+  - [DNS Rebinding](#tools-dns-rebinding)
+  - [Others](#tools-others)
+- [Social Engineering Database](#social-engineering-database)
+- [Blogs](#blogs)
+- [Twitter Users](#twitter-users)
+- [Practices](#practices)
+  - [Application](#practices-application)
+  - [AWS](#practices-aws)
+  - [XSS](#practices-xss)
+  - [ModSecurity / OWASP ModSecurity Core Rule Set](#practices-modsecurity)
+- [Community](#community)
+- [Miscellaneous](#miscellaneous)
+
+## Digests
+
+- [CTF Field Guide](https://trailofbits.github.io/ctf/) - Written by [Trail of Bits](https://www.trailofbits.com/).
+- [Hacker101](https://www.hacker101.com/) - Written by [hackerone](http://web.archive.org/web/20200630164946/https://www.hackerone.com/start-hacking).
+- [Infosec Newbie](https://www.sneakymonkey.net/2017/04/23/infosec-newbie/) - Written by [Mark Robinson](https://www.sneakymonkey.net/).
+- [PayloadsAllTheThings ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+- [The Daily Swig - Web security digest](https://portswigger.net/daily-swig) - Written by [PortSwigger](https://portswigger.net/).
+- [The Magic of Learning](https://bitvijays.github.io/) - Written by [@bitvijays](http://web.archive.org/web/20230519134723/https://bitvijays.github.io/aboutme.html).
+- [Web Application Security Zone by Netsparker](https://www.netsparker.com/blog/web-security/) - Written by [Netsparker](https://www.netsparker.com/).
+- [tl;dr sec](https://tldrsec.com/) - Weekly summary of top security tools, blog posts, and security research.
+
+## Forums
+
+- [Dark Reading](https://www.darkreading.com/Default.asp) - Connecting The Information Security Community.
+- [HackDig](http://en.hackdig.com/) - Dig high-quality web security articles for hacker.
+- [Phrack Magazine](https://www.phrack.org/) - Ezine written by and for hackers.
+- [Security Weekly](https://securityweekly.com/) - The security podcast network.
+- [The Hacker News](https://thehackernews.com/) - Security in a serious way.
+- [The Register](https://www.theregister.co.uk/) - Biting the hand that feeds IT.
+
+<a name="intro"></a>
+## Introduction
+
+<a name="xss"></a>
+### XSS - Cross-Site Scripting
+
+- [C.XSS Guide](https://excess-xss.com/) - Written by [@JakobKallin](https://github.com/JakobKallin) and [Irene Lobo Valbuena](https://www.linkedin.com/in/irenelobovalbuena/).
+- [Cross-Site Scripting – Application Security – Google](https://www.google.com/intl/sw/about/appsecurity/learning/xss/) - Written by [Google](https://www.google.com/).
+- [H5SC ![GitHub Repo Stars](https://img.shields.io/github/stars/cure53/H5SC) ![GitHub last commit](https://img.shields.io/github/last-commit/cure53/H5SC)](https://github.com/cure53/H5SC) - Written by [@cure53](https://github.com/cure53).
+- [THE BIG BAD WOLF - XSS AND MAINTAINING ACCESS](https://www.paulosyibelo.com/2018/06/the-big-bad-wolf-xss-and-maintaining.html) - Written by [Paulos Yibelo](https://www.paulosyibelo.com/).
+- [AwesomeXSS ![GitHub Repo Stars](https://img.shields.io/github/stars/s0md3v/AwesomeXSS) ![GitHub last commit](https://img.shields.io/github/last-commit/s0md3v/AwesomeXSS)](https://github.com/s0md3v/AwesomeXSS) - Written by [@s0md3v](https://github.com/s0md3v).
+- [XSS.png ![GitHub Repo Stars](https://img.shields.io/github/stars/LucaBongiorni/XSS.png) ![GitHub last commit](https://img.shields.io/github/last-commit/LucaBongiorni/XSS.png)](https://github.com/LucaBongiorni/XSS.png) - Written by @jackmasa.
+- [PayloadsAllTheThings - XSS Injection ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XSS%20Injection) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+- [Laravel Content Security Policy: Complete Implementation Guide](https://blog.shakiltech.com/laravel-content-security-policy-guide/) - Hands-on guide to implementing Content Security Policy in Laravel — nonce lifecycle, Vite and Livewire integration, violation reporting, and a pre-enforcement checklist, by [@itxshakil](https://github.com/itxshakil).
+
+<a name="prototype-pollution"></a>
+### Prototype Pollution
+
+- [Prototype pollution attack in NodeJS application ![GitHub Repo Stars](https://img.shields.io/github/stars/HoLyVieR/prototype-pollution-nsec18) ![GitHub last commit](https://img.shields.io/github/last-commit/HoLyVieR/prototype-pollution-nsec18)](https://github.com/HoLyVieR/prototype-pollution-nsec18/blob/master/paper/JavaScript_prototype_pollution_attack_in_NodeJS.pdf) - Written by [@HoLyVieR](https://github.com/HoLyVieR).
+
+<a name="csv-injection"></a>
+### CSV Injection
+
+- [CSV Injection -> Meterpreter on Pornhub](https://news.webamooz.com/wp-content/uploads/bot/offsecmag/147.pdf) - Written by [Andy](https://blog.zsec.uk/).
+- [The Absurdly Underestimated Dangers of CSV Injection](https://georgemauer.net/2017/10/07/csv-injection.html) - Written by [George Mauer](https://georgemauer.net/).
+- [PayloadsAllTheThings - CSV Injection ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/CSV%20Injection) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+
+<a name="sql-injection"></a>
+### SQL Injection
+
+- [SQL Injection Cheat Sheet](https://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/) - Written by [@netsparker](https://twitter.com/netsparker).
+- [SQL Injection Pocket Reference](https://websec.ca/kb/sql_injection) - Written by [@LightOS](https://twitter.com/LightOS).
+- [SQL Injection Wiki](https://sqlwiki.netspi.com/) - Written by [NETSPI](https://www.netspi.com/).
+- [PayloadsAllTheThings - SQL Injection ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SQL%20Injection) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+
+<a name="command-injection"></a>
+### Command Injection
+
+- [Potential command injection in resolv.rb ![GitHub Repo Stars](https://img.shields.io/github/stars/ruby/ruby) ![GitHub last commit](https://img.shields.io/github/last-commit/ruby/ruby)](https://github.com/ruby/ruby/pull/1777) - Written by [@drigg3r](https://github.com/drigg3r).
+- [PayloadsAllTheThings - Command Injection ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+
+<a name="orm-injection"></a>
+### ORM Injection
+
+- [HQL : Hyperinsane Query Language (or how to access the whole SQL API within a HQL injection ?)](https://www.synacktiv.com/ressources/hql2sql_sstic_2015_en.pdf) - Written by [@_m0bius](https://twitter.com/_m0bius).
+- [HQL for pentesters](https://blog.h3xstream.com/2014/02/hql-for-pentesters.html) - Written by [@h3xstream](https://twitter.com/h3xstream/).
+- [ORM Injection](https://www.slideshare.net/simone.onofri/orm-injection) - Written by [Simone Onofri](https://onofri.org/).
+- [ORM2Pwn: Exploiting injections in Hibernate ORM](https://www.slideshare.net/0ang3el/orm2pwn-exploiting-injections-in-hibernate-orm) - Written by [Mikhail Egorov](https://0ang3el.blogspot.tw/).
+
+<a name="ftp-injection"></a>
+### FTP Injection
+
+- [Advisory: Java/Python FTP Injections Allow for Firewall Bypass](http://blog.blindspotsecurity.com/2017/02/advisory-javapython-ftp-injections.html) - Written by [Timothy Morgan](https://plus.google.com/105917618099766831589).
+- [SMTP over XXE − how to send emails using Java's XML parser](https://shiftordie.de/blog/2017/02/18/smtp-over-xxe/) - Written by [Alexander Klink](https://shiftordie.de/).
+
+<a name="xxe"></a>
+### XXE - XML eXternal Entity
+
+- [XXE](https://phonexicum.github.io/infosec/xxe.html) - Written by [@phonexicum](https://twitter.com/phonexicum).
+- [PayloadsAllTheThings - XXE Injection ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XXE%20Injection) - Written by various contributors.
+- [XML external entity (XXE) injection](https://portswigger.net/web-security/xxe) - Written by [portswigger](https://portswigger.net/).
+
+<a name="csrf"></a>
+### CSRF - Cross-Site Request Forgery
+
+- [Wiping Out CSRF](https://medium.com/@jrozner/wiping-out-csrf-ded97ae7e83f) - Written by [@jrozner](https://medium.com/@jrozner).
+- [PayloadsAllTheThings - CSRF Injection ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Cross-Site%20Request%20Forgery) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+
+<a name="clickjacking"></a>
+### Clickjacking
+
+- [Clickjacking](https://www.imperva.com/learn/application-security/clickjacking/) - Written by [Imperva](https://www.imperva.com/).
+- [X-Frame-Options: All about Clickjacking? ![GitHub Repo Stars](https://img.shields.io/github/stars/cure53/Publications) ![GitHub last commit](https://img.shields.io/github/last-commit/cure53/Publications)](https://github.com/cure53/Publications/blob/master/xfo-clickjacking.pdf?raw=true) - Written by [Mario Heiderich](https://www.slideshare.net/x00mario).
+
+<a name="ssrf"></a>
+### SSRF - Server-Side Request Forgery
+
+- [SSRF bible. Cheatsheet](https://docs.google.com/document/d/1v1TkWZtrhzRLy0bYXBcdLUedXGb9njTNIJXa3u9akHM/edit) - Written by [Wallarm](https://wallarm.com/).
+- [PayloadsAllTheThings - Server-Side Request Forgery ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20Request%20Forgery) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+
+<a name="web-cache-poisoning"></a>
+### Web Cache Poisoning
+
+- [Practical Web Cache Poisoning](https://portswigger.net/blog/practical-web-cache-poisoning) - Written by [@albinowax](https://twitter.com/albinowax).
+- [PayloadsAllTheThings - Web Cache Deception ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Web%20Cache%20Deception) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+
+<a name="relative-path-overwrite"></a>
+### Relative Path Overwrite
+
+- [Large-scale analysis of style injection by relative path overwrite](https://blog.acolyer.org/2018/05/28/large-scale-analysis-of-style-injection-by-relative-path-overwrite/) - Written by [The Morning Paper](https://blog.acolyer.org/).
+- [MBSD Technical Whitepaper - A few RPO exploitation techniques](https://www.mbsd.jp/Whitepaper/rpo.pdf) - Written by [Mitsui Bussan Secure Directions, Inc.](https://www.mbsd.jp/).
+
+<a name="open-redirect"></a>
+### Open Redirect
+
+- [Open Redirect Vulnerability](https://s0cket7.com/open-redirect-vulnerability/) - Written by [s0cket7](https://s0cket7.com/).
+- [PayloadsAllTheThings - Open Redirect ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Open%20Redirect) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+
+<a name="saml"></a>
+### Security Assertion Markup Language (SAML)
+
+- [How to Hunt Bugs in SAML; a Methodology - Part I](https://epi052.gitlab.io/notes-to-self/blog/2019-03-07-how-to-test-saml-a-methodology/) - Written by [epi](https://epi052.gitlab.io/notes-to-self/).
+- [How to Hunt Bugs in SAML; a Methodology - Part II](https://epi052.gitlab.io/notes-to-self/blog/2019-03-13-how-to-test-saml-a-methodology-part-two/) - Written by [epi](https://epi052.gitlab.io/notes-to-self/).
+- [How to Hunt Bugs in SAML; a Methodology - Part III](https://epi052.gitlab.io/notes-to-self/blog/2019-03-16-how-to-test-saml-a-methodology-part-three/) - Written by [epi](https://epi052.gitlab.io/notes-to-self/).
+- [PayloadsAllTheThings - SAML Injection ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SAML%20Injection) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+
+<a name="upload"></a>
+### Upload
+
+- [File Upload Restrictions Bypass](https://www.exploit-db.com/docs/english/45074-file-upload-restrictions-bypass.pdf) - Written by [Haboob Team](https://www.exploit-db.com/author/?a=9381).
+- [PayloadsAllTheThings - Upload Insecure Files ![GitHub Repo Stars](https://img.shields.io/github/stars/swisskyrepo/PayloadsAllTheThings) ![GitHub last commit](https://img.shields.io/github/last-commit/swisskyrepo/PayloadsAllTheThings)](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Upload%20Insecure%20Files) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+
+<a name="rails"></a>
+### Rails
+
+- [Rails Security - First part](https://hackmd.io/s/SkuTVw5O-) - Written by [@qazbnm456](https://github.com/qazbnm456).
+- [Official Rails Security Guide](https://guides.rubyonrails.org/security.html) - Written by [Rails team](https://rubyonrails.org/).
+- [Rails SQL Injection](https://rails-sqli.org) - Written by [@presidentbeef](https://github.com/presidentbeef).
+- [Zen Rails Security Checklist ![GitHub Repo Stars](https://img.shields.io/github/stars/brunofacca/zen-rails-security-checklist) ![GitHub last commit](https://img.shields.io/github/last-commit/brunofacca/zen-rails-security-checklist)](https://github.com/brunofacca/zen-rails-security-checklist) - Written by [@brunofacca](https://github.com/brunofacca).
+
+<a name="angularjs"></a>
+### AngularJS
+
+- [DOM based Angular sandbox escapes](https://portswigger.net/research/dom-based-angularjs-sandbox-escapes) - Written by [@garethheyes](https://twitter.com/garethheyes).
+- [XSS without HTML: Client-Side Template Injection with AngularJS](https://portswigger.net/research/xss-without-html-client-side-template-injection-with-angularjs) - Written by [Gareth Heyes](https://www.blogger.com/profile/10856178524811553475).
+
+<a name="reactjs"></a>
+### ReactJS
+
+- [XSS via a spoofed React element](http://danlec.com/blog/xss-via-a-spoofed-react-element) - Written by [Daniel LeCheminant](http://danlec.com/).
+
+<a name="ssl-tls"></a>
+### SSL/TLS
+
+- [SSL & TLS Penetration Testing](https://www.aptive.co.uk/blog/tls-ssl-security-testing/) - Written by [APTIVE](https://www.aptive.co.uk/).
+- [Practical introduction to SSL/TLS ![GitHub Repo Stars](https://img.shields.io/github/stars/Hakky54/mutual-tls-ssl) ![GitHub last commit](https://img.shields.io/github/last-commit/Hakky54/mutual-tls-ssl)](https://github.com/Hakky54/mutual-tls-ssl) - Written by [@Hakky54](https://github.com/Hakky54).
+- [State of TLS on the public web](https://securemonk.io/insights/state-of-tls) - Live-data research across thousands of scanned hosts: protocol adoption, the TLS-versus-headers maturity gap, ECDSA drawing even with RSA, certificate lifetimes against the CA/B Forum 47-day schedule, and the end of OCSP stapling. Figures recompute from the scan corpus on each load.
+
+<a name="webmail"></a>
+### Webmail
+
+<a name="nfs"></a>
+### NFS
+
+- [NFS | PENETRATION TESTING ACADEMY](https://pentestacademy.wordpress.com/2017/09/20/nfs/?t=1&cn=ZmxleGlibGVfcmVjc18y&refsrc=email&iid=b34422ce15164e99a193fea0ccc7a02f&uid=1959680352&nid=244+289476616) - Written by [PENETRATION ACADEMY](https://pentestacademy.wordpress.com/).
+
+<a name="aws"></a>
+### AWS
+
+- [PENETRATION TESTING AWS STORAGE: KICKING THE S3 BUCKET](https://rhinosecuritylabs.com/penetration-testing/penetration-testing-aws-storage/) - Written by Dwight Hohnstein from [Rhino Security Labs](https://rhinosecuritylabs.com/).
+- [AWS PENETRATION TESTING PART 1. S3 BUCKETS](https://www.virtuesecurity.com/aws-penetration-testing-part-1-s3-buckets/) - Written by [VirtueSecurity](https://www.virtuesecurity.com/).
+- [AWS PENETRATION TESTING PART 2. S3, IAM, EC2](https://www.virtuesecurity.com/aws-penetration-testing-part-2-s3-iam-ec2/) - Written by [VirtueSecurity](https://www.virtuesecurity.com/).
+
+<a name="azure"></a>
+### Azure
+
+- [Cloud Security Risks (Part 1): Azure CSV Injection Vulnerability](https://rhinosecuritylabs.com/azure/cloud-security-risks-part-1-azure-csv-injection-vulnerability/) - Written by [@spengietz](https://twitter.com/spengietz).
+- [Common Azure Security Vulnerabilities and Misconfigurations](https://rhinosecuritylabs.com/cloud-security/common-azure-security-vulnerabilities/) - Written by [@rhinobenjamin](https://twitter.com/rhinobenjamin).
+
+<a name="fingerprint"></a>
+### Fingerprint
+
+- [Passive OS Fingerprinting: TCP Fingerprint, p0f and JA4T](https://packet.guru/blog/passive-os-fingerprinting) - How the first TCP SYN gives away the operating system family, why a proxy shows up as a mismatch with the OS the browser reports, and how p0f and JA4T record the same packet. Written by [packet.guru](https://packet.guru/).
+
+<a name="sub-domain-enumeration"></a>
+### Sub Domain Enumeration
+
+<a name="crypto"></a>
+### Crypto
+
+- [Applied Crypto Hardening](https://bettercrypto.org/) - Written by [The bettercrypto.org Team](https://bettercrypto.org/).
+- [What is a Side-Channel Attack ?](https://www.csoonline.com/article/567149/what-is-a-side-channel-attack-how-these-end-runs-around-encryption-put-everyone-at-risk.html) - Written by [J.M Porup](https://www.csoonline.com/author/J.M.-Porup/).
+
+<a name="web-shell"></a>
+### Web Shell
+
+- [Hacking with JSP Shells](https://blog.netspi.com/hacking-with-jsp-shells/) - Written by [@_nullbind](https://twitter.com/_nullbind).
+- [Hunting for Web Shells](https://www.tenable.com/blog/hunting-for-web-shells) - Written by [Jacob Baines](https://www.tenable.com/profile/jacob-baines).
+
+<a name="osint"></a>
+### OSINT
+
+- [Hacking Cryptocurrency Miners with OSINT Techniques](https://medium.com/@s3yfullah/hacking-cryptocurrency-miners-with-osint-techniques-677bbb3e0157) - Written by [@s3yfullah](https://medium.com/@s3yfullah).
+- [OSINT x UCCU Workshop on Open Source Intelligence](https://www.slideshare.net/miaoski/osint-x-uccu-workshop-on-open-source-intelligence) - Written by [Philippe Lin](https://www.slideshare.net/miaoski).
+- [102 Deep Dive in the Dark Web OSINT Style Kirby Plessas](https://www.youtube.com/watch?v=fzd3zkAI_o4) - Presented by [@kirbstr](https://twitter.com/kirbstr).
+- [The most complete guide to finding anyone’s email](https://www.blurbiz.io/blog/the-most-complete-guide-to-finding-anyones-email) - Written by [Timur Daudpota](https://www.blurbiz.io/).
+
+<a name="dns-rebinding"></a>
+### DNS Rebinding
+
+- [Attacking Private Networks from the Internet with DNS Rebinding](https://medium.com/@brannondorsey/attacking-private-networks-from-the-internet-with-dns-rebinding-ea7098a2d325) - Written by [@brannondorsey](https://medium.com/@brannondorsey).
+- [Hacking home routers from the Internet](https://medium.com/@radekk/hackers-can-get-access-to-your-home-router-1ddadd12a7a7) - Written by [@radekk](https://medium.com/@radekk).
+
+<a name="deserialization"></a>
+### Deserialization
+
+- [What Do WebLogic, WebSphere, JBoss, Jenkins, OpenNMS, and Your Application Have in Common? This Vulnerability.](https://foxglovesecurity.com/2015/11/06/what-do-weblogic-websphere-jboss-jenkins-opennms-and-your-application-have-in-common-this-vulnerability/) - Written by [@breenmachine](https://twitter.com/breenmachine).
+- [.NET Roulette: Exploiting Insecure Deserialization in Telerik UI](https://www.youtube.com/watch?v=--6PiuvBGAU) - Written by [@noperator](https://twitter.com/noperator).
+- [Attacking .NET deserialization](https://www.youtube.com/watch?v=eDfGpu3iE4Q) - Written by [@pwntester](https://twitter.com/pwntester).
+- [How to exploit the DotNetNuke Cookie Deserialization](https://pentest-tools.com/blog/exploit-dotnetnuke-cookie-deserialization/) - Written by [CRISTIAN CORNEA](https://pentest-tools.com/blog/author/pentest-cristian/).
+- [HOW TO EXPLOIT LIFERAY CVE-2020-7961 : QUICK JOURNEY TO POC](https://www.synacktiv.com/en/publications/how-to-exploit-liferay-cve-2020-7961-quick-journey-to-poc.html) - Written by [@synacktiv](https://twitter.com/synacktiv).
+- [Altus iX Developer XAML Deserialization RCE](https://0day-rubbish.com/blog/altus-ix-developer-xaml-rce) - Root-cause analysis and reproducible PoC for a XAML deserialization RCE (CVSS 7.3) in a SCADA HMI engineering IDE, including affected versions and a self-contained exploit script, published by [0day Rubbish ![GitHub Repo Stars](https://img.shields.io/github/stars/Exploit-Garbage/0day-Rubbish) ![GitHub last commit](https://img.shields.io/github/last-commit/Exploit-Garbage/0day-Rubbish)](https://github.com/Exploit-Garbage/0day-Rubbish).
+
+<a name="oauth"></a>
+### OAuth
+
+- [What is going on with OAuth 2.0? And why you should not use it for authentication.](https://medium.com/securing/what-is-going-on-with-oauth-2-0-and-why-you-should-not-use-it-for-authentication-5f47597b2611) - Written by [@damianrusinek](https://medium.com/@damianrusinek).
+- [Introduction to OAuth 2.0 and OpenID Connect](https://pragmaticwebsecurity.com/courses/introduction-oauth-oidc.html) - Written by [@PhilippeDeRyck](https://twitter.com/PhilippeDeRyck).
+
+<a name="jwt"></a>
+### JWT
+
+- [Hardcoded secrets, unverified tokens, and other common JWT mistakes](https://semgrep.dev/blog/2020/hardcoded-secrets-unverified-tokens-and-other-common-jwt-mistakes/) - Written by [@ermil0v](https://twitter.com/ermil0v).
+- [How to revoke a JWT, from a system that does it](https://easinvy.com/notes/revoke-a-jwt) - A per-user revocation cut-off from a production multi-tenant app: why it compares against `auth_time` rather than `iat`, the whole-seconds rounding bug it shipped with, and the routes that trusted the token. Written by [Ridam Agrawal](https://ridamagrawal.com).
+
+## Evasions
+
+<a name="evasions-xxe"></a>
+### XXE
+
+- [Bypass Fix of OOB XXE Using Different encoding](https://twitter.com/SpiderSec/status/1191375472690528256) - Written by [@SpiderSec](https://twitter.com/SpiderSec).
+
+<a name="evasions-csp"></a>
+### CSP
+
+- [CSP: bypassing form-action with reflected XSS](https://labs.detectify.com/2016/04/04/csp-bypassing-form-action-with-reflected-xss/) - Written by [Detectify Labs](https://labs.detectify.com/).
+- [TWITTER XSS + CSP BYPASS](https://www.paulosyibelo.com/2017/05/twitter-xss-csp-bypass.html) - Written by [Paulos Yibelo](https://www.paulosyibelo.com/).
+- [Neatly bypassing CSP](https://lab.wallarm.com/how-to-trick-csp-in-letting-you-run-whatever-you-want-73cb5ff428aa) - Written by [Wallarm](https://wallarm.com/).
+- [Evading CSP with DOM-based dangling markup](https://portswigger.net/blog/evading-csp-with-dom-based-dangling-markup) - Written by [portswigger](https://portswigger.net/).
+- [GitHub's CSP journey](https://github.blog/2016-04-12-githubs-csp-journey/) - Written by [@ptoomey3](https://github.com/ptoomey3).
+- [GitHub's post-CSP journey](https://github.blog/2017-01-19-githubs-post-csp-journey/) - Written by [@ptoomey3](https://github.com/ptoomey3).
+- [Any protection against dynamic module import? ![GitHub Repo Stars](https://img.shields.io/github/stars/w3c/webappsec-csp) ![GitHub last commit](https://img.shields.io/github/last-commit/w3c/webappsec-csp)](https://github.com/w3c/webappsec-csp/issues/243) - Written by [@shhnjk](https://twitter.com/@shhnjk).
+
+<a name="evasions-waf"></a>
+### WAF
+
+- [Airbnb – When Bypassing JSON Encoding, XSS Filter, WAF, CSP, and Auditor turns into Eight Vulnerabilities](https://buer.haus/2017/03/08/airbnb-when-bypassing-json-encoding-xss-filter-waf-csp-and-auditor-turns-into-eight-vulnerabilities/) - Written by [@Brett Buerhaus](https://twitter.com/bbuerhaus).
+- [How to bypass libinjection in many WAF/NGWAF](https://medium.com/@d0znpp/how-to-bypass-libinjection-in-many-waf-ngwaf-1e2513453c0f) - Written by [@d0znpp](https://medium.com/@d0znpp).
+- [Web Application Firewall (WAF) Evasion Techniques](https://medium.com/secjuice/waf-evasion-techniques-718026d693d8) - Written by [@secjuice](https://twitter.com/secjuice).
+- [Web Application Firewall (WAF) Evasion Techniques #2](https://medium.com/secjuice/web-application-firewall-waf-evasion-techniques-2-125995f3e7b0) - Written by [@secjuice](https://twitter.com/secjuice).
+
+<a name="evasions-jsmvc"></a>
+### JSMVC
+
+- [JavaScript MVC and Templating Frameworks](https://www.slideshare.net/x00mario/jsmvcomfg-to-sternly-look-at-javascript-mvc-and-templating-frameworks) - Written by [Mario Heiderich](https://www.slideshare.net/x00mario).
+
+<a name="evasions-authentication"></a>
+### Authentication
+
+- [Trend Micro Threat Discovery Appliance - Session Generation Authentication Bypass (CVE-2016-8584)](https://blog.malerisch.net/2017/04/trend-micro-threat-discovery-appliance-session-generation-authentication-bypass-cve-2016-8584.html) - Written by [@malerisch](https://twitter.com/malerisch) and [@steventseeley](https://twitter.com/steventseeley).
+
+## Tricks
+
+<a name="tricks-csrf"></a>
+### CSRF
+
+- [Neat tricks to bypass CSRF-protection](https://zhuanlan.zhihu.com/p/32716181) - Written by [Twosecurity](https://twosecurity.io/).
+- [Stealing CSRF tokens with CSS injection (without iFrames) ![GitHub Repo Stars](https://img.shields.io/github/stars/dxa4481/cssInjection) ![GitHub last commit](https://img.shields.io/github/last-commit/dxa4481/cssInjection)](https://github.com/dxa4481/cssInjection) - Written by [@dxa4481](https://github.com/dxa4481).
+- [If HttpOnly You Could Still CSRF… Of CORS you can!](https://medium.com/@_graphx/if-httponly-you-could-still-csrf-of-cors-you-can-5d7ee2c7443) - Written by [@GraphX](https://twitter.com/GraphX).
+
+<a name="tricks-clickjacking"></a>
+### Clickjacking
+
+- [Clickjackings in Google worth 14981.7$](https://medium.com/@raushanraj_65039/google-clickjacking-6a04132b918a) - Written by [@raushanraj_65039](https://medium.com/@raushanraj_65039).
+
+<a name="tricks-rce"></a>
+### Remote Code Execution
+
+- [DRUPAL 7.X SERVICES MODULE UNSERIALIZE() TO RCE](https://www.ambionics.io/blog/drupal-services-module-rce) - Written by [Ambionics Security](https://www.ambionics.io/).
+- [Exploiting Node.js deserialization bug for Remote Code Execution](https://opsecx.com/index.php/2017/02/08/exploiting-node-js-deserialization-bug-for-remote-code-execution/) - Written by [OpSecX](https://opsecx.com/index.php/author/ajinabraham/).
+- [GitHub Enterprise Remote Code Execution](https://bounty.github.com/researchers/iblue.html) - Written by [@iblue](https://github.com/iblue).
+- [How I Chained 4 vulnerabilities on GitHub Enterprise, From SSRF Execution Chain to RCE!](https://blog.orange.tw/posts/2017-07-how-i-chained-4-vulnerabilities-on/) - Written by [Orange](https://blog.orange.tw/).
+- [How we exploited a remote code execution vulnerability in math.js](https://capacitorset.github.io/mathjs/) - Written by [@capacitorset](https://github.com/capacitorset).
+- [$36k Google App Engine RCE](https://sites.google.com/site/testsitehacking/-36k-google-app-engine-rce) - Written by [Ezequiel Pereira](https://sites.google.com/site/testsitehacking/).
+- [Poor RichFaces](https://codewhitesec.blogspot.com/2018/05/poor-richfaces.html) - Written by [CODE WHITE](https://www.code-white.com/).
+- [Remote Code Execution on a Facebook server](https://blog.scrt.ch/2018/08/24/remote-code-execution-on-a-facebook-server/) - Written by [@blaklis_](https://twitter.com/blaklis_).
+- [WebLogic RCE (CVE-2019-2725) Debug Diary](https://paper.seebug.org/910/) - Written by Badcode@Knownsec 404 Team.
+- [What Do WebLogic, WebSphere, JBoss, Jenkins, OpenNMS, and Your Application Have in Common? This Vulnerability.](https://foxglovesecurity.com/2015/11/06/what-do-weblogic-websphere-jboss-jenkins-opennms-and-your-application-have-in-common-this-vulnerability/) - Written by [@breenmachine](https://twitter.com/@breenmachine).
+- [CVE-2019-1306: ARE YOU MY INDEX?](https://www.thezdi.com/blog/2019/10/23/cve-2019-1306-are-you-my-index) - Written by [@yu5k3](https://twitter.com/yu5k3).
+
+<a name="tricks-xss"></a>
+### XSS
+
+- [DON'T TRUST THE DOM: BYPASSING XSS MITIGATIONS VIA SCRIPT GADGETS](https://www.blackhat.com/docs/us-17/thursday/us-17-Lekies-Dont-Trust-The-DOM-Bypassing-XSS-Mitigations-Via-Script-Gadgets.pdf) - Written by [Sebastian Lekies](https://twitter.com/slekies), [Krzysztof Kotowicz](https://twitter.com/kkotowicz), and [Eduardo Vela](https://twitter.com/sirdarckcat).
+- [ECMAScript 6 from an Attacker's Perspective - Breaking Frameworks, Sandboxes, and everything else](https://www.slideshare.net/x00mario/es6-en) - Written by [Mario Heiderich](https://www.slideshare.net/x00mario).
+- [How I found a $5,000 Google Maps XSS (by fiddling with Protobuf)](https://medium.com/@marin_m/how-i-found-a-5-000-google-maps-xss-by-fiddling-with-protobuf-963ee0d9caff#.u50nrzhas) - Written by [@marin_m](https://medium.com/@marin_m).
+- [Query parameter reordering causes redirect page to render unsafe URL](https://hackerone.com/reports/293689) - Written by [kenziy](https://hackerone.com/kenziy).
+- [Uber XSS via Cookie](https://zhchbin.github.io/2017/08/30/Uber-XSS-via-Cookie/) - Written by [zhchbin](https://zhchbin.github.io/).
+- [Stored XSS on Facebook](https://opnsec.com/2018/03/stored-xss-on-facebook/) - Written by [Enguerran Gillier](https://opnsec.com/).
+- [Another XSS in Google Colaboratory](https://blog.bentkowski.info/2018/09/another-xss-in-google-colaboratory.html) - Written by [Michał Bentkowski](https://blog.bentkowski.info/).
+- [XSS in Google Colaboratory + CSP bypass](https://blog.bentkowski.info/2018/06/xss-in-google-colaboratory-csp-bypass.html) - Written by [Michał Bentkowski](https://blog.bentkowski.info/).
+- [XSS-Auditor — the protector of unprotected and the deceiver of protected.](https://medium.com/bugbountywriteup/xss-auditor-the-protector-of-unprotected-f900a5e15b7b) - Written by [@terjanq](https://medium.com/@terjanq).
+- [XSS without parentheses and semi-colons](https://portswigger.net/blog/xss-without-parentheses-and-semi-colons) - Written by [@garethheyes](https://twitter.com/garethheyes).
+
+<a name="tricks-sql-injection"></a>
+### SQL Injection
+
+- [GitHub Enterprise SQL Injection](https://blog.orange.tw/posts/2017-01-bug-bounty-github-enterprise-sql-injection/) - Written by [Orange](https://blog.orange.tw/).
+- [Making a Blind SQL Injection a little less blind](https://medium.com/@tomnomnom/making-a-blind-sql-injection-a-little-less-blind-428dcb614ba8) - Written by [TomNomNom](https://twitter.com/TomNomNom).
+- [Red Team Tales 0x01: From MSSQL to RCE](https://www.tarlogic.com/en/blog/red-team-tales-0x01/) - Written by [Tarlogic](https://www.tarlogic.com/en/cybersecurity-blog/).
+- [MySQL Error Based SQL Injection Using EXP](https://www.exploit-db.com/docs/english/37953-mysql-error-based-sql-injection-using-exp.pdf) - Written by [@osandamalith](https://twitter.com/osandamalith).
+- [SQL INJECTION AND POSTGRES - AN ADVENTURE TO EVENTUAL RCE](https://pulsesecurity.co.nz/articles/postgres-sqli) - Written by [@denandz](https://github.com/denandz).
+
+<a name="tricks-nosql-injection"></a>
+### NoSQL Injection
+
+- [GraphQL NoSQL Injection Through JSON Types](https://www.petecorey.com/blog/2017/06/12/graphql-nosql-injection-through-json-types/) - Written by [Pete](https://www.petecorey.com/work/).
+
+<a name="tricks-ftp-injection"></a>
+### FTP Injection
+
+- [XML Out-Of-Band Data Retrieval](https://media.blackhat.com/eu-13/briefings/Osipov/bh-eu-13-XML-data-osipov-slides.pdf) - Written by [@a66at](https://twitter.com/a66at) and Alexey Osipov.
+
+<a name="tricks-xxe"></a>
+### XXE
+
+- [Evil XML with two encodings](https://mohemiv.com/all/evil-xml/) - Written by [Arseniy Sharoglazov](https://mohemiv.com/).
+- [Automating local DTD discovery for XXE exploitation](https://gosecure.ai/blog/2019/07/16/automating-local-dtd-discovery-for-xxe-exploitation) - Written by [Philippe Arteau](https://twitter.com/h3xstream).
+- [Exploiting XXE with local DTD files](https://mohemiv.com/all/exploiting-xxe-with-local-dtd-files/) - Written by [Arseniy Sharoglazov](https://twitter.com/_mohemiv).
+- [Forcing XXE Reflection through Server Error Messages](https://blog.netspi.com/forcing-xxe-reflection-server-error-messages/) - Written by [Antti Rantasaari](https://blog.netspi.com/author/antti-rantasaari/).
+- [Pre-authentication XXE vulnerability in the Services Drupal module](https://www.synacktiv.com/ressources/synacktiv_drupal_xxe_services.pdf) - Written by [Renaud Dubourguais](https://twitter.com/_m0bius).
+- [XML Out-Of-Band Data Retrieval](https://media.blackhat.com/eu-13/briefings/Osipov/bh-eu-13-XML-data-osipov-slides.pdf) - Written by Timur Yunusov and Alexey Osipov.
+- [XXE in WeChat Pay Sdk ( WeChat leave a backdoor on merchant websites)](https://seclists.org/fulldisclosure/2018/Jul/3) - Written by [Rose Jackcode](https://twitter.com/codeshtool).
+- [XXE OOB extracting via HTTP+FTP using single opened port](https://skavans.ru/en/2017/12/02/xxe-oob-extracting-via-httpftp-using-single-opened-port/) - Written by [skavans](https://skavans.ru/).
+
+<a name="tricks-ssrf"></a>
+### SSRF
+
+- [A New Era of SSRF - Exploiting URL Parser in Trending Programming Languages!](https://www.blackhat.com/docs/us-17/thursday/us-17-Tsai-A-New-Era-Of-SSRF-Exploiting-URL-Parser-In-Trending-Programming-Languages.pdf) - Written by [Orange](https://blog.orange.tw/).
+- [SSRF in https://imgur.com/vidgif/url](https://hackerone.com/reports/115748) - Written by [aesteral](https://hackerone.com/aesteral).
+- [PHP SSRF Techniques](https://medium.com/secjuice/php-ssrf-techniques-9d422cb28d51) - Written by [@themiddleblue](https://medium.com/@themiddleblue).
+- [SSRF in Exchange leads to ROOT access in all instances](https://hackerone.com/reports/341876) - Written by [@0xacb](https://twitter.com/0xacb).
+- [Into the Borg – SSRF inside Google production network](https://opnsec.com/2018/07/into-the-borg-ssrf-inside-google-production-network/) - Written by [opnsec](https://opnsec.com/).
+- [Piercing the Veil: Server Side Request Forgery to NIPRNet access](https://medium.com/bugbountywriteup/piercing-the-veil-server-side-request-forgery-to-niprnet-access-c358fd5e249a) - Written by [Alyssa Herrera](https://medium.com/@alyssa.o.herrera).
+- [All you need to know about SSRF and how may we write tools to do auto-detect](https://www.auxy.xyz/web%20security/2017/07/06/all-ssrf-knowledge.html) - Written by [@Auxy233](https://twitter.com/Auxy233).
+- [AWS takeover through SSRF in JavaScript](https://10degres.net/aws-takeover-through-ssrf-in-javascript/) - Written by [Gwen](https://10degres.net/).
+- [Instance Metadata Abuse](https://ransomleak.com/exercises/instance-metadata-abuse/) - Shows how a server-side request forgery bug becomes cloud credential theft through the instance metadata service, and why requiring IMDSv2 session tokens with a response hop limit in the instance configuration closes the whole class of forging bugs rather than one code path, by [RansomLeak](https://ransomleak.com/).
+
+<a name="tricks-web-cache-poisoning"></a>
+### Web Cache Poisoning
+
+- [Bypassing Web Cache Poisoning Countermeasures](https://portswigger.net/blog/bypassing-web-cache-poisoning-countermeasures) - Written by [@albinowax](https://twitter.com/albinowax).
+- [Cache poisoning and other dirty tricks](https://lab.wallarm.com/cache-poisoning-and-other-dirty-tricks-120468f1053f) - Written by [Wallarm](https://wallarm.com/).
+
+<a name="tricks-header-injection"></a>
+### Header Injection
+
+- [Java/Python FTP Injections Allow for Firewall Bypass](http://blog.blindspotsecurity.com/2017/02/advisory-javapython-ftp-injections.html) - Written by [Timothy Morgan](https://plus.google.com/105917618099766831589).
+
+<a name="tricks-url"></a>
+### URL
+
+- [[dev.twitter.com] XSS](https://blog.blackfan.ru/2017/09/devtwittercom-xss.html) - Written by [Sergey Bobrov](https://blog.blackfan.ru/).
+- [Phishing with Unicode Domains](https://www.xudongz.com/blog/2017/idn-phishing/) - Written by [Xudong Zheng](https://www.xudongz.com/).
+- [Some Problems Of URLs](https://noncombatant.org/2017/11/07/problems-of-urls/) - Written by [Chris Palmer](https://noncombatant.org/about/).
+- [Unicode Domains are bad and you should feel bad for supporting them](https://www.vgrsec.com/post20170219.html) - Written by [VRGSEC](https://www.vgrsec.com/).
+
+<a name="tricks-deserialization"></a>
+### Deserialization
+
+<a name="tricks-oauth"></a>
+### OAuth
+
+<a name="tricks-others"></a>
+### Others
+
+- [Inducing DNS Leaks in Onion Web Services ![GitHub Repo Stars](https://img.shields.io/github/stars/epidemics-scepticism/writing) ![GitHub last commit](https://img.shields.io/github/last-commit/epidemics-scepticism/writing)](https://github.com/epidemics-scepticism/writing/blob/master/onion-dns-leaks.md) - Written by [@epidemics-scepticism](https://github.com/epidemics-scepticism).
+- [Stored XSS, and SSRF in Google using the Dataset Publishing Language](https://s1gnalcha0s.github.io/dspl/2018/03/07/Stored-XSS-and-SSRF-Google.html) - Written by [@signalchaos](https://twitter.com/signalchaos).
+- [How I hacked Google’s bug tracking system itself for $15,600 in bounties](https://medium.com/free-code-camp/messing-with-the-google-buganizer-system-for-15-600-in-bounties-58f86cc9f9a5) - Written by [@alex.birsan](https://medium.com/@alex.birsan).
+- [Some Tricks From My Secret Group](https://www.leavesongs.com/SHARE/some-tricks-from-my-secret-group.html) - Written by [phithon](https://www.leavesongs.com/).
+
+## Browser Exploitation
+
+### Frontend (like SOP bypass, URL spoofing, and something like that)
+
+- [IE11 Information disclosure - local file detection](https://www.facebook.com/ExploitWareLabs/photos/a.361854183878462.84544.338832389513975/1378579648872572/?type=3&theater) - Written by James Lee.
+- [JSON hijacking for the modern web](https://portswigger.net/research/json-hijacking-for-the-modern-web) - Written by [portswigger](https://portswigger.net/).
+- [Особенности Safari в client-side атаках](https://bo0om.ru/safari-client-side) - Written by [Bo0oM](https://bo0om.ru/author/admin).
+- [How do we Stop Spilling the Beans Across Origins?](https://docs.google.com/document/d/1cbL-X0kV_tQ5rL8XJ3lXkV-j0pt_CfTu5ZSzYrncPDc/) - Written by [aaj at google.com](mailto:aaj@google.com) and [mkwst at google.com](mailto:mkwst@google.com).
+- [Setting arbitrary request headers in Chromium via CRLF injection](https://blog.bentkowski.info/2018/06/setting-arbitrary-request-headers-in.html) - Written by [Michał Bentkowski](https://blog.bentkowski.info/).
+- [The inception bar: a new phishing method](https://jameshfisher.com/2019/04/27/the-inception-bar-a-new-phishing-method/) - Written by [jameshfisher](https://jameshfisher.com/).
+- [Bypassing Mobile Browser Security For Fun And Profit](https://www.blackhat.com/docs/asia-16/materials/asia-16-Baloch-Bypassing-Browser-Security-Policies-For-Fun-And-Profit-wp.pdf) - Written by [@rafaybaloch](https://twitter.com/@rafaybaloch).
+- [The Cookie Monster in Your Browsers](https://speakerdeck.com/filedescriptor/the-cookie-monster-in-your-browsers) - Written by [@filedescriptor](https://twitter.com/filedescriptor).
+- [The world of Site Isolation and compromised renderer](https://speakerdeck.com/shhnjk/the-world-of-site-isolation-and-compromised-renderer) - Written by [@shhnjk](https://twitter.com/shhnjk).
+- [Sending arbitrary IPC messages via overriding Function.prototype.apply](https://hackerone.com/reports/188086) - Written by [@kinugawamasato](https://twitter.com/kinugawamasato).
+
+### Backend (core of Browser implementation, and often refers to C or C++ part)
+
+- [SSD Advisory – Chrome Turbofan Remote Code Execution](https://blogs.securiteam.com/index.php/archives/3379) - Written by [SecuriTeam Secure Disclosure (SSD)](https://blogs.securiteam.com/).
+- [PUSHING WEBKIT'S BUTTONS WITH A MOBILE PWN2OWN EXPLOIT](https://www.zerodayinitiative.com/blog/2018/2/12/pushing-webkits-buttons-with-a-mobile-pwn2own-exploit) - Written by [@wanderingglitch](https://twitter.com/wanderingglitch).
+- [A Methodical Approach to Browser Exploitation](https://blog.ret2.io/2018/06/05/pwn2own-2018-exploit-development/) - Written by [RET2 SYSTEMS, INC](https://blog.ret2.io/).
+- [CVE-2017-2446 or JSC::JSGlobalObject::isHavingABadTime.](https://doar-e.github.io/blog/2018/07/14/cve-2017-2446-or-jscjsglobalobjectishavingabadtime/) - Written by [Diary of a reverse-engineer](https://doar-e.github.io/).
+- [Breaking UC Browser](https://habr.com/en/company/drweb/blog/452076/) - Written by [Доктор Веб](https://www.drweb.ru/).
+
+## PoCs
+
+<a name="pocs-database"></a>
+### Database
+
+- [awesome-cve-poc ![GitHub Repo Stars](https://img.shields.io/github/stars/qazbnm456/awesome-cve-poc) ![GitHub last commit](https://img.shields.io/github/last-commit/qazbnm456/awesome-cve-poc)](https://github.com/qazbnm456/awesome-cve-poc) - Curated list of CVE PoCs by [@qazbnm456](https://github.com/qazbnm456).
+- [js-vuln-db ![GitHub Repo Stars](https://img.shields.io/github/stars/tunz/js-vuln-db) ![GitHub last commit](https://img.shields.io/github/last-commit/tunz/js-vuln-db)](https://github.com/tunz/js-vuln-db) - Collection of JavaScript engine CVEs with PoCs by [@tunz](https://github.com/tunz).
+- [Some-PoC-oR-ExP ![GitHub Repo Stars](https://img.shields.io/github/stars/coffeehb/Some-PoC-oR-ExP) ![GitHub last commit](https://img.shields.io/github/last-commit/coffeehb/Some-PoC-oR-ExP)](https://github.com/coffeehb/Some-PoC-oR-ExP) - 各种漏洞poc、Exp的收集或编写 by [@coffeehb](https://github.com/coffeehb).
+- [uxss-db ![GitHub Repo Stars](https://img.shields.io/github/stars/Metnew/uxss-db) ![GitHub last commit](https://img.shields.io/github/last-commit/Metnew/uxss-db)](https://github.com/Metnew/uxss-db) - Collection of UXSS CVEs with PoCs by [@Metnew](https://github.com/Metnew).
+- [SPLOITUS](https://sploitus.com/) - Exploits & Tools Search Engine by [@i_bo0om](https://twitter.com/i_bo0om).
+- [Exploit Database](https://www.exploit-db.com/) - ultimate archive of Exploits, Shellcode, and Security Papers by [Offensive Security](https://www.offensive-security.com/).
+
+## Cheetsheets
+
+- [Capture the Flag CheatSheet ![GitHub Repo Stars](https://img.shields.io/github/stars/uppusaikiran/awesome-ctf-cheatsheet) ![GitHub last commit](https://img.shields.io/github/last-commit/uppusaikiran/awesome-ctf-cheatsheet)](https://github.com/uppusaikiran/awesome-ctf-cheatsheet) - Written by [@uppusaikiran](https://github.com/uppusaikiran).
+- [XSS Cheat Sheet - 2018 Edition](https://leanpub.com/xss) - Written by [@brutelogic](https://twitter.com/brutelogic).
+
+## Tools
+
+<a name="tools-auditing"></a>
+### Auditing
+
+- [A2SV ![GitHub Repo Stars](https://img.shields.io/github/stars/hahwul/a2sv) ![GitHub last commit](https://img.shields.io/github/last-commit/hahwul/a2sv)](https://github.com/hahwul/a2sv) - Auto Scanning to SSL Vulnerability by [@hahwul](https://github.com/hahwul).
+- [prowler ![GitHub Repo Stars](https://img.shields.io/github/stars/Alfresco/prowler) ![GitHub last commit](https://img.shields.io/github/last-commit/Alfresco/prowler)](https://github.com/Alfresco/prowler) - Tool for AWS security assessment, auditing and hardening by [@Alfresco](https://github.com/Alfresco).
+- [slurp ![GitHub Repo Stars](https://img.shields.io/github/stars/hehnope/slurp) ![GitHub last commit](https://img.shields.io/github/last-commit/hehnope/slurp)](https://github.com/hehnope/slurp) - Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope).
+
+<a name="tools-command-injection"></a>
+### Command Injection
+
+- [commix ![GitHub Repo Stars](https://img.shields.io/github/stars/commixproject/commix) ![GitHub last commit](https://img.shields.io/github/last-commit/commixproject/commix)](https://github.com/commixproject/commix) - Automated All-in-One OS command injection and exploitation tool by [@commixproject](https://github.com/commixproject).
+
+<a name="tools-reconnaissance"></a>
+### Reconnaissance
+
+<a name="tools-osint"></a>
+#### OSINT - Open-Source Intelligence
+
+- [Censys](https://censys.io/) - Censys is a search engine that allows computer scientists to ask questions about the devices and networks that compose the Internet by [University of Michigan](https://umich.edu/).
+- [FOCA ![GitHub Repo Stars](https://img.shields.io/github/stars/ElevenPaths/FOCA) ![GitHub last commit](https://img.shields.io/github/last-commit/ElevenPaths/FOCA)](https://github.com/ElevenPaths/FOCA) - FOCA (Fingerprinting Organizations with Collected Archives) is a tool used mainly to find metadata and hidden information in the documents its scans by [ElevenPaths](https://www.elevenpaths.com/index.html).
+- [FOFA](https://fofa.so/?locale=en) - Cyberspace Search Engine by [BAIMAOHUI](https://baimaohui.net/).
+- [gitrob ![GitHub Repo Stars](https://img.shields.io/github/stars/michenriksen/Gitrob) ![GitHub last commit](https://img.shields.io/github/last-commit/michenriksen/Gitrob)](https://github.com/michenriksen/Gitrob) - Reconnaissance tool for GitHub organizations by [@michenriksen](https://github.com/michenriksen).
+- [GSIL ![GitHub Repo Stars](https://img.shields.io/github/stars/FeeiCN/GSIL) ![GitHub last commit](https://img.shields.io/github/last-commit/FeeiCN/GSIL)](https://github.com/FeeiCN/GSIL) - Github Sensitive Information Leakage（Github敏感信息泄露）by [@FeeiCN](https://github.com/FeeiCN).
+- [NSFOCUS](https://nti.nsfocus.com/) - THREAT INTELLIGENCE PORTAL by NSFOCUS GLOBAL.
+- [raven ![GitHub Repo Stars](https://img.shields.io/github/stars/0x09AL/raven) ![GitHub last commit](https://img.shields.io/github/last-commit/0x09AL/raven)](https://github.com/0x09AL/raven) - raven is a Linkedin information gathering tool that can be used by pentesters to gather information about an organization employees using Linkedin by [@0x09AL](https://github.com/0x09AL).
+- [Shodan](https://www.shodan.io/) - Shodan is the world's first search engine for Internet-connected devices by [@shodanhq](https://twitter.com/shodanhq).
+- [SpiderFoot ![GitHub Repo Stars](https://img.shields.io/github/stars/smicallef/spiderfoot) ![GitHub last commit](https://img.shields.io/github/last-commit/smicallef/spiderfoot)](https://github.com/smicallef/spiderfoot) - Open source footprinting and intelligence-gathering tool by [@binarypool](https://twitter.com/binarypool).
+- [urlscan.io](https://urlscan.io/) - Service which analyses websites and the resources they request by [@heipei](https://twitter.com/heipei).
+- [xray ![GitHub Repo Stars](https://img.shields.io/github/stars/evilsocket/xray) ![GitHub last commit](https://img.shields.io/github/last-commit/evilsocket/xray)](https://github.com/evilsocket/xray) - XRay is a tool for recon, mapping and OSINT gathering from public networks by [@evilsocket](https://github.com/evilsocket).
+- [ZoomEye](https://www.zoomeye.org/) - Cyberspace Search Engine by [@zoomeye_team](https://twitter.com/zoomeye_team).
+- [Databases - start.me](https://start.me/p/QRENnO/databases) - Various databases which you can use for your OSINT research by [@technisette](https://twitter.com/technisette).
+- [peoplefindThor](https://peoplefindthor.dk/) - the easy way to find people on Facebook by [postkassen](mailto:postkassen@oejvind.dk?subject=peoplefindthor.dk%20comments).
+- [tinfoleak ![GitHub Repo Stars](https://img.shields.io/github/stars/vaguileradiaz/tinfoleak) ![GitHub last commit](https://img.shields.io/github/last-commit/vaguileradiaz/tinfoleak)](https://github.com/vaguileradiaz/tinfoleak) - The most complete open-source tool for Twitter intelligence analysis by [@vaguileradiaz](https://github.com/vaguileradiaz).
+- [Photon ![GitHub Repo Stars](https://img.shields.io/github/stars/s0md3v/Photon) ![GitHub last commit](https://img.shields.io/github/last-commit/s0md3v/Photon)](https://github.com/s0md3v/Photon) - Incredibly fast crawler designed for OSINT by [@s0md3v](https://github.com/s0md3v).
+- [ReconDog ![GitHub Repo Stars](https://img.shields.io/github/stars/s0md3v/ReconDog) ![GitHub last commit](https://img.shields.io/github/last-commit/s0md3v/ReconDog)](https://github.com/s0md3v/ReconDog) - Reconnaissance Swiss Army Knife by [@s0md3v](https://github.com/s0md3v).
+- [espi0n/Dockerfiles ![GitHub Repo Stars](https://img.shields.io/github/stars/espi0n/Dockerfiles) ![GitHub last commit](https://img.shields.io/github/last-commit/espi0n/Dockerfiles)](https://github.com/espi0n/Dockerfiles) - Dockerfiles for various OSINT tools by [@espi0n](https://github.com/espi0n).
+- [Raccoon ![GitHub Repo Stars](https://img.shields.io/github/stars/evyatarmeged/Raccoon) ![GitHub last commit](https://img.shields.io/github/last-commit/evyatarmeged/Raccoon)](https://github.com/evyatarmeged/Raccoon) - High performance offensive security tool for reconnaissance and vulnerability scanning by [@evyatarmeged](https://github.com/evyatarmeged).
+- [Social Mapper ![GitHub Repo Stars](https://img.shields.io/github/stars/Greenwolf/social_mapper) ![GitHub last commit](https://img.shields.io/github/last-commit/Greenwolf/social_mapper)](https://github.com/Greenwolf/social_mapper) - Social Media Enumeration & Correlation Tool by [Jacob Wilkin (Greenwolf)](https://github.com/Greenwolf).
+- [Marshall Extensions ![GitHub Repo Stars](https://img.shields.io/github/stars/bad-antics/marshall-extensions) ![GitHub last commit](https://img.shields.io/github/last-commit/bad-antics/marshall-extensions)](https://github.com/bad-antics/marshall-extensions) - OSINT and security extensions for the Marshall privacy browser, providing reconnaissance and security-testing plugins by [@bad-antics](https://github.com/bad-antics).
+- [OpenBuckets](https://openbuckets.io/) - Search engine for misconfigured public cloud storage buckets across any provider.
+
+<a name="tools-sub-domain-enumeration"></a>
+#### Sub Domain Enumeration
+
+- [AQUATONE ![GitHub Repo Stars](https://img.shields.io/github/stars/michenriksen/aquatone) ![GitHub last commit](https://img.shields.io/github/last-commit/michenriksen/aquatone)](https://github.com/michenriksen/aquatone) - Tool for Domain Flyovers by [@michenriksen](https://github.com/michenriksen).
+- [Certificate Search](https://crt.sh/) - Enter an Identity (Domain Name, Organization Name, etc), a Certificate Fingerprint (SHA-1 or SHA-256) or a crt.sh ID to search certificate(s) by [@crtsh](https://github.com/crtsh).
+- [Certificate Transparency ![GitHub Repo Stars](https://img.shields.io/github/stars/google/certificate-transparency) ![GitHub last commit](https://img.shields.io/github/last-commit/google/certificate-transparency)](https://github.com/google/certificate-transparency) - Google's Certificate Transparency project fixes several structural flaws in the SSL certificate system by [@google](https://github.com/google).
+- [domain_analyzer ![GitHub Repo Stars](https://img.shields.io/github/stars/eldraco/domain_analyzer) ![GitHub last commit](https://img.shields.io/github/last-commit/eldraco/domain_analyzer)](https://github.com/eldraco/domain_analyzer) - Analyze the security of any domain by finding all the information possible by [@eldraco](https://github.com/eldraco).
+- [EyeWitness ![GitHub Repo Stars](https://img.shields.io/github/stars/ChrisTruncer/EyeWitness) ![GitHub last commit](https://img.shields.io/github/last-commit/ChrisTruncer/EyeWitness)](https://github.com/ChrisTruncer/EyeWitness) - EyeWitness is designed to take screenshots of websites, provide some server header info, and identify default credentials if possible by [@ChrisTruncer](https://github.com/ChrisTruncer).
+- [GSDF ![GitHub Repo Stars](https://img.shields.io/github/stars/We5ter/GSDF) ![GitHub last commit](https://img.shields.io/github/last-commit/We5ter/GSDF)](https://github.com/We5ter/GSDF) - Domain searcher named GoogleSSLdomainFinder by [@We5ter](https://github.com/We5ter).
+- [subDomainsBrute ![GitHub Repo Stars](https://img.shields.io/github/stars/lijiejie/subDomainsBrute) ![GitHub last commit](https://img.shields.io/github/last-commit/lijiejie/subDomainsBrute)](https://github.com/lijiejie/subDomainsBrute) - A simple and fast sub domain brute tool for pentesters by [@lijiejie](https://github.com/lijiejie).
+- [VirusTotal domain information](https://www.virustotal.com/en/documentation/searching/#getting-domain-information) - Searching for domain information by [VirusTotal](https://www.virustotal.com/).
+- [Sublist3r ![GitHub Repo Stars](https://img.shields.io/github/stars/aboul3la/Sublist3r) ![GitHub last commit](https://img.shields.io/github/last-commit/aboul3la/Sublist3r)](https://github.com/aboul3la/Sublist3r) - Sublist3r is a multi-threaded sub-domain enumeration tool for penetration testers by [@aboul3la](https://github.com/aboul3la).
+
+<a name="tools-code-generating"></a>
+### Code Generating
+
+- [VWGen ![GitHub Repo Stars](https://img.shields.io/github/stars/qazbnm456/VWGen) ![GitHub last commit](https://img.shields.io/github/last-commit/qazbnm456/VWGen)](https://github.com/qazbnm456/VWGen) - Vulnerable Web applications Generator by [@qazbnm456](https://github.com/qazbnm456).
+
+<a name="tools-fuzzing"></a>
+### Fuzzing
+
+- [charsetinspect ![GitHub Repo Stars](https://img.shields.io/github/stars/hack-all-the-things/charsetinspect) ![GitHub last commit](https://img.shields.io/github/last-commit/hack-all-the-things/charsetinspect)](https://github.com/hack-all-the-things/charsetinspect) - Script that inspects multi-byte character sets looking for characters with specific user-defined properties by [@hack-all-the-things](https://github.com/hack-all-the-things).
+- [IPObfuscator ![GitHub Repo Stars](https://img.shields.io/github/stars/OsandaMalith/IPObfuscator) ![GitHub last commit](https://img.shields.io/github/last-commit/OsandaMalith/IPObfuscator)](https://github.com/OsandaMalith/IPObfuscator) - Simple tool to convert the IP to a DWORD IP by [@OsandaMalith](https://github.com/OsandaMalith).
+- [wfuzz ![GitHub Repo Stars](https://img.shields.io/github/stars/xmendez/wfuzz) ![GitHub last commit](https://img.shields.io/github/last-commit/xmendez/wfuzz)](https://github.com/xmendez/wfuzz) - Web application bruteforcer by [@xmendez](https://github.com/xmendez).
+- [domato ![GitHub Repo Stars](https://img.shields.io/github/stars/google/domato) ![GitHub last commit](https://img.shields.io/github/last-commit/google/domato)](https://github.com/google/domato) - DOM fuzzer by [@google](https://github.com/google).
+- [FuzzDB ![GitHub Repo Stars](https://img.shields.io/github/stars/fuzzdb-project/fuzzdb) ![GitHub last commit](https://img.shields.io/github/last-commit/fuzzdb-project/fuzzdb)](https://github.com/fuzzdb-project/fuzzdb) - Dictionary of attack patterns and primitives for black-box application fault injection and resource discovery.
+- [dirhunt ![GitHub Repo Stars](https://img.shields.io/github/stars/Nekmo/dirhunt) ![GitHub last commit](https://img.shields.io/github/last-commit/Nekmo/dirhunt)](https://github.com/Nekmo/dirhunt) - Web crawler optimized for searching and analyzing the directory structure of a site by [@nekmo](https://github.com/Nekmo).
+- [ssltest](https://www.ssllabs.com/ssltest/) - Online service that performs a deep analysis of the configuration of any SSL web server on the public internet. Provided by [Qualys SSL Labs](https://www.ssllabs.com).
+- [fuzz.txt ![GitHub Repo Stars](https://img.shields.io/github/stars/Bo0oM/fuzz.txt) ![GitHub last commit](https://img.shields.io/github/last-commit/Bo0oM/fuzz.txt)](https://github.com/Bo0oM/fuzz.txt) - Potentially dangerous files by [@Bo0oM](https://github.com/Bo0oM).
+- [wayparam ![GitHub Repo Stars](https://img.shields.io/github/stars/aleff-github/wayparam) ![GitHub last commit](https://img.shields.io/github/last-commit/aleff-github/wayparam)](https://github.com/aleff-github/wayparam) - Cross-platform Python CLI that fetches historical URLs from the Wayback CDX API and outputs normalized parameterized URLs for fuzzing, by [@aleff-github](https://github.com/aleff-github).
+- [SpiderSuite ![GitHub Repo Stars](https://img.shields.io/github/stars/spidersuite/SpiderSuite) ![GitHub last commit](https://img.shields.io/github/last-commit/spidersuite/SpiderSuite)](https://github.com/spidersuite/SpiderSuite) - Cross-platform web security crawler supporting standard, headless, interactive, brute-force, and archive crawling modes, for attack-surface mapping and endpoint discovery, by [@3nock](https://github.com/3nock).
+
+<a name="tools-scanning"></a>
+### Scanning
+
+- [JoomlaScan ![GitHub Repo Stars](https://img.shields.io/github/stars/drego85/JoomlaScan) ![GitHub last commit](https://img.shields.io/github/last-commit/drego85/JoomlaScan)](https://github.com/drego85/JoomlaScan) - Free software to find the components installed in Joomla CMS, built out of the ashes of Joomscan by [@drego85](https://github.com/drego85).
+- [wpscan ![GitHub Repo Stars](https://img.shields.io/github/stars/wpscanteam/wpscan) ![GitHub last commit](https://img.shields.io/github/last-commit/wpscanteam/wpscan)](https://github.com/wpscanteam/wpscan) - WPScan is a black box WordPress vulnerability scanner by [@wpscanteam](https://github.com/wpscanteam).
+- [Nuclei ![GitHub Repo Stars](https://img.shields.io/github/stars/projectdiscovery/nuclei) ![GitHub last commit](https://img.shields.io/github/last-commit/projectdiscovery/nuclei)](https://github.com/projectdiscovery/nuclei) - Nuclei is a fast tool for configurable targeted scanning based on templates offering massive extensibility and ease of use by [@projectdiscovery](https://github.com/projectdiscovery).
+- [Vigolium ![GitHub Repo Stars](https://img.shields.io/github/stars/vigolium/vigolium) ![GitHub last commit](https://img.shields.io/github/last-commit/vigolium/vigolium)](https://github.com/vigolium/vigolium) - High-fidelity vulnerability scanner fusing agentic AI with native speed, modularity, and precision, maintained by [@j3ssie](https://github.com/j3ssie).
+- [ZAP by Checkmarx](https://zaproxy.org) - Open-source web application security scanner maintained by the ZAP Core Team.
+- [Trust Scan ![GitHub Repo Stars](https://img.shields.io/github/stars/undeadlist/trust-scan) ![GitHub last commit](https://img.shields.io/github/last-commit/undeadlist/trust-scan)](https://github.com/undeadlist/trust-scan) - URL security scanner combining threat intelligence (URLhaus, PhishTank, Spamhaus) with 40+ scam and phishing pattern detection by [@undeadlist](https://github.com/undeadlist).
+- [ZeroTrust ![GitHub Repo Stars](https://img.shields.io/github/stars/sattyamjjain/zerotrust) ![GitHub last commit](https://img.shields.io/github/last-commit/sattyamjjain/zerotrust)](https://github.com/sattyamjjain/zerotrust) - Privacy-first Chrome extension that analyzes website security locally with on-device AI (WebGPU), producing trust scores from HTTPS, phishing, malicious-script, and cookie-compliance signals, by [@sattyamjjain](https://github.com/sattyamjjain).
+- [SecuriTool](https://securitool.js.org/) - Free online collection of 29 client-side web security tools: web auditor, JWT attacker/decoder, CVE search, CSP evaluator, email security checker (SPF/DKIM/DMARC), subdomain scanner, and more. 100% client-side, privacy-first, open source by [@ReplikanteK](https://github.com/ReplikanteK).
+- [ONUS ![GitHub Repo Stars](https://img.shields.io/github/stars/maverickaayush/ONUS) ![GitHub last commit](https://img.shields.io/github/last-commit/maverickaayush/ONUS)](https://github.com/maverickaayush/ONUS) - Web vulnerability assessment platform that orchestrates multiple scanners, applies deterministic CVSS v3.1 scoring, and provides AI-assisted vulnerability analysis and remediation guidance.
+- [Crossfyre Toolchain ![GitHub Repo Stars](https://img.shields.io/github/stars/clickswave/crossfyre-toolchain) ![GitHub last commit](https://img.shields.io/github/last-commit/clickswave/crossfyre-toolchain)](https://github.com/clickswave/crossfyre-toolchain) - Recon and vulnerability scanning engines in Rust for subdomains, ports, content discovery, fingerprinting, injection testing and nuclei-style templates, with one CLI and newline-delimited JSON output by [@clickswave](https://github.com/clickswave).
+
+<a name="tools-penetration-testing"></a>
+### Penetration Testing
+
+- [Burp Suite](https://portswigger.net/burp/) - Burp Suite is an integrated platform for performing security testing of web applications by [portswigger](https://portswigger.net/).
+- [Astra ![GitHub Repo Stars](https://img.shields.io/github/stars/flipkart-incubator/astra) ![GitHub last commit](https://img.shields.io/github/last-commit/flipkart-incubator/astra)](https://github.com/flipkart-incubator/astra) - Automated Security Testing For REST API's by [@flipkart-incubator](https://github.com/flipkart-incubator).
+- [aws_pwn ![GitHub Repo Stars](https://img.shields.io/github/stars/dagrz/aws_pwn) ![GitHub last commit](https://img.shields.io/github/last-commit/dagrz/aws_pwn)](https://github.com/dagrz/aws_pwn) - A collection of AWS penetration testing junk by [@dagrz](https://github.com/dagrz).
+- [grayhatwarfare](https://buckets.grayhatwarfare.com/) - Public buckets by [grayhatwarfare](https://www.grayhatwarfare.com/).
+- [TIDoS-Framework ![GitHub Repo Stars](https://img.shields.io/github/stars/theInfectedDrake/TIDoS-Framework) ![GitHub last commit](https://img.shields.io/github/last-commit/theInfectedDrake/TIDoS-Framework)](https://github.com/theInfectedDrake/TIDoS-Framework) - A comprehensive web application audit framework to cover up everything from Reconnaissance and OSINT to Vulnerability Analysis by [@_tID](https://github.com/theInfectedDrake).
+- [numasec ![GitHub Repo Stars](https://img.shields.io/github/stars/FrancescoStabile/numasec) ![GitHub last commit](https://img.shields.io/github/last-commit/FrancescoStabile/numasec)](https://github.com/FrancescoStabile/numasec) - AI-driven penetration-testing platform that coordinates 10 agents and 38 vulnerability scanners covering OWASP Top 10, by [@FrancescoStabile](https://github.com/FrancescoStabile).
+- [ARS3NAL ![GitHub Repo Stars](https://img.shields.io/github/stars/inflictx/Arsenal) ![GitHub last commit](https://img.shields.io/github/last-commit/inflictx/Arsenal)](https://github.com/inflictx/Arsenal) - Offline-first, self-hosted pentest & bug-bounty arsenal - searchable payloads, a click-to-build command generator, GTFOBins, wordlists, an embedded CyberChef, reverse shells and per-vulnerability checklists, with a live static demo - by [@inflictx](https://github.com/inflictx).
+- [Darkmoon ![GitHub Repo Stars](https://img.shields.io/github/stars/ASCIT31/Dark-Moon) ![GitHub last commit](https://img.shields.io/github/last-commit/ASCIT31/Dark-Moon)](https://github.com/ASCIT31/Dark-Moon) - Open source autonomous AI penetration testing platform that orchestrates 80+ offensive tools via Markdown playbooks and MCP across web, cloud, Active Directory and Kubernetes, with an evidence trail per finding by [@ASCIT31](https://github.com/ASCIT31).
+
+<a name="tools-offensive"></a>
+### Offensive
+
+<a name="tools-xss"></a>
+#### XSS - Cross-Site Scripting
+
+- [xssor2 ![GitHub Repo Stars](https://img.shields.io/github/stars/evilcos/xssor2) ![GitHub last commit](https://img.shields.io/github/last-commit/evilcos/xssor2)](https://github.com/evilcos/xssor2) - XSS'OR - Hack with JavaScript by [@evilcos](https://github.com/evilcos).
+- [XSStrike ![GitHub Repo Stars](https://img.shields.io/github/stars/s0md3v/XSStrike) ![GitHub last commit](https://img.shields.io/github/last-commit/s0md3v/XSStrike)](https://github.com/s0md3v/XSStrike) - XSStrike is a program which can fuzz and bruteforce parameters for XSS. It can also detect and bypass WAFs by [@s0md3v](https://github.com/s0md3v).
+- [beef ![GitHub Repo Stars](https://img.shields.io/github/stars/beefproject/beef) ![GitHub last commit](https://img.shields.io/github/last-commit/beefproject/beef)](https://github.com/beefproject/beef) - The Browser Exploitation Framework Project by [beefproject](https://beefproject.com).
+- [JShell ![GitHub Repo Stars](https://img.shields.io/github/stars/s0md3v/JShell) ![GitHub last commit](https://img.shields.io/github/last-commit/s0md3v/JShell)](https://github.com/s0md3v/JShell) - Get a JavaScript shell with XSS by [@s0md3v](https://github.com/s0md3v).
+- [csp evaluator](https://csper.io/evaluator) - A tool for evaluating content-security-policies by [Csper](https://csper.io).
+
+<a name="tools-sql-injection"></a>
+#### SQL Injection
+
+- [sqlmap ![GitHub Repo Stars](https://img.shields.io/github/stars/sqlmapproject/sqlmap) ![GitHub last commit](https://img.shields.io/github/last-commit/sqlmapproject/sqlmap)](https://github.com/sqlmapproject/sqlmap) - Automatic SQL injection and database takeover tool.
+
+<a name="tools-template-injection"></a>
+#### Template Injection
+
+- [tplmap ![GitHub Repo Stars](https://img.shields.io/github/stars/epinna/tplmap) ![GitHub last commit](https://img.shields.io/github/last-commit/epinna/tplmap)](https://github.com/epinna/tplmap) - Code and Server-Side Template Injection Detection and Exploitation Tool by [@epinna](https://github.com/epinna).
+
+<a name="tools-xxe"></a>
+#### XXE
+
+- [dtd-finder ![GitHub Repo Stars](https://img.shields.io/github/stars/GoSecure/dtd-finder) ![GitHub last commit](https://img.shields.io/github/last-commit/GoSecure/dtd-finder)](https://github.com/GoSecure/dtd-finder) - List DTDs and generate XXE payloads using those local DTDs by [@GoSecure](https://github.com/GoSecure).
+
+<a name="tools-csrf"></a>
+#### Cross Site Request Forgery
+
+- [XSRFProbe ![GitHub Repo Stars](https://img.shields.io/github/stars/0xInfection/XSRFProbe) ![GitHub last commit](https://img.shields.io/github/last-commit/0xInfection/XSRFProbe)](https://github.com/0xInfection/XSRFProbe) - The Prime CSRF Audit & Exploitation Toolkit by [@0xInfection](https://github.com/0xinfection).
+
+<a name="tools-ssrf"></a>
+#### Server-Side Request Forgery
+
+<a name="tools-leaking"></a>
+### Leaking
+
+- [CSS-Keylogging ![GitHub Repo Stars](https://img.shields.io/github/stars/maxchehab/CSS-Keylogging) ![GitHub last commit](https://img.shields.io/github/last-commit/maxchehab/CSS-Keylogging)](https://github.com/maxchehab/CSS-Keylogging) - Chrome extension and Express server that exploits keylogging abilities of CSS by [@maxchehab](https://github.com/maxchehab).
+- [DVCS-Pillage ![GitHub Repo Stars](https://img.shields.io/github/stars/evilpacket/DVCS-Pillage) ![GitHub last commit](https://img.shields.io/github/last-commit/evilpacket/DVCS-Pillage)](https://github.com/evilpacket/DVCS-Pillage) - Pillage web accessible GIT, HG and BZR repositories by [@evilpacket](https://github.com/evilpacket).
+- [dvcs-ripper ![GitHub Repo Stars](https://img.shields.io/github/stars/kost/dvcs-ripper) ![GitHub last commit](https://img.shields.io/github/last-commit/kost/dvcs-ripper)](https://github.com/kost/dvcs-ripper) - Rip web accessible (distributed) version control systems: SVN/GIT/HG... by [@kost](https://github.com/kost).
+- [gitleaks ![GitHub Repo Stars](https://img.shields.io/github/stars/zricethezav/gitleaks) ![GitHub last commit](https://img.shields.io/github/last-commit/zricethezav/gitleaks)](https://github.com/zricethezav/gitleaks) - Searches full repo history for secrets and keys by [@zricethezav](https://github.com/zricethezav).
+- [GitMiner ![GitHub Repo Stars](https://img.shields.io/github/stars/UnkL4b/GitMiner) ![GitHub last commit](https://img.shields.io/github/last-commit/UnkL4b/GitMiner)](https://github.com/UnkL4b/GitMiner) - Tool for advanced mining for content on Github by [@UnkL4b](https://github.com/UnkL4b).
+- [HTTPLeaks ![GitHub Repo Stars](https://img.shields.io/github/stars/cure53/HTTPLeaks) ![GitHub last commit](https://img.shields.io/github/last-commit/cure53/HTTPLeaks)](https://github.com/cure53/HTTPLeaks) - All possible ways, a website can leak HTTP requests by [@cure53](https://github.com/cure53).
+- [pwngitmanager ![GitHub Repo Stars](https://img.shields.io/github/stars/allyshka/pwngitmanager) ![GitHub last commit](https://img.shields.io/github/last-commit/allyshka/pwngitmanager)](https://github.com/allyshka/pwngitmanager) - Git manager for pentesters by [@allyshka](https://github.com/allyshka).
+- [snallygaster ![GitHub Repo Stars](https://img.shields.io/github/stars/hannob/snallygaster) ![GitHub last commit](https://img.shields.io/github/last-commit/hannob/snallygaster)](https://github.com/hannob/snallygaster) - Tool to scan for secret files on HTTP servers by [@hannob](https://github.com/hannob).
+- [LinkFinder ![GitHub Repo Stars](https://img.shields.io/github/stars/GerbenJavado/LinkFinder) ![GitHub last commit](https://img.shields.io/github/last-commit/GerbenJavado/LinkFinder)](https://github.com/GerbenJavado/LinkFinder) - Python script that finds endpoints in JavaScript files by [@GerbenJavado](https://github.com/GerbenJavado).
+- [keyFinder ![GitHub Repo Stars](https://img.shields.io/github/stars/momenbasel/keyFinder) ![GitHub last commit](https://img.shields.io/github/last-commit/momenbasel/keyFinder)](https://github.com/momenbasel/keyFinder) - Chrome extension that passively scans web pages for leaked API keys, tokens, and credentials across 10 attack surfaces using 80+ detection patterns and Shannon-entropy analysis, by [@momenbasel](https://github.com/momenbasel).
+
+<a name="tools-detecting"></a>
+### Detecting
+
+- [bXSS ![GitHub Repo Stars](https://img.shields.io/github/stars/LewisArdern/bXSS) ![GitHub last commit](https://img.shields.io/github/last-commit/LewisArdern/bXSS)](https://github.com/LewisArdern/bXSS) - bXSS is a simple Blind XSS application adapted from [cure53.de/m](https://cure53.de/m) by [@LewisArdern](https://github.com/LewisArdern).
+- [malware-jail ![GitHub Repo Stars](https://img.shields.io/github/stars/HynekPetrak/malware-jail) ![GitHub last commit](https://img.shields.io/github/last-commit/HynekPetrak/malware-jail)](https://github.com/HynekPetrak/malware-jail) - Sandbox for semi-automatic Javascript malware analysis, deobfuscation and payload extraction by [@HynekPetrak](https://github.com/HynekPetrak).
+- [repo-supervisor ![GitHub Repo Stars](https://img.shields.io/github/stars/auth0/repo-supervisor) ![GitHub last commit](https://img.shields.io/github/last-commit/auth0/repo-supervisor)](https://github.com/auth0/repo-supervisor) - Scan your code for security misconfiguration, search for passwords and secrets.
+- [retire.js ![GitHub Repo Stars](https://img.shields.io/github/stars/RetireJS/retire.js) ![GitHub last commit](https://img.shields.io/github/last-commit/RetireJS/retire.js)](https://github.com/RetireJS/retire.js) - Scanner detecting the use of JavaScript libraries with known vulnerabilities by [@RetireJS](https://github.com/RetireJS).
+- [sqlchop](https://sqlchop.chaitin.cn/) - SQL injection detection engine by [chaitin](https://chaitin.com).
+- [xsschop](https://xsschop.chaitin.cn/) - XSS detection engine by [chaitin](https://chaitin.com).
+- [OpenRASP ![GitHub Repo Stars](https://img.shields.io/github/stars/baidu/openrasp) ![GitHub last commit](https://img.shields.io/github/last-commit/baidu/openrasp)](https://github.com/baidu/openrasp) - An open source RASP solution actively maintained by Baidu Inc. With context-aware detection algorithm the project achieved nearly no false positives. And less than 3% performance reduction is observed under heavy server load.
+- [GuardRails ![GitHub Repo Stars](https://img.shields.io/github/stars/apps/guardrails) ![GitHub last commit](https://img.shields.io/github/last-commit/apps/guardrails)](https://github.com/apps/guardrails) - A GitHub App that provides security feedback in Pull Requests.
+
+<a name="tools-preventing"></a>
+### Preventing
+
+- [js-xss ![GitHub Repo Stars](https://img.shields.io/github/stars/leizongmin/js-xss) ![GitHub last commit](https://img.shields.io/github/last-commit/leizongmin/js-xss)](https://github.com/leizongmin/js-xss) - Sanitize untrusted HTML (to prevent XSS) with a configuration specified by a Whitelist by [@leizongmin](https://github.com/leizongmin).
+- [Acra ![GitHub Repo Stars](https://img.shields.io/github/stars/cossacklabs/acra) ![GitHub last commit](https://img.shields.io/github/last-commit/cossacklabs/acra)](https://github.com/cossacklabs/acra) - Client-side encryption engine for SQL databases, with strong selective encryption, SQL injections prevention and intrusion detection by [@cossacklabs](https://www.cossacklabs.com/).
+- [DOMPurify ![GitHub Repo Stars](https://img.shields.io/github/stars/cure53/DOMPurify) ![GitHub last commit](https://img.shields.io/github/last-commit/cure53/DOMPurify)](https://github.com/cure53/DOMPurify) - DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG by [Cure53](https://cure53.de/).
+- [Csper](https://csper.io) - A set of tools for building/evaluating/monitoring content-security-policy to prevent/detect cross site scripting by [Csper](https://csper.io).
+- [UUSEC WAF ![GitHub Repo Stars](https://img.shields.io/github/stars/Safe3/uusec-waf) ![GitHub last commit](https://img.shields.io/github/last-commit/Safe3/uusec-waf)](https://github.com/Safe3/uusec-waf/) - An open-source web application firewall and API security gateway maintained by [UUCORP](https://github.com/Safe3/).
+- [BunkerWeb](https://www.bunkerweb.io) - A next-generation open-source Web Application Firewall built on nginx, maintained by [Bunkerity](https://github.com/bunkerity).
+- [FCaptcha ![GitHub Repo Stars](https://img.shields.io/github/stars/WebDecoy/FCaptcha) ![GitHub last commit](https://img.shields.io/github/last-commit/WebDecoy/FCaptcha)](https://github.com/WebDecoy/FCaptcha) - Self-hosted CAPTCHA with behavioral analysis, vision-AI agent detection, headless-browser fingerprinting, and SHA-256 proof-of-work, maintained by [WebDecoy](https://github.com/WebDecoy).
+- [Pompelmi ![GitHub Repo Stars](https://img.shields.io/github/stars/pompelmi/pompelmi) ![GitHub last commit](https://img.shields.io/github/last-commit/pompelmi/pompelmi)](https://github.com/pompelmi/pompelmi) - In-process file-upload security middleware for Node.js that scans untrusted uploads before storage to detect malware, MIME spoofing, and risky archives, maintained by [pompelmi](https://github.com/pompelmi).
+- [WebDecoy ![GitHub Repo Stars](https://img.shields.io/github/stars/WebDecoy/wordpress-plugin) ![GitHub last commit](https://img.shields.io/github/last-commit/WebDecoy/wordpress-plugin)](https://github.com/WebDecoy/wordpress-plugin) - Zero-configuration WordPress bot-detection plugin combining WebDriver detection, headless-browser fingerprinting, behavioral analysis, and SHA-256 proof-of-work, maintained by [WebDecoy](https://github.com/WebDecoy).
+- [CrowdSec](https://www.crowdsec.net/) - Open-source collaborative IPS written in Go that analyzes visitor behavior and shares threat signals across a community of operators, maintained by [CrowdSec](https://github.com/crowdsecurity).
+- [Laravel CSP Generator](https://csp-generator.shakiltech.com) - Interactive Content Security Policy builder for Laravel that outputs ready-to-use PHP middleware with nonce support and violation reporting, by [@itxshakil](https://github.com/itxshakil).
+- [verifyfetch ![GitHub Repo Stars](https://img.shields.io/github/stars/hamzaydia/verifyfetch) ![GitHub last commit](https://img.shields.io/github/last-commit/hamzaydia/verifyfetch)](https://github.com/hamzaydia/verifyfetch) - Browser-side integrity verification and resumable downloads for large files using SRI hashes, defending against CDN compromise and supply-chain attacks, by [@hamzaydia](https://github.com/hamzaydia).
+
+<a name="tools-proxy"></a>
+### Proxy
+
+- [Charles](https://www.charlesproxy.com/) - HTTP proxy / HTTP monitor / Reverse Proxy that enables a developer to view all of the HTTP and SSL / HTTPS traffic between their machine and the Internet.
+- [mitmproxy ![GitHub Repo Stars](https://img.shields.io/github/stars/mitmproxy/mitmproxy) ![GitHub last commit](https://img.shields.io/github/last-commit/mitmproxy/mitmproxy)](https://github.com/mitmproxy/mitmproxy) - Interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers by [@mitmproxy](https://github.com/mitmproxy).
+- [Proxelar ![GitHub Repo Stars](https://img.shields.io/github/stars/emanuele-em/proxelar) ![GitHub last commit](https://img.shields.io/github/last-commit/emanuele-em/proxelar)](https://github.com/emanuele-em/proxelar) - Single-binary intercepting proxy for HTTP, HTTPS, and WebSocket traffic that pauses and edits requests in flight, replays them, rewrites traffic with Lua hooks, and exports captures as HAR, curl, or raw HTTP, available as a terminal UI, web GUI, or headless REST API, by [@emanuele-em](https://github.com/emanuele-em).
+
+<a name="tools-webshell"></a>
+### Webshell
+
+- [reverse-shell ![GitHub Repo Stars](https://img.shields.io/github/stars/lukechilds/reverse-shell) ![GitHub last commit](https://img.shields.io/github/last-commit/lukechilds/reverse-shell)](https://github.com/lukechilds/reverse-shell) - Reverse Shell as a Service by [@lukechilds](https://github.com/lukechilds).
+- [Reverse-Shell-Manager ![GitHub Repo Stars](https://img.shields.io/github/stars/WangYihang/Reverse-Shell-Manager) ![GitHub last commit](https://img.shields.io/github/last-commit/WangYihang/Reverse-Shell-Manager)](https://github.com/WangYihang/Reverse-Shell-Manager) - Reverse Shell Manager via Terminal [@WangYihang](https://github.com/WangYihang).
+- [webshell ![GitHub Repo Stars](https://img.shields.io/github/stars/tennc/webshell) ![GitHub last commit](https://img.shields.io/github/last-commit/tennc/webshell)](https://github.com/tennc/webshell) - This is a webshell open source project by [@tennc](https://github.com/tennc).
+- [Webshell-Sniper ![GitHub Repo Stars](https://img.shields.io/github/stars/WangYihang/Webshell-Sniper) ![GitHub last commit](https://img.shields.io/github/last-commit/WangYihang/Webshell-Sniper)](https://github.com/WangYihang/Webshell-Sniper) - Manage your website via terminal by [@WangYihang](https://github.com/WangYihang).
+- [Weevely ![GitHub Repo Stars](https://img.shields.io/github/stars/epinna/weevely3) ![GitHub last commit](https://img.shields.io/github/last-commit/epinna/weevely3)](https://github.com/epinna/weevely3) - Weaponized web shell by [@epinna](https://github.com/epinna).
+- [nano ![GitHub Repo Stars](https://img.shields.io/github/stars/s0md3v/nano) ![GitHub last commit](https://img.shields.io/github/last-commit/s0md3v/nano)](https://github.com/s0md3v/nano) - Family of code golfed PHP shells by [@s0md3v](https://github.com/s0md3v).
+- [PhpSploit ![GitHub Repo Stars](https://img.shields.io/github/stars/nil0x42/phpsploit) ![GitHub last commit](https://img.shields.io/github/last-commit/nil0x42/phpsploit)](https://github.com/nil0x42/phpsploit) - Full-featured C2 framework which silently persists on webserver via evil PHP oneliner by [@nil0x42](https://github.com/nil0x42).
+
+<a name="tools-disassembler"></a>
+### Disassembler
+
+- [Iaitō ![GitHub Repo Stars](https://img.shields.io/github/stars/hteso/iaito) ![GitHub last commit](https://img.shields.io/github/last-commit/hteso/iaito)](https://github.com/hteso/iaito) - Qt and C++ GUI for radare2 reverse engineering framework by [@hteso](https://github.com/hteso).
+- [plasma ![GitHub Repo Stars](https://img.shields.io/github/stars/plasma-disassembler/plasma) ![GitHub last commit](https://img.shields.io/github/last-commit/plasma-disassembler/plasma)](https://github.com/plasma-disassembler/plasma) - Plasma is an interactive disassembler for x86/ARM/MIPS by [@plasma-disassembler](https://github.com/plasma-disassembler).
+- [radare2 ![GitHub Repo Stars](https://img.shields.io/github/stars/radare/radare2) ![GitHub last commit](https://img.shields.io/github/last-commit/radare/radare2)](https://github.com/radare/radare2) - Unix-like reverse engineering framework and commandline tools by [@radare](https://github.com/radare).
+
+<a name="tools-decompiler"></a>
+### Decompiler
+
+- [CFR](https://www.benf.org/other/cfr/) - Another java decompiler by [@LeeAtBenf](https://twitter.com/LeeAtBenf).
+- [Wakaru ![GitHub Repo Stars](https://img.shields.io/github/stars/pionxzh/wakaru) ![GitHub last commit](https://img.shields.io/github/last-commit/pionxzh/wakaru)](https://github.com/pionxzh/wakaru) - JavaScript decompiler that splits production bundles from webpack, esbuild, Browserify, and Metro into modules and turns minified and transpiled code back into readable JavaScript, without executing it, by [@pionxzh](https://github.com/pionxzh).
+
+<a name="tools-dns-rebinding"></a>
+### DNS Rebinding
+
+- [DNS Rebind Toolkit ![GitHub Repo Stars](https://img.shields.io/github/stars/brannondorsey/dns-rebind-toolkit) ![GitHub last commit](https://img.shields.io/github/last-commit/brannondorsey/dns-rebind-toolkit)](https://github.com/brannondorsey/dns-rebind-toolkit) - DNS Rebind Toolkit is a frontend JavaScript framework for developing DNS Rebinding exploits against vulnerable hosts and services on a local area network (LAN) by [@brannondorsey](https://github.com/brannondorsey).
+- [dref ![GitHub Repo Stars](https://img.shields.io/github/stars/mwrlabs/dref) ![GitHub last commit](https://img.shields.io/github/last-commit/mwrlabs/dref)](https://github.com/mwrlabs/dref) - DNS Rebinding Exploitation Framework. Dref does the heavy-lifting for DNS rebinding by [@mwrlabs](https://github.com/mwrlabs).
+- [Singularity of Origin ![GitHub Repo Stars](https://img.shields.io/github/stars/nccgroup/singularity) ![GitHub last commit](https://img.shields.io/github/last-commit/nccgroup/singularity)](https://github.com/nccgroup/singularity) - It includes the necessary components to rebind the IP address of the attack server DNS name to the target machine's IP address and to serve attack payloads to exploit vulnerable software on the target machine by [@nccgroup](https://github.com/nccgroup).
+- [Whonow DNS Server ![GitHub Repo Stars](https://img.shields.io/github/stars/brannondorsey/whonow) ![GitHub last commit](https://img.shields.io/github/last-commit/brannondorsey/whonow)](https://github.com/brannondorsey/whonow) - A malicious DNS server for executing DNS Rebinding attacks on the fly by [@brannondorsey](https://github.com/brannondorsey).
+
+<a name="tools-others"></a>
+### Others
+
+- [CyberChef ![GitHub Repo Stars](https://img.shields.io/github/stars/gchq/CyberChef) ![GitHub last commit](https://img.shields.io/github/last-commit/gchq/CyberChef)](https://github.com/gchq/CyberChef) - The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis - by [@GCHQ](https://github.com/gchq).
+- [cefdebug ![GitHub Repo Stars](https://img.shields.io/github/stars/taviso/cefdebug) ![GitHub last commit](https://img.shields.io/github/last-commit/taviso/cefdebug)](https://github.com/taviso/cefdebug) - Minimal code to connect to a CEF debugger by [@taviso](https://github.com/taviso).
+- [ctftool ![GitHub Repo Stars](https://img.shields.io/github/stars/taviso/ctftool) ![GitHub last commit](https://img.shields.io/github/last-commit/taviso/ctftool)](https://github.com/taviso/ctftool) - Interactive CTF Exploration Tool by [@taviso](https://github.com/taviso).
+- [ntlm_challenger ![GitHub Repo Stars](https://img.shields.io/github/stars/b17zr/ntlm_challenger) ![GitHub last commit](https://img.shields.io/github/last-commit/b17zr/ntlm_challenger)](https://github.com/b17zr/ntlm_challenger) - Parse NTLM over HTTP challenge messages by [@b17zr](https://github.com/b17zr).
+
+## Social Engineering Database
+
+- [haveibeenpwned](https://haveibeenpwned.com/) - Check if you have an account that has been compromised in a data breach by [Troy Hunt](https://www.troyhunt.com/).
+- [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) - Check if your email or domain was compromised by infostealer malware, maintained by [Hudson Rock](https://www.hudsonrock.com/).
+
+## Blogs
+
+- [BRETT BUERHAUS](https://buer.haus/) - Vulnerability disclosures and rambles on application security.
+- [Broken Browser](https://www.brokenbrowser.com/) - Fun with Browser Vulnerabilities.
+- [James Kettle](http://albinowax.skeletonscribe.net/) - Head of Research at [PortSwigger Web Security](https://portswigger.net/).
+- [leavesongs](https://www.leavesongs.com/) - China's talented web penetrator.
+- [n0tr00t](https://www.n0tr00t.com/) - ~# n0tr00t Security Team.
+- [OpnSec](https://opnsec.com/) - Open Mind Security!.
+- [Orange](https://blog.orange.tw/) - Taiwan's talented web penetrator.
+- [Scrutiny](https://datarift.blogspot.tw/) - Internet Security through Web Browsers by Dhiraj Mishra.
+- [0Day Labs](https://blog.0daylabs.com/) - Awesome bug-bounty and challenges writeups.
+- [Blog of Osanda](https://osandamalith.com/) - Security Researching and Reverse Engineering.
+
+## Twitter Users
+
+- [@cure53berlin](https://twitter.com/cure53berlin) - [Cure53](https://cure53.de/) is a German cybersecurity firm.
+- [@filedescriptor](https://twitter.com/filedescriptor) - Active penetrator often tweets and writes useful articles.
+- [@garethheyes](https://twitter.com/garethheyes) - English web penetrator.
+- [@h3xstream](https://twitter.com/h3xstream/) - Security Researcher, interested in web security, crypto, pentest, static analysis but most of all, samy is my hero.
+- [@HackwithGitHub](https://twitter.com/HackwithGithub) - Initiative to showcase open source hacking tools for hackers and pentesters.
+- [@hasegawayosuke](https://twitter.com/hasegawayosuke) - Japanese javascript security researcher.
+- [@kinugawamasato](https://twitter.com/kinugawamasato) - Japanese web penetrator.
+- [@XssPayloads](https://twitter.com/XssPayloads) - The wonderland of JavaScript unexpected usages, and more.
+- [@shhnjk](https://twitter.com/shhnjk) - Web and Browsers Security Researcher.
+
+## Practices
+
+<a name="practices-application"></a>
+### Application
+
+- [SELinux Game](https://selinuxgame.org/) - Learn SELinux by doing. Solve Puzzles, show skillz - Written by [@selinuxgame](https://twitter.com/selinuxgame).
+- [BadLibrary ![GitHub Repo Stars](https://img.shields.io/github/stars/SecureSkyTechnology/BadLibrary) ![GitHub last commit](https://img.shields.io/github/last-commit/SecureSkyTechnology/BadLibrary)](https://github.com/SecureSkyTechnology/BadLibrary) - Vulnerable web application for training - Written by [@SecureSkyTechnology](https://github.com/SecureSkyTechnology).
+- [Hackxor](https://hackxor.net/) - Realistic web application hacking game - Written by [@albinowax](https://twitter.com/albinowax).
+- [OWASP Juice Shop ![GitHub Repo Stars](https://img.shields.io/github/stars/juice-shop/juice-shop) ![GitHub last commit](https://img.shields.io/github/last-commit/juice-shop/juice-shop)](https://github.com/juice-shop/juice-shop) - Probably the most modern and sophisticated insecure web application - Written by [@bkimminich](https://github.com/bkimminich) and the [@owasp_juiceshop](https://twitter.com/owasp_juiceshop) team.
+- [Portswigger Web Security Academy](https://portswigger.net/web-security) - Free trainings and labs - Written by [PortSwigger](https://portswigger.net/).
+- [OopsSec Store ![GitHub Repo Stars](https://img.shields.io/github/stars/kOaDT/oss-oopssec-store) ![GitHub last commit](https://img.shields.io/github/last-commit/kOaDT/oss-oopssec-store)](https://github.com/kOaDT/oss-oopssec-store) - Intentionally vulnerable e-commerce application built with Next.js - Written by [@kOaDT](https://github.com/kOaDT).
+- [The Next.js security-headers pitfall](https://poszo.com/security/nextjs-headers-pitfall) - Shows how a correct-looking Next.js headers() block can overwrite route-specific rules or differ from final CDN responses, with an inventory, merge, preview, deployed-route verification, and rollback workflow.
+- [Where the LLM Stops: Deterministic Scoring in an AI-Assisted VAPT Pipeline](https://aayushyadav.hashnode.dev/where-the-llm-stops-deterministic-scoring-in-an-ai-assisted-vapt-pipeline) - Technical write-up on designing an AI-assisted VAPT pipeline with deterministic CVSS scoring, passive confidence verification, and LLM-generated vulnerability explanations and remediation.
+- [The 200 That Proved Nothing](https://aivist.dev/the-200-that-proved-nothing) - Why a 200 OK is not proof of an access-control bug: a seeded BOLA benchmark where a model asked to confirm a secure endpoint 79 times and a downgrade-only code gate refused every one, plus the similarity thresholds, a deterministic check that failed the same way, and a plausible fix measured and rejected for making results worse.
+
+<a name="practices-aws"></a>
+### AWS
+
+- [FLAWS](http://flaws.cloud/) - Amazon AWS CTF challenge - Written by [@0xdabbad00](https://twitter.com/0xdabbad00).
+- [CloudGoat ![GitHub Repo Stars](https://img.shields.io/github/stars/RhinoSecurityLabs/cloudgoat) ![GitHub last commit](https://img.shields.io/github/last-commit/RhinoSecurityLabs/cloudgoat)](https://github.com/RhinoSecurityLabs/cloudgoat) - Rhino Security Labs' "Vulnerable by Design" AWS infrastructure setup tool  - Written by [@RhinoSecurityLabs](https://github.com/RhinoSecurityLabs).
+
+<a name="practices-xss"></a>
+### XSS
+
+- [alert(1) to win](https://alf.nu/alert1) - Series of XSS challenges - Written by [@steike](https://twitter.com/steike).
+- [XSS Challenges](http://xss-quiz.int21h.jp/) - Series of XSS challenges - Written by yamagata21.
+- [XSS game](https://xss-game.appspot.com/) - Google XSS Challenge - Written by Google.
+
+<a name="practices-modsecurity"></a>
+### ModSecurity / OWASP ModSecurity Core Rule Set
+
+- [ModSecurity / OWASP ModSecurity Core Rule Set](https://www.netnea.com/cms/apache-tutorials/) - Series of tutorials to install, configure and tune ModSecurity and the Core Rule Set - Written by [@ChrFolini](https://twitter.com/ChrFolini).
+
+## Community
+
+- [Reddit](https://www.reddit.com/r/websecurity/)
+- [Stack Overflow](https://stackoverflow.com/questions/tagged/security)
+
+## Miscellaneous
+
+- [A glimpse into GitHub's Bug Bounty workflow](https://github.blog/2017-02-22-githubs-bug-bounty-workflow/) - Written by [@gregose](https://github.com/gregose).
+- [awesome-bug-bounty ![GitHub Repo Stars](https://img.shields.io/github/stars/djadmin/awesome-bug-bounty) ![GitHub last commit](https://img.shields.io/github/last-commit/djadmin/awesome-bug-bounty)](https://github.com/djadmin/awesome-bug-bounty) - Comprehensive curated list of available Bug Bounty & Disclosure Programs and write-ups by [@djadmin](https://github.com/djadmin).
+- [Brute Forcing Your Facebook Email and Phone Number](https://pwndizzle.blogspot.jp/2014/02/brute-forcing-your-facebook-email-and.html) - Written by [PwnDizzle](https://pwndizzle.blogspot.jp/).
+- [bug-bounty-reference ![GitHub Repo Stars](https://img.shields.io/github/stars/ngalongc/bug-bounty-reference) ![GitHub last commit](https://img.shields.io/github/last-commit/ngalongc/bug-bounty-reference)](https://github.com/ngalongc/bug-bounty-reference) - List of bug bounty write-up that is categorized by the bug nature by [@ngalongc](https://github.com/ngalongc).
+- [Cybersecurity Campaign Playbook](https://www.belfercenter.org/publication/cybersecurity-campaign-playbook) - Written by [Belfer Center for Science and International Affairs](https://www.belfercenter.org/).
+- [EQGRP ![GitHub Repo Stars](https://img.shields.io/github/stars/x0rz/EQGRP) ![GitHub last commit](https://img.shields.io/github/last-commit/x0rz/EQGRP)](https://github.com/x0rz/EQGRP) - Decrypted content of eqgrp-auction-file.tar.xz by [@x0rz](https://github.com/x0rz).
+- [Google VRP and Unicorns](https://sites.google.com/site/bughunteruniversity/behind-the-scenes/presentations/google-vrp-and-unicorns) - Written by [Daniel Stelter-Gliese](https://www.linkedin.com/in/daniel-stelter-gliese-170a70a2/).
+- [Infosec_Reference ![GitHub Repo Stars](https://img.shields.io/github/stars/rmusser01/Infosec_Reference) ![GitHub last commit](https://img.shields.io/github/last-commit/rmusser01/Infosec_Reference)](https://github.com/rmusser01/Infosec_Reference) - Information Security Reference That Doesn't Suck by [@rmusser01](https://github.com/rmusser01).
+- [notes ![GitHub Repo Stars](https://img.shields.io/github/stars/ChALkeR/notes) ![GitHub last commit](https://img.shields.io/github/last-commit/ChALkeR/notes)](https://github.com/ChALkeR/notes) - Some public notes by [@ChALkeR](https://github.com/ChALkeR).
+- [Pentest + Exploit dev Cheatsheet wallpaper](https://i.imgur.com/Mr9pvq9.jpg) - Penetration Testing and Exploit Dev CheatSheet.
+- [The Definitive Security Data Science and Machine Learning Guide](https://www.covert.io/the-definitive-security-datascience-and-machinelearning-guide/) - Written by JASON TROS.
+- [$7.5k Google services mix-up](https://sites.google.com/site/testsitehacking/-7-5k-Google-services-mix-up) - Written by [Ezequiel Pereira](https://sites.google.com/site/testsitehacking/).
+- [The Bug Hunters Methodology v2.1](https://docs.google.com/presentation/d/1VpRT8dFyTaFpQa9jhehtmGaC7TqQniMSYbUdlHN6VrY/edit?usp=sharing) - Written by [@jhaddix](https://twitter.com/jhaddix).
+- [How I exploited ACME TLS-SNI-01 issuing Let's Encrypt SSL-certs for any domain using shared hosting](https://labs.detectify.com/2018/01/12/how-i-exploited-acme-tls-sni-01-issuing-lets-encrypt-ssl-certs-for-any-domain-using-shared-hosting/) - Written by [@fransrosen](https://twitter.com/fransrosen).
+- [TL:DR: VPN leaks users’ IPs via WebRTC. I’ve tested seventy VPN providers and 16 of them leaks users’ IPs via WebRTC (23%)](https://voidsec.com/vpn-leak/) - Written by [voidsec](https://voidsec.com/).
+- [Be careful what you copy: Invisibly inserting usernames into text with Zero-Width Characters](https://medium.com/@umpox/be-careful-what-you-copy-invisibly-inserting-usernames-into-text-with-zero-width-characters-18b4e6f17b66) - Written by [@umpox](https://medium.com/@umpox).
+- [Escape and Evasion Egressing Restricted Networks](https://www.optiv.com/blog/escape-and-evasion-egressing-restricted-networks) - Written by [Chris Patten, Tom Steele](mailto:info@optiv.com).
+- [Introduction to Web Application Security](https://www.slideshare.net/nragupathy/introduction-to-web-application-security-blackhoodie-us-2018) - Written by [@itsC0rg1](https://twitter.com/itsC0rg1), [@jmkeads](https://twitter.com/jmkeads) and [@matir](https://twitter.com/matir).
+- [Finding The Real Origin IPs Hiding Behind CloudFlare or TOR](https://www.secjuice.com/finding-real-ips-of-origin-servers-behind-cloudflare-or-tor/) - Written by [Paul Dannewitz](https://www.secjuice.com/author/paul-dannewitz/).
+- [An example why NAT is NOT security](https://0day.work/an-example-why-nat-is-not-security/) - Written by [@0daywork](https://twitter.com/@0daywork).
+- [WEB APPLICATION PENETRATION TESTING NOTES](https://techvomit.net/web-application-penetration-testing-notes/) - Written by [Jayson](https://techvomit.net/).
+- [List of bug bounty writeups](https://pentester.land/list-of-bug-bounty-writeups.html) - Written by [Mariem](https://pentester.land/).
+- [The bug bounty program that changed my life](https://10degres.net/the-bug-bounty-program-that-changed-my-life/) - Written by [Gwen](https://10degres.net/).
+- [Why Facebook's api starts with a for loop](https://dev.to/antogarand/why-facebooks-api-starts-with-a-for-loop-1eob) - Written by [@AntoGarand](https://twitter.com/AntoGarand).
+- [WCTF2019: Gyotaku The Flag](https://westerns.tokyo/wctf2019-gtf/wctf2019-gtf-slides.pdf) - Written by [@t0nk42](https://twitter.com/t0nk42).
+- [How we abused Slack's TURN servers to gain access to internal services](https://www.enablesecurity.com/blog/slack-webrtc-turn-compromise-and-bug-bounty/) - Written by [@sandrogauci](https://twitter.com/sandrogauci).
+- [DOS File Path Magic Tricks](https://medium.com/walmartglobaltech/dos-file-path-magic-tricks-5eda7a7a85fa) - Written by [@clr2of8](https://medium.com/@clr2of8).
+- [How I got my first big bounty payout with Tesla](https://medium.com/heck-the-packet/how-i-got-my-first-big-bounty-payout-with-tesla-8d28b520162d) - Written by [@cj.fairhead](https://medium.com/@cj.fairhead).
+- [Grokking Web Application Security](https://www.manning.com/books/grokking-web-application-security) - Hands-on introduction to web application security fundamentals by Malcolm McDonald (Manning).
+- [htb-writeups ![GitHub Repo Stars](https://img.shields.io/github/stars/momenbasel/htb-writeups) ![GitHub last commit](https://img.shields.io/github/last-commit/momenbasel/htb-writeups)](https://github.com/momenbasel/htb-writeups) - Comprehensive Hack The Box writeup collection covering 75+ web challenges including XSS, SQLi, SSTI, SSRF, and deserialization, by [@momenbasel](https://github.com/momenbasel).
+- [From DNS Evidence to a Finding: DNS and Mail Security Methodology](https://admintoolkit.io/guides/dns-mail-security-methodology/) - How DNSSEC, DANE, SPF/DKIM/DMARC and SMTP transport evidence becomes a finding, with the decision logic for each, the `dig` invocations to reproduce it independently, and the false positives to expect.
+
+## Code of Conduct
+
+Please note that this project is released with a [Contributor Code of Conduct](code-of-conduct.md). By participating in this project you agree to abide by its terms.
+
+## License
+
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+To the extent possible under law, [Boik Su](https://x.com/boik_su) has waived all copyright and related or neighboring rights to this work.

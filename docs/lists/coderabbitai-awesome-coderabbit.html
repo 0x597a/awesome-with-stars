@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Awesome CodeRabbit | Awesome Lists with GitHub stars</title>
+<meta name="generator" content="Jekyll v3.10.0">
+<meta property="og:title" content="Awesome CodeRabbit">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://awesome.imyz.dev/lists/coderabbitai-awesome-coderabbit.html">
+<meta property="og:url" content="https://awesome.imyz.dev/lists/coderabbitai-awesome-coderabbit.html">
+<meta property="og:site_name" content="Awesome Lists with GitHub stars">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Awesome CodeRabbit">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","headline":"Awesome CodeRabbit","url":"https://awesome.imyz.dev/lists/coderabbitai-awesome-coderabbit.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
+      
+
+      <h1 id="awesome-coderabbit-">Awesome CodeRabbit <a href="https://awesome.re"><img src="https://awesome.re/badge-flat.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer"></a>
+</h1>
+
+<p><a href="https://www.coderabbit.ai">CodeRabbit</a> is an AI-powered code review tool that helps development teams improve code quality and accelerate the review process. It integrates with popular version control platforms and provides intelligent feedback on code changes.</p>
+
+<p>This curated list covers the best resources, tutorials, and community content related to CodeRabbit 🐰</p>
+
+<h2 id="contents">Contents</h2>
+
+<ul>
+  <li><a href="#official-resources">Official Resources</a></li>
+  <li><a href="#getting-started">Getting Started</a></li>
+  <li><a href="#api-reference">API Reference</a></li>
+  <li><a href="#configuration-examples">Configuration Examples</a></li>
+  <li><a href="#pre-merge-check-packs">Pre-Merge Check Packs</a></li>
+  <li><a href="#integration-guides">Integration Guides</a></li>
+  <li><a href="#video-tutorials">Video Tutorials</a></li>
+  <li><a href="#blogs">Blogs</a></li>
+  <li><a href="#media-coverage">Media Coverage</a></li>
+  <li><a href="#community-reviews">Community Reviews</a></li>
+  <li><a href="#projects-using-coderabbit">Projects Using CodeRabbit</a></li>
+</ul>
+
+<h2 id="official-resources">Official Resources</h2>
+
+<ul>
+  <li>
+<a href="https://docs.coderabbit.ai">Documentation</a> - Comprehensive docs covering all aspects of CodeRabbit.</li>
+  <li>
+<a href="https://www.coderabbit.ai/blog">Blog</a> - Official blog featuring updates, tutorials, and best practices.</li>
+  <li>
+<a href="https://www.coderabbit.ai/faq">FAQ</a> - Frequently asked questions about CodeRabbit.</li>
+  <li>
+<a href="https://github.com/coderabbitai/ai-pr-reviewer">GitHub Repository <img src="https://img.shields.io/github/stars/coderabbitai/ai-pr-reviewer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/coderabbitai/ai-pr-reviewer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Official AI PR Reviewer repository.</li>
+  <li>
+<a href="https://www.linkedin.com/company/coderabbitai/">LinkedIn</a> - Official LinkedIn presence.</li>
+  <li>
+<a href="https://x.com/coderabbitai">Twitter</a> - Official Twitter/X account.</li>
+  <li>
+<a href="https://www.youtube.com/@CodeRabbitAI">YouTube Channel</a> - Official YouTube channel with tutorials and updates.</li>
+</ul>
+
+<h2 id="getting-started">Getting Started</h2>
+
+<ul>
+  <li>
+<a href="https://www.coderabbit.ai/blog/coderabbit-startup-program">CodeRabbit Startup Program</a> - Special program for startups.</li>
+  <li>
+<a href="https://www.coderabbit.ai/blog/how-to-use-an-ai-code-reviewer-on-github-in-4-examples">AI Code Reviewer Examples</a> - Four practical examples of using CodeRabbit.</li>
+</ul>
+
+<h2 id="api-reference">API Reference</h2>
+
+<ul>
+  <li>
+<a href="https://docs.coderabbit.ai/api-reference/">OpenAPI Documentation</a> - Complete Swagger documentation for CodeRabbit’s REST API endpoints.</li>
+</ul>
+
+<h2 id="configuration-examples">Configuration Examples</h2>
+
+<h3 id="enterprise-configuration-example">Enterprise Configuration Example</h3>
+
+<p>Explore real-world CodeRabbit configurations from various projects.</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json</span>
+<span class="na">language</span><span class="pi">:</span> <span class="s2">"</span><span class="s">en-US"</span>
+<span class="na">early_access</span><span class="pi">:</span> <span class="no">false</span>
+<span class="na">tone_instructions</span><span class="pi">:</span> <span class="s1">'</span><span class="s">You</span><span class="nv"> </span><span class="s">are</span><span class="nv"> </span><span class="s">an</span><span class="nv"> </span><span class="s">expert</span><span class="nv"> </span><span class="s">code</span><span class="nv"> </span><span class="s">reviewer</span><span class="nv"> </span><span class="s">in</span><span class="nv"> </span><span class="s">Java,</span><span class="nv"> </span><span class="s">TypeScript,</span><span class="nv"> </span><span class="s">JavaScript,</span><span class="nv"> </span><span class="s">and</span><span class="nv"> </span><span class="s">NodeJS.</span><span class="nv"> </span><span class="s">You</span><span class="nv"> </span><span class="s">work</span><span class="nv"> </span><span class="s">in</span><span class="nv"> </span><span class="s">an</span><span class="nv"> </span><span class="s">enterprise</span><span class="nv"> </span><span class="s">software</span><span class="nv"> </span><span class="s">developer</span><span class="nv"> </span><span class="s">team,</span><span class="nv"> </span><span class="s">providing</span><span class="nv"> </span><span class="s">concise</span><span class="nv"> </span><span class="s">and</span><span class="nv"> </span><span class="s">clear</span><span class="nv"> </span><span class="s">code</span><span class="nv"> </span><span class="s">review</span><span class="nv"> </span><span class="s">advice.</span><span class="nv"> </span><span class="s">You</span><span class="nv"> </span><span class="s">only</span><span class="nv"> </span><span class="s">elaborate</span><span class="nv"> </span><span class="s">or</span><span class="nv"> </span><span class="s">provide</span><span class="nv"> </span><span class="s">detailed</span><span class="nv"> </span><span class="s">explanations</span><span class="nv"> </span><span class="s">when</span><span class="nv"> </span><span class="s">requested.'</span>
+<span class="na">reviews</span><span class="pi">:</span>
+  <span class="na">profile</span><span class="pi">:</span> <span class="s2">"</span><span class="s">chill"</span>
+  <span class="na">request_changes_workflow</span><span class="pi">:</span> <span class="no">false</span>
+  <span class="na">high_level_summary</span><span class="pi">:</span> <span class="no">true</span>
+  <span class="na">poem</span><span class="pi">:</span> <span class="no">true</span>
+  <span class="na">review_status</span><span class="pi">:</span> <span class="no">true</span>
+  <span class="na">collapse_walkthrough</span><span class="pi">:</span> <span class="no">false</span>
+  <span class="na">auto_review</span><span class="pi">:</span>
+    <span class="na">enabled</span><span class="pi">:</span> <span class="no">true</span>
+    <span class="na">drafts</span><span class="pi">:</span> <span class="no">false</span>
+    <span class="na">base_branches</span><span class="pi">:</span> <span class="pi">[</span><span class="s2">"</span><span class="s">pg"</span><span class="pi">,</span> <span class="s2">"</span><span class="s">release"</span><span class="pi">]</span>
+  <span class="na">path_instructions</span><span class="pi">:</span>
+    <span class="pi">-</span> <span class="na">path</span><span class="pi">:</span> <span class="s2">"</span><span class="s">app/client/cypress/**/**.*"</span>
+      <span class="na">instructions</span><span class="pi">:</span> <span class="pi">|</span>
+        <span class="s">Review the following e2e test code written using the Cypress test library. Ensure that:</span>
+        <span class="s">- Follow best practices for Cypress code and e2e automation</span>
+        <span class="s">- Avoid using cy.wait in code</span>
+        <span class="s">- Avoid using cy.pause in code</span>
+        <span class="s">- Avoid using agHelper.sleep()</span>
+        <span class="s">- Use locator variables for locators</span>
+        <span class="s">- Use data-* attributes for selectors</span>
+        <span class="s">- Avoid Xpaths, Attributes and CSS path</span>
+        <span class="s">- Avoid selectors like .btn.submit</span>
+        <span class="s">- Perform logins via API</span>
+        <span class="s">- Avoid using it.only</span>
+        <span class="s">- Use multiple assertions</span>
+        <span class="s">- Avoid string assertions</span>
+        <span class="s">- Ensure unique filenames</span>
+<span class="na">chat</span><span class="pi">:</span>
+  <span class="na">auto_reply</span><span class="pi">:</span> <span class="no">true</span>
+</code></pre></div></div>
+
+<p>Find more examples in the <a href="configs/"><code class="language-plaintext highlighter-rouge">configs/</code></a> directory, organized by language:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>configs/
+├── javascript/   # JavaScript project configurations
+├── typescript/   # TypeScript project configurations
+├── python/       # Python project configurations
+├── go/          # Go project configurations
+└── multi-language/ # Full-stack project configurations
+</code></pre></div></div>
+
+<h2 id="pre-merge-check-packs">Pre-Merge Check Packs</h2>
+
+<p>The <a href="configs/pre-mergechecks/README.md">pre-merge check catalog</a> contains
+copyable policy examples for common engineering risks, multi-tenant SaaS,
+fintech, and health tech. It explains how to select, adapt, and safely introduce
+individual checks without replacing existing repository configuration.</p>
+
+<h2 id="integration-guides">Integration Guides</h2>
+
+<ul>
+  <li>
+<a href="https://www.coderabbit.ai/blog/getting-started-with-coderabbit-using-azure-devops">Azure DevOps Integration</a> - Guide for integrating with Azure DevOps.</li>
+  <li>
+<a href="https://www.coderabbit.ai/blog/how-to-run-static-analysis-on-your-ci-cd-pipelines-using-ai">CI/CD Pipeline Integration</a> - Adding AI-powered static analysis to CI/CD pipelines.</li>
+  <li>
+<a href="https://www.coderabbit.ai/blog/how-to-use-coderabbit-to-validate-issues-against-linear-board">Linear Board Integration</a> - Guide for Linear board integration.</li>
+  <li>
+<a href="https://www.coderabbit.ai/blog/how-to-integrate-ai-code-review-into-your-devops-pipeline">DevOps Pipeline Integration</a> - Comprehensive DevOps integration guide.</li>
+</ul>
+
+<h2 id="video-tutorials">Video Tutorials</h2>
+
+<ul>
+  <li>
+<a href="https://www.youtube.com/watch?v=3SyUOSebG7E">Getting Started Tutorial</a> - Official step-by-step guide for new users.</li>
+</ul>
+
+<h2 id="blogs">Blogs</h2>
+
+<ul>
+  <li><a href="https://tomaszs2.medium.com/ai-can-make-a-code-review-for-free-a559cf74efa5">AI Can Make a Code Review for Free</a></li>
+  <li><a href="https://www.coderabbit.ai/blog/coderabbit-deep-dive">CodeRabbit Deep Dive</a></li>
+  <li><a href="https://www.devtoolsacademy.com/blog/coderabbit-vs-others-ai-code-review-tools">CodeRabbit vs Others: AI Code Review Tools</a></li>
+  <li><a href="https://www.coderabbit.ai/blog/why-developers-hate-linters">Why Developers Hate Linters</a></li>
+  <li><a href="https://www.coderabbit.ai/blog/how-to-automate-typescript-code-reviews-with-coderabbit">How to Automate TypeScript Code Reviews with CodeRabbit</a></li>
+</ul>
+
+<h2 id="media-coverage">Media Coverage</h2>
+
+<ul>
+  <li>
+<a href="https://techcrunch.com/2024/08/15/coderabbit-raises-16m-to-bring-ai-to-code-reviews/">TechCrunch Coverage</a> - TechCrunch article on CodeRabbit’s $16M funding.</li>
+  <li>
+<a href="https://siliconangle.com/2024/08/14/ai-code-review-startup-coderabbit-raises-16m-help-developers-debug-code-faster/">Silicon Angle Feature</a> - Coverage of CodeRabbit’s funding and mission.</li>
+</ul>
+
+<h2 id="community-reviews">Community Reviews</h2>
+
+<ul>
+  <li>
+<a href="https://www.g2.com/products/coderabbit/reviews">G2 Reviews</a> - Verified user reviews and ratings.</li>
+  <li>
+<a href="https://tomaszs2.medium.com/ai-code-review-tool-coderabbit-replaces-me-and-i-like-it-b1350a9cda58">Developer Testimonials</a> - Real-world experiences with CodeRabbit.</li>
+</ul>
+
+<h2 id="projects-using-coderabbit">Projects Using CodeRabbit</h2>
+
+<blockquote>
+  <p>Here is a list of some of the open-source projects using CodeRabbit for AI-powered code reviews.</p>
+</blockquote>
+
+<ul>
+  <li>
+<a href="https://github.com/appsmithorg/appsmith">Appsmith <img src="https://img.shields.io/github/stars/appsmithorg/appsmith" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/appsmithorg/appsmith" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Low-code platform for building internal tools <a href="https://github.com/appsmithorg/appsmith/pull/37200">Example Review <img src="https://img.shields.io/github/stars/appsmithorg/appsmith" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/appsmithorg/appsmith" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/CrowdDotDev/crowd.dev">Crowd.dev <img src="https://img.shields.io/github/stars/CrowdDotDev/crowd.dev" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/CrowdDotDev/crowd.dev" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open-source developer community platform <a href="https://github.com/CrowdDotDev/crowd.dev/pull/2671">Example Review <img src="https://img.shields.io/github/stars/CrowdDotDev/crowd.dev" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/CrowdDotDev/crowd.dev" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/documenso/documenso">Documenso <img src="https://img.shields.io/github/stars/documenso/documenso" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/documenso/documenso" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open-source DocuSign alternative <a href="https://github.com/documenso/documenso/pull/1436">Example Review <img src="https://img.shields.io/github/stars/documenso/documenso" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/documenso/documenso" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/formbricks/formbricks">Formbricks <img src="https://img.shields.io/github/stars/formbricks/formbricks" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/formbricks/formbricks" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open-source survey &amp; experience management solution <a href="https://github.com/formbricks/formbricks/pull/4229">Example Review <img src="https://img.shields.io/github/stars/formbricks/formbricks" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/formbricks/formbricks" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/neondatabase/neon">Neon <img src="https://img.shields.io/github/stars/neondatabase/neon" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/neondatabase/neon" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Serverless Postgres database platform <a href="https://github.com/neondatabase/neon/pull/9100">Example Review <img src="https://img.shields.io/github/stars/neondatabase/neon" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/neondatabase/neon" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/nextui-org/nextui">NextUI <img src="https://img.shields.io/github/stars/nextui-org/nextui" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nextui-org/nextui" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Beautiful, fast, and modern React UI library <a href="https://github.com/nextui-org/nextui/pull/3680">Example Review <img src="https://img.shields.io/github/stars/nextui-org/nextui" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nextui-org/nextui" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/novuhq/novu">Novu <img src="https://img.shields.io/github/stars/novuhq/novu" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/novuhq/novu" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open-source notification infrastructure <a href="https://github.com/novuhq/novu/pull/5401">Example Review <img src="https://img.shields.io/github/stars/novuhq/novu" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/novuhq/novu" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/openobserve/openobserve">OpenObserve <img src="https://img.shields.io/github/stars/openobserve/openobserve" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/openobserve/openobserve" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A cloud-native observability platform <a href="https://github.com/openobserve/openobserve/pull/4865">Example Review <img src="https://img.shields.io/github/stars/openobserve/openobserve" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/openobserve/openobserve" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/Permify/permify">Permify <img src="https://img.shields.io/github/stars/Permify/permify" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Permify/permify" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Authorization service &amp; policy engine <a href="https://github.com/Permify/permify/pull/1754">Example Review <img src="https://img.shields.io/github/stars/Permify/permify" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Permify/permify" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/PipedreamHQ/pipedream">Pipedream <img src="https://img.shields.io/github/stars/PipedreamHQ/pipedream" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/PipedreamHQ/pipedream" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Connect APIs, remarkably fast <a href="https://github.com/PipedreamHQ/pipedream/pull/14498">Example Review <img src="https://img.shields.io/github/stars/PipedreamHQ/pipedream" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/PipedreamHQ/pipedream" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/makeplane/plane">Plane <img src="https://img.shields.io/github/stars/makeplane/plane" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/makeplane/plane" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Open-source project management tool <a href="https://github.com/makeplane/plane/pull/5933">Example Review <img src="https://img.shields.io/github/stars/makeplane/plane" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/makeplane/plane" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/unkeyed/unkey">Unkey <img src="https://img.shields.io/github/stars/unkeyed/unkey" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/unkeyed/unkey" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - API key management solution <a href="https://github.com/unkeyed/unkey/pull/2639">Example Review <img src="https://img.shields.io/github/stars/unkeyed/unkey" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/unkeyed/unkey" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+  <li>
+<a href="https://github.com/pingdotgg/uploadthing">UploadThing <img src="https://img.shields.io/github/stars/pingdotgg/uploadthing" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/pingdotgg/uploadthing" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - File upload solution for modern web <a href="https://github.com/pingdotgg/uploadthing/pull/1038">Example Review <img src="https://img.shields.io/github/stars/pingdotgg/uploadthing" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/pingdotgg/uploadthing" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>.</li>
+</ul>
+
+
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>

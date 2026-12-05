@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Awesome LaTeX | Awesome Lists with GitHub stars</title>
+<meta name="generator" content="Jekyll v3.10.0">
+<meta property="og:title" content="Awesome LaTeX">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://awesome.imyz.dev/lists/egeerardyn-awesome-LaTeX.html">
+<meta property="og:url" content="https://awesome.imyz.dev/lists/egeerardyn-awesome-LaTeX.html">
+<meta property="og:site_name" content="Awesome Lists with GitHub stars">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Awesome LaTeX">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","headline":"Awesome LaTeX","url":"https://awesome.imyz.dev/lists/egeerardyn-awesome-LaTeX.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/assets/css/style.css?v=685f847022861d2b09d8df149947f7d7cfe5ef56">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="https://awesome.imyz.dev/">Awesome Lists with GitHub stars</a></h1>
+      
+
+      <h1 id="awesome-latex--">Awesome LaTeX <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" loading="lazy" referrerpolicy="no-referrer"></a> <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg?style=flat" alt="License: CC BY-SA 4.0" loading="lazy" referrerpolicy="no-referrer"></a>
+</h1>
+
+<p><img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/latex-logo.svg" alt="LaTeX Logo" loading="lazy" referrerpolicy="no-referrer"></p>
+
+<blockquote>
+  <p>This is a curated list of awesome stuff for the <a href="https://www.latex-project.org/">(La)TeX typesetting system</a>.</p>
+</blockquote>
+
+<h2 id="contents">Contents</h2>
+
+<ul>
+  <li><a href="#distributions">Distributions</a></li>
+  <li><a href="#docker-images">Docker Images</a></li>
+  <li>
+<a href="#engines">Engines</a>
+    <ul>
+      <li><a href="#latex-formulas-on-the-web">LaTeX formulas on the web</a></li>
+    </ul>
+  </li>
+  <li>
+<a href="#editors">Editors</a>
+    <ul>
+      <li><a href="#latex-focused">LaTeX-focused</a></li>
+      <li><a href="#general-purpose-text-editors">General purpose text editors</a></li>
+      <li><a href="#online-editors">Online editors</a></li>
+    </ul>
+  </li>
+  <li><a href="#language-servers">Language Servers</a></li>
+  <li><a href="#bibliography-tools">Bibliography tools</a></li>
+  <li>
+<a href="#build-tools">Build Tools</a>
+    <ul>
+      <li><a href="#github-actions">GitHub Actions</a></li>
+    </ul>
+  </li>
+  <li>
+<a href="#misc-tools">Misc. Tools</a>
+    <ul>
+      <li><a href="#formatters">Formatters</a></li>
+      <li><a href="#quality-check-tools">Quality Check Tools</a></li>
+      <li><a href="#tools-centered-around-equations">Tools centered around equations</a></li>
+    </ul>
+  </li>
+  <li><a href="#latex-compatible-gui-tools">LaTeX-compatible GUI tools</a></li>
+  <li>
+<a href="#packages">Packages</a>
+    <ul>
+      <li><a href="#references">References</a></li>
+      <li><a href="#tables">Tables</a></li>
+      <li><a href="#graphics">Graphics</a></li>
+      <li><a href="#source-code">Source Code</a></li>
+      <li><a href="#typography">Typography</a></li>
+      <li><a href="#presentations-slides">Presentations, Slides</a></li>
+    </ul>
+  </li>
+  <li><a href="#templates">Templates</a></li>
+  <li><a href="#symbols">Symbols</a></li>
+  <li><a href="#resources">Resources</a></li>
+  <li><a href="#showcases">Showcases</a></li>
+  <li><a href="#tutorials">Tutorials</a></li>
+  <li><a href="#books">Books</a></li>
+  <li><a href="#blogs">Blogs</a></li>
+  <li><a href="#social-media">Social media</a></li>
+  <li><a href="#meta-awesome-latex">Meta Awesome-LaTeX</a></li>
+  <li><a href="#legend">Legend</a></li>
+</ul>
+
+<h2 id="distributions">Distributions</h2>
+
+<ul>
+  <li>
+<a href="https://tug.org/mactex/">MacTeX</a> - Most common LaTeX distribution for macOS, basically TeXLive with some Mac-specific tools added. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.tug.org/texlive/">TeX Live</a> - Most common LaTeX distribution for Unix-like operating systems, including GNU/Linux. Also works on Windows. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://miktex.org">MikTeX</a> - Most common LaTeX distribution for Windows, but also available for Mac, Linux or as Docker image. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h2 id="docker-images">Docker Images</h2>
+
+<p>When one aims for a ready-to-run LaTeX environment without installing, Docker images might be the choice.</p>
+
+<ul>
+  <li>
+<a href="https://github.com/reitzig/texlive-docker">reitzig/texlive-docker <img src="https://img.shields.io/github/stars/reitzig/texlive-docker" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/reitzig/texlive-docker" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Minimal TeXLive system with package installation possibility.</li>
+  <li>
+<a href="https://gitlab.com/islandoftex/images/texlive">Island of TeX/texlive</a> - Debian-based full TeXLive system.</li>
+  <li>
+<a href="https://github.com/dante-ev/docker-texlive">dante-ev/docker-texlive <img src="https://img.shields.io/github/stars/dante-ev/docker-texlive" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dante-ev/docker-texlive" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Debian-based full TeXLive system with additions with Pandoc, Perl, and Python pre-installed.</li>
+</ul>
+
+<h2 id="engines">Engines</h2>
+
+<ul>
+  <li>
+<a href="https://www.tug.org/applications/pdftex/">pdfTeX</a> - TeX compiler that produces PDF files immediately instead of DVI files (nowadays, this is the standard compiler for many users). <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://xetex.sourceforge.net">XeTeX</a> - TeX compiler that provides better unicode and font support than TeX/pdfTeX (i.e. you can use the fonts of your operating system instead of only TeX fonts). <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.luatex.org">LuaTeX</a> - (La)TeX compiler that supports Lua code for scripting and has improved unicode and font support than standard TeX/pdfTeX. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://tectonic-typesetting.GitHub.io/en-US/">tectonic</a> - Modern, self contained (La)TeX compiler powered by XeTeX and TeXLive. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/SwiftLaTeX/SwiftLaTeX">SwiftLaTeX <img src="https://img.shields.io/github/stars/SwiftLaTeX/SwiftLaTeX" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/SwiftLaTeX/SwiftLaTeX" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - pdfTeX and XeTeX compiled to WebAssembly, so you can compile LaTeX entirely in the browser or embed a TeX engine in a webpage. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h3 id="latex-formulas-on-the-web">LaTeX formulas on the web</h3>
+
+<ul>
+  <li>
+<a href="https://sites.google.com/site/autolatexequations">Auto-LaTeX Equations with Google Docs</a> - Render high-quality math equations directly in Google Docs.</li>
+  <li>
+<a href="https://www.mathjax.org">MathJax</a> - JavaScript engine to render mathematical formulas on the web. The outcome looks really slick. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://ctan.org/pkg/mimetex">mimeTeX</a> - Rather old tool to render LaTeX formulas to PNG figures for your web site, without actually needing a LaTeX installation on your server. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://ctan.org/pkg/mathtex">mathTeX</a> - Successor of mimeTeX: it produces nicer-looking images but it requires LaTeX to be installed on your server. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://katex.org">KaTeX</a> - Math rendering library made by Khan Academy focusing on fast load times. All output is processed as plain HTML instead of fixed images. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://franklinjl.org/">Franklin.jl</a> - Static site generator with KaTeX support, code evaluation, LaTeX-like commands and optional pre-rendering, in Julia. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/nschloe/xhub">xhub <img src="https://img.shields.io/github/stars/nschloe/xhub" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nschloe/xhub" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Browser extension that lets you use LaTeX in GitHub pages. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://mathlive.io/">MathLive</a> - Web component for editing and displaying math with LaTeX, including virtual keyboards and MathML/speech export. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h2 id="editors">Editors</h2>
+
+<p>Because editing LaTeX code with notepad is not awesome.
+There are many editors out there, below are the most awesome editors.
+A complete list of LaTeX editors is collected at TeX.StackExchange as <a href="https://tex.stackexchange.com/q/339/9075">big list of LaTeX Editors/IDEs</a>.</p>
+
+<ul>
+  <li>
+<a href="https://tex.stackexchange.com/questions/339/latex-editors-ides">List of popular LaTeX editors</a> - Community-maintained list of popular LaTeX editors including a screenshot and a short description.</li>
+</ul>
+
+<h3 id="latex-focused">LaTeX-focused</h3>
+
+<p>Some of the most awesome editor for LaTeX do just that: edit LaTeX.</p>
+
+<ul>
+  <li>
+<a href="https://kile.sourceforge.io">Kile</a> - Great LaTeX editor originally from the Linux/KDE community. It runs fine on Windows and macOS as well. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.xm1math.net/texmaker/">TeXMaker</a> - Pretty good alternative to Kile.</li>
+  <li>
+<a href="https://www.texstudio.org">TeXStudio</a> - Cross-platform LaTeX editor that stems from TeXMaker.</li>
+  <li>
+<a href="https://www.winedt.com">WinEdt</a> - The LaTeX editor many people swear by. Only for <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer">.</li>
+  <li>
+<a href="https://www.texniccenter.org">TeXnicCenter</a> - Quite old but free and decent editor for LaTeX. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.lyx.org">LyX</a> - Cross-platform WYSIWYM editor that uses LaTeX behind the scenes to render documents. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://pages.uoregon.edu/koch/texshop/">TeXShop</a> - No-nonsense editor for LaTeX documents which is included in MacTeX. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.tug.org/texworks/">TeXWorks</a> - No-nonsense editor for LaTeX code, modeled after TeXShop, but this one is cross-platform. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://bakoma-tex.com">BakomaTex</a> - Commercial LaTeX editor that allows to edit your document both using its source code and WYSIWYG.</li>
+  <li>
+<a href="https://www.texifier.com/">Texifier</a> - Commercial LaTeX editor for macOS and iOS, with excellent features (document overview, synchronised PDF display, autocompletion, sync across devices, etc.) that never get in the way of writing. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://tex64.com">TeX64</a> - Native macOS LaTeX editor with AI-powered error fixing, equation OCR, live PDF preview, and structured math editing. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/Oleafly/Oleafly">Oleafly <img src="https://img.shields.io/github/stars/Oleafly/Oleafly" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Oleafly/Oleafly" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Free, open-source desktop editor for LaTeX, Typst, and Markdown with live PDF preview, SyncTeX, bundled engines, and Git-native projects. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/alexandervdm/gummi">Gummi <img src="https://img.shields.io/github/stars/alexandervdm/gummi" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/alexandervdm/gummi" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Simple GTK LaTeX editor with a continuously updating live preview pane. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://texpile.com">Texpile</a> - Free and open-source desktop editor that edits LaTeX visually (like LyX) or by source with IntelliSense, with local compilation and built-in Git. Also supports Typst and Markdown. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/s-balli/latex-editor">LaTeX Editor <img src="https://img.shields.io/github/stars/s-balli/latex-editor" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/s-balli/latex-editor" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Single-executable desktop editor with live PDF preview, two-way SyncTeX, LaTeX-aware spell checking, and one-key project snapshots written as a standard Git repository. Needs a separate TeX distribution. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://purplelink.llc/moderntex/">ModernTex</a> - Native macOS LaTeX editor for academic writing, with synced source and PDF, plain-language error messages, submission-readiness checks, a visual TikZ designer and a table editor. Free 7-day trial, then a one-time $19.99. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h3 id="general-purpose-text-editors">General purpose text editors</h3>
+
+<p>These editors are no one-trick ponies: sure, they edit LaTeX, but they can do a lot more!</p>
+
+<ul>
+  <li>
+<a href="https://atom.io">Atom</a> - Hackable text editor by GitHub, discontinued in 2022. <a href="https://github.com/mehcode/awesome-atom"><img src="https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Atom" loading="lazy" referrerpolicy="no-referrer"></a> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+    <ul>
+      <li>
+<a href="https://atom.io/packages/latextools">LaTeXTools</a> - Atom port of the Sublime Text package of the same name. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+    </ul>
+  </li>
+  <li>
+<a href="https://www.sublimetext.com">Sublime Text</a> - Fast, cross-platform proprietary text editor. <a href="https://github.com/dreikanter/sublime-bookmarks"><img src="https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Sublime Text" loading="lazy" referrerpolicy="no-referrer"></a>
+    <ul>
+      <li>
+<a href="https://github.com/LaTeXing/LaTeXing">LaTeXing <img src="https://img.shields.io/github/stars/LaTeXing/LaTeXing" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/LaTeXing/LaTeXing" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Free plug-in to edit LaTeX. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+      <li>
+<a href="https://github.com/SublimeText/LaTeXTools">LaTeXTools <img src="https://img.shields.io/github/stars/SublimeText/LaTeXTools" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/SublimeText/LaTeXTools" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Free LaTeX plugin for Sublime Text. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+    </ul>
+  </li>
+  <li>
+<a href="https://www.gnu.org/software/emacs/">Emacs</a> - Extensible, customizable free text editor. <a href="https://github.com/emacs-tw/awesome-emacs"><img src="https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Emacs" loading="lazy" referrerpolicy="no-referrer"></a> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+    <ul>
+      <li>
+<a href="https://www.gnu.org/software/auctex/">AucTeX</a> - Emacs plugin for LaTeX that also shows a preview of equations and figures. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+      <li>
+<a href="https://www.gnu.org/software/auctex/reftex">RefTeX</a> - Emacs plugin for LaTeX that adds support for labels, references, and citations. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+    </ul>
+  </li>
+  <li>
+<a href="https://www.vim.org">Vim</a> - Highly configurable modal text editor. <a href="https://github.com/mhinz/vim-galore"><img src="https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Vim" loading="lazy" referrerpolicy="no-referrer"></a> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+    <ul>
+      <li>
+<a href="https://vim-latex.sourceforge.net">Vim-LaTeX</a> - Comprehensive set of tools to view, edit, and compile LaTeX documents within Vim. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+      <li>
+<a href="https://github.com/xuhdev/vim-latex-live-preview">LaTeX Live Preview <img src="https://img.shields.io/github/stars/xuhdev/vim-latex-live-preview" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/xuhdev/vim-latex-live-preview" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Instantly previews your LaTeX document. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+      <li>
+<a href="https://github.com/lervag/vimtex">vimtex <img src="https://img.shields.io/github/stars/lervag/vimtex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/lervag/vimtex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Modern Vim plugin for editing LaTeX files. Has a variety of features including live preview and forward search. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+    </ul>
+  </li>
+  <li>
+<a href="https://www.jetbrains.com/idea/">IntelliJ</a> - Java IDE by JetBrains that can be extended with plugins.
+    <ul>
+      <li>
+<a href="https://github.com/Hannah-Sten/TeXiFy-IDEA">TeXiFy-IDEA <img src="https://img.shields.io/github/stars/Hannah-Sten/TeXiFy-IDEA" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Hannah-Sten/TeXiFy-IDEA" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Free LaTeX plugin for IntelliJ IDEA. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+      <li>
+<a href="https://plugins.jetbrains.com/plugin/33154-latex-pro">LaTeX Pro</a> - LaTeX and BibTeX plugin for IntelliJ IDEA and other JetBrains IDEs, with project-wide navigation and refactoring, local builds, PDF preview with SyncTeX, and bibliography management. Paid ($30/yr, 7-day trial).</li>
+    </ul>
+  </li>
+  <li>
+<a href="https://code.visualstudio.com/">VS Code</a> - Free, extensible code editor by Microsoft. <a href="https://github.com/viatsko/awesome-vscode"><img src="https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="VS Code" loading="lazy" referrerpolicy="no-referrer"></a> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+    <ul>
+      <li>
+<a href="https://github.com/James-Yu/LaTeX-Workshop">LaTeX Workshop <img src="https://img.shields.io/github/stars/James-Yu/LaTeX-Workshop" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/James-Yu/LaTeX-Workshop" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - LaTeX extension for Visual Studio Code. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+      <li>
+<a href="https://github.com/a-nau/latex-devcontainer">a-nau/latex-devcontainer <img src="https://img.shields.io/github/stars/a-nau/latex-devcontainer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/a-nau/latex-devcontainer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Devcontainer setup for easy LaTeX usage without local installation. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+    </ul>
+  </li>
+</ul>
+
+<h3 id="online-editors">Online editors</h3>
+
+<p>Online editors that allow you to edit documents collaboratively.</p>
+
+<ul>
+  <li>
+<a href="https://tex.stackexchange.com/questions/3/compiling-documents-online/1654#1654">List of popular online LaTeX editors</a> - Community-maintained list of popular online LaTeX editor including equation editors.</li>
+  <li>
+<a href="https://www.authorea.com">Authorea</a> - Online editor with built-in Git support and bibliography tools.</li>
+  <li>
+<a href="https://github.com/InMDev/Modern-LaTeX-Editor">Modern LaTeX Editor <img src="https://img.shields.io/github/stars/InMDev/Modern-LaTeX-Editor" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/InMDev/Modern-LaTeX-Editor" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Online editor, no-signup hybrid code editor + visual editor that mixes Notion/Google Docs/Microsoft Word-like editing with raw LaTeX code blocks.</li>
+  <li>
+<a href="https://www.useoctree.com">Octree</a> - Online editor with AI writing assistance.</li>
+  <li>
+<a href="https://androma.org">Androma TeX Editor</a> - Collaborative LaTeX editor integrated into a mathematics wiki, with issue tracking, pull requests, and WASM-based compilation.</li>
+  <li>
+<a href="https://www.overleaf.com">Overleaf</a> - Online editor, also with a WYSIWYM editor and Git support. Also available as <a href="https://github.com/overleaf/overleaf">Overleaf Community Edition <img src="https://img.shields.io/github/stars/overleaf/overleaf" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/overleaf/overleaf" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> (self-hosted, AGPL licensed). <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+    <ul>
+      <li>
+<a href="https://github.com/aloth/olcli">olcli <img src="https://img.shields.io/github/stars/aloth/olcli" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/aloth/olcli" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Command-line interface for Overleaf to sync, manage, and compile projects from the terminal. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+      <li>
+<a href="https://github.com/Mangluu/overleaf-comments-export">overleaf-comments-export <img src="https://img.shields.io/github/stars/Mangluu/overleaf-comments-export" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Mangluu/overleaf-comments-export" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Exports comment threads, replies and tracked changes to Markdown and JSON, and annotates the compiled PDF with highlights on the commented text. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+    </ul>
+  </li>
+  <li>
+<a href="https://github.com/scitex-ai/scitex-hub">SciTeX Cloud <img src="https://img.shields.io/github/stars/scitex-ai/scitex-hub" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/scitex-ai/scitex-hub" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Self-hostable online editor with AI assistant integration, figure/table/citation management, real-time collaboration, and an MCP server (29 tools). <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/sanjib-sen/weblatex">WebLaTeX <img src="https://img.shields.io/github/stars/sanjib-sen/weblatex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sanjib-sen/weblatex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Web-based VS Code with Git Integration + Copilot + Grammar &amp; Spell Checker + Live Collaboration Support based on GitHub Codespace and Dev container.</li>
+  <li>
+<a href="https://papeeria.com">Papeeria</a> - Online editor with built-in Git support.</li>
+  <li>
+<a href="https://zohooo.GitHub.io/jaxedit/">JaxEdit</a> - Online LaTeX editor with Live Preview and nice presentation mode.</li>
+  <li>
+<a href="https://vexlio.com/">Vexlio</a> - Online diagram editor with built-in LaTeX equation support including live preview and easy exports.</li>
+  <li>
+<a href="https://tex.swimmingbrain.dev">TeXbrain</a> - Free, open-source browser-based LaTeX editor with in-browser compilation, live PDF preview and Git integration. No account or install required. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://letx.app">LetX</a> - Online editor with real-time multi-author collaboration (CRDT), bidirectional SyncTeX, 1000+ journal/thesis templates, and a hosted MCP server so Claude and ChatGPT can create, edit and compile projects.</li>
+  <li>
+<a href="https://www.sarmate.net">Sarmate.net</a> - Online editor with 5 built-in WYSIWYG helpers (TikZ figures, probability trees, sign tables, color boxes, LaTeX tables) that auto-generate clean LaTeX code. Cloud compilation, real-time collaboration, free tier.</li>
+  <li>
+<a href="https://texlyre.github.io/texlyre/">TeXlyre</a> - Local-first, open-source browser editor for LaTeX with in-browser WebAssembly compilation, offline editing, and peer-to-peer collaboration via WebRTC. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://cocalc.ai/features/latex-editor">CoCalc</a> - Collaborative online LaTeX editor with real-time editing, TimeTravel history, and first-class SageTeX, PythonTeX, and Knitr support. Freemium.</li>
+  <li>
+<a href="https://verbosus.com/">VerbTeX</a> - LaTeX editor for the browser plus native Android, iOS, and Windows apps, with optional offline compilation on device. Freemium.</li>
+  <li>
+<a href="https://www.murfy.ai/en">Murfy</a> - Online LaTeX editor with real-time collaboration and built-in AI assistance for writing and error fixing. Freemium.</li>
+  <li>
+<a href="https://aldine.dev">Aldine</a> - Self-hosted online editor with real-time collaboration in which every project is a Git repository, with branches in the editor and push/pull to GitHub, GitLab and Gitea. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h2 id="language-servers">Language Servers</h2>
+
+<p>Language servers bring IDE features (completion, diagnostics, navigation, and more) to any editor that speaks the <a href="https://microsoft.github.io/language-server-protocol/">Language Server Protocol</a>, such as Neovim, VS Code, Emacs, and Helix.</p>
+
+<!--lint ignore double-link-->
+<ul>
+  <li>
+<a href="https://github.com/latex-lsp/texlab">TexLab <img src="https://img.shields.io/github/stars/latex-lsp/texlab" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/latex-lsp/texlab" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Language server for LaTeX and BibTeX with completion, definitions, references, rename, formatting, and forward search. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/jolars/badness">Badness <img src="https://img.shields.io/github/stars/jolars/badness" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jolars/badness" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Language server, formatter, and linter for LaTeX built on a lossless, error-tolerant syntax tree in the style of rust-analyzer. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h2 id="bibliography-tools">Bibliography tools</h2>
+
+<ul>
+  <li>
+<a href="https://www.jabref.org">JabRef</a> - Very powerful cross-platform (Java) bibtex editor. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/papis/papis">Papis <img src="https://img.shields.io/github/stars/papis/papis" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/papis/papis" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Extremely customizable,
+powerful and simple cross-platform (Python) library manager. It has a very
+complete Command-Line-Interface, several GUIs and scripting capability.
+<img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://bibdesk.sourceforge.net">Bibdesk</a> - Great bibliography editor for <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer">.</li>
+  <li>
+<a href="https://www.zotero.org">Zotero</a> - Reference manager for your browser that also exports to bibtex and integrates with many LaTeX editors. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.mendeley.com">Mendeley</a> - Both an app and cloud client to manage your references and PDFs. Can sync out to a bibtex file for your LaTeX workflow. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/texworld/betterbib">betterbib <img src="https://img.shields.io/github/stars/texworld/betterbib" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/texworld/betterbib" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Command-line utility for improving your BibTeX files. Fetches information from online sources. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/HzaCode/OneCite">OneCite <img src="https://img.shields.io/github/stars/HzaCode/OneCite" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/HzaCode/OneCite" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Universal citation management and academic reference toolkit that converts messy references into perfectly formatted citations. Supports DOI, arXiv ID, titles, and more, with output in BibTeX, APA, and MLA formats. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/scitex-ai/crossref-local">CrossRef Local <img src="https://img.shields.io/github/stars/scitex-ai/crossref-local" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/scitex-ai/crossref-local" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Local CrossRef database (167M papers) with full-text search, impact factor data, Python API for bibliography enrichment, and an MCP server (15 tools). <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/scitex-ai/openalex-local">OpenAlex Local <img src="https://img.shields.io/github/stars/scitex-ai/openalex-local" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/scitex-ai/openalex-local" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Local OpenAlex database (284M scholarly works) with abstracts and semantic search for literature discovery, and an MCP server. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://ctan.org/pkg/biber">Biber</a> - Modern bibliography processor for biblatex, with Unicode support and more flexible sorting than BibTeX. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/Official-Satyam-Tiwari/Reference-Architect">BiblioAudit <img src="https://img.shields.io/github/stars/Official-Satyam-Tiwari/Reference-Architect" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Official-Satyam-Tiwari/Reference-Architect" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Command-line tool to check, verify, and repair citations in BibTeX files across 12+ academic databases. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://latexci.com/tools/bibtex">latexci BibTeX tools</a> - Browser-based .bib cleaner (removes duplicates, normalizes author names, escapes special characters) plus DOI, arXiv, PubMed and ISBN to BibTeX lookups, with no install and no account. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h2 id="build-tools">Build Tools</h2>
+
+<p>Compiling LaTeX documents can be tedious, build tools help you to manage the compilation process.</p>
+
+<ul>
+  <li>
+<a href="https://www.ctan.org/pkg/arara">Arara</a> (<a href="https://github.com/islandoftex/arara">GitHub repo <img src="https://img.shields.io/github/stars/islandoftex/arara" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/islandoftex/arara" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>) - Simple tool that allows you to specify which tools to call inside your document and it can be extended quite easily. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.ctan.org/pkg/latexmk">latexmk</a> - Build tool that is the commonly used by many LaTeX editors (LaTeXing, TeXShop, etc.) to build your LaTeX files. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://texlive.net/">TeXLive.net</a> - Public compile service (used by LearnLaTeX.org) that turns an HTTP POST of a LaTeX document into a PDF. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://latexonline.cc/">LaTeX.Online</a> - Cloud compiler that builds a PDF from a Git repository, a URL, or pasted TeX; also available as a self-hosted Docker image. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h3 id="github-actions">GitHub Actions</h3>
+
+<ul>
+  <li>
+<a href="https://github.com/xu-cheng/latex-action">xu-cheng/latex-action <img src="https://img.shields.io/github/stars/xu-cheng/latex-action" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/xu-cheng/latex-action" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - GitHub Action to compile LaTeX documents.</li>
+  <li>
+<a href="https://github.com/dante-ev/latex-action">dante-ev/latex-action <img src="https://img.shields.io/github/stars/dante-ev/latex-action" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/dante-ev/latex-action" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - DANTE e.V.’s GitHub action to compile LaTeX documents. Offers a full TeXLive and pre-installed Perl and Python.</li>
+</ul>
+
+<h2 id="misc-tools">Misc. Tools</h2>
+
+<ul>
+  <li>
+<a href="https://github.com/Alexis-benoist/CaTeX">CaTeX <img src="https://img.shields.io/github/stars/Alexis-benoist/CaTeX" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Alexis-benoist/CaTeX" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Concatenates LaTeX documents with attention for properly merging the preamble.</li>
+  <li>
+<a href="https://pandoc.org">Pandoc</a> - This program converts almost any document format (LaTeX, DOC, markdown, etc.) to almost any other format. A great tool to aid workflows where multiple formats are used. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/scitex-ai/scitex-writer">SciTeX Writer <img src="https://img.shields.io/github/stars/scitex-ai/scitex-writer" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/scitex-ai/scitex-writer" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Manuscript compilation system with templates for manuscripts, revisions, and supplementary materials, plus figure, table, and citation handling, and an MCP server (38 tools). <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://kroki.io">Kroki</a> - Unified HTTP API that renders text-based diagrams, including PGF/TikZ, to SVG, PNG, or PDF. Self-hostable. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h3 id="formatters">Formatters</h3>
+
+<p>Formatters keep the layout of your LaTeX source consistent, so that you can focus on the content.</p>
+
+<!--lint ignore double-link-->
+<ul>
+  <li>
+<a href="https://ctan.org/pkg/latexindent">latexindent</a> - Perl script that indents and reformats LaTeX documents, highly configurable through YAML settings and shipped with the major TeX distributions. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/WGUNDERWOOD/tex-fmt">tex-fmt <img src="https://img.shields.io/github/stars/WGUNDERWOOD/tex-fmt" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/WGUNDERWOOD/tex-fmt" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Extremely fast LaTeX formatter written in Rust, with sensible defaults and minimal configuration. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/jolars/badness">Badness <img src="https://img.shields.io/github/stars/jolars/badness" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jolars/badness" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Deterministic, rule-based, and idempotent LaTeX formatter written in Rust (also a linter and language server). <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h3 id="quality-check-tools">Quality Check Tools</h3>
+
+<!--lint ignore double-link-->
+<ul>
+  <li>
+<a href="https://www.nongnu.org/chktex/">ChkTeX</a> - Linter / code checker for LaTeX documents. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/texworld/blacktex">blacktex <img src="https://img.shields.io/github/stars/texworld/blacktex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/texworld/blacktex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Command-line tool that replaces commonly occurring LaTeX anti-patterns and cleans up your files. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/sylvainhalle/textidote">TeXtidote <img src="https://img.shields.io/github/stars/sylvainhalle/textidote" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/sylvainhalle/textidote" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A cross-platform (Java) spelling, grammar and style checker for LaTeX documents. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/jolars/badness">Badness <img src="https://img.shields.io/github/stars/jolars/badness" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jolars/badness" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Error-tolerant LaTeX linter with rich diagnostics and source snippets (also a formatter and language server). <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/YuZh98/latex2arxiv">latex2arxiv <img src="https://img.shields.io/github/stars/YuZh98/latex2arxiv" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/YuZh98/latex2arxiv" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - CLI tool that prepares a LaTeX project for arXiv submission: prunes unreachable files, strips draft markup, validates the bibliography, and catches desk-rejection errors before upload. Also available as a GitHub Action and MCP server for AI agents. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/amos689/paper-preflight">paper-preflight <img src="https://img.shields.io/github/stars/amos689/paper-preflight" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/amos689/paper-preflight" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Checks every cited reference of a LaTeX project against Crossref, dblp, arXiv, DataCite, PubMed and OpenAlex records (existence, metadata mismatches, retractions) and reports undefined, duplicate and unused citation keys. Also available as a pre-commit hook, GitHub Action and MCP server. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h3 id="tools-centered-around-equations">Tools centered around equations</h3>
+
+<ul>
+  <li>
+<a href="https://editor.codecogs.com/">Codecogs Eqn Editor</a> - Online LaTeX equation editor that allows you to produce figures containing an equation.</li>
+  <li>
+<a href="https://equalx.sourceforge.io/">EqualX</a> - Graphical LaTeX formula editor. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://klatexformula.sourceforge.io">KLaTeXFormula</a> - Cross-platform alternative for LaTeXit. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.thrysoee.dk/laeqed/">Laeqed</a> - Crossplatform LaTeX formula to PNG convertor. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://latexeqedit.sourceforge.net/">LaTeXEqEdit</a> - LaTeX formula editor for Windows. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.chachatelier.fr/latexit/">LaTeXiT</a> - Equation editor that makes it easy to drag-and-drop rendered equations (as PDF, PNG, etc.) into your non-LaTeX documents on the Mac. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://thomasahle.com/latex2png/">LaTeX to Image</a> - Convert LaTeX to PNG, JPEG, or SVG images. Big symbols menu and easy drag-and-drop equations.</li>
+  <li>
+<a href="https://lukas-blecher.github.io/LaTeX-OCR/">pix2tex</a> - LaTeX OCR: converts images of equations into LaTeX code. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.underleaf.ai/tools/image-to-latex">Image to LaTeX</a> - AI-powered converter that transforms images of handwritten notes, equations, or tables into clean LaTeX code.</li>
+  <li>
+<a href="https://mathpix.com/">Mathpix</a> - OCR app and API that converts images and PDFs of printed or handwritten equations, tables, and text into LaTeX. Freemium; paid Pro and API.</li>
+  <li>
+<a href="https://github.com/Jonathan-LeRoux/IguanaTex">IguanaTex <img src="https://img.shields.io/github/stars/Jonathan-LeRoux/IguanaTex" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/Jonathan-LeRoux/IguanaTex" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - PowerPoint add-in that inserts LaTeX equations typeset by your local TeX distribution and keeps the source with each shape, so you can edit and re-typeset it later. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://tex64.com/mathpoint">MathPoint</a> - PowerPoint and Word add-in that typesets LaTeX equations, TikZ figures and tables on a server, so no local TeX installation is needed. Freemium.</li>
+</ul>
+
+<h2 id="latex-compatible-gui-tools">LaTeX-compatible GUI tools</h2>
+
+<ul>
+  <li>
+<a href="http://www.tikzedt.org">TikzEdt</a> (also: <a href="https://github.com/hchapman/tikzedt">GitHub repo <img src="https://img.shields.io/github/stars/hchapman/tikzedt" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/hchapman/tikzedt" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a>) - WYSIWYG and text-based editor for TikZ pictures. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/fredokun/TikZ-Editor">TikZ-Editor <img src="https://img.shields.io/github/stars/fredokun/TikZ-Editor" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/fredokun/TikZ-Editor" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Live-previewing editor for TikZ figures. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://ipe.otfried.org">IPE</a> - Drawing tool that integrates well with LaTeX commands and documents. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.geogebra.org/">GeoGebra</a> - Cross-platform geometry tool with output to TikZ. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://wiki.gnome.org/Apps/Dia">Dia</a> - Cross-platform diagramming tool that can export to PSTricks and MetaPost code. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://tikzit.GitHub.io">TikZiT</a> - GUI tool for creating graphs and string diagrams using PGF/TikZ. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://latexdraw.sourceforge.net/">LaTeXDraw</a> - Vector-based drawing tool having LaTeX as first-class citizen. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://fabianhassler.github.io/rustfig/">RustFig</a> - xfig rebuilt for Windows, macOS, Linux and the browser (no X server): LaTeX text typeset on the canvas, and every fig2dev export built in (TikZ, PSTricks, pict2e, pstex/pdftex, PDF, EPS, SVG). Reads and writes xfig’s .fig files. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h2 id="packages">Packages</h2>
+
+<ul>
+  <li>
+<a href="https://www.ctan.org">CTAN</a> - The Comprehensive TeX Archive Network is the place to look for useful packages and documentation.</li>
+</ul>
+
+<h3 id="references">References</h3>
+
+<ul>
+  <li>
+<a href="https://tex.stackexchange.com/a/36312/9075">Cross-reference packages explained</a> - Elaboration on cross-reference packages (cleveref, varioref, theoremref, nameref, etc.): Which to use, which conflict?</li>
+</ul>
+
+<h3 id="tables">Tables</h3>
+
+<ul>
+  <li>
+<a href="https://www.ctan.org/pkg/excel2latex?lang=en">Excel2LaTeX</a> - Excel (2010 and older) macros to produce LaTeX <code class="language-plaintext highlighter-rouge">tabular</code> code. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://freshmeat.sourceforge.net/projects/csv2latex">csv2latex</a> - Converts CSV files from your favorite programs to LaTeX <code class="language-plaintext highlighter-rouge">tabular</code>s. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://www.tablesgenerator.com">Tables Generator</a> - This website provides a graphical interface to input your table and produces properly-formatted code for LaTeX, Markdown, HTML, etc.</li>
+  <li>
+<a href="https://www.ctan.org/pkg/pgfplotstable?lang=en">pgfplotstable</a> - This package displays numerical tables rounded to desired precision in various display formats. It can even read CSV files to include directly in your LaTeX document.</li>
+</ul>
+
+<h3 id="graphics">Graphics</h3>
+
+<h4 id="pstricks">PSTricks</h4>
+
+<p>PSTricks is a great library to draw figures for inclusion in PostScript/DVI files.</p>
+
+<h4 id="tikz">TikZ</h4>
+
+<p>TikZ is an awesome package with many plugins that allow you to create figures from within your LaTeX documents.
+Typically, it is easier to get to work with <code class="language-plaintext highlighter-rouge">pdflatex</code> than PSTricks is.</p>
+
+<ul>
+  <li>
+<a href="https://texample.net">TeXample</a> - Blog about LaTeX, with a big collection of TikZ figures.</li>
+  <li>
+<a href="https://pgfplots.sourceforge.net">pgfplots</a> - Truly awesome plotting library on top of and in the style of TikZ/pgf. This library can load in CSV data files, perform some calculations and create beautiful plots.</li>
+  <li>
+<a href="https://cremeronline.com/LaTeX/minimaltikz.pdf">A very minimal introduction to TikZ (PDF)</a> - Short introductory document to the world of TikZ, written by Jacques Crémer.</li>
+  <li>
+<a href="https://github.com/PetarV-/TikZ">PetarV-/TikZ <img src="https://img.shields.io/github/stars/PetarV-/TikZ" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/PetarV-/TikZ" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Collection of publication-ready PGF/TikZ figures by Petar Veličković.</li>
+  <li>
+<a href="https://github.com/matlab2tikz/matlab2tikz">matlab2tikz <img src="https://img.shields.io/github/stars/matlab2tikz/matlab2tikz" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/matlab2tikz/matlab2tikz" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Convert your MATLAB plots to PGFPlots/TikZ. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://github.com/nschloe/tikzplotlib">tikzplotlib <img src="https://img.shields.io/github/stars/nschloe/tikzplotlib" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/nschloe/tikzplotlib" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Convert your Matplotlib plots to PGFPlots/TikZ. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"> <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://latexdraw.com">TikZBlog</a> - Step-by-Step Tutorials about How to Draw Illustrations in LaTeX.</li>
+  <li>
+<a href="https://github.com/opentikz/opentikz">OpenTikZ <img src="https://img.shields.io/github/stars/opentikz/opentikz" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/opentikz/opentikz" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Community library of copyable TikZ icons and editable, parametric templates for academic conceptual diagrams (system/architecture, pipelines, flowcharts); CC0 content, with a Claude Code skill to edit figures on request. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+  <li>
+<a href="https://tikzjax.com">TikZJax</a> - Renders TikZ diagrams to SVG in the browser by running TeX via WebAssembly. <img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer">
+</li>
+</ul>
+
+<h3 id="source-code">Source Code</h3>
+
+<ul>
+  <li>
+<a href="https://www.ctan.org/pkg/minted">minted</a> - The minted package uses <a href="https://pygments.org/">pygments</a> to generate the listings. In this way, LaTeX is able to format more than 300 programming and markup languages and other text formats.</li>
+</ul>
+
+<h3 id="typography">Typography</h3>
+
+<ul>
+  <li>
+<a href="https://ctan.org/pkg/microtype">microtype</a> - This package improves the appearance of your documents by enabling margin kerning and font expansion.</li>
+</ul>
+
+<h3 id="presentations-slides">Presentations, Slides</h3>
+
+<ul>
+  <li>
+<a href="https://nics.nilcons.com/">nics</a> - An opinionated alternative to Beamer, that we created with the hopes to make common tasks very easy and beautifully rendered by default. Has awesome documentation and a detailed cheatsheet to help you getting started.</li>
+</ul>
+
+<h2 id="templates">Templates</h2>
+
+<ul>
+  <li>
+<a href="https://latextemplates.com">LaTeX templates</a> - Collection of templates for papers, posters, resumés, theses, books, presentations, … for LaTeX.</li>
+  <li>
+<a href="https://github.com/martinbjeldbak/ultimate-beamer-theme-list">Ultimate Beamer Theme List <img src="https://img.shields.io/github/stars/martinbjeldbak/ultimate-beamer-theme-list" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/martinbjeldbak/ultimate-beamer-theme-list" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Links to various beamer themes along with PDF previews.</li>
+  <li>
+<a href="https://github.com/UweZiegenhagen/LaTeX-Beamer-Theme-Overview/blob/main/OVERVIEW.md">LaTeX Beamer Theme Overview <img src="https://img.shields.io/github/stars/UweZiegenhagen/LaTeX-Beamer-Theme-Overview" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/UweZiegenhagen/LaTeX-Beamer-Theme-Overview" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Visual overview of beamer themes included in TeXLive.</li>
+  <li>
+<a href="https://github.com/jdujava/TeXtured">TeXtured <img src="https://img.shields.io/github/stars/jdujava/TeXtured" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/jdujava/TeXtured" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - A typographically elegant, clean, and structured LaTeX template (primarily intended for theses).</li>
+</ul>
+
+<h2 id="symbols">Symbols</h2>
+
+<ul>
+  <li>
+<a href="https://www.ctan.org/tex-archive/info/symbols/comprehensive/">Comprehensive LaTeX symbol list</a> - Very extensive list of symbols for LaTeX. Available in <a href="https://mirrors.ctan.org/info/symbols/comprehensive/symbols-a4.pdf">A4</a> and <a href="https://mirrors.ctan.org/info/symbols/comprehensive/symbols-letter.pdf">letter</a> sizes.</li>
+  <li>
+<a href="https://detexify.kirelabs.org/classify.html">Detexify</a> - You draw the symbol and this site/app will tell you the LaTeX command.</li>
+</ul>
+
+<h2 id="resources">Resources</h2>
+
+<ul>
+  <li>
+<a href="https://www.tug.org">TUG</a> - The TeX User Group is a way to get in touch with other (La)TeX users.</li>
+  <li>
+<a href="https://www.dickimaw-books.com/latexresources.html">Dickimaw Books: LaTeX resources</a> - Great overview of resources useful for LaTeX.</li>
+  <li>
+<a href="https://latex-cookbook.net">LaTeX cookbook</a> - Sibling of TeXample, contains quite a bit of example code.</li>
+  <li>
+<a href="https://ctan.org/pkg/visualfaq">Visual FAQ</a> - Typesetting issues and a link to appropriate TeX FAQ answers.</li>
+  <li>
+<a href="https://github.com/MartinThoma/LaTeX-examples/">MartinThoma’s LaTeX example <img src="https://img.shields.io/github/stars/MartinThoma/LaTeX-examples" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/MartinThoma/LaTeX-examples" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - GitHub repository containing example LaTeX documents.</li>
+  <li>
+<a href="https://latex.org/forum">LaTeX community</a> - Forum about LaTeX.</li>
+  <li>German: <a href="https://texfragen.de">Neue TeX FAQ</a> - Modern and updated LaTeX FAQ in German.</li>
+  <li>
+<a href="https://kjt.stir.ac.uk/software/latex/showbst.html">BibTeX Style Examples</a> - Example output of common BibTeX styles (BST files).</li>
+  <li>
+<a href="https://texnique.xyz">TeXnique</a> - A LaTeX Typesetting Game.</li>
+</ul>
+
+<h2 id="showcases">Showcases</h2>
+
+<ul>
+  <li>
+<a href="https://tex.stackexchange.com/questions/1319/showcase-of-beautiful-typography-done-in-tex-friends">Showcase of beautiful typography done in TeX &amp; friends</a> - Set of examples demonstrating the power of LaTeX.</li>
+  <li>
+<a href="https://tex.stackexchange.com/q/281415/9075">Showcase of beautiful invitations in TeX</a> - Showcase of invitations typeset using LaTeX.</li>
+  <li>
+<a href="https://tex.stackexchange.com/q/219774/9075">Showcase of “programming your document” paradigm</a> - Collection of LaTeX documents demonstrating how LaTeX can be used like a programming language.</li>
+  <li>
+<a href="https://www.tug.org/texshowcase/">TUG: TeX showcase</a> - Website from the TUG that shows some examples of what LaTeX can do.</li>
+  <li>
+<a href="https://github.com/xinychen/awesome-latex-drawing">Awesome LaTeX drawing <img src="https://img.shields.io/github/stars/xinychen/awesome-latex-drawing" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/xinychen/awesome-latex-drawing" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Curated list of academic drawing examples for using LaTeX.</li>
+</ul>
+
+<h2 id="tutorials">Tutorials</h2>
+
+<ul>
+  <li>
+<a href="https://www.learnlatex.org/">LearnLaTeX.org</a> - Browser-based LaTeX tutorial.</li>
+  <li>
+<a href="https://mirrors.ctan.org/info/lshort/english/lshort.pdf">The (Not So) Short Introduction to LaTeX2e</a> - Very comprehensive introduction to LaTeX.</li>
+  <li>
+<a href="https://github.com/luong-komorebi/Begin-Latex-in-minutes">Begin LaTeX in minutes <img src="https://img.shields.io/github/stars/luong-komorebi/Begin-Latex-in-minutes" alt="GitHub Repo Stars" loading="lazy" referrerpolicy="no-referrer"> <img src="https://img.shields.io/github/last-commit/luong-komorebi/Begin-Latex-in-minutes" alt="GitHub last commit" loading="lazy" referrerpolicy="no-referrer"></a> - Brief intro to LaTeX for beginners that helps you use LaTeX with ease.</li>
+  <li>
+<a href="https://www.andy-roberts.net/writing/latex">Getting to Grips with LaTeX</a> - Complete guide going through the majority of things you need to know about LaTeX.</li>
+  <li>
+<a href="https://tex.stackexchange.com/questions/84384/latex-introductions-in-languages-other-than-english/84385">LaTeX introductions in languages other than English</a> - Collection of introductions in many languages.</li>
+</ul>
+
+<h2 id="books">Books</h2>
+
+<ul>
+  <li>
+<a href="https://en.wikibooks.org/wiki/LaTeX">Wikibooks: LaTeX</a> - The LaTeX wikibook. Not really a paper book, but it is equally extensive.</li>
+  <li><a href="https://www.informit.com/store/latex-companion-9780201362992">The LaTeX Companion, F. Mittelbach (2004)</a></li>
+  <li><a href="https://www.informit.com/store/latex-graphics-companion-9780321508928">LaTeX Graphics Companion, M. Goossens (2007)</a></li>
+  <li><a href="https://ctan.org/pkg/texbytopic">TeX by Topic (2007)</a></li>
+  <li><a href="https://ctan.org/pkg/impatient">TeX for the Impatient (2020)</a></li>
+  <li>
+<a href="https://latex.silmaril.ie/formattinginformation/">Formatting Information (2020)</a> - This is the HTML5-based online version of the book <em>Formatting Information - An introduction to typesetting with LATEX</em>. It has been continuously updated since the early 2000s.</li>
+</ul>
+
+<h2 id="blogs">Blogs</h2>
+
+<ul>
+  <li>
+<a href="https://texblog.net">TeXblog</a> - Blog about LaTeX and everything related.</li>
+  <li>
+<a href="https://texblog.org">texblog.org</a> - Blog on LaTeX and related topics (tutorials, packages, code snippets, etc.).</li>
+  <li>
+<a href="https://texhour.github.io/">TeX Hour</a> - A weekly video meeting.</li>
+</ul>
+
+<h2 id="social-media">Social media</h2>
+
+<ul>
+  <li><a href="https://www.linkedin.com/groups/1600297">LinkedIn: TeX/LaTeX User Group</a></li>
+  <li>
+<a href="https://twitter.com/TeXtip">Twitter: @TeXtip</a> - Tips related to (La)TeX by <a href="https://www.johndcook.com/">John D. Cook</a>.</li>
+  <li>
+<a href="https://tex.stackexchange.com">TeX.StackExchange</a> - StackExchange TeX section.</li>
+  <li>
+<a href="https://topanswers.xyz/tex">TopAnswers TeX</a> - Free and open-source Q&amp;A site for TeX and friends.</li>
+</ul>
+
+<hr>
+
+<!-- Icons -->
+
+<h2 id="meta-awesome-latex">Meta Awesome-LaTeX</h2>
+
+<p>If you want to contribute, please do read our <a href="CONTRIBUTING.md">CONTRIBUTING</a> guidelines.</p>
+
+<h2 id="legend">Legend</h2>
+
+<p>The icons indicating Mac, Linux and Windows compatibility show when a program is <em>only</em> available for those platforms. So absence of those icons means that the software is fully cross-platform.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">Logo</th>
+      <th style="text-align: left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center"><img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/apple.svg" alt="mac" loading="lazy" referrerpolicy="no-referrer"></td>
+      <td style="text-align: left"><a href="https://www.apple.com/macos">macOS</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/linux.svg" alt="linux" loading="lazy" referrerpolicy="no-referrer"></td>
+      <td style="text-align: left"><a href="https://www.gnu.org">GNU/Linux</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/windows.svg" alt="windows" loading="lazy" referrerpolicy="no-referrer"></td>
+      <td style="text-align: left"><a href="https://www.microsoft.com/windows">Microsoft Windows</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><img src="https://github.com/egeerardyn/awesome-LaTeX/raw/HEAD/fig/foss.svg" alt="foss" loading="lazy" referrerpolicy="no-referrer"></td>
+      <td style="text-align: left"><a href="https://opensource.org">Free Open-Source Software</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<p>All trademarks are property of their respective owners.</p>
+
+
+
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>
