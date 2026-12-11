@@ -39,6 +39,27 @@ export const absolutizeImages = (html: string, source: Source) =>
     return src ? `${before}${toAbsoluteUrl(src, source)}${after}` : args[0];
   });
 
+// <a href="href">
+const link = /(?<before><a\s(?:[^>]*?\s)?href=")(?<href>[^"]*)(?<after>")/gi;
+
+// Points relative links where GitHub sends them: files in the source repository, resolved
+// against the README's directory (data-path="docs/README.md"), "/" meaning the repository root.
+// Hrefs starting with `keep` are left as they are.
+export const absolutizeLinks = (html: string, { owner, name }: Source, keep?: string) => {
+  const root = `https://github.com/${owner}/${name}/blob/HEAD/`;
+  const dir = /\sdata-path="([^"]*)"/.exec(html)?.[1].replace(/[^/]*$/, "") ?? "";
+  return html.replace(link, (match, before, href, after) => {
+    if (!href || href.startsWith("#") || (keep && href.startsWith(keep))) return match;
+    // The placeholder base tells relative URLs apart from absolute ones; an unparsable href
+    // ("http:", "/http:") is left as it is.
+    if (URL.parse(href, "protocol://hostname")?.hostname != "hostname") return match;
+    const url = href.startsWith("/")
+      ? URL.parse(href.replace(/^\/+/, ""), root)
+      : URL.parse(href, root + dir);
+    return url ? `${before}${url.href}${after}` : match;
+  });
+};
+
 // GitHub prefixes every id and anchor name with user-content- and relies on its own script
 // to resolve #fragment links to them; without the prefix they work anywhere.
 export const unprefixIds = (html: string) =>
@@ -121,8 +142,16 @@ ${body}
 const clean = (html: string, source: Source) =>
   anchorsIntoHeadings(unsignAttachments(unprefixIds(absolutizeImages(html, source))));
 
+// absolutizeLinks runs after linkToLists, so a relative link resolving to a repository does not
+// become a link to a list that index.ts never builds; it keeps the ./lists/ links linkToLists adds.
 export const transformRootReadme = (html: string, source: Source, listsDirName: string) =>
-  page(source, lazyImages(linkToLists(clean(html, source), listsDirName)));
+  page(
+    source,
+    lazyImages(
+      absolutizeLinks(linkToLists(clean(html, source), listsDirName), source, `./${listsDirName}/`),
+    ),
+  );
 
+// absolutizeLinks runs after addGithubBadges, so links to the list's own files get no badges.
 export const transformListReadme = (html: string, source: Source) =>
-  page(source, lazyImages(addGithubBadges(clean(html, source))));
+  page(source, lazyImages(absolutizeLinks(addGithubBadges(clean(html, source)), source)));

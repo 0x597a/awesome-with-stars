@@ -1,6 +1,7 @@
 import { expect, test } from "vitest";
 import {
   absolutizeImages,
+  absolutizeLinks,
   addGithubBadges,
   anchorsIntoHeadings,
   extractRepositories,
@@ -42,6 +43,45 @@ test("absolutizeImages: leaves absolute URLs, src-less tags and text alone", () 
   ];
   for (const input of cases) {
     expect(absolutizeImages(input, source)).toBe(input);
+  }
+});
+
+const blob = "https://github.com/o/n/blob/HEAD";
+
+test("absolutizeLinks: points relative <a href> where GitHub sends them", () => {
+  const cases = [
+    ['<a href="contributing.md">x</a>', `<a href="${blob}/contributing.md">x</a>`],
+    [
+      '<a target="_blank" href="./img/a b.png"><img></a>',
+      `<a target="_blank" href="${blob}/img/a%20b.png"><img></a>`,
+    ],
+    ['<A HREF="/assets/a.gif">', `<A HREF="${blob}/assets/a.gif">`],
+    ['<a href="../../issues">', '<a href="https://github.com/o/n/issues">'],
+    ['<a href="docs/x.md#y">', `<a href="${blob}/docs/x.md#y">`],
+    [
+      '<div data-path="docs/README.md"><a href="x.md"><a href="/x.md">',
+      `<div data-path="docs/README.md"><a href="${blob}/docs/x.md"><a href="${blob}/x.md">`,
+    ],
+  ];
+  for (const [input, expected] of cases) {
+    expect(absolutizeLinks(input, source)).toBe(expected);
+  }
+});
+
+test("absolutizeLinks: leaves absolute URLs, fragments and empty hrefs alone", () => {
+  const cases = [
+    '<a href="https://x.com/a">',
+    '<a href="//x.com/a">',
+    '<a href="mailto:a@b.c">',
+    '<a href="#a">',
+    '<a href="">',
+    '<a href="http:">',
+    '<a href="/http:">',
+    '<a href="./lists/a-b.html">',
+    '<link href="a.css">',
+  ];
+  for (const input of cases) {
+    expect(absolutizeLinks(input, source, "./lists/")).toBe(input);
   }
 });
 
@@ -174,8 +214,14 @@ test("lazyImages: makes every image lazy and referrer-less", () => {
   );
 });
 
+test("transformRootReadme: a relative link resolving to a repository stays a GitHub link", () => {
+  expect(transformRootReadme('<a href="../../">self</a>', source, "lists")).toContain(
+    '<a href="https://github.com/o/n/">self</a>',
+  );
+});
+
 const readme =
-  '<h1 id="user-content-x"><img src="logo.png"></h1><a href="https://github.com/a/b">foo</a>';
+  '<h1 id="user-content-x"><img src="logo.png"></h1><a href="https://github.com/a/b">foo</a><a href="c.md">c</a>';
 const page = (title: string, body: string) =>
   `<!doctype html>
 <html lang="en">
@@ -216,7 +262,7 @@ test("transformListReadme: a full page titled owner/name with images absolutized
   expect(transformListReadme(readme, source)).toBe(
     page(
       "o/n",
-      `<h1 id="x"><img src="${raw}/logo.png"></h1><a href="https://github.com/a/b">foo ${badges("a/b")}</a>`,
+      `<h1 id="x"><img src="${raw}/logo.png"></h1><a href="https://github.com/a/b">foo ${badges("a/b")}</a><a href="${blob}/c.md">c</a>`,
     ),
   );
 });
@@ -225,7 +271,7 @@ test("transformRootReadme: a full page with images absolutized and lazy, ids unp
   expect(transformRootReadme(readme, source, "lists")).toBe(
     page(
       "o/n",
-      `<h1 id="x"><img src="${raw}/logo.png"></h1><a href="./lists/a-b.html">foo ${badges("a/b")}</a> <a href="https://github.com/a/b"><em>Origin</em></a>`,
+      `<h1 id="x"><img src="${raw}/logo.png"></h1><a href="./lists/a-b.html">foo ${badges("a/b")}</a> <a href="https://github.com/a/b"><em>Origin</em></a><a href="${blob}/c.md">c</a>`,
     ),
   );
 });
