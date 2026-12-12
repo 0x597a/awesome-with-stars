@@ -189,7 +189,7 @@
     "etag": "\"f3ed4089eb7b3e56734750d0c532cf087ad230b9\""
   },
   "PatrickJS/awesome-angular": {
-    "etag": "\"2de406fd24bdc57bc6599028234719871c5f7d3f\""
+    "etag": "\"d5b45214aacc1df357ba1f2144d670620909b108\""
   },
   "PerfectCarl/awesome-play1": {
     "etag": "\"eec3535bc9c8770bc849f6f2f0a5bc08c9bf4d65\""
@@ -198,7 +198,7 @@
     "etag": "\"1207175a7f4afc386b22da1eb736b64906c9c61b\""
   },
   "Piebald-AI/awesome-gemini-cli": {
-    "etag": "\"cce2382664614b3a72745af2714d82d2c42a07ba\""
+    "etag": "\"46919897ba012ccd50418de0973d8560bec69ddb\""
   },
   "RahulBirCodes/awesome-steam": {
     "etag": "\"83afb9a363ea62dab20d3d07db1857d1031c2784\""
@@ -258,7 +258,7 @@
     "etag": "\"fc8f77e124e189558736e439a2b2ee8f978564e6\""
   },
   "TheJambo/awesome-testing": {
-    "etag": "\"8e9f9d74be4ab19cac6d6e2846f4d060268782d1\""
+    "etag": "\"b7ebcbaa9a1711c9a4900cc280ca142d8db4f750\""
   },
   "TupleType/awesome-cicd-attacks": {
     "etag": "\"7ef25c2b7790b51078448d29ac59d4c39c787372\""
@@ -405,7 +405,7 @@
     "etag": "\"d22dceadbaaaa4c1950141e0f9eae9652b90a8f7\""
   },
   "avelino/awesome-go": {
-    "etag": "\"eb5d1fe8f0aa33ad180dfe9be7db71bef41588aa\""
+    "etag": "\"a1c9003039c74683f94c363f135f54dca91ee2e1\""
   },
   "aviaryan/awesome-no-login-web-apps": {
     "etag": "\"111f45d68de2210310335f3e23bff5a34a0694b2\""
@@ -423,7 +423,7 @@
     "etag": "\"d87acbac0ef23205541288ea2f2cf0b3edc9dc64\""
   },
   "awesomedata/awesome-public-datasets": {
-    "etag": "\"7a42e1a8c823c94f4de6a1723ff5533c32e6c096\""
+    "etag": "\"91e2809b467f25d32457e343c16c9fa9551e92cb\""
   },
   "awkward/awesome-netherlands-events": {
     "etag": "\"1726380e6e0cd88e63c1861de9805e044366e9bd\""
@@ -906,7 +906,7 @@
     "etag": "\"66658ea9ed52855a6d690e4496c59e8fea45266b\""
   },
   "hesreallyhim/awesome-claude-code": {
-    "etag": "\"40432613e1f106ff7e35beb5fc3deea3b1cfe704\""
+    "etag": "\"db937a5033b258c4c589be9d95710fbcbbf5aaba\""
   },
   "heynickc/awesome-ddd": {
     "etag": "\"a9de3ebd59de2bbde050fe6c2d86da716bdbedc0\""
@@ -1011,7 +1011,7 @@
     "etag": "\"57c7fb7a0d671437a1706fef9487daf2f040b0b0\""
   },
   "jaywcjlove/awesome-mac": {
-    "etag": "\"f5e8c856663891709fa33f46a3b6dd96e4af7ecc\""
+    "etag": "\"08cfc766a24081c0589829cb0306935ccc467298\""
   },
   "jbhuang0604/awesome-computer-vision": {
     "etag": "\"b221ddfdb2bc5d2f02d24ac11dc04967c83348bf\""
@@ -1554,7 +1554,7 @@
     "etag": "\"262a5a6bb30daf80ebb7dd666716eea1c87cf0b3\""
   },
   "rockerBOO/awesome-neovim": {
-    "etag": "\"72dd2eed9724e0fdc93b590f3f8a6bb84389b553\""
+    "etag": "\"c71e3e783de6564b779487b3e4783b2eb66e85ad\""
   },
   "rossant/awesome-math": {
     "etag": "\"8142c1c3045ebf7ba8e033603006b3f8d1c6b82c\""
@@ -1566,7 +1566,7 @@
     "etag": "\"16ca9bd12480ddcb6fde08836a45f0055ec54cec\""
   },
   "rust-unofficial/awesome-rust": {
-    "etag": "\"aba3e117feb18e4a3df3c1b90466ef50307c58a5\""
+    "etag": "\"769e4dcdd9f7c9fb8ae5ddfb36c21a701a02e33d\""
   },
   "sachin1092/awesome-material": {
     "etag": "\"a33339ba62ff96693ec1188c5674779e998e3860\""
@@ -1626,7 +1626,7 @@
     "etag": "\"47502589aae33ecb449a520f3a24bf27b9d8fc3c\""
   },
   "serhii-londar/open-source-mac-os-apps": {
-    "etag": "\"3d0e786c26d8ac9fcf01e686bbd014cad5d11f7d\""
+    "etag": "\"a3195e469f0525ab871322cd4c2c840114c40b41\""
   },
   "seriousran/awesome-qa": {
     "etag": "\"f9c4de59f3bb6b7ff82f2faeedab28a0b439403d\""
@@ -1863,7 +1863,7 @@
     "etag": "\"7573724e15d8456205c08a7daad286fe73194e4f\""
   },
   "unixorn/awesome-zsh-plugins": {
-    "etag": "\"f123c0e94292fcf0ce7b313e6592a8722ae75fbb\""
+    "etag": "\"b0f7282acfae5aab4fc20a64f08edf359074d868\""
   },
   "uraimo/Awesome-Swift-Playgrounds": {
     "etag": "\"03c9caa236b02e481f27e52c1f9b1c7d7a416e47\""
@@ -1911,13 +1911,13 @@
     "etag": "\"48fcff28cb5f483eebe0c7cf3e5c6af49a2d706c\""
   },
   "virtualroot/awesome-opentofu": {
-    "etag": "\"3cb5b50638e4a90017f18cf85111d007a2ffab46\""
+    "etag": "\"e3c67793eca5acb82d1a270f96b4378913d63d69\""
   },
   "vitalets/awesome-smart-tv": {
     "etag": "\"2aeb1e22b4575713a4a38b8ce3d8ef00106d7435\""
   },
   "vlang/awesome-v": {
-    "etag": "\"31d58aff0f60fa37bdaca46650185d88fc3447dc\""
+    "etag": "\"e6e1f8632e6e009bf6892951789b7169261e07a1\""
   },
   "vorpaljs/awesome-vorpal": {
     "etag": "\"45e015a9076b75943197fddde67df8e5d0756eb9\""
@@ -1929,7 +1929,7 @@
     "etag": "\"e9894456b285e655879e94bf2698892bfde4def6\""
   },
   "wardley-maps-community/awesome-wardley-maps": {
-    "etag": "\"6e034a8262f64c0bb560536ad561d58ba1523a88\""
+    "etag": "\"e16e048f5fe7421723b75cbc3c7ba61d750d2aeb\""
   },
   "wasabeef/awesome-android-ui": {
     "etag": "\"46ae9df9669bc2a8c97a9221109343dc4b9b029e\""
