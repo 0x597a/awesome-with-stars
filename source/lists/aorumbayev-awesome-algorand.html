@@ -105,7 +105,7 @@
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Post-Quantum Protocol &amp; Libraries</h3><a id="user-content-post-quantum-protocol--libraries" class="anchor" aria-label="Permalink: Post-Quantum Protocol &amp; Libraries" href="#post-quantum-protocol--libraries"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><a href="https://algorand.co/post-quantum-track-record-algorand" rel="nofollow">Algorand Post-Quantum Track Record</a> - Overview of Algorand's post-quantum security roadmap, State Proofs, and enterprise quantum-safe infrastructure.</li>
-<li><a href="https://github.com/algorand/falcon">falcon</a> - Official Go implementation of the NIST-selected Falcon post-quantum signature scheme used by Algorand.</li>
+<li><a href="https://github.com/algorand/falcon">falcon</a> - Official C implementation (with Go bindings) of the NIST-selected Falcon post-quantum signature scheme used by Algorand.</li>
 <li><a href="https://github.com/algorandfoundation/falcon-py">falcon-py</a> - Python bindings for Algorand Falcon-1024 post-quantum signatures.</li>
 <li><a href="https://github.com/algorandfoundation/falcon-ts-wasm">falcon-ts-wasm</a> - TypeScript and WebAssembly library for Falcon-1024 post-quantum signing in browsers and Node.js.</li>
 <li><a href="https://dev.algorand.co/concepts/accounts/post-quantum/" rel="nofollow">Post-Quantum Accounts Guide</a> - Official developer documentation for native Falcon-1024 post-quantum accounts on Algorand.</li>
@@ -125,7 +125,6 @@
 <ul dir="auto">
 <li><a href="https://github.com/runtimeverification/avm-semantics">avm-semantics</a> - Formal K-framework semantics of the Algorand Virtual Machine and TEAL for verification.</li>
 <li><a href="https://runtimeverification.com/smartcontract" rel="nofollow">Runtime Verification</a> - Formal verification and smart contract auditing for Algorand DeFi protocols.</li>
-<li><a href="https://www.vpsec.io/" rel="nofollow">Vantage Point Security</a> - Smart contract, wallet, and penetration testing audits for the Algorand ecosystem (<a href="https://github.com/vantagepointreports/releases">published reports</a>).</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">AI &amp; Agentic Infrastructure</h2><a id="user-content-ai--agentic-infrastructure" class="anchor" aria-label="Permalink: AI &amp; Agentic Infrastructure" href="#ai--agentic-infrastructure"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <blockquote>
@@ -137,9 +136,9 @@
 <li><a href="https://github.com/GoPlausible/algorand-mcp">algorand-mcp</a> - Algorand Model Context Protocol (MCP) server and client by GoPlausible.</li>
 <li><a href="https://github.com/GoPlausible/algorand-remote-mcp">algorand-remote-mcp</a> - Remote SSE Algorand MCP server deployed as a Cloudflare Worker.</li>
 <li><a href="https://github.com/aorumbayev/arcontextify">arcontextify</a> - Algorand ARC-56 app spec to MCP server converter.</li>
-<li><a href="https://onchainpulse.theaslangroupllc.com" rel="nofollow">OnchainPulse ASA Safety Scanner</a> - Automated ASA token-safety scanner returning CLEAR/CAUTION/AVOID verdicts per call via x402 in Algorand USDC.</li>
-<li><a href="https://www.npmjs.com/package/presign-guard-wallet" rel="nofollow">presign-guard-wallet</a> - AI agent wallet with spending limits and pre-sign risk checks for x402 USDC payments on Algorand.</li>
-<li><a href="https://github.com/gabrielkuettel/vibekit">VibeKit</a> - CLI and MCP server giving AI coding assistants the skills and tools to build on Algorand.</li>
+<li><a href="https://onchainpulse.theaslangroupllc.com" rel="nofollow">OnchainPulse ASA Safety Scanner</a> - Automated Algorand ASA pre-trade safety scanner (<code>/api/asatoken</code>) returning CLEAR/CAUTION/AVOID verdicts via x402 micropayments (USDC on Base).</li>
+<li><a href="https://www.npmjs.com/package/presign-guard-wallet" rel="nofollow">presign-guard-wallet</a> - Multi-chain AI agent wallet (Algorand, EVM, Solana) with spending limits and pre-sign risk checks for x402 payments.</li>
+<li><a href="https://github.com/initlabsai/vibekit">VibeKit</a> - CLI and MCP server giving AI coding assistants the skills and tools to build on Algorand.</li>
 <li><a href="https://github.com/algorandfoundation/WAD-26-x402-demo">WAD-26-x402-demo</a> - Reference x402-gated API demo with React client, Express merchant server, and custom Algorand facilitator.</li>
 <li><a href="https://x402-doctor.fizzl.eu/algorand" rel="nofollow">x402 on Algorand</a> - Daily-checked status index of x402 endpoints accepting USDC on Algorand with seller and per-call pricing.</li>
 <li><a href="https://github.com/algorandfoundation/x402-demo">x402-demo</a> - Official Algorand Foundation reference implementation of the x402 payment protocol on Algorand.</li>
@@ -151,14 +150,14 @@
 <li><a href="https://github.com/akita-protocol/akita-sc">akita-sc</a> - Modular Algorand TypeScript smart contract suite for ARC-58 abstracted accounts, wallet plugins, and DeFi/social primitives.</li>
 <li><a href="https://github.com/cusma/d-asa">d-asa</a> - Debt Algorand Standard Application reference implementations conforming to ACTUS financial standards.</li>
 <li><a href="https://tealish.tinyman.org/en/latest/" rel="nofollow">tealish</a> - Readable procedural language compiling to TEAL for fine-grained AVM control.</li>
-<li><a href="https://github.com/algorand-devrel/TEALScript">TEALScript</a> - TypeScript-based smart contract compiler for Algorand.</li>
+<li><a href="https://github.com/algorandfoundation/TEALScript">TEALScript</a> - TypeScript-based smart contract compiler for Algorand.</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Official &amp; Community SDKs</h3><a id="user-content-official--community-sdks" class="anchor" aria-label="Permalink: Official &amp; Community SDKs" href="#official--community-sdks"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
+<li><a href="https://github.com/manuelmauro/algonaut">algonaut</a> - Community Rust SDK for Algorand.</li>
 <li><a href="https://github.com/thencc/algonautjs">algonaut.js</a> - Frontend-friendly TypeScript wrapper around the Algorand SDK.</li>
 <li><a href="https://github.com/algorandfoundation/asa-metadata-registry-ts">asa-metadata-registry-ts</a> - Official TypeScript SDK for the ARC-89 ASA Metadata Registry.</li>
 <li><a href="https://github.com/algorand/conduit">conduit</a> - Algorand's modular Go data pipeline framework for streaming blocks and state.</li>
-<li><a href="https://pub.dev/packages/algorand_dart" rel="nofollow">dart-algorand-sdk</a> - Dart and Flutter SDK for Algorand.</li>
 <li><a href="https://github.com/blockshake-io/defly-connect">defly-connect</a> - JavaScript SDK for integrating Defly Wallet into web applications.</li>
 <li><a href="https://github.com/RileyGe/dotnet-algorand-sdk">dotnet-algorand-sdk</a> - Community Algorand .NET SDK.</li>
 <li><a href="https://github.com/algorand/go-algorand">go-algorand</a> - Official Go implementation of the Algorand node protocol.</li>
@@ -168,7 +167,6 @@
 <li><a href="https://github.com/algorand/js-algorand-sdk">js-algorand-sdk</a> - Official Algorand JavaScript and TypeScript SDK.</li>
 <li><a href="https://github.com/perawallet/connect">perawallet-connect</a> - JavaScript SDK for integrating Pera Wallet into web applications.</li>
 <li><a href="https://github.com/algorand/py-algorand-sdk">py-algorand-sdk</a> - Official Algorand Python SDK.</li>
-<li><a href="https://github.com/manuelmauro/algonaut">rust-algorand-sdk</a> - Community Rust SDK for Algorand.</li>
 <li><a href="https://github.com/tinymanorg/tinyman-py-sdk">tinyman-py-sdk</a> - Official Tinyman AMM Python SDK.</li>
 <li><a href="https://github.com/CareBoo/unity-algorand-sdk">unity-algorand-sdk</a> - Algorand SDK for Unity games.</li>
 </ul>
@@ -179,7 +177,6 @@
 <li><a href="https://github.com/algorand/sandbox">Algorand Sandbox</a> - Docker-based local Algorand development environment.</li>
 <li><a href="https://github.com/algorand/algorand-sdk-testing">algorand-sdk-testing</a> - Official cross-language testing framework for Algorand SDKs.</li>
 <li><a href="https://github.com/algorand/graviton">graviton</a> - Blackbox testing and property verification toolkit for TEAL programs.</li>
-<li><a href="https://irulan.dev/" rel="nofollow">irulan</a> - Open-source web app for deploying and testing Algorand smart contracts (<a href="https://github.com/thencc/irulan">source</a>).</li>
 <li><a href="https://github.com/algorand/messagepack-debugger">messagepack-debugger</a> - Tool for visually comparing MessagePack objects during Algorand debugging.</li>
 <li><a href="https://hub.docker.com/r/algorand/algod" rel="nofollow">Official Algod Container</a> - Official Algorand node Docker image.</li>
 <li><a href="https://hub.docker.com/r/algorand/conduit" rel="nofollow">Official Conduit Container</a> - Official Conduit data pipeline Docker image.</li>
@@ -194,7 +191,7 @@
 <li><a href="https://defly.app/" rel="nofollow">Defly Wallet</a> - Algorand mobile wallet with integrated DeFi swaps and portfolio tools.</li>
 <li><a href="https://github.com/kibis-is/web-extension">Kibisis</a> - Open-source Algorand browser extension wallet built with React and TypeScript.</li>
 <li><a href="https://github.com/algorandfoundation/liquid-auth">Liquid Auth</a> - Self-hosted passkey-to-keypair authentication and P2P signaling service (<a href="https://github.com/algorandfoundation/liquid-auth-js">JS client</a>).</li>
-<li><a href="https://github.com/perawallet">Pera Wallet</a> - Open-source, community-driven Algorand wallet for mobile and web with post-quantum account support.</li>
+<li><a href="https://perawallet.app/" rel="nofollow">Pera Wallet</a> - Open-source, community-driven Algorand wallet for mobile and web with post-quantum Falcon account support (<a href="https://github.com/perawallet">GitHub</a>).</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Wallet Development</h3><a id="user-content-wallet-development" class="anchor" aria-label="Permalink: Wallet Development" href="#wallet-development"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
@@ -213,7 +210,7 @@
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">SSI, DID &amp; Verifiable Credentials</h3><a id="user-content-ssi-did--verifiable-credentials" class="anchor" aria-label="Permalink: SSI, DID &amp; Verifiable Credentials" href="#ssi-did--verifiable-credentials"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><a href="https://github.com/algorandfoundation/did-algo">did-algo</a> - Official <code>did:algo</code> Decentralized Identifier method specification and tooling.</li>
-<li><a href="https://goplausible.com" rel="nofollow">GoPlausible</a> - Provides the <a href="https://github.com/GoPlausible">PLAUSIBLE protocol</a> for W3C DIDs and Verifiable Credentials on Algorand, plus <a href="https://thisdid.com" rel="nofollow">ThisDID</a> universal resolver.</li>
+<li><a href="https://goplausible.com" rel="nofollow">GoPlausible</a> - Algorand x402 facilitator and W3C DID / Verifiable Credentials tooling, plus the <a href="https://thisdid.com" rel="nofollow">ThisDID</a> universal resolver (<a href="https://github.com/GoPlausible">GitHub</a>).</li>
 <li><a href="https://github.com/algorandfoundation/Rocca">Rocca</a> - Algorand Foundation digital identity and verifiable credentials platform (<a href="https://github.com/algorandfoundation/rocca-wallet">mobile wallet</a>).</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Infrastructure &amp; Consensus</h2><a id="user-content-infrastructure--consensus" class="anchor" aria-label="Permalink: Infrastructure &amp; Consensus" href="#infrastructure--consensus"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
@@ -223,7 +220,7 @@
 <li><a href="https://github.com/algorandfoundation/nodekit">nodekit</a> - Official Terminal UI for installing, upgrading, and managing Algorand participation nodes.</li>
 <li><a href="https://nodely.io" rel="nofollow">Nodely</a> - Free Algorand Node/Indexer APIs, node operation guides, and daily snapshots.</li>
 <li><a href="https://github.com/algorandfoundation/reti">reti</a> - Contracts, node daemon, and UI for decentralized consensus staking pools on Algorand.</li>
-<li><a href="https://subquery.network" rel="nofollow">SubQuery</a> - Open, decentralized cross-chain data indexer supporting Algorand (<a href="https://academy.subquery.network/quickstart/quickstart_chains/algorand.html" rel="nofollow">quickstart</a>).</li>
+<li><a href="https://subquery.network" rel="nofollow">SubQuery</a> - Open, decentralized cross-chain data indexer supporting Algorand (<a href="https://subquery.network/doc/quickstart/quickstart_chains/algorand.html" rel="nofollow">quickstart</a>).</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Bridges, Oracles &amp; Telemetry</h3><a id="user-content-bridges-oracles--telemetry" class="anchor" aria-label="Permalink: Bridges, Oracles &amp; Telemetry" href="#bridges-oracles--telemetry"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
@@ -261,7 +258,7 @@
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Workshops &amp; Guides</h3><a id="user-content-workshops--guides" class="anchor" aria-label="Permalink: Workshops &amp; Guides" href="#workshops--guides"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><a href="https://github.com/algorand-devrel/algorand-python-workshop">Algorand Python Workshop</a> - Hands-on workshop for building smart contracts with Algorand Python and AlgoKit.</li>
-<li><a href="https://github.com/cusma/algorand-school">Algorand School</a> - Comprehensive slide deck covering Algorand protocol fundamentals.</li>
+<li><a href="https://github.com/cusma/algorand-school">Algorand School</a> - Community 2023-era slide deck covering Algorand protocol fundamentals.</li>
 <li><a href="https://github.com/algorand-devrel/algorand-typescript-workshop">Algorand TypeScript Workshop</a> - Hands-on workshop for building smart contracts with Algorand TypeScript and AlgoKit.</li>
 <li><a href="https://github.com/VKappaKV/Zero-To-Hero-blockchain-Algorand">Zero to Hero Blockchain Algorand</a> - Curated community learning path for Algorand developers.</li>
 </ul>
