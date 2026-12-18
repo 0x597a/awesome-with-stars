@@ -157,6 +157,7 @@
 <li><a href="http://www.alluxio.org/" rel="nofollow">Alluxio</a> - reliable file sharing at memory speed across cluster frameworks.</li>
 <li><a href="https://www.tahoe-lafs.org/trac/tahoe-lafs" rel="nofollow">Tahoe-LAFS</a> - decentralized cloud storage system.</li>
 <li><a href="https://github.com/baidu/bfs">Baidu File System</a> - distributed filesystem.</li>
+<li><a href="https://github.com/afreidah/s3-orchestrator">s3-orchestrator</a> - storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption.</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Distributed Index</h2><a id="user-content-distributed-index" class="anchor" aria-label="Permalink: Distributed Index" href="#distributed-index"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
@@ -260,6 +261,7 @@ and indexing backends (Elasticsearch, Solr, Lucene).</li>
 <li><a href="http://the-paper-trail.org/blog/columnar-storage/" rel="nofollow">Columnar Storage</a> - an explanation of what columnar storage is and when you might want it.</li>
 <li><a href="http://www.actian.com/" rel="nofollow">Actian Vector</a> - column-oriented analytic database.</li>
 <li><a href="https://clickhouse.com/" rel="nofollow">ClickHouse</a> - an open-source column-oriented database management system that allows generating analytical data reports in real time.</li>
+<li><a href="https://github.com/databendlabs/databend">Databend</a> - open-source cloud data warehouse written in Rust that stores data on object storage (S3, GCS, Azure Blob) and scales compute separately.</li>
 <li><a href="http://eventql.io/" rel="nofollow">EventQL</a> - a distributed, column-oriented database built for large-scale event collection and analytics.</li>
 <li><a href="https://www.monetdb.org/" rel="nofollow">MonetDB</a> - column store database.</li>
 <li><a href="http://parquet.apache.org/" rel="nofollow">Parquet</a> - columnar storage format for Hadoop.</li>
@@ -379,6 +381,7 @@ and indexing backends (Elasticsearch, Solr, Lucene).</li>
 <ul dir="auto">
 <li><a href="https://www.trychroma.com/" rel="nofollow">Chroma</a> - open-source embedding database for AI applications.</li>
 <li><a href="https://github.com/infiniflow/infinity">Infinity</a> - AI-native database for hybrid vector, sparse vector, tensor, full-text, and structured search.</li>
+<li><a href="https://github.com/infino-ai/infino">Infino</a> - open-source embedded library for BM25, vector and SQL search, with the index stored inside standard Parquet files on local disk or object storage.</li>
 <li><a href="https://www.lancedb.com/" rel="nofollow">LanceDB</a> - open-source embedded vector database built on the Lance columnar format.</li>
 <li><a href="https://github.com/milvus-io/milvus">Milvus</a> - open-source vector database for scalable similarity search.</li>
 <li><a href="https://qdrant.tech/" rel="nofollow">Qdrant</a> - vector database and similarity search engine with REST, gRPC, and client SDKs.</li>
@@ -400,6 +403,7 @@ and indexing backends (Elasticsearch, Solr, Lucene).</li>
 <li><a href="http://sqoop.apache.org/" rel="nofollow">Apache Sqoop</a> - tool to transfer data between Hadoop and a structured datastore.</li>
 <li><a href="https://github.com/bruin-data/bruin">Bruin</a> - end-to-end data pipeline tool combining ingestion, transformations, and data quality checks.</li>
 <li><a href="https://getcensus.com/" rel="nofollow">Census</a> - A reverse ETL product that let you sync data from your data warehouse to SaaS Applications. No engineering favors required—just SQL.</li>
+<li><a href="https://github.com/cocoindex-io/cocoindex">CocoIndex</a> - open-source incremental data transformation framework for AI: declare in Python how sources map to vector indexes, databases, and knowledge graphs, and a Rust engine keeps them in sync, reprocessing only what changed.</li>
 <li><a href="https://datanika.io" rel="nofollow">Datanika</a> - open-source ELT platform pairing dlt extract-and-load with dbt-core transformations, plus scheduling and run history in one self-hosted UI.</li>
 <li><a href="https://dataraven.io/" rel="nofollow">DataRaven</a> - managed cloud object storage transfers for data ingestion workflows.</li>
 <li><a href="https://streams.dbconvert.com/cdc-replication/" rel="nofollow">DBConvert Streams</a> - self-hosted CDC replication and database migration tool.</li>
@@ -437,11 +441,13 @@ and indexing backends (Elasticsearch, Solr, Lucene).</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Data Quality and Observability</h2><a id="user-content-data-quality-and-observability" class="anchor" aria-label="Permalink: Data Quality and Observability" href="#data-quality-and-observability"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
+<li><a href="https://justcat.it" rel="nofollow">CAT by justcat.it</a> - data quality toolkit for data teams: shared tests for databases, BI models and files, run from a desktop app, the command line or a pipeline, and written by people or coding agents.</li>
 <li><a href="https://cli.datacontract.com" rel="nofollow">Data Contract CLI</a> - open-source CLI for testing data in Spark, Databricks, Snowflake, BigQuery, Kafka and other sources against data contracts in the Open Data Contract Standard (ODCS).</li>
 <li><a href="https://docs.datakitchen.io/observability/get-started/" rel="nofollow">DataKitchen Open Source Data Observability</a> - open-source data observability for monitoring data journeys, data quality, and pipeline events.</li>
 <li><a href="https://github.com/DataKitchen/dataops-testgen">DataOps TestGen</a> - open-source data quality tool that profiles tables, generates tests from the profiling results, and monitors freshness, volume, and schema, with a web UI.</li>
 <li><a href="https://github.com/exmergo/dex">Dex</a> - open-source agent skills for analytics engineering that profile warehouse tables read-only, flag PII and grain problems, verify joins, and detect schema, volume, and grain drift in dbt projects.</li>
 <li><a href="https://greatexpectations.io/" rel="nofollow">Great Expectations</a> - open-source framework for validating, documenting, and testing data quality.</li>
+<li><a href="https://github.com/pacocartones/market-data-sanity-checker">market-data-sanity-checker</a> - open-source CLI, TypeScript library and GitHub Action with 39 built-in data quality rules for daily market data (prices, volumes, splits, dividends, fundamentals), a 0-100 score and cross-source comparison.</li>
 <li><a href="https://openlineage.io/" rel="nofollow">OpenLineage</a> - open standard and reference implementation for collecting lineage metadata from data pipelines.</li>
 <li><a href="https://docs.soda.io/soda-core/overview-main.html" rel="nofollow">Soda Core</a> - open-source Python library and CLI for data quality tests.</li>
 </ul>
@@ -685,6 +691,7 @@ and indexing backends (Elasticsearch, Solr, Lucene).</li>
 <li><a href="https://www.datapine.com/" rel="nofollow">datapine</a> - self-service business intelligence tool in the cloud.</li>
 <li><a href="https://dekart.xyz/" rel="nofollow">Dekart</a> - Large scale geospatial analytics for Google BigQuery based on Kepler.gl.</li>
 <li><a href="https://www.gooddata.com/" rel="nofollow">GoodData</a> - platform for data products and embedded analytics.</li>
+<li><a href="https://improvado.io/products/ai-agent" rel="nofollow">Improvado AI Agent</a> - Hosted marketing analytics for comparing campaign performance and building dashboards from connected advertising and analytics data.</li>
 <li><a href="https://www.jaspersoft.com/" rel="nofollow">Jaspersoft</a> - powerful business intelligence suite.</li>
 <li><a href="https://www.jedox.com/en/" rel="nofollow">Jedox Palo</a> - customisable Business Intelligence platform.</li>
 <li><a href="https://jethro.io/" rel="nofollow">Jethrodata</a> - Interactive Big Data Analytics.</li>
@@ -741,6 +748,7 @@ and indexing backends (Elasticsearch, Solr, Lucene).</li>
 <li><a href="https://grafana.com/" rel="nofollow">Grafana</a> - graphite dashboard frontend, editor and graph composer.</li>
 <li><a href="http://graphiteapp.org/" rel="nofollow">Graphite</a> - scalable Realtime Graphing.</li>
 <li><a href="https://www.highcharts.com/" rel="nofollow">Highcharts</a> - simple and flexible charting API.</li>
+<li><a href="https://github.com/YanivZalach/IceGraph">IceGraph</a> - read-only Apache Iceberg debugger that shows table metadata, snapshots, manifests, and data files as an interactive graph, using Spark Connect, DuckDB, or PyIceberg.</li>
 <li><a href="http://ipython.org/" rel="nofollow">IPython</a> - provides a rich architecture for interactive computing.</li>
 <li><a href="https://www.elastic.co/products/kibana" rel="nofollow">Kibana</a> - visualize logs and time-stamped data</li>
 <li><a href="http://lumify.io/" rel="nofollow">Lumify</a> - open source big data analysis and visualization platform</li>
