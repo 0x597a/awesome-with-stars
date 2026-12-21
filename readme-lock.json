@@ -189,7 +189,7 @@
     "etag": "\"f3ed4089eb7b3e56734750d0c532cf087ad230b9\""
   },
   "PatrickJS/awesome-angular": {
-    "etag": "\"622dc283d2a38fb79e45db238f69bef56eda675a\""
+    "etag": "\"dd35dc97d6f24e493cddd2b56aa23da5bce97e3a\""
   },
   "PerfectCarl/awesome-play1": {
     "etag": "\"eec3535bc9c8770bc849f6f2f0a5bc08c9bf4d65\""
@@ -258,7 +258,7 @@
     "etag": "\"fc8f77e124e189558736e439a2b2ee8f978564e6\""
   },
   "TheJambo/awesome-testing": {
-    "etag": "\"a19187976b551950151c20fb09f25a10645c1c11\""
+    "etag": "\"5d2c77c01b029d0d6789ce7784635a88a829eaa3\""
   },
   "TupleType/awesome-cicd-attacks": {
     "etag": "\"7ef25c2b7790b51078448d29ac59d4c39c787372\""
@@ -369,7 +369,7 @@
     "etag": "\"08638d4da4c89f2e830bdbfc90e6a6453c226aeb\""
   },
   "aorumbayev/awesome-algorand": {
-    "etag": "\"749475c661deacb7bb102392ce1b69f4879b20a8\""
+    "etag": "\"f0b53ef4408ecc689fb688489c621d75f35029ce\""
   },
   "aorumbayev/awesome-omarchy": {
     "etag": "\"653da0aaaf0263f05e40123a990a3c0d6019ff81\""
@@ -423,7 +423,7 @@
     "etag": "\"d87acbac0ef23205541288ea2f2cf0b3edc9dc64\""
   },
   "awesomedata/awesome-public-datasets": {
-    "etag": "\"7beffb29d9ac7a4645a6fc5fc3a244e1be9bacfc\""
+    "etag": "\"8057e26ba1f34c4d0e4589fc431addc0564fa053\""
   },
   "awkward/awesome-netherlands-events": {
     "etag": "\"1726380e6e0cd88e63c1861de9805e044366e9bd\""
@@ -594,7 +594,7 @@
     "etag": "\"c162891ac113215b45de9d6e4e9088d4f62e2f42\""
   },
   "dariubs/GoBooks": {
-    "etag": "\"355ccfd5d93ac123d15de6edb651c474592d6087\""
+    "etag": "\"e26a1786cd46c5612a5b1a7a59ebeb7573251b4f\""
   },
   "dastergon/awesome-sre": {
     "etag": "\"97b7f5ecf6645ff4a0bb575ba24109de0bb8b184\""
@@ -1062,7 +1062,7 @@
     "etag": "\"ace3e89d24f20cb5dee58c0fcddeccf7d5b47df6\""
   },
   "josephmisiti/awesome-machine-learning": {
-    "etag": "\"f12180a8561b6e5be8226b5142a456b94de16744\""
+    "etag": "\"4787195de37cb81e0176f0c1d3b694b3eb831ca0\""
   },
   "jthegedus/awesome-firebase": {
     "etag": "\"060c286177192123273c625a8efe588efe99e4f2\""
@@ -1101,7 +1101,7 @@
     "etag": "\"5052c729be0493ee3810ba970616533ab376ba5a\""
   },
   "kdeldycke/awesome-engineering-team-management": {
-    "etag": "\"a519ff68ad52be338bd1e001e2cb072357554af0\""
+    "etag": "\"77b102eff5c00a6122072488a3b1b5f84b70580a\""
   },
   "kdeldycke/awesome-falsehood": {
     "etag": "\"311d0d5d8ef4fc29292d057580fa715d03210703\""
@@ -1197,7 +1197,7 @@
     "etag": "\"9626075b7d7875be4c55d2ea2befc395c5821b70\""
   },
   "manuzhang/awesome-streaming": {
-    "etag": "\"87adc8968e0a7bfeb24fa85055dacefbd433c22f\""
+    "etag": "\"5fbbd871e1b1f5ae58de9a222bbe8ca1f9e454b8\""
   },
   "marcobiedermann/search-engine-optimization": {
     "etag": "\"2ee124bdf06026032cd4d6af2c9f0bb7e43ca34a\""
@@ -1416,13 +1416,13 @@
     "etag": "\"1424d872b316252422f578444530c267e09c89e9\""
   },
   "papers-we-love/papers-we-love": {
-    "etag": "\"9764cc9f03173b2cb62632c537abaa5c1426dd0b\""
+    "etag": "\"984ebb54c59636fb8685d562d4e8feb75c5e1727\""
   },
   "paragonie/awesome-appsec": {
     "etag": "\"d97880848e5a9ac28c9c0ad794009458573872a5\""
   },
   "paralax/awesome-honeypots": {
-    "etag": "\"9eadf608d69b997ef234e8cadb0dc8c6d11ee008\""
+    "etag": "\"3e632a48c1fd4294966234ad2ef7ea306ec91fd6\""
   },
   "parro-it/awesome-micro-npm-packages": {
     "etag": "\"9d879fcf743281bff62e1e14b994bd988c836258\""
@@ -1563,10 +1563,10 @@
     "etag": "\"e60bfd63eb9e95be48e1cd2881a65fb053aa5098\""
   },
   "rtckit/awesome-rtc": {
-    "etag": "\"ae132e66c5666d84116d2d184c5f26c3c999fe94\""
+    "etag": "\"578a1b108db473cd789c5fc55d9ed900cb080036\""
   },
   "rust-unofficial/awesome-rust": {
-    "etag": "\"7a30fb081fe8bb429c11198f37e796693c64b965\""
+    "etag": "\"4f9d22bfc1d3c21b85db3407fa6b909eb8fbc05b\""
   },
   "sachin1092/awesome-material": {
     "etag": "\"a33339ba62ff96693ec1188c5674779e998e3860\""
@@ -1908,7 +1908,7 @@
     "etag": "\"ae8096fc92282bac005d2775c5f5f6246f08fea1\""
   },
   "vinta/awesome-python": {
-    "etag": "\"849867d8cbe8382af8d4845d6c7e67fcfa85cceb\""
+    "etag": "\"86ba3c66dafaffe94c48bc518d353a4cbbacde0d\""
   },
   "virtualroot/awesome-opentofu": {
     "etag": "\"9e8d16f16d6e237c017cfb3afb2959718de579cf\""
