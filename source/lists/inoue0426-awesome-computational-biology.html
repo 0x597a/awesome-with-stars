@@ -62,46 +62,54 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 </li>
 <li><a href="#benchmarks--datasets">Benchmarks &amp; Datasets</a></li>
 <li><a href="#api">API</a></li>
-<li><a href="#preprocessing-tools">Preprocessing Tools</a></li>
+<li><a href="#toolkits--analysis-methods">Toolkits &amp; Analysis Methods</a>
+<ul dir="auto">
+<li><a href="#core-libraries--workflow-tools">Core Libraries &amp; Workflow Tools</a></li>
+<li><a href="#quantification--alignment">Quantification &amp; Alignment</a></li>
+<li><a href="#single-cell-analysis">Single-Cell Analysis</a></li>
+<li><a href="#spatial-omics-analysis">Spatial Omics Analysis</a></li>
+<li><a href="#perturbation-analysis--benchmarking">Perturbation Analysis &amp; Benchmarking</a></li>
+<li><a href="#multi-omics-analysis">Multi-Omics Analysis</a></li>
+<li><a href="#molecular-simulation">Molecular Simulation</a></li>
+</ul>
+</li>
 <li><a href="#machine-learning-tasks-and-models">Machine Learning Tasks and Models</a>
 <ul dir="auto">
+<li><a href="#perturbation--treatment-response">Perturbation &amp; Treatment Response</a>
+<ul dir="auto">
+<li><a href="#chemical-perturbation-prediction">Chemical Perturbation Prediction</a></li>
+<li><a href="#genetic-perturbation-prediction">Genetic Perturbation Prediction</a></li>
+<li><a href="#general--combinatorial-perturbation-prediction">General &amp; Combinatorial Perturbation Prediction</a></li>
+<li><a href="#perturbation-foundation-models">Perturbation Foundation Models</a></li>
+<li><a href="#drug-response-prediction">Drug Response Prediction</a></li>
+<li><a href="#drug-repurposing">Drug Repurposing</a></li>
+</ul>
+</li>
 <li><a href="#drug-discovery">Drug Discovery</a>
 <ul dir="auto">
-<li><a href="#drug-response-prediction">Drug Response Prediction</a></li>
-<li><a href="#drug-perturbation">Drug Perturbation</a></li>
-<li><a href="#drug-repurposing">Drug Repurposing</a></li>
-<li><a href="#drug-target-interaction">Drug Target Interaction</a></li>
-<li><a href="#compound-protein-interaction">Compound-Protein Interaction</a></li>
-<li><a href="#molecular-generation">Molecular Generation</a></li>
+<li><a href="#compound-protein-interaction--target-prediction">Compound-Protein Interaction &amp; Target Prediction</a></li>
+<li><a href="#molecular-generation--design">Molecular Generation &amp; Design</a></li>
+<li><a href="#docking--structure-based-design">Docking &amp; Structure-Based Design</a></li>
 </ul>
 </li>
-<li><a href="#protein-property-prediction">Protein Property Prediction</a></li>
-<li><a href="#llm-for-biology">LLM for Biology</a></li>
+<li><a href="#protein-models">Protein Models</a>
+<ul dir="auto">
+<li><a href="#protein-representation--property-prediction">Protein Representation &amp; Property Prediction</a></li>
+<li><a href="#protein-structure-prediction--design">Protein Structure Prediction &amp; Design</a></li>
+</ul>
+</li>
 <li><a href="#foundation-models">Foundation Models</a>
 <ul dir="auto">
-<li><a href="#single-cell-foundation-models">Single-cell Foundation Models</a>
-<ul dir="auto">
 <li><a href="#transcriptomics-foundation-models">Transcriptomics Foundation Models</a></li>
-<li><a href="#spatial-foundation-models">Spatial Foundation Models</a></li>
-<li><a href="#multi-omics-foundation-models">Multi-Omics Foundation Models</a></li>
-<li><a href="#domain-alignment">Domain Alignment</a></li>
+<li><a href="#spatial--histopathology-foundation-models">Spatial &amp; Histopathology Foundation Models</a></li>
+<li><a href="#multi-omics--proteomics-representation-models">Multi-Omics &amp; Proteomics Representation Models</a></li>
+<li><a href="#epigenomics--chromatin-foundation-models">Epigenomics &amp; Chromatin Foundation Models</a></li>
+<li><a href="#genomics-rna--cancer-genome-foundation-models">Genomics, RNA &amp; Cancer Genome Foundation Models</a></li>
+<li><a href="#compound-foundation-models">Compound Foundation Models</a></li>
+<li><a href="#biomedical-language--multimodal-models">Biomedical Language &amp; Multimodal Models</a></li>
 </ul>
 </li>
-<li><a href="#compound-foundation-models">Compound Foundation Models</a>
-<ul dir="auto">
-<li><a href="#compound-embedding">Compound Embedding</a></li>
-</ul>
-</li>
-<li><a href="#protein-foundation-models">Protein Foundation Models</a>
-<ul dir="auto">
-<li><a href="#pre-trained-embedding">Pre-trained Embedding</a></li>
-<li><a href="#protein-structure-prediction-and-design">Protein Structure Prediction and Design</a></li>
-</ul>
-</li>
-<li><a href="#multi-modal-foundation-models">Multi-Modal Foundation Models</a></li>
-<li><a href="#genomics-foundation-models">Genomics Foundation Models</a></li>
-</ul>
-</li>
+<li><a href="#agentic-ai-for-biology">Agentic AI for Biology</a></li>
 </ul>
 </li>
 </ul>
@@ -207,6 +215,7 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 <div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Drug (Cell Line) Response</h4><a id="user-content-drug-cell-line-response" class="anchor" aria-label="Permalink: Drug (Cell Line) Response" href="#drug-cell-line-response"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><a href="https://dtp.cancer.gov/discovery_development/nci-60/" rel="nofollow">NCI60</a> — Focuses on 60 cancer cell lines and many drugs.</li>
+<li><a href="https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6754" rel="nofollow">Hagai et al. 2018 Cross-Species Innate Immune Stimulation</a> — Single-cell RNA-seq of mononuclear phagocytes from mouse, rat, rabbit, and pig under LPS stimulation, with related fibroblast immune-stimulation data.</li>
 <li><a href="https://www.cancerrxgene.org/" rel="nofollow">Genomics of Drug Sensitivity in Cancer (GDSC)</a> — Drug sensitivity for ~1000 human cancer cell lines and hundreds of compounds.</li>
 <li><a href="https://sites.broadinstitute.org/ccle/" rel="nofollow">Cancer Cell Line Encyclopedia</a> — Database of ~1000 cancer cell lines.</li>
 <li><a href="https://discover.nci.nih.gov/cellminercdb/" rel="nofollow">CellMiner Cross Database (CellMinerCDB)</a> — Integrates multiple cancer cell line databases.</li>
@@ -272,6 +281,12 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 <p dir="auto"><a href="https://github.com/theislab/Chem-PerturBridge">Chem-PerturBridge</a> — Harmonized compendium and processing pipelines for small-molecule perturbation transcriptomics across heterogeneous assays and gene panels.</p>
 </li>
 <li>
+<p dir="auto"><a href="https://datadryad.org/dataset/doi:10.5061/dryad.4xgxd25g1" rel="nofollow">Dong et al. 2023 PBMC Cytokine Stimulation</a> — Single-cell RNA-seq of human PBMCs from multiple donors under acute and chronic single and combinatorial cytokine stimulations.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://huggingface.co/datasets/tahoebio/EmeraldBay" rel="nofollow">EmeraldBay</a> — Single-cell cancer drug perturbation dataset with more than 1.8 million profiles across 52 cell lines and 91 treatments, paired with five-day growth-rate measurements.</p>
+</li>
+<li>
 <p dir="auto"><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE191127" rel="nofollow">GSE191127 Breast Cancer Pre/Post Chemotherapy</a> — Bulk RNA-seq and genomics from matched pre- and post-neoadjuvant chemotherapy breast tumors with treatment outcomes.</p>
 </li>
 <li>
@@ -279,6 +294,9 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 </li>
 <li>
 <p dir="auto"><a href="https://github.com/jump-cellpainting/datasets">JUMP Cell Painting Datasets</a> — Consortium-scale cell imaging perturbation datasets (chemical and genetic) for phenotypic profiling and drug discovery research.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583" rel="nofollow">Kang et al. 2018 IFN-β PBMC Stimulation</a> — Multiplexed single-cell RNA-seq of PBMCs from eight donors with and without six-hour interferon-β stimulation.</p>
 </li>
 <li>
 <p dir="auto"><a href="https://lincsproject.org/LINCS/tools/workflows/find-the-best-place-to-obtain-the-lincs-l1000-data" rel="nofollow">LINCS L1000</a> — Gene expression profiles (978 landmark genes) for &gt;20,000 chemical and genetic perturbations across cell lines.</p>
@@ -299,10 +317,19 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 <p dir="auto"><a href="https://github.com/theislab/Chem-PerturBridge">Novartis Perturbation Dataset</a> — Large chemical perturbation transcriptomic screen used in Chem-PerturBridge; the Bison benchmark view contains 46,748 profiles and 3,770 molecules.</p>
 </li>
 <li>
-<p dir="auto"><a href="https://github.com/theislab/Chem-PerturBridge">OP3</a> — Chemical perturbation dataset used by Chem-PerturBridge and the Bison unseen-compound benchmark; the Bison benchmark view contains 1,813 profiles, 138 molecules, and 4 cellular contexts.</p>
+<p dir="auto"><a href="https://openproblems.bio/benchmarks/perturbation_prediction/" rel="nofollow">OP3</a> — Single-cell chemical perturbation benchmark profiling 146 compounds in PBMCs from three donors across T, B, NK, and myeloid cell populations.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/" rel="nofollow">Parse 10M PBMC Cytokine Screen</a> — Single-cell RNA-seq of 9,697,974 PBMCs from 12 human donors treated with 90 cytokines or PBS control for 24 hours.</p>
 </li>
 <li>
 <p dir="auto"><a href="https://muralportal.pdxatlas.org/" rel="nofollow">PDX-Atlas</a> — Portal integrating clinical, genomic, transcriptomic, and drug-response data from patient-derived xenograft models.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://broadinstitute.github.io/cellpainting-gallery/complete_datasets.html" rel="nofollow">PERISCOPE</a> — Genome-wide pooled CRISPR knockout Cell Painting atlas profiling more than 20,000 single-gene knockouts in over 30 million A549 and HeLa cells.</p>
+</li>
+<li>
+<p dir="auto"><a href="http://www.perturbase.cn/" rel="nofollow">PerturBase</a> — Database of 122 single-cell perturbation datasets from 46 studies, spanning about 5 million cells and genetic, chemical, and multimodal perturbations.</p>
 </li>
 <li>
 <p dir="auto"><a href="https://www.pharmgkb.org/" rel="nofollow">PharmGKB</a> — Curated pharmacogenomics dataset linking genetic variants to drug response phenotypes across thousands of drugs.</p>
@@ -311,7 +338,10 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 <p dir="auto"><a href="https://depmap.org/portal/prism/" rel="nofollow">PRISM</a> — Cancer drug sensitivity profiling of &gt;4,500 drugs across &gt;900 cancer cell lines using pooled-cell-line barcoding.</p>
 </li>
 <li>
-<p dir="auto"><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944" rel="nofollow">sci-Plex</a> — Single-cell chemical perturbation screen of ~650,000 transcriptomes across three cancer cell lines, 188 compounds, and four doses.</p>
+<p dir="auto"><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944" rel="nofollow">sci-Plex</a> — sciPlex3 large single-cell chemical perturbation screen of about 650,000 transcriptomes across A549, MCF7, and K562 cells exposed to 188 compounds at four doses.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4150379" rel="nofollow">sci-Plex 4 HDACi Phenocopy Rescue</a> — Combinatorial chemical perturbation screen testing whether HDAC inhibitor combinations phenocopy or rescue one another.</p>
 </li>
 <li>
 <p dir="auto"><a href="https://github.com/sanderlab/scPerturb">scPerturb</a> — Curated and continuously updated single-cell perturbation data resource spanning CRISPR and drug perturbation studies.</p>
@@ -320,10 +350,16 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 <p dir="auto"><a href="https://huggingface.co/datasets/tahoebio/Tahoe-100M" rel="nofollow">Tahoe-100M</a> — Giga-scale single-cell perturbation atlas with &gt;100 million profiles from 50 cancer cell lines exposed to ~1,100 small molecules.</p>
 </li>
 <li>
+<p dir="auto"><a href="https://tisch.comp-genomics.org/" rel="nofollow">TISCH2</a> — Tumor immune single-cell hub with 190 human and mouse tumor scRNA-seq datasets, about 6 million cells, and treatment-annotated clinical cohorts.</p>
+</li>
+<li>
 <p dir="auto"><a href="https://github.com/theislab/Chem-PerturBridge">VCPI-0001</a> — Bulk chemical perturbation dataset used in Chem-PerturBridge; the Bison benchmark view contains 27,517 profiles and 2,272 molecules in one cellular context.</p>
 </li>
 <li>
 <p dir="auto"><a href="https://github.com/theislab/Chem-PerturBridge">VCPI-0002</a> — Bulk chemical perturbation dataset used in Chem-PerturBridge; the Bison benchmark view contains 18,139 profiles and 1,488 molecules in one cellular context.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140802" rel="nofollow">Weinreb et al. 2020 LARRY Cytokine Perturbation</a> — Lineage-barcoded single-cell RNA-seq of mouse hematopoietic differentiation under cytokine perturbations across time.</p>
 </li>
 </ul>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Genetic Perturbation &amp; Perturb-seq</h3><a id="user-content-genetic-perturbation--perturb-seq" class="anchor" aria-label="Permalink: Genetic Perturbation &amp; Perturb-seq" href="#genetic-perturbation--perturb-seq"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
@@ -361,13 +397,51 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 <li>
 <p dir="auto"><a href="https://singlecell.broadinstitute.org/single_cell/study/SCP1064/multi-modal-pooled-perturb-cite-seq-screens-in-patient-models-define-novel-mechanisms-of-cancer-immune-evasion" rel="nofollow">Frangieh et al. 2021 Perturb-CITE-seq</a> — Multimodal CRISPR knockout screen with RNA and surface-protein readouts in patient-derived melanoma models under immune-related conditions.</p>
 </li>
+<li>
+<p dir="auto"><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153056" rel="nofollow">Papalexi et al. 2021 ECCITE-seq</a> — Multimodal pooled CRISPR screen in stimulated THP-1 cells measuring transcriptomes, surface proteins, guide identity, and cell hashing in the same cells.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152988" rel="nofollow">Tian et al. 2021 CRISPRi/a iPSC-Derived Neurons</a> — Genome-wide CRISPRi and CRISPRa screens in human iPSC-derived neurons, with focused CROP-seq transcriptomic profiling of hit genes.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264667" rel="nofollow">Nadig et al. 2025 HepG2/Jurkat Essential Perturb-seq</a> — CRISPRi Perturb-seq targeting 2,393 common essential genes in each of the HepG2 and Jurkat cell lines.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://doi.org/10.5281/zenodo.14518762" rel="nofollow">Jiang et al. 2025 Signaling Perturb-seq</a> — CRISPRi Perturb-seq of signaling regulators with more than 1,500 perturbations across six cell lines and five signaling contexts.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217460" rel="nofollow">Joung et al. 2023 Transcription Factor Atlas</a> — Pooled ORF overexpression atlas of more than 3,500 human transcription-factor isoforms in embryonic stem cells with single-cell transcriptomic readout.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://y-doctor.github.io/KOLF2.1J_Perturbation_Cell_Atlas/" rel="nofollow">KOLF2.1J Perturbation Cell Atlas</a> — Genome-scale CRISPRi Perturb-seq atlas in KOLF2.1J human iPSCs, mapping 11,692 perturbed genes across more than 2.5 million cells.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion" rel="nofollow">X-Atlas/Orion</a> — Genome-wide CRISPRi Perturb-seq atlas of about 8 million HCT116 and HEK293T cells targeting 18,903 human protein-coding genes.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Pisces" rel="nofollow">X-Atlas/Pisces</a> — CRISPRi Perturb-seq atlas reporting 25.6 million perturbed single-cell transcriptomes across 16 cellular contexts, with a public subset release.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://virtualcellmodels.cziscience.com/dataset/genome-scale-tcell-perturb-seq" rel="nofollow">Zhu et al. 2026 Primary Human CD4+ T Cell Perturb-seq</a> — Genome-scale CRISPRi Perturb-seq across about 22 million primary human CD4+ T cells from four donors at rest and after 8- and 48-hour stimulation.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://cole-trapnell-lab.github.io/zscape/" rel="nofollow">ZSCAPE</a> — Zebrafish embryo single-cell atlas spanning 19 developmental timepoints and 23 genetic perturbations, with reference, genetic-perturbation, and temperature-perturbation collections totaling about 3.2 million cells.</p>
+</li>
+<li>
+<p dir="auto"><a href="https://virtualcellchallenge.org/datasets" rel="nofollow">Virtual Cell Challenge Datasets</a> — Arc Institute perturbation benchmarks, including the 2025 H1 hESC dataset and the 2026 zero-shot challenge across six anonymized cellular contexts.</p>
+</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Single-Cell &amp; Spatial</h3><a id="user-content-single-cell--spatial" class="anchor" aria-label="Permalink: Single-Cell &amp; Spatial" href="#single-cell--spatial"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
+<li><a href="https://arcinstitute.org/tools/virtualcellatlas" rel="nofollow">Arc Virtual Cell Atlas</a> — Umbrella collection of observational and perturbational single-cell resources, including scBaseCount, Tahoe-100M, and Virtual Cell Challenge data, spanning more than 600 million cells.</li>
+<li><a href="https://chanzuckerberg.github.io/cellxgene-census/cellxgene_census_docsite_data_release_info.html" rel="nofollow">CZ CELLxGENE Census</a> — Versioned, programmatic single-cell corpus; the 2025-11-08 LTS release contains 1,845 datasets and about 125 million unique cells across five species.</li>
+<li><a href="https://github.com/mahmoodlab/hest">HEST-1k</a> — Paired spatial transcriptomics and H&amp;E whole-slide image collection spanning more than 1,200 samples, 26 organs, and human and mouse tissues, with a gene-expression-from-histology benchmark.</li>
 <li><a href="https://huggingface.co/datasets/ratschlab/HEST_Xenium_virtual_spatial_transcriptomics" rel="nofollow">HEST Xenium virtual spatial transcriptomics</a> — DeepSpot-M predicted transcriptome-wide ST for 59 HEST-1k 10x Xenium samples (~13.3M cells) (gated). Paper: <a href="https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1" rel="nofollow">DeepSpot-M</a>.</li>
 <li><a href="https://github.com/theislab/scib">scIB (Single-cell Integration Benchmarks)</a> — Comprehensive benchmarking framework for single-cell data integration methods.</li>
 <li><a href="https://tabula-muris.ds.czbiohub.org/" rel="nofollow">Tabula Muris</a> — Comprehensive single-cell atlas of 20 mouse organs and tissues, enabling cross-tissue and cross-species comparisons.</li>
 <li><a href="https://tabula-sapiens-portal.ds.czbiohub.org/" rel="nofollow">Tabula Sapiens</a> — Comprehensive human single-cell atlas of ~500K cells from 24 organs and tissues across multiple donors.</li>
+<li><a href="https://zebrahub.sf.czbiohub.org/transcriptomics" rel="nofollow">Zebrahub</a> — Multimodal zebrafish developmental atlas combining single-embryo scRNA-seq from 40 embryos and about 120,000 cells across ten stages with light-sheet lineage imaging.</li>
+<li><a href="https://zebrahub.sf.czbiohub.org/epigenomics" rel="nofollow">Zebrahub-Multiome</a> — Time-resolved zebrafish embryogenesis atlas with paired single-cell RNA and chromatin-accessibility profiles from 94,562 cells across six stages from 10 to 24 hours post-fertilization.</li>
 <li><a href="https://huggingface.co/datasets/ratschlab/TCGA_virtual_spatial_transcriptomics_atlas" rel="nofollow">TCGA virtual spatial transcriptomics atlas</a> — DeepSpot-M predicted transcriptome-wide ST for TCGA H&amp;E (FF + FFPE; 28,664 slides / 32 cancer types; gated). Paper: <a href="https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1" rel="nofollow">DeepSpot-M</a>.</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Molecular, Protein &amp; Drug Discovery</h3><a id="user-content-molecular-protein--drug-discovery" class="anchor" aria-label="Permalink: Molecular, Protein &amp; Drug Discovery" href="#molecular-protein--drug-discovery"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
@@ -422,120 +496,107 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 <li><a href="https://clinicaltrials.gov/api/gui" rel="nofollow">ClinicalTrials.gov API</a> — API for querying clinical trial metadata and results.</li>
 </ul>
 <hr>
-<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Preprocessing Tools</h2><a id="user-content-preprocessing-tools" class="anchor" aria-label="Permalink: Preprocessing Tools" href="#preprocessing-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Toolkits &amp; Analysis Methods</h2><a id="user-content-toolkits--analysis-methods" class="anchor" aria-label="Permalink: Toolkits &amp; Analysis Methods" href="#toolkits--analysis-methods"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Core Libraries &amp; Workflow Tools</h3><a id="user-content-core-libraries--workflow-tools" class="anchor" aria-label="Permalink: Core Libraries &amp; Workflow Tools" href="#core-libraries--workflow-tools"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
-<li>
-<p dir="auto"><a href="https://spatialdata.scverse.org/" rel="nofollow">SpatialData</a> — Interoperable data structures and tooling for spatial omics, microscopy images, coordinates, segmentation shapes, and annotations.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/cdk/cdk">Chemistry Development Kit</a> — Cheminformatics software &amp; machine learning tools.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://biopython.org/" rel="nofollow">Biopython</a> — Collection of Python tools for biological computation including sequence analysis, structure parsing, and database access.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/cafferychen777/flashdeconv">FlashDeconv</a> — High-performance spatial transcriptomics deconvolution (~1M spots in ~3 min).</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/rdkit/rdkit">RDKit</a> — Cheminformatics software &amp; machine learning toolkit.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/deepchem/deepchem">DeepChem</a> — Deep learning library for drug discovery, quantum chemistry, and materials science.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/cafferychen777/ChatSpatial">ChatSpatial</a> — MCP server for spatial transcriptomics analysis via natural language.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://scanpy.readthedocs.io/en/stable/" rel="nofollow">Scanpy</a> — Python library for scRNA-seq analysis.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://satijalab.org/seurat/" rel="nofollow">Seurat</a> — R library for scRNA-seq analysis.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://scvi-tools.org/" rel="nofollow">scvi-tools</a> — Probabilistic models for single-cell omics data analysis.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/Teichlab/celltypist">CellTypist</a> — Automated cell type annotation for scRNA-seq.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://squidpy.readthedocs.io/" rel="nofollow">Squidpy</a> — Python library for spatial single-cell analysis.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://www.gromacs.org/" rel="nofollow">GROMACS</a> — Molecular dynamics simulation package for biochemical molecules.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://www.mdanalysis.org/" rel="nofollow">MDAnalysis</a> — Python library for analyzing and altering molecular dynamics simulation trajectories.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://openmm.org/" rel="nofollow">OpenMM</a> — High-performance toolkit for molecular simulation and GPU-accelerated MD.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/theislab/scvelo">scVelo</a> — RNA velocity estimation for single-cell transcriptomics, inferring the direction and speed of cell differentiation.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/alexdobin/STAR">STAR</a> — Ultrafast universal RNA-seq aligner with support for spliced alignment and single-cell quantification via STARsolo.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://pachterlab.github.io/kallisto/" rel="nofollow">kallisto</a> — Near-optimal RNA-seq quantification using pseudoalignment for fast transcript abundance estimation.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/immunogenomics/harmony">Harmony</a> — Fast and scalable integration of single-cell data across datasets, conditions, technologies, and species.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://cole-trapnell-lab.github.io/monocle3/" rel="nofollow">Monocle3</a> — Single-cell trajectory analysis tool for learning developmental trajectories and ordering cells in pseudotime.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/sqjin/CellChat">CellChat</a> — Inference and analysis of cell-cell communication ligand-receptor networks from single-cell transcriptomics data.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/aertslab/SCENIC">SCENIC</a> — Single-cell regulatory network inference and clustering linking transcription factors to co-expressed gene modules.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/chris-mcginnis-ucsf/DoubletFinder">DoubletFinder</a> — Machine learning approach for detecting multiplet (doublet) artifacts in single-cell RNA-seq data.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/kharchenkolab/numbat">Numbat</a> — Haplotype-aware copy number variation inference from single-cell RNA-seq using hidden Markov models.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/akdess/CaSpER">CaSpER</a> — CNV identification and visualization by integrative analysis of single-cell or bulk RNA-seq data.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/CSOgroup/cellcharter">CellCharter</a> — Identification and characterization of spatial cell niches from spatial transcriptomics using VAEs and Gaussian mixture models.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/RucDongLab/STAGATE">STAGATE</a> — Adaptive graph attention auto-encoder for spatial domain identification in spatial transcriptomics.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/theislab/ncem">NCEM</a> — GNN-based model for learning intercellular communication from spatial graphs of cells.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/JiangBioLab/DeepTalk">DeepTalk</a> — Graph attention network for deciphering cell-cell communication from spatial transcriptomics.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/zcang/COMMOT">COMMOT</a> — Optimal transport-based framework for screening cell-cell communication in spatial transcriptomics.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/yutongo/TIGON">TIGON</a> — Neural optimal transport method for reconstructing growth and dynamic trajectories from single-cell transcriptomics.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/Durenlab/LINGER">LINGER</a> — Neural network for gene regulatory network inference from single-cell multiome (RNA+ATAC-seq) data with bulk data pretraining.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/jlakkis/sciPENN">sciPENN</a> — RNN-based method for simultaneous protein expression prediction, uncertainty estimation, and cell-type label transfer from CITE-seq and scRNA-seq data.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/txWang/MOGONET">MOGONET</a> — Multi-omics graph convolutional network framework for patient classification and biomarker identification.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/ElliotXie/autozyme">AutoZyme</a> — Autonomous agentic framework that speeds up bioinformatics software (e.g. Scanpy, Seurat) on CPUs while preserving the original results.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://seqbench.com/" rel="nofollow">SeqBench</a> — Web-based molecular biology sequence workbench for primer design, cloning simulation (Gibson, Golden Gate, restriction digest), CRISPR guide RNA design, and sequence analysis, with a public REST API, OpenAPI 3.1 spec, and MCP server.</p>
-</li>
+<li><a href="https://spatialdata.scverse.org/" rel="nofollow">SpatialData</a> — Interoperable data structures and tooling for spatial omics, microscopy images, coordinates, segmentation shapes, and annotations.</li>
+<li><a href="https://github.com/cdk/cdk">Chemistry Development Kit</a> — Cheminformatics software &amp; machine learning tools.</li>
+<li><a href="https://biopython.org/" rel="nofollow">Biopython</a> — Collection of Python tools for biological computation including sequence analysis, structure parsing, and database access.</li>
+<li><a href="https://github.com/rdkit/rdkit">RDKit</a> — Cheminformatics software &amp; machine learning toolkit.</li>
+<li><a href="https://github.com/deepchem/deepchem">DeepChem</a> — Deep learning library for drug discovery, quantum chemistry, and materials science.</li>
+<li><a href="https://scanpy.readthedocs.io/en/stable/" rel="nofollow">Scanpy</a> — Python library for scRNA-seq analysis.</li>
+<li><a href="https://satijalab.org/seurat/" rel="nofollow">Seurat</a> — R library for scRNA-seq analysis.</li>
+<li><a href="https://scvi-tools.org/" rel="nofollow">scvi-tools</a> — Probabilistic models for single-cell omics data analysis.</li>
+<li><a href="https://squidpy.readthedocs.io/" rel="nofollow">Squidpy</a> — Python library for spatial single-cell analysis.</li>
+<li><a href="https://github.com/ElliotXie/autozyme">AutoZyme</a> — Autonomous agentic framework that speeds up bioinformatics software (e.g. Scanpy, Seurat) on CPUs while preserving the original results.</li>
+<li><a href="https://seqbench.com/" rel="nofollow">SeqBench</a> — Web-based molecular biology sequence workbench for primer design, cloning simulation (Gibson, Golden Gate, restriction digest), CRISPR guide RNA design, and sequence analysis, with a public REST API, OpenAPI 3.1 spec, and MCP server.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Quantification &amp; Alignment</h3><a id="user-content-quantification--alignment" class="anchor" aria-label="Permalink: Quantification &amp; Alignment" href="#quantification--alignment"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/alexdobin/STAR">STAR</a> — Ultrafast universal RNA-seq aligner with support for spliced alignment and single-cell quantification via STARsolo.</li>
+<li><a href="https://pachterlab.github.io/kallisto/" rel="nofollow">kallisto</a> — Near-optimal RNA-seq quantification using pseudoalignment for fast transcript abundance estimation.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Single-Cell Analysis</h3><a id="user-content-single-cell-analysis" class="anchor" aria-label="Permalink: Single-Cell Analysis" href="#single-cell-analysis"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/Teichlab/celltypist">CellTypist</a> — Automated cell type annotation for scRNA-seq.</li>
+<li><a href="https://github.com/theislab/scvelo">scVelo</a> — RNA velocity estimation for single-cell transcriptomics, inferring the direction and speed of cell differentiation.</li>
+<li><a href="https://github.com/immunogenomics/harmony">Harmony</a> — Fast and scalable integration of single-cell data across datasets, conditions, technologies, and species.</li>
+<li><a href="https://cole-trapnell-lab.github.io/monocle3/" rel="nofollow">Monocle3</a> — Single-cell trajectory analysis tool for learning developmental trajectories and ordering cells in pseudotime.</li>
+<li><a href="https://github.com/sqjin/CellChat">CellChat</a> — Inference and analysis of cell-cell communication ligand-receptor networks from single-cell transcriptomics data.</li>
+<li><a href="https://github.com/aertslab/SCENIC">SCENIC</a> — Single-cell regulatory network inference and clustering linking transcription factors to co-expressed gene modules.</li>
+<li><a href="https://github.com/chris-mcginnis-ucsf/DoubletFinder">DoubletFinder</a> — Machine learning approach for detecting multiplet (doublet) artifacts in single-cell RNA-seq data.</li>
+<li><a href="https://github.com/kharchenkolab/numbat">Numbat</a> — Haplotype-aware copy number variation inference from single-cell RNA-seq using hidden Markov models.</li>
+<li><a href="https://github.com/akdess/CaSpER">CaSpER</a> — CNV identification and visualization by integrative analysis of single-cell or bulk RNA-seq data.</li>
+<li><a href="https://github.com/yutongo/TIGON">TIGON</a> — Neural optimal transport method for reconstructing growth and dynamic trajectories from single-cell transcriptomics.</li>
+<li><a href="https://github.com/Durenlab/LINGER">LINGER</a> — Neural network for gene regulatory network inference from single-cell multiome (RNA+ATAC-seq) data with bulk data pretraining.</li>
+<li><a href="https://github.com/jlakkis/sciPENN">sciPENN</a> — RNN-based method for simultaneous protein expression prediction, uncertainty estimation, and cell-type label transfer from CITE-seq and scRNA-seq data.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Spatial Omics Analysis</h3><a id="user-content-spatial-omics-analysis" class="anchor" aria-label="Permalink: Spatial Omics Analysis" href="#spatial-omics-analysis"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/cafferychen777/flashdeconv">FlashDeconv</a> — High-performance spatial transcriptomics deconvolution (~1M spots in ~3 min).</li>
+<li><a href="https://github.com/cafferychen777/ChatSpatial">ChatSpatial</a> — MCP server for spatial transcriptomics analysis via natural language.</li>
+<li><a href="https://github.com/CSOgroup/cellcharter">CellCharter</a> — Identification and characterization of spatial cell niches from spatial transcriptomics using VAEs and Gaussian mixture models.</li>
+<li><a href="https://github.com/RucDongLab/STAGATE">STAGATE</a> — Adaptive graph attention auto-encoder for spatial domain identification in spatial transcriptomics.</li>
+<li><a href="https://github.com/theislab/ncem">NCEM</a> — GNN-based model for learning intercellular communication from spatial graphs of cells.</li>
+<li><a href="https://github.com/JiangBioLab/DeepTalk">DeepTalk</a> — Graph attention network for deciphering cell-cell communication from spatial transcriptomics.</li>
+<li><a href="https://github.com/zcang/COMMOT">COMMOT</a> — Optimal transport-based framework for screening cell-cell communication in spatial transcriptomics.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Perturbation Analysis &amp; Benchmarking</h3><a id="user-content-perturbation-analysis--benchmarking" class="anchor" aria-label="Permalink: Perturbation Analysis &amp; Benchmarking" href="#perturbation-analysis--benchmarking"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/scverse/pertpy">pertpy</a> — Python toolkit for single-cell perturbation data integration, annotation, and analysis of perturbation effects.</li>
+<li><a href="https://github.com/hdsu-bioquant/scArchon">scArchon</a> — Reproducible benchmarking toolkit for training and evaluating single-cell perturbation prediction models across biological contexts.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Multi-Omics Analysis</h3><a id="user-content-multi-omics-analysis" class="anchor" aria-label="Permalink: Multi-Omics Analysis" href="#multi-omics-analysis"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/txWang/MOGONET">MOGONET</a> — Multi-omics graph convolutional network framework for patient classification and biomarker identification.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Molecular Simulation</h3><a id="user-content-molecular-simulation" class="anchor" aria-label="Permalink: Molecular Simulation" href="#molecular-simulation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://www.gromacs.org/" rel="nofollow">GROMACS</a> — Molecular dynamics simulation package for biochemical molecules.</li>
+<li><a href="https://www.mdanalysis.org/" rel="nofollow">MDAnalysis</a> — Python library for analyzing and altering molecular dynamics simulation trajectories.</li>
+<li><a href="https://openmm.org/" rel="nofollow">OpenMM</a> — High-performance toolkit for molecular simulation and GPU-accelerated MD.</li>
 </ul>
 <hr>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Machine Learning Tasks and Models</h2><a id="user-content-machine-learning-tasks-and-models" class="anchor" aria-label="Permalink: Machine Learning Tasks and Models" href="#machine-learning-tasks-and-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Drug Discovery</h3><a id="user-content-drug-discovery" class="anchor" aria-label="Permalink: Drug Discovery" href="#drug-discovery"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Perturbation &amp; Treatment Response</h3><a id="user-content-perturbation--treatment-response" class="anchor" aria-label="Permalink: Perturbation &amp; Treatment Response" href="#perturbation--treatment-response"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Chemical Perturbation Prediction</h4><a id="user-content-chemical-perturbation-prediction" class="anchor" aria-label="Permalink: Chemical Perturbation Prediction" href="#chemical-perturbation-prediction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/AI4SCR/conditional-monge-gap">CMonge</a> — Conditional optimal transport model for generalizable single-cell perturbation response prediction across drugs and doses.</li>
+<li><a href="https://github.com/theislab/chemCPA">chemCPA</a> — Compositional perturbation autoencoder for predicting single-cell transcriptional responses to unseen drug perturbations and dose combinations.</li>
+<li><a href="https://github.com/hliulab/cycleCDR">cycleCDR</a> — Interpretable cycle-consistency framework for modeling cellular responses to drug perturbations.</li>
+<li><a href="https://github.com/Perturbation-Response-Prediction/PRnet">PRNet</a> — Deep generative model for predicting transcriptional responses to novel chemical perturbations for drug discovery.</li>
+<li><a href="https://arxiv.org/abs/2609.32467" rel="nofollow">Bison</a> — Cross-dataset model for globally unseen-compound response prediction using a shared gene representation, discrete diffusion models, and matched drug-contrast supervision.</li>
+<li><a href="https://github.com/reem12345/Cell-Type-Specific-Graphs">PrePR-CT</a> — Graph-based model using cell-type-specific co-expression networks as inductive priors for small-data chemical perturbation response prediction.</li>
+<li><a href="https://github.com/GSanShui/XPert">XPert</a> — Knowledge-informed dual-branch Transformer for drug-induced transcriptional perturbation prediction across dose, time, and cellular context.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Genetic Perturbation Prediction</h4><a id="user-content-genetic-perturbation-prediction" class="anchor" aria-label="Permalink: Genetic Perturbation Prediction" href="#genetic-perturbation-prediction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/snap-stanford/GEARS">GEARS</a> — Graph-based model for predicting transcriptional responses to single and combinatorial genetic perturbations using biological priors.</li>
+<li><a href="https://github.com/czi-ai/scGenePT">scGenePT</a> — scGPT-based model incorporating gene-level language embeddings for genetic perturbation response prediction.</li>
+<li><a href="https://github.com/gefeiwang/scLAMBDA">scLAMBDA</a> — Generative framework for single-cell transcriptional response prediction under single- and multi-gene perturbations.</li>
+<li><a href="https://arxiv.org/abs/2611.02311" rel="nofollow">CytoWave</a> — Perturbation-centric two-stage pretraining for single-cell genetic perturbation response prediction on a 24.7M-cell cross-species corpus (NeurIPS 2026).</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">General &amp; Combinatorial Perturbation Prediction</h4><a id="user-content-general--combinatorial-perturbation-prediction" class="anchor" aria-label="Permalink: General &amp; Combinatorial Perturbation Prediction" href="#general--combinatorial-perturbation-prediction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/theislab/scgen">scGen</a> — Variational autoencoder that transfers learned perturbation shifts across cellular contexts.</li>
+<li><a href="https://github.com/theislab/cpa">CPA</a> — Compositional perturbation autoencoder for predicting cellular responses across perturbation combinations, doses, and biological contexts.</li>
+<li><a href="https://github.com/ZhangLabGT/scDisInFact">scDisInFact</a> — Disentangled single-cell model for multi-batch integration and condition-specific expression prediction.</li>
+<li><a href="https://arxiv.org/abs/2612.38195" rel="nofollow">CREST</a> — Contrastive learning framework that aligns context-conditioned perturbation queries and transcriptional responses for prediction and retrieval.</li>
+<li><a href="https://github.com/bunnech/cellot">CellOT</a> — Neural optimal transport framework for predicting single-cell responses to drug and genetic perturbations.</li>
+<li><a href="https://github.com/nitzanlab/biolord">biolord</a> — Deep generative model that disentangles known and unknown attributes for conditional generation of single-cell states.</li>
+<li><a href="https://github.com/welch-lab/PerturbNet">PerturbNet</a> — Conditional generative model for predicting distributions of single-cell states under unseen chemical and genetic perturbations.</li>
+<li><a href="https://github.com/theislab/CellFlow">CellFlow</a> — Conditional flow-matching framework for modeling and predicting cellular phenotypes under chemical, genetic, and other perturbations.</li>
+<li><a href="https://github.com/theislab/prophet">Prophet</a> — Transformer model for predicting cellular phenotypes under unseen chemical or genetic perturbations across heterogeneous assays and contexts.</li>
+<li><a href="https://github.com/valence-labs/TxPert">TxPert</a> — Knowledge-graph-informed latent-transfer model for transcriptomic perturbation prediction across unseen single perturbations, combinations, and cross-context settings.</li>
+<li><a href="https://arxiv.org/abs/2612.04139" rel="nofollow">Zo-1</a> — Retrieval-and-rescaling perturbation response model with no pretraining corpus (0.52M parameters), reporting state-of-the-art unseen-perturbation and cross-context transfer.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Perturbation Foundation Models</h4><a id="user-content-perturbation-foundation-models" class="anchor" aria-label="Permalink: Perturbation Foundation Models" href="#perturbation-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/ArcInstitute/state">State</a> — Transition model for predicting cellular perturbation responses across diverse contexts and sets of cells.</li>
+<li><a href="https://github.com/perturblib/perturblib">LPM</a> — Large perturbation model that jointly learns heterogeneous perturbation experiments by disentangling perturbation, readout, and context representations.</li>
+<li><a href="https://doi.org/10.64898/2026.12.02.770332" rel="nofollow">CellGemma</a> — Autoregressive language model for transcriptional response prediction across small-molecule, genetic, cytokine, and clinical perturbations, trained on 564M+ single-cell profiles.</li>
+<li><a href="https://arxiv.org/abs/2605.00930" rel="nofollow">CellxPert</a> — Multi-omics single-cell foundation model with inference-time MCMC steering for in-silico perturbation prediction.</li>
+</ul>
 <div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Drug Response Prediction</h4><a id="user-content-drug-response-prediction" class="anchor" aria-label="Permalink: Drug Response Prediction" href="#drug-response-prediction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><a href="https://github.com/inoue0426/drGAT">drGAT</a> — Attention-based model for drug response prediction with gene explainability.</li>
@@ -553,34 +614,13 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 <li><a href="https://doi.org/10.1158/0008-5472.CAN-25-5220" rel="nofollow">EXPRESSO</a> — Supervised treatment-response framework using pretreatment tumor transcriptomics, drug targets, and context-specific biomarkers across multiple cancer types and therapies.</li>
 <li><a href="https://arxiv.org/abs/2608.21349" rel="nofollow">PerturbRx</a> — Treatment-conditioned representation learning framework that transfers drug-induced latent transitions learned from single-cell perturbation data to patient-level cancer treatment-response prediction.</li>
 </ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Drug Perturbation</h4><a id="user-content-drug-perturbation" class="anchor" aria-label="Permalink: Drug Perturbation" href="#drug-perturbation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/bunnech/cellot">CellOT</a> — Neural optimal transport framework for predicting single-cell responses to drug and genetic perturbations.</li>
-<li><a href="https://github.com/AI4SCR/conditional-monge-gap">CMonge</a> — Conditional optimal transport model for generalizable single-cell perturbation response prediction across drugs and doses.</li>
-<li><a href="https://github.com/theislab/chemCPA">chemCPA</a> — Compositional perturbation autoencoder for predicting single-cell transcriptional responses to unseen drug perturbations and dose combinations.</li>
-<li><a href="https://github.com/hliulab/cycleCDR">cycleCDR</a> — Interpretable cycle-consistency framework for modeling cellular responses to drug perturbations.</li>
-<li><a href="https://github.com/Perturbation-Response-Prediction/PRnet">PRNet</a> — Deep generative model for predicting transcriptional responses to novel chemical perturbations for drug discovery.</li>
-<li><a href="https://arxiv.org/abs/2609.32467" rel="nofollow">Bison</a> — Cross-dataset model for globally unseen-compound response prediction using a shared gene representation, discrete diffusion models, and matched drug-contrast supervision.</li>
-<li><a href="https://github.com/nitzanlab/biolord">biolord</a> — Deep generative model that disentangles known and unknown attributes for conditional generation of single-cell states.</li>
-<li><a href="https://github.com/welch-lab/PerturbNet">PerturbNet</a> — Conditional generative model for predicting distributions of single-cell states under unseen chemical and genetic perturbations.</li>
-<li><a href="https://github.com/theislab/CellFlow">CellFlow</a> — Conditional flow-matching framework for modeling and predicting cellular phenotypes under chemical, genetic, and other perturbations.</li>
-<li><a href="https://github.com/theislab/prophet">Prophet</a> — Transformer model for predicting cellular phenotypes under unseen chemical or genetic perturbations across heterogeneous assays and contexts.</li>
-<li><a href="https://github.com/reem12345/Cell-Type-Specific-Graphs">PrePR-CT</a> — Graph-based model using cell-type-specific co-expression networks as inductive priors for small-data chemical perturbation response prediction.</li>
-<li><a href="https://github.com/GSanShui/XPert">XPert</a> — Knowledge-informed dual-branch Transformer for drug-induced transcriptional perturbation prediction across dose, time, and cellular context.</li>
-<li><a href="https://github.com/ArcInstitute/state">State</a> — Transition model for predicting cellular perturbation responses across diverse contexts and sets of cells.</li>
-<li><a href="https://github.com/valence-labs/TxPert">TxPert</a> — Knowledge-graph-informed latent-transfer model for transcriptomic perturbation prediction across unseen single perturbations, combinations, and cross-context settings.</li>
-<li><a href="https://github.com/perturblib/perturblib">LPM</a> — Large perturbation model that jointly learns heterogeneous perturbation experiments by disentangling perturbation, readout, and context representations.</li>
-<li><a href="https://doi.org/10.64898/2026.12.02.770332" rel="nofollow">CellGemma</a> — Autoregressive language model for transcriptional response prediction across small-molecule, genetic, cytokine, and clinical perturbations, trained on 564M+ single-cell profiles.</li>
-<li><a href="https://arxiv.org/abs/2612.04139" rel="nofollow">Zo-1</a> — Retrieval-and-rescaling perturbation response model with no pretraining corpus (0.52M parameters), reporting state-of-the-art unseen-perturbation and cross-context transfer.</li>
-<li><a href="https://arxiv.org/abs/2605.00930" rel="nofollow">CellxPert</a> — Multi-omics single-cell foundation model with inference-time MCMC steering for in-silico perturbation prediction.</li>
-<li><a href="https://arxiv.org/abs/2611.02311" rel="nofollow">CytoWave</a> — Perturbation-centric two-stage pretraining for single-cell genetic perturbation response prediction on a 24.7M-cell cross-species corpus (NeurIPS 2026).</li>
-</ul>
 <div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Drug Repurposing</h4><a id="user-content-drug-repurposing" class="anchor" aria-label="Permalink: Drug Repurposing" href="#drug-repurposing"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><a href="https://github.com/kexinhuang12345/DeepPurpose">DeepPurpose</a> — Deep learning library for drug repurposing.</li>
 <li><a href="https://github.com/myzhengSIMM/TranSiGen">TranSiGen</a> — Dual-VAE architecture for ligand-based virtual screening, drug response prediction, and drug repurposing using chemical-induced transcriptional profiles.</li>
 </ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Drug Target Interaction</h4><a id="user-content-drug-target-interaction" class="anchor" aria-label="Permalink: Drug Target Interaction" href="#drug-target-interaction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Drug Discovery</h3><a id="user-content-drug-discovery" class="anchor" aria-label="Permalink: Drug Discovery" href="#drug-discovery"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Compound-Protein Interaction &amp; Target Prediction</h4><a id="user-content-compound-protein-interaction--target-prediction" class="anchor" aria-label="Permalink: Compound-Protein Interaction &amp; Target Prediction" href="#compound-protein-interaction--target-prediction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><a href="https://github.com/FangpingWan/NeoDTI">NeoDTI</a> — Library for drug-target interaction prediction.</li>
 <li><a href="https://github.com/luoyunan/DTINet">DTINet</a> — Network-based framework integrating heterogeneous biological data for DTI prediction.</li>
@@ -588,39 +628,179 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 <li><a href="https://github.com/thinng/GraphDTA">GraphDTA</a> — Graph neural network–based DTI prediction using molecular graphs.</li>
 <li><a href="https://github.com/kexinhuang12345/MolTrans">MolTrans</a> — Transformer-based DTI model leveraging molecular substructures.</li>
 <li><a href="https://github.com/peizhenbai/DrugBAN">DrugBAN</a> — Bilinear attention network for interpretable DTI prediction.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Compound-Protein Interaction</h4><a id="user-content-compound-protein-interaction" class="anchor" aria-label="Permalink: Compound-Protein Interaction" href="#compound-protein-interaction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
 <li><a href="https://github.com/mhlee0903/multi_channels_PINN">MCPINN</a> — Drug discovery via compound-protein interaction and machine learning.</li>
 <li><a href="https://github.com/lifanchen-simm/transformerCPI">TransformerCPI</a> — CPI prediction using Transformer.</li>
 </ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Molecular Generation</h4><a id="user-content-molecular-generation" class="anchor" aria-label="Permalink: Molecular Generation" href="#molecular-generation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Molecular Generation &amp; Design</h4><a id="user-content-molecular-generation--design" class="anchor" aria-label="Permalink: Molecular Generation &amp; Design" href="#molecular-generation--design"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><a href="https://github.com/MolecularAI/Reinvent">REINVENT</a> — Reinforcement learning for de novo drug design.</li>
 <li><a href="https://github.com/devalab/molgpt">MolGPT</a> — Transformer-based model for molecular generation.</li>
 <li><a href="https://github.com/pschwllr/MolecularTransformer">Molecular Transformer</a> — Sequence-to-sequence model for retrosynthesis prediction.</li>
-<li><a href="https://github.com/LigandPro/Matcha">Matcha</a> — Multi-stage Riemannian flow matching model for physically valid molecular docking with scoring, pose filtering, and benchmarks.</li>
-<li><a href="https://github.com/guanjq/targetdiff">TargetDiff</a> — 3D equivariant diffusion model for structure-based drug design.</li>
-<li><a href="https://github.com/gcorso/DiffDock">DiffDock</a> — Diffusion generative model for molecular docking, predicting the binding pose of small molecules to protein targets.</li>
 <li><a href="https://github.com/wengong-jin/icml18-jtnn">JTVAE</a> — Junction tree variational autoencoder for molecular graph generation that guarantees chemical validity via a hierarchical tree decomposition.</li>
-<li><a href="https://github.com/arneschneuing/DiffSBDD">DiffSBDD</a> — Equivariant diffusion model for structure-based drug design that generates molecules and binding conformations for protein targets.</li>
 <li><a href="https://github.com/isayev/ReLeaSE">ReLeaSE</a> — Deep reinforcement learning framework for de novo drug design combining a generative and predictive model.</li>
 <li><a href="https://github.com/PaccMann/paccmann_generator">PaccMannRL</a> — Reinforcement learning-based generative model for de novo hit-like anticancer molecule design from transcriptomic data.</li>
 </ul>
-<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Protein Property Prediction</h3><a id="user-content-protein-property-prediction" class="anchor" aria-label="Permalink: Protein Property Prediction" href="#protein-property-prediction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Docking &amp; Structure-Based Design</h4><a id="user-content-docking--structure-based-design" class="anchor" aria-label="Permalink: Docking &amp; Structure-Based Design" href="#docking--structure-based-design"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
+<li><a href="https://github.com/LigandPro/Matcha">Matcha</a> — Multi-stage Riemannian flow matching model for physically valid molecular docking with scoring, pose filtering, and benchmarks.</li>
+<li><a href="https://github.com/guanjq/targetdiff">TargetDiff</a> — 3D equivariant diffusion model for structure-based drug design.</li>
+<li><a href="https://github.com/gcorso/DiffDock">DiffDock</a> — Diffusion generative model for molecular docking, predicting the binding pose of small molecules to protein targets.</li>
+<li><a href="https://github.com/arneschneuing/DiffSBDD">DiffSBDD</a> — Equivariant diffusion model for structure-based drug design that generates molecules and binding conformations for protein targets.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Protein Models</h3><a id="user-content-protein-models" class="anchor" aria-label="Permalink: Protein Models" href="#protein-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Protein Representation &amp; Property Prediction</h4><a id="user-content-protein-representation--property-prediction" class="anchor" aria-label="Permalink: Protein Representation &amp; Property Prediction" href="#protein-representation--property-prediction"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/facebookresearch/esm">Evolutionary Scale Modeling (ESM)</a> — Protein embeddings.</li>
+<li><a href="https://github.com/agemagician/ProtTrans">ProtTrans</a> — Suite of protein language models (ProtBERT, ProtT5, ProtXLNet) trained on billions of protein sequences from UniRef and BFD.</li>
+<li><a href="https://github.com/salesforce/progen">ProGen2</a> — Protein language model trained on diverse protein families for sequence generation and fitness prediction.</li>
+<li><a href="https://github.com/agemagician/Ankh">Ankh</a> — Efficient protein language model optimized for downstream prediction tasks including secondary structure, localization, and function annotation.</li>
+<li><a href="https://github.com/Biohub/esm">ESM Cambrian (ESM C)</a> — Protein representation foundation-model family designed as an efficient next-generation successor to ESM2, spanning 300M to multi-billion-parameter models.</li>
+<li><a href="https://github.com/westlake-reup/SaProt">SaProt</a> — Structure-aware protein language model using structure-aware tokens that encode both sequence and backbone geometry for improved function prediction.</li>
 <li><a href="https://github.com/FairuzShadmaniShishir/NbBayesLM">NbBayesLM</a> — Bayesian neural network integrating protein language model embeddings and physicochemical features to predict nanobody thermostability with uncertainty estimates. <a href="https://www.frontiersin.org/journals/bioinformatics/articles/10.3389/fbinf.2026.1832968/full" rel="nofollow">Paper</a></li>
 </ul>
-<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">LLM for Biology</h3><a id="user-content-llm-for-biology" class="anchor" aria-label="Permalink: LLM for Biology" href="#llm-for-biology"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Protein Structure Prediction &amp; Design</h4><a id="user-content-protein-structure-prediction--design" class="anchor" aria-label="Permalink: Protein Structure Prediction &amp; Design" href="#protein-structure-prediction--design"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/google-deepmind/alphafold3">AlphaFold3</a> — Predicts structures of proteins, nucleic acids, small molecules, and their complexes.</li>
+<li><a href="https://github.com/jwohlwend/boltz">Boltz-1</a> — Open-source all-atom biomolecular structure prediction model for proteins, nucleic acids, small molecules, and their complexes achieving AlphaFold3-level accuracy.</li>
+<li><a href="https://github.com/jwohlwend/boltz">Boltz-2</a> — Biomolecular foundation model jointly predicting complex structures and binding affinities for protein–ligand interaction modeling and virtual screening.</li>
+<li><a href="https://github.com/bytedance/Protenix">Protenix</a> — Trainable biomolecular structure-prediction framework for proteins, nucleic acids, ligands, and complexes with open training and inference pipelines.</li>
+<li><a href="https://github.com/chaidiscovery/chai-lab">Chai-1</a> — Unified molecular structure prediction model covering proteins, nucleic acids, small molecules, and complexes.</li>
+<li><a href="https://github.com/evolutionaryscale/esm">ESM3</a> — Multimodal protein language model that jointly reasons over sequence, structure, and function for generative protein design and engineering.</li>
+<li><a href="https://github.com/facebookresearch/esm">ESMFold</a> — Fast protein structure prediction using language model embeddings.</li>
+<li><a href="https://github.com/RosettaCommons/RFdiffusion">RFdiffusion</a> — Generative model for protein backbone design using diffusion.</li>
+<li><a href="https://github.com/dauparas/ProteinMPNN">ProteinMPNN</a> — Deep learning model for protein sequence design given backbone structure.</li>
+<li><a href="https://github.com/HeliXonProtein/OmegaFold">OmegaFold</a> — High-resolution de novo protein structure prediction from sequence.</li>
+<li><a href="https://github.com/RosettaCommons/RoseTTAFold">RoseTTAFold</a> — Three-track neural network for protein structure prediction.</li>
+<li><a href="https://github.com/aqlaboratory/openfold">OpenFold</a> — Trainable, memory-efficient open-source reproduction of AlphaFold2 enabling custom protein structure prediction workflows.</li>
+<li><a href="https://github.com/microsoft/evodiff">EvoDiff</a> — Discrete diffusion framework for protein sequence generation trained on evolutionary-scale data, supporting unconditional generation, disordered region design, and functional motif scaffolding. [ <a href="https://www.biorxiv.org/content/10.1101/2023.09.11.556673v1" rel="nofollow">paper-2023</a> ]</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Foundation Models</h3><a id="user-content-foundation-models" class="anchor" aria-label="Permalink: Foundation Models" href="#foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Transcriptomics Foundation Models</h4><a id="user-content-transcriptomics-foundation-models" class="anchor" aria-label="Permalink: Transcriptomics Foundation Models" href="#transcriptomics-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/vandijklab/cell2sentence">Cell2Sentence / C2S-Scale</a> — Single-cell language-model family representing gene-expression profiles as cell sentences for cellular interpretation, generation, and question answering.</li>
+<li><a href="https://github.com/biomap-research/scFoundation">scFoundation</a> — Large-scale foundation model for single-cell gene expression, enabling multiple downstream tasks.</li>
+<li><a href="https://github.com/bowang-lab/scGPT">scGPT</a> — Transformer-based foundation model pretrained on millions of single-cell profiles.</li>
+<li><a href="https://huggingface.co/ctheodoris/Geneformer" rel="nofollow">Geneformer</a> — Context-aware, attention-based deep learning model pretrained on a large corpus of single-cell transcriptomes.</li>
+<li><a href="https://github.com/KangBoming/BulkFormer">BulkFormer</a> — Foundation model for bulk RNA-seq data; learns general transcriptomic representations.</li>
+<li><a href="https://github.com/TencentAILabHealthcare/scBERT">scBERT</a> — BERT-based foundation model pretrained on large-scale scRNA-seq data for cell type annotation.</li>
+<li><a href="https://github.com/OmicsML/CellPLM">CellPLM</a> — Cell pre-trained language model with inter-cell transformer architecture for diverse single-cell analysis tasks.</li>
+<li><a href="https://github.com/snap-stanford/UCE">UCE</a> — Universal Cell Embeddings: zero-shot single-cell embedding model trained on 36M cells across species, tissues, and assays without fine-tuning.</li>
+<li><a href="https://github.com/snap-stanford/SATURN">SATURN</a> — Transformer-based model integrating gene expression and protein sequences via a protein language model to learn unified multi-species cell embeddings.</li>
+<li><a href="https://github.com/BoevaLab/CancerFoundation">CancerFoundation</a> — Single-cell RNA-seq foundation model trained exclusively on a curated dataset of malignant cells to learn cancer-specific embeddings.</li>
+<li><a href="https://github.com/biomed-AI/CellFM">CellFM</a> — 800M-parameter single-cell foundation model pretrained on transcriptomics from 100 million human cells for annotation, integration, gene-function, and perturbation tasks.</li>
+<li><a href="https://github.com/cantinilab/scPRINT-2">scPRINT-2</a> — Next-generation single-cell foundation model pretrained on 350M+ cells across 22K+ datasets and 16 species for embeddings, denoising, annotation, gene-network inference, and cross-species transfer.</li>
+<li><a href="https://github.com/ArcInstitute/stack">Stack</a> — Single-cell foundation model pretrained on ~150M cells from scBaseCount with tabular attention, enabling in-context learning and zero-shot perturbation generation without fine-tuning.</li>
+<li><a href="https://github.com/yiqunchen/GenePT">GenePT</a> — Foundation LLM for single-cell data.</li>
+<li><a href="https://github.com/cantinilab/scPRINT">scPRINT</a> — Pretrained on 50M cells for scRNA-seq denoising &amp; zero imputation.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Spatial &amp; Histopathology Foundation Models</h4><a id="user-content-spatial--histopathology-foundation-models" class="anchor" aria-label="Permalink: Spatial &amp; Histopathology Foundation Models" href="#spatial--histopathology-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/prov-gigapath/prov-gigapath">GigaPath</a> — Slide-level digital pathology foundation model pretrained on 1.3 billion pathology image tokens from whole-slide images.</li>
+<li><a href="https://github.com/mahmoodlab/UNI">UNI</a> — General-purpose self-supervised pathology foundation model trained on 100K+ whole-slide images for diverse computational pathology tasks.</li>
+<li><a href="https://github.com/mahmoodlab/CONCH">CONCH</a> — Vision-language foundation model for computational pathology trained with contrastive captioning on pathology image–text pairs.</li>
+<li><a href="https://huggingface.co/owkin/phikon" rel="nofollow">Phikon</a> — ViT-based pathology foundation model pretrained with iBOT self-supervision on TCGA whole-slide images.</li>
+<li><a href="https://github.com/theislab/nicheformer">Nicheformer</a> — Foundation model for single-cell and spatial omics using a transformer architecture with positional embeddings to encode spatial cell information.</li>
+<li><a href="https://github.com/bowang-lab/scGPT-spatial">scGPT-spatial</a> — Extension of scGPT for spatial transcriptomics with continual pretraining and a mixture-of-experts decoder for spatial gene expression analysis.</li>
+<li><a href="https://github.com/ratschlab/DeepSpot">DeepSpot</a> — Deep learning model predicting spatial transcriptomics from H&amp;E images at spot and single-cell resolution.</li>
+<li><a href="https://github.com/ratschlab/DeepSpot2Cell">DeepSpot2Cell</a> — Predicts virtual single-cell spatial transcriptomics from H&amp;E using spot-level supervision (NeurIPS 2025 Imageomics).</li>
+<li><a href="https://github.com/ratschlab/DeepSpotM">DeepSpot-M</a> — Multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology.</li>
+<li><a href="https://github.com/ratschlab/aestetik">AESTETIK</a> — Autoencoder for spatial transcriptomics representation learning using topology and histology image knowledge.</li>
+<li><a href="https://github.com/mahmoodlab/TITAN">TITAN</a> — Multimodal whole-slide pathology foundation model that combines image and language supervision for slide-level representation and zero-shot analysis.</li>
+<li><a href="https://huggingface.co/paige-ai/Virchow2" rel="nofollow">Virchow2</a> — 632M-parameter pathology vision transformer pretrained on 3.1M whole-slide images with mixed-magnification self-supervision.</li>
+<li><a href="https://huggingface.co/bioptimus/H-optimus-0" rel="nofollow">H-Optimus-0</a> — 1.1B-parameter histopathology foundation model trained with self-supervised learning on a large multi-center slide corpus.</li>
+<li><a href="https://huggingface.co/bioptimus/H-optimus-1" rel="nofollow">H-Optimus-1</a> — 1.1B-parameter pathology foundation model trained on billions of histology images from more than one million slides and 800K+ patients.</li>
+<li><a href="https://huggingface.co/MahmoodLab/UNI2-h" rel="nofollow">UNI2-h</a> — Billion-parameter histopathology vision foundation model for tile-level feature extraction and downstream computational pathology tasks.</li>
+<li><a href="https://huggingface.co/owkin/phikon-v2" rel="nofollow">Phikon-v2</a> — Updated pathology foundation model for general-purpose histology feature extraction and transfer learning.</li>
+<li><a href="https://github.com/genbio-ai/genbio-pathfm">GenBio-PathFM</a> — 1.1B-parameter histopathology foundation model trained on public data using morphology-aware curation and dual-stage JEPA+DINO learning.</li>
+<li><a href="https://github.com/hms-dbmi/CHIEF">CHIEF</a> — Clinical Histopathology Imaging Evaluation Foundation model integrating histology images and clinical context for pan-cancer analysis.</li>
+<li><a href="https://github.com/mahmoodlab/PORPOISE">PORPOISE</a> — Pan-cancer integrative histology-genomic analysis framework using multimodal deep learning for patient stratification.</li>
+<li><a href="https://github.com/mahmoodlab/PathomicFusion">PathomicFusion</a> — Integrated framework fusing histopathology and genomic features via CNN, GNN, and attention gating for cancer diagnosis and prognosis.</li>
+<li><a href="https://huggingface.co/paige-ai/Virchow" rel="nofollow">Virchow</a> — Million-slide digital pathology foundation model using a vision transformer and self-supervised distillation for tile-level pathology image representation.</li>
+<li><a href="https://github.com/mahmoodlab/TOAD">TOAD</a> — Tumor Origin Assessment via Deep-learning; weakly-supervised multi-task model predicting cancer primary origin from H&amp;E whole-slide images.</li>
+<li><a href="https://github.com/PathologyFoundation/plip">PLIP</a> — Vision-language foundation model for pathology trained with contrastive learning on pathology image–text pairs for image classification and text-to-image retrieval.</li>
+<li><a href="https://github.com/lilab-stanford/MUSK">MUSK</a> — Vision-language foundation model for precision oncology analyzing multimodal paired text and pathology image data for biomarker prediction and retrieval.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Multi-Omics &amp; Proteomics Representation Models</h4><a id="user-content-multi-omics--proteomics-representation-models" class="anchor" aria-label="Permalink: Multi-Omics &amp; Proteomics Representation Models" href="#multi-omics--proteomics-representation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/SuperBianC/scMulan">scMulan</a> — Single-cell multi-omic language model pretrained on ~10M cells spanning transcriptomics, epigenomics, and proteomics for cross-omics transfer tasks.</li>
+<li><a href="https://github.com/scverse/scvi-tools">totalVI</a> — Probabilistic framework for joint analysis of paired scRNA-seq and protein (CITE-seq) data enabling multi-modal cell state representation across single-cell datasets.</li>
+<li><a href="https://github.com/scverse/scvi-tools">MultiVI</a> — Multi-modal variational autoencoder for integrating paired and unpaired single-cell RNA-seq and ATAC-seq measurements into a unified latent space.</li>
+<li><a href="https://github.com/cistrome/MIRA">MIRA</a> — Probabilistic multimodal topic model jointly modeling single-cell transcriptomics and chromatin accessibility for regulatory network inference.</li>
+<li><a href="https://github.com/gao-lab/GLUE">GLUE</a> — Graph-Linked Unified Embedding framework for unpaired single-cell multi-omics data integration across RNA, ATAC, methylation, and protein modalities.</li>
+<li><a href="https://github.com/wukevin/babel">BABEL</a> — Cross-modality translation model enabling prediction between scRNA-seq and scATAC-seq profiles without requiring paired single-cell measurements.</li>
+<li><a href="https://github.com/theislab/multigrate">Multigrate</a> — Asymmetric multi-omics variational autoencoder for integrating single-cell data across RNA, ATAC, and protein modalities with missing-modality support.</li>
+<li><a href="https://github.com/bioFAM/MOFA2">MOFA+</a> — Multi-Omics Factor Analysis framework identifying shared axes of variation across bulk and single-cell datasets including RNA, ATAC, proteomics, methylation, and copy number.</li>
+<li><a href="https://github.com/xCompass-AI/GeneCompass">GeneCompass</a> — Large-scale foundation model integrating DNA regulatory sequences and single-cell transcriptomics from 120M+ cells across multiple species for gene regulation prediction.</li>
+<li><a href="https://github.com/LiuLab-Bioelectronics-Harvard/UnitedNet">UnitedNet</a> — Interpretable multi-task deep neural network for single-cell multi-omics integration spanning transcriptomics, chromatin accessibility, and proteomics.</li>
+<li><a href="https://github.com/zhanglabtools/SpatialGlue">SpatialGlue</a> — Graph attention network for spatial multi-omics integration jointly embedding spatial transcriptomics with chromatin accessibility or proteomics.</li>
+<li><a href="https://github.com/labomics/midas">MIDAS</a> — Mosaic integration and differential accessibility model for single-cell multi-omics that handles arbitrary missing-modality combinations across transcriptomics, chromatin accessibility, and proteomics.</li>
+<li><a href="https://github.com/melobio/Concerto-reproducibility">Concerto</a> — Contrastive self-supervised learning framework for single-cell multimodal data integration, batch correction, and reference-query mapping.</li>
+<li><a href="https://github.com/BioX-NKU/scButterfly">scButterfly</a> — Dual-aligned variational autoencoder for single-cell cross-modality translation between paired and unpaired multiomics data.</li>
+<li><a href="https://github.com/Oafish1/JAMIE">JAMIE</a> — Joint variational autoencoder for multimodal single-cell data imputation and embedding.</li>
+<li><a href="https://github.com/quon-titative-biology/scPair">scPair</a> — Bidirectional feedforward network for single-cell multimodal analysis with cross-modality prediction leveraging single-cell atlases.</li>
+<li><a href="https://github.com/theislab/scarches">scArches</a> — Transfer learning framework for mapping new single-cell datasets onto pre-trained reference atlases across batches, conditions, and modalities.</li>
+<li><a href="https://github.com/JackieHanlaopo/TOSICA">TOSICA</a> — Transformer-based framework for one-stop interpretable cell-type annotation supporting cross-dataset and cross-species transfer.</li>
+<li><a href="https://doi.org/10.1101/2025.04.07.647689" rel="nofollow">SCARF</a> — Single-cell RNA+ATAC foundation model pretrained on &gt;2.7M cells for multimodal representation, matching, cross-omics translation, and few-shot annotation.</li>
+<li><a href="https://doi.org/10.64898/2026.02.17.704943" rel="nofollow">CLM-X</a> — Multi-way Transformer foundation model jointly handling RNA-only, ATAC-only, and paired RNA–ATAC single-cell inputs for integration, translation, annotation, and perturbation prediction.</li>
+<li><a href="https://doi.org/10.1038/s41467-026-72882-y" rel="nofollow">CAPTAIN</a> — Multimodal foundation model pretrained on co-assayed single-cell RNA and protein for joint representation learning and cross-modal downstream tasks.</li>
+<li><a href="https://github.com/CompOmics/OmicsFM">OmicsFM</a> — Modality-agnostic molecular-expression foundation model with matched proteomics, bulk-transcriptomics, and single-cell-transcriptomics checkpoints.</li>
+<li><a href="https://github.com/bunnelab/virtues">VirTues</a> — Spatial-proteomics foundation model learning marker-aware representations across proteins, cells, niches, and tissues from multiplexed imaging.</li>
+<li><a href="https://github.com/Noble-Lab/casanovo-tl">Casanovo Foundation</a> — Tandem mass-spectrometry proteomics foundation model that reuses a pretrained Casanovo spectrum encoder for spectrum quality, chimericity, and post-translational-modification prediction.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Epigenomics &amp; Chromatin Foundation Models</h4><a id="user-content-epigenomics--chromatin-foundation-models" class="anchor" aria-label="Permalink: Epigenomics &amp; Chromatin Foundation Models" href="#epigenomics--chromatin-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/xy-chen16/EpiAgent">EpiAgent</a> — scATAC-seq foundation model pretrained on ~5M cells and &gt;35B tokens for representation learning, annotation, imputation, perturbation prediction, and in-silico cCRE knockout.</li>
+<li><a href="https://github.com/ChaoqiLiang/scDNAm-GPM">scDNAm-GPT</a> — Foundation model for single-cell whole-genome bisulfite sequencing with whole-genome context modeling at single-CpG resolution.</li>
+<li><a href="https://doi.org/10.1101/2025.02.05.636688" rel="nofollow">EpiFoundation</a> — Foundation model for scATAC-seq using peak-to-gene aligned pretraining for cell representation, annotation, batch correction, and gene-expression prediction.</li>
+<li><a href="https://github.com/SAIS-LifeScience/ChromFound">ChromFound</a> — Genome-aware scATAC-seq foundation model pretrained on 1.97M cells across tissues and disease contexts for zero-shot cell representations, annotation, and cross-omics prediction.</li>
+<li><a href="https://doi.org/10.1101/2025.11.03.685753" rel="nofollow">Atacformer</a> — Transformer foundation model for scATAC-seq that learns embeddings of cis-regulatory elements for clustering, annotation, and reference mapping.</li>
+<li><a href="https://doi.org/10.1038/s41592-026-03097-8" rel="nofollow">HiCFoundation</a> — Hi-C foundation model pretrained on large-scale chromatin-contact maps for 3D-genome analysis, epigenomic prediction, and single-cell Hi-C adaptation.</li>
+<li><a href="https://github.com/albert-ying/MethylGPT">MethylGPT</a> — Transformer foundation model for DNA methylation pretrained on &gt;150K human methylomes across thousands of datasets, with 3M/7M/15M parameter variants.</li>
+<li><a href="https://github.com/lucascamillomd/CpGPT">CpGPT</a> — DNA methylation foundation model pretrained on &gt;150K samples for zero-shot imputation, array conversion, reference mapping, and downstream phenotype prediction.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Genomics, RNA &amp; Cancer Genome Foundation Models</h4><a id="user-content-genomics-rna--cancer-genome-foundation-models" class="anchor" aria-label="Permalink: Genomics, RNA &amp; Cancer Genome Foundation Models" href="#genomics-rna--cancer-genome-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/instadeepai/nucleotide-transformer">Nucleotide Transformer</a> — Foundation model for genomic sequences across multiple species.</li>
+<li><a href="https://github.com/jerryji1993/DNABERT">DNABERT</a> — Pre-trained bidirectional encoder for DNA sequence analysis.</li>
+<li><a href="https://github.com/Zhihan1996/DNABERT_2">DNABERT-2</a> — Improved genome foundation model with efficient tokenization.</li>
+<li><a href="https://github.com/deepmind/deepmind-research/tree/master/enformer">Enformer</a> — Transformer model predicting gene expression from DNA sequence.</li>
+<li><a href="https://github.com/calico/basenji">Basenji</a> — Sequential regulatory activity prediction from DNA sequences.</li>
+<li><a href="https://github.com/kuleshov-group/caduceus">Caduceus</a> — Bidirectional equivariant long-range DNA sequence model based on Mamba.</li>
+<li><a href="https://github.com/evo-design/evo">Evo</a> — Long-context genomic foundation model (up to 1M tokens).</li>
+<li><a href="https://github.com/arcinstitute/evo2">Evo 2</a> — Genome foundation model trained on 9 trillion DNA base pairs across all domains of life with a 1M-token context window and single-nucleotide resolution.</li>
+<li><a href="https://github.com/google-deepmind/alphagenome">AlphaGenome</a> — Long-context DNA model predicting multimodal regulatory outputs including expression, splicing, chromatin features, and contact maps at near base-pair resolution.</li>
+<li><a href="https://github.com/AIRI-Institute/GENA_LM">modernGENA</a> — ModernBERT-style DNA foundation-model family pretrained on hundreds of vertebrate genome assemblies for efficient long-sequence regulatory modeling.</li>
+<li><a href="https://github.com/HazyResearch/hyena-dna">HyenaDNA</a> — Long-range genomic foundation model handling sequences up to 1M tokens with sub-quadratic attention.</li>
+<li><a href="https://github.com/calico/borzoi">Borzoi</a> — Extended successor to Enformer for predicting RNA-seq coverage from long genomic sequence windows (524 kb) with improved resolution.</li>
+<li><a href="http://deepsea.princeton.edu/" rel="nofollow">DeepSEA</a> — Deep learning framework for predicting chromatin effects of sequence alterations with single-nucleotide sensitivity across thousands of chromatin features.</li>
+<li><a href="https://github.com/FunctionLab/sei-framework">Sei</a> — Sequence-to-function framework learning a genome-wide regulatory activity code from DNA sequences for variant effect prediction.</li>
+<li><a href="https://github.com/songlab-cal/gpn">GPN (Genomic Pre-trained Network)</a> — Masked language model for DNA sequences enabling zero-shot variant effect prediction without requiring functional annotations.</li>
+<li><a href="https://github.com/ml4bio/RNA-FM">RNA-FM</a> — General-purpose RNA foundation model pretrained on large-scale RNA sequences for structural and functional representation learning.</li>
+<li><a href="https://github.com/lbcb-sci/RiNALMo">RiNALMo</a> — RNA language-model family pretrained on tens of millions of RNA sequences for secondary-structure and functional prediction tasks.</li>
+<li><a href="https://github.com/JW-Sidhom-Lab/tessera">TESSERA</a> — Cancer-genome foundation model jointly pretrained on somatic SNVs and copy-number alterations from TCGA using masked reconstruction and cross-modal contrastive learning.</li>
+<li><a href="https://doi.org/10.1101/2025.09.08.674723" rel="nofollow">MutationProjector</a> — Pan-cancer genotype foundation model trained on mutations and copy-number alterations from &gt;30K tumors for clinical representation learning.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Compound Foundation Models</h4><a id="user-content-compound-foundation-models" class="anchor" aria-label="Permalink: Compound Foundation Models" href="#compound-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/seyonechithrananda/bert-loves-chemistry">ChemBERTa-2</a> — RoBERTa-based molecular language model pretrained on SMILES for small-molecule representation learning.</li>
+<li><a href="https://github.com/tencent-ailab/grover">GROVER</a> — Self-supervised graph transformer for large-scale molecular representation learning from unlabeled compounds.</li>
+<li><a href="https://github.com/samoturk/mol2vec">Mol2Vec</a> — Unsupervised molecular embedding method inspired by Word2Vec for learning vector representations of chemical substructures.</li>
+<li><a href="https://github.com/IBM/molformer">MolFormer</a> — Linear attention transformer pretrained on millions of SMILES strings for efficient molecular embeddings.</li>
+<li><a href="https://github.com/deepmodeling/Uni-Mol">Uni-Mol</a> — 3D molecular pretraining framework for universal representation learning on molecules and protein pockets.</li>
+<li><a href="https://github.com/deepmodeling/Uni-Mol/tree/main/unimol2">Uni-Mol2</a> — Scaled molecular pretraining model using atomic, graph, and 3D geometry features, with models up to 1.1B parameters pretrained on 800M conformations.</li>
+<li><a href="https://github.com/TheLuoFengLab/ChemFM">ChemFM</a> — 1B/3B-parameter chemical language model pretrained on 178M molecules for molecular representation, property prediction, generation, and synthesis tasks.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Biomedical Language &amp; Multimodal Models</h4><a id="user-content-biomedical-language--multimodal-models" class="anchor" aria-label="Permalink: Biomedical Language &amp; Multimodal Models" href="#biomedical-language--multimodal-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><a href="https://huggingface.co/AI4Chem/ChemLLM-7B-Chat" rel="nofollow">AI4Chem/ChemLLM-7B-Chat</a> — LLM for chemical &amp; molecular science.</li>
 <li><a href="https://github.com/microsoft/BioGPT">BioGPT</a> — LLM for biomedical text generation.</li>
 <li><a href="https://github.com/ncbi/GeneGPT">GeneGPT</a> — LLM for biomedical information, integrated with various APIs.</li>
-<li><a href="https://github.com/yiqunchen/GenePT">GenePT</a> — Foundation LLM for single-cell data.</li>
-<li><a href="https://github.com/cantinilab/scPRINT">scPRINT</a> — Pretrained on 50M cells for scRNA-seq denoising &amp; zero imputation.</li>
 <li><a href="https://huggingface.co/stanford-crfm/BioMedLM" rel="nofollow">BioMedLM</a> — 2.7B parameter GPT-2-style language model trained exclusively on biomedical literature from PubMed for biomedical question answering and text generation.</li>
 <li><a href="https://github.com/blender-nlp/MolT5">MolT5</a> — Language model for molecular tasks bridging text and SMILES, enabling molecule captioning and text-driven molecule generation.</li>
 <li><a href="https://github.com/chao1224/ChatDrug">ChatDrug</a> — LLM-based conversational pipeline for drug discovery, using natural language prompts for iterative drug editing and optimization.</li>
+<li><a href="https://deepmind.google/models/gemma/txgemma/" rel="nofollow">TxGemma</a> — Open Gemma-based therapeutic-development model family (2B, 9B, and 27B) for property prediction and interactive scientific reasoning.</li>
+<li><a href="https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents" rel="nofollow">NVIDIA Nemotron for Science</a> — Scientific-agent development stack based on Nemotron 3.5 Super VL, with post-training recipes and chemistry reasoning benchmark LitmusBench v0.2.</li>
+<li><a href="https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_g_14" rel="nofollow">BiomedCLIP</a> — CLIP-based vision-language foundation model for biomedical images and text trained on PubMed figure–caption pairs.</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Agentic AI for Biology</h3><a id="user-content-agentic-ai-for-biology" class="anchor" aria-label="Permalink: Agentic AI for Biology" href="#agentic-ai-for-biology"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">General Biomedical Agents</h4><a id="user-content-general-biomedical-agents" class="anchor" aria-label="Permalink: General Biomedical Agents" href="#general-biomedical-agents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
@@ -640,30 +820,14 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 </ul>
 <div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Bioinformatics &amp; Omics Agents</h4><a id="user-content-bioinformatics--omics-agents" class="anchor" aria-label="Permalink: Bioinformatics &amp; Omics Agents" href="#bioinformatics--omics-agents"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
-<li>
-<p dir="auto"><a href="https://github.com/zou-group/CellVoyager">CellVoyager</a> — Jupyter-based scientific agent that plans, executes, and evaluates single-cell transcriptomics analyses, accompanied by CellBench.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/ElliotXie/CASSIA">CASSIA</a> — Multi-agent LLM framework for reference-free and interpretable single-cell cell-type annotation with dedicated annotation, validation, scoring, and reporting agents.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/zaixizhang/STELLA">STELLA</a> — Self-evolving biomedical research agent that expands its tool repertoire and supports literature reasoning, computational analysis, and laboratory-oriented scientific workflows.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/JoshuaChou2018/AutoBA">AutoBA</a> — Automated multi-omics analysis agent that plans, executes, and repairs bioinformatics workflows from natural-language objectives.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/Liu-Hy/GenoMAS">GenoMAS</a> — Multi-agent framework for code-driven gene-expression analysis with planning, execution, debugging, backtracking, and GEO/TCGA-based scientific discovery.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/biagent-dev/bia">BIA</a> — Bioinformatics agent for GEO search, sample metadata extraction, count-matrix processing, and pipeline extraction from papers.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/microsoft/bioinformagus">BioAgents</a> — Multi-agent bioinformatics assistant using specialized language models and retrieval for genomics workflow development and troubleshooting.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/exon-research/genomi">Genomi</a> — Local-first genomics agent runtime that indexes personal variants, queries evidence, and generates evidence-grounded reports while keeping raw genome data on-device.</p>
-</li>
+<li><a href="https://github.com/zou-group/CellVoyager">CellVoyager</a> — Jupyter-based scientific agent that plans, executes, and evaluates single-cell transcriptomics analyses, accompanied by CellBench.</li>
+<li><a href="https://github.com/ElliotXie/CASSIA">CASSIA</a> — Multi-agent LLM framework for reference-free and interpretable single-cell cell-type annotation with dedicated annotation, validation, scoring, and reporting agents.</li>
+<li><a href="https://github.com/zaixizhang/STELLA">STELLA</a> — Self-evolving biomedical research agent that expands its tool repertoire and supports literature reasoning, computational analysis, and laboratory-oriented scientific workflows.</li>
+<li><a href="https://github.com/JoshuaChou2018/AutoBA">AutoBA</a> — Automated multi-omics analysis agent that plans, executes, and repairs bioinformatics workflows from natural-language objectives.</li>
+<li><a href="https://github.com/Liu-Hy/GenoMAS">GenoMAS</a> — Multi-agent framework for code-driven gene-expression analysis with planning, execution, debugging, backtracking, and GEO/TCGA-based scientific discovery.</li>
+<li><a href="https://github.com/biagent-dev/bia">BIA</a> — Bioinformatics agent for GEO search, sample metadata extraction, count-matrix processing, and pipeline extraction from papers.</li>
+<li><a href="https://github.com/microsoft/bioinformagus">BioAgents</a> — Multi-agent bioinformatics assistant using specialized language models and retrieval for genomics workflow development and troubleshooting.</li>
+<li><a href="https://github.com/exon-research/genomi">Genomi</a> — Local-first genomics agent runtime that indexes personal variants, queries evidence, and generates evidence-grounded reports while keeping raw genome data on-device.</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Multi-Agent Scientific Labs</h4><a id="user-content-multi-agent-scientific-labs" class="anchor" aria-label="Permalink: Multi-Agent Scientific Labs" href="#multi-agent-scientific-labs"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
@@ -674,218 +838,6 @@ Regenerate the figure: <code>python scripts/generate_overview.py</code></p>
 <ul dir="auto">
 <li><a href="https://github.com/jmiao24/Paper2Agent">Paper2Agent</a> — Multi-agent system that transforms research papers and associated code into interactive, testable scientific agents and MCP tools.</li>
 <li><a href="https://github.com/QinghongLin/paperdoctor">PaperDoctor</a> — Evidence-grounded verification agent that checks a manuscript's claims against its code, math, references, and experiments, with actionable revision suggestions.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Foundation Models</h3><a id="user-content-foundation-models" class="anchor" aria-label="Permalink: Foundation Models" href="#foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Single-cell Foundation Models</h4><a id="user-content-single-cell-foundation-models" class="anchor" aria-label="Permalink: Single-cell Foundation Models" href="#single-cell-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<div class="markdown-heading" dir="auto"><h5 class="heading-element" dir="auto">Transcriptomics Foundation Models</h5><a id="user-content-transcriptomics-foundation-models" class="anchor" aria-label="Permalink: Transcriptomics Foundation Models" href="#transcriptomics-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li>
-<p dir="auto"><a href="https://github.com/vandijklab/cell2sentence">Cell2Sentence / C2S-Scale</a> — Single-cell language-model family representing gene-expression profiles as cell sentences for cellular interpretation, generation, and question answering.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/biomap-research/scFoundation">scFoundation</a> — Large-scale foundation model for single-cell gene expression, enabling multiple downstream tasks.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/bowang-lab/scGPT">scGPT</a> — Transformer-based foundation model pretrained on millions of single-cell profiles.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://huggingface.co/ctheodoris/Geneformer" rel="nofollow">Geneformer</a> — Context-aware, attention-based deep learning model pretrained on a large corpus of single-cell transcriptomes.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/KangBoming/BulkFormer">BulkFormer</a> — Foundation model for bulk RNA-seq data; learns general transcriptomic representations.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/TencentAILabHealthcare/scBERT">scBERT</a> — BERT-based foundation model pretrained on large-scale scRNA-seq data for cell type annotation.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/OmicsML/CellPLM">CellPLM</a> — Cell pre-trained language model with inter-cell transformer architecture for diverse single-cell analysis tasks.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/snap-stanford/UCE">UCE</a> — Universal Cell Embeddings: zero-shot single-cell embedding model trained on 36M cells across species, tissues, and assays without fine-tuning.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/snap-stanford/GEARS">GEARS</a> — Graph-based model for predicting transcriptional responses to single and combinatorial genetic perturbations using biological priors.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/snap-stanford/SATURN">SATURN</a> — Transformer-based model integrating gene expression and protein sequences via a protein language model to learn unified multi-species cell embeddings.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/BoevaLab/CancerFoundation">CancerFoundation</a> — Single-cell RNA-seq foundation model trained exclusively on a curated dataset of malignant cells to learn cancer-specific embeddings.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/biomed-AI/CellFM">CellFM</a> — 800M-parameter single-cell foundation model pretrained on transcriptomics from 100 million human cells for annotation, integration, gene-function, and perturbation tasks.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/cantinilab/scPRINT-2">scPRINT-2</a> — Next-generation single-cell foundation model pretrained on 350M+ cells across 22K+ datasets and 16 species for embeddings, denoising, annotation, gene-network inference, and cross-species transfer.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/ArcInstitute/stack">Stack</a> — Single-cell foundation model pretrained on ~150M cells from scBaseCount with tabular attention, enabling in-context learning and zero-shot perturbation generation without fine-tuning.</p>
-</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h5 class="heading-element" dir="auto">Spatial Foundation Models</h5><a id="user-content-spatial-foundation-models" class="anchor" aria-label="Permalink: Spatial Foundation Models" href="#spatial-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/prov-gigapath/prov-gigapath">GigaPath</a> — Slide-level digital pathology foundation model pretrained on 1.3 billion pathology image tokens from whole-slide images.</li>
-<li><a href="https://github.com/mahmoodlab/UNI">UNI</a> — General-purpose self-supervised pathology foundation model trained on 100K+ whole-slide images for diverse computational pathology tasks.</li>
-<li><a href="https://github.com/mahmoodlab/CONCH">CONCH</a> — Vision-language foundation model for computational pathology trained with contrastive captioning on pathology image–text pairs.</li>
-<li><a href="https://huggingface.co/owkin/phikon" rel="nofollow">Phikon</a> — ViT-based pathology foundation model pretrained with iBOT self-supervision on TCGA whole-slide images.</li>
-<li><a href="https://github.com/theislab/nicheformer">Nicheformer</a> — Foundation model for single-cell and spatial omics using a transformer architecture with positional embeddings to encode spatial cell information.</li>
-<li><a href="https://github.com/bowang-lab/scGPT-spatial">scGPT-spatial</a> — Extension of scGPT for spatial transcriptomics with continual pretraining and a mixture-of-experts decoder for spatial gene expression analysis.</li>
-<li><a href="https://github.com/ratschlab/DeepSpot">DeepSpot</a> — Deep learning model predicting spatial transcriptomics from H&amp;E images at spot and single-cell resolution.</li>
-<li><a href="https://github.com/ratschlab/DeepSpot2Cell">DeepSpot2Cell</a> — Predicts virtual single-cell spatial transcriptomics from H&amp;E using spot-level supervision (NeurIPS 2025 Imageomics).</li>
-<li><a href="https://github.com/ratschlab/DeepSpotM">DeepSpot-M</a> — Multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology.</li>
-<li><a href="https://github.com/ratschlab/aestetik">AESTETIK</a> — Autoencoder for spatial transcriptomics representation learning using topology and histology image knowledge.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h5 class="heading-element" dir="auto">Pathology Foundation Models</h5><a id="user-content-pathology-foundation-models" class="anchor" aria-label="Permalink: Pathology Foundation Models" href="#pathology-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/mahmoodlab/TITAN">TITAN</a> — Multimodal whole-slide pathology foundation model that combines image and language supervision for slide-level representation and zero-shot analysis.</li>
-<li><a href="https://huggingface.co/paige-ai/Virchow2" rel="nofollow">Virchow2</a> — 632M-parameter pathology vision transformer pretrained on 3.1M whole-slide images with mixed-magnification self-supervision.</li>
-<li><a href="https://huggingface.co/bioptimus/H-optimus-0" rel="nofollow">H-Optimus-0</a> — 1.1B-parameter histopathology foundation model trained with self-supervised learning on a large multi-center slide corpus.</li>
-<li><a href="https://huggingface.co/bioptimus/H-optimus-1" rel="nofollow">H-Optimus-1</a> — 1.1B-parameter pathology foundation model trained on billions of histology images from more than one million slides and 800K+ patients.</li>
-<li><a href="https://huggingface.co/MahmoodLab/UNI2-h" rel="nofollow">UNI2-h</a> — Billion-parameter histopathology vision foundation model for tile-level feature extraction and downstream computational pathology tasks.</li>
-<li><a href="https://huggingface.co/owkin/phikon-v2" rel="nofollow">Phikon-v2</a> — Updated pathology foundation model for general-purpose histology feature extraction and transfer learning.</li>
-<li><a href="https://github.com/genbio-ai/genbio-pathfm">GenBio-PathFM</a> — 1.1B-parameter histopathology foundation model trained on public data using morphology-aware curation and dual-stage JEPA+DINO learning.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h5 class="heading-element" dir="auto">Multi-Omics Foundation Models</h5><a id="user-content-multi-omics-foundation-models" class="anchor" aria-label="Permalink: Multi-Omics Foundation Models" href="#multi-omics-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/SuperBianC/scMulan">scMulan</a> — Single-cell multi-omic language model pretrained on ~10M cells spanning transcriptomics, epigenomics, and proteomics for cross-omics transfer tasks.</li>
-<li><a href="https://github.com/scverse/scvi-tools">totalVI</a> — Probabilistic framework for joint analysis of paired scRNA-seq and protein (CITE-seq) data enabling multi-modal cell state representation across single-cell datasets.</li>
-<li><a href="https://github.com/scverse/scvi-tools">MultiVI</a> — Multi-modal variational autoencoder for integrating paired and unpaired single-cell RNA-seq and ATAC-seq measurements into a unified latent space.</li>
-<li><a href="https://github.com/cistrome/MIRA">MIRA</a> — Probabilistic multimodal topic model jointly modeling single-cell transcriptomics and chromatin accessibility for regulatory network inference.</li>
-<li><a href="https://github.com/gao-lab/GLUE">GLUE</a> — Graph-Linked Unified Embedding framework for unpaired single-cell multi-omics data integration across RNA, ATAC, methylation, and protein modalities.</li>
-<li><a href="https://github.com/wukevin/babel">BABEL</a> — Cross-modality translation model enabling prediction between scRNA-seq and scATAC-seq profiles without requiring paired single-cell measurements.</li>
-<li><a href="https://github.com/theislab/multigrate">Multigrate</a> — Asymmetric multi-omics variational autoencoder for integrating single-cell data across RNA, ATAC, and protein modalities with missing-modality support.</li>
-<li><a href="https://github.com/bioFAM/MOFA2">MOFA+</a> — Multi-Omics Factor Analysis framework identifying shared axes of variation across bulk and single-cell datasets including RNA, ATAC, proteomics, methylation, and copy number.</li>
-<li><a href="https://github.com/xCompass-AI/GeneCompass">GeneCompass</a> — Large-scale foundation model integrating DNA regulatory sequences and single-cell transcriptomics from 120M+ cells across multiple species for gene regulation prediction.</li>
-<li><a href="https://github.com/LiuLab-Bioelectronics-Harvard/UnitedNet">UnitedNet</a> — Interpretable multi-task deep neural network for single-cell multi-omics integration spanning transcriptomics, chromatin accessibility, and proteomics.</li>
-<li><a href="https://github.com/zhanglabtools/SpatialGlue">SpatialGlue</a> — Graph attention network for spatial multi-omics integration jointly embedding spatial transcriptomics with chromatin accessibility or proteomics.</li>
-<li><a href="https://github.com/labomics/midas">MIDAS</a> — Mosaic integration and differential accessibility model for single-cell multi-omics that handles arbitrary missing-modality combinations across transcriptomics, chromatin accessibility, and proteomics.</li>
-<li><a href="https://github.com/melobio/Concerto-reproducibility">Concerto</a> — Contrastive self-supervised learning framework for single-cell multimodal data integration, batch correction, and reference-query mapping.</li>
-<li><a href="https://github.com/BioX-NKU/scButterfly">scButterfly</a> — Dual-aligned variational autoencoder for single-cell cross-modality translation between paired and unpaired multiomics data.</li>
-<li><a href="https://github.com/Oafish1/JAMIE">JAMIE</a> — Joint variational autoencoder for multimodal single-cell data imputation and embedding.</li>
-<li><a href="https://github.com/quon-titative-biology/scPair">scPair</a> — Bidirectional feedforward network for single-cell multimodal analysis with cross-modality prediction leveraging single-cell atlases.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h5 class="heading-element" dir="auto">Domain Alignment</h5><a id="user-content-domain-alignment" class="anchor" aria-label="Permalink: Domain Alignment" href="#domain-alignment"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/theislab/scarches">scArches</a> — Transfer learning framework for mapping new single-cell datasets onto pre-trained reference atlases across batches, conditions, and modalities.</li>
-<li><a href="https://github.com/JackieHanlaopo/TOSICA">TOSICA</a> — Transformer-based framework for one-stop interpretable cell-type annotation supporting cross-dataset and cross-species transfer.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Compound Foundation Models</h4><a id="user-content-compound-foundation-models" class="anchor" aria-label="Permalink: Compound Foundation Models" href="#compound-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<div class="markdown-heading" dir="auto"><h5 class="heading-element" dir="auto">Compound Embedding</h5><a id="user-content-compound-embedding" class="anchor" aria-label="Permalink: Compound Embedding" href="#compound-embedding"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/seyonechithrananda/bert-loves-chemistry">ChemBERTa-2</a> — RoBERTa-based molecular language model pretrained on SMILES for small-molecule representation learning.</li>
-<li><a href="https://github.com/tencent-ailab/grover">GROVER</a> — Self-supervised graph transformer for large-scale molecular representation learning from unlabeled compounds.</li>
-<li><a href="https://github.com/samoturk/mol2vec">Mol2Vec</a> — Unsupervised molecular embedding method inspired by Word2Vec for learning vector representations of chemical substructures.</li>
-<li><a href="https://github.com/IBM/molformer">MolFormer</a> — Linear attention transformer pretrained on millions of SMILES strings for efficient molecular embeddings.</li>
-<li><a href="https://github.com/deepmodeling/Uni-Mol">Uni-Mol</a> — 3D molecular pretraining framework for universal representation learning on molecules and protein pockets.</li>
-<li><a href="https://github.com/deepmodeling/Uni-Mol/tree/main/unimol2">Uni-Mol2</a> — Scaled molecular pretraining model using atomic, graph, and 3D geometry features, with models up to 1.1B parameters pretrained on 800M conformations.</li>
-<li><a href="https://github.com/TheLuoFengLab/ChemFM">ChemFM</a> — 1B/3B-parameter chemical language model pretrained on 178M molecules for molecular representation, property prediction, generation, and synthesis tasks.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Protein Foundation Models</h4><a id="user-content-protein-foundation-models" class="anchor" aria-label="Permalink: Protein Foundation Models" href="#protein-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<div class="markdown-heading" dir="auto"><h5 class="heading-element" dir="auto">Pre-trained Embedding</h5><a id="user-content-pre-trained-embedding" class="anchor" aria-label="Permalink: Pre-trained Embedding" href="#pre-trained-embedding"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/facebookresearch/esm">Evolutionary Scale Modeling (ESM)</a> — Protein embeddings.</li>
-<li><a href="https://github.com/agemagician/ProtTrans">ProtTrans</a> — Suite of protein language models (ProtBERT, ProtT5, ProtXLNet) trained on billions of protein sequences from UniRef and BFD.</li>
-<li><a href="https://github.com/salesforce/progen">ProGen2</a> — Protein language model trained on diverse protein families for sequence generation and fitness prediction.</li>
-<li><a href="https://github.com/agemagician/Ankh">Ankh</a> — Efficient protein language model optimized for downstream prediction tasks including secondary structure, localization, and function annotation.</li>
-<li><a href="https://github.com/Biohub/esm">ESM Cambrian (ESM C)</a> — Protein representation foundation-model family designed as an efficient next-generation successor to ESM2, spanning 300M to multi-billion-parameter models.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h5 class="heading-element" dir="auto">Protein Structure Prediction and Design</h5><a id="user-content-protein-structure-prediction-and-design" class="anchor" aria-label="Permalink: Protein Structure Prediction and Design" href="#protein-structure-prediction-and-design"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/google-deepmind/alphafold3">AlphaFold3</a> — Predicts structures of proteins, nucleic acids, small molecules, and their complexes.</li>
-<li><a href="https://github.com/jwohlwend/boltz">Boltz-1</a> — Open-source all-atom biomolecular structure prediction model for proteins, nucleic acids, small molecules, and their complexes achieving AlphaFold3-level accuracy.</li>
-<li><a href="https://github.com/jwohlwend/boltz">Boltz-2</a> — Biomolecular foundation model jointly predicting complex structures and binding affinities for protein–ligand interaction modeling and virtual screening.</li>
-<li><a href="https://github.com/bytedance/Protenix">Protenix</a> — Trainable biomolecular structure-prediction framework for proteins, nucleic acids, ligands, and complexes with open training and inference pipelines.</li>
-<li><a href="https://github.com/chaidiscovery/chai-lab">Chai-1</a> — Unified molecular structure prediction model covering proteins, nucleic acids, small molecules, and complexes.</li>
-<li><a href="https://github.com/evolutionaryscale/esm">ESM3</a> — Multimodal protein language model that jointly reasons over sequence, structure, and function for generative protein design and engineering.</li>
-<li><a href="https://github.com/facebookresearch/esm">ESMFold</a> — Fast protein structure prediction using language model embeddings.</li>
-<li><a href="https://github.com/RosettaCommons/RFdiffusion">RFdiffusion</a> — Generative model for protein backbone design using diffusion.</li>
-<li><a href="https://github.com/dauparas/ProteinMPNN">ProteinMPNN</a> — Deep learning model for protein sequence design given backbone structure.</li>
-<li><a href="https://github.com/HeliXonProtein/OmegaFold">OmegaFold</a> — High-resolution de novo protein structure prediction from sequence.</li>
-<li><a href="https://github.com/RosettaCommons/RoseTTAFold">RoseTTAFold</a> — Three-track neural network for protein structure prediction.</li>
-<li><a href="https://github.com/aqlaboratory/openfold">OpenFold</a> — Trainable, memory-efficient open-source reproduction of AlphaFold2 enabling custom protein structure prediction workflows.</li>
-<li><a href="https://github.com/westlake-reup/SaProt">SaProt</a> — Structure-aware protein language model using structure-aware tokens that encode both sequence and backbone geometry for improved function prediction.</li>
-<li><a href="https://github.com/microsoft/evodiff">EvoDiff</a> — Discrete diffusion framework for protein sequence generation trained on evolutionary-scale data, supporting unconditional generation, disordered region design, and functional motif scaffolding. [ <a href="https://www.biorxiv.org/content/10.1101/2023.09.11.556673v1" rel="nofollow">paper-2023</a> ]</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Multi-Modal Foundation Models</h4><a id="user-content-multi-modal-foundation-models" class="anchor" aria-label="Permalink: Multi-Modal Foundation Models" href="#multi-modal-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li>
-<p dir="auto"><a href="https://deepmind.google/models/gemma/txgemma/" rel="nofollow">TxGemma</a> — Open Gemma-based therapeutic-development model family (2B, 9B, and 27B) for property prediction and interactive scientific reasoning.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents" rel="nofollow">NVIDIA Nemotron for Science</a> — Scientific-agent development stack based on Nemotron 3.5 Super VL, with post-training recipes and chemistry reasoning benchmark LitmusBench v0.2.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/hms-dbmi/CHIEF">CHIEF</a> — Clinical Histopathology Imaging Evaluation Foundation model integrating histology images and clinical context for pan-cancer analysis.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_g_14" rel="nofollow">BiomedCLIP</a> — CLIP-based vision-language foundation model for biomedical images and text trained on PubMed figure–caption pairs.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/mahmoodlab/PORPOISE">PORPOISE</a> — Pan-cancer integrative histology-genomic analysis framework using multimodal deep learning for patient stratification.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/mahmoodlab/PathomicFusion">PathomicFusion</a> — Integrated framework fusing histopathology and genomic features via CNN, GNN, and attention gating for cancer diagnosis and prognosis.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://huggingface.co/paige-ai/Virchow" rel="nofollow">Virchow</a> — Million-slide digital pathology foundation model using a vision transformer and self-supervised distillation for tile-level pathology image representation.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/mahmoodlab/TOAD">TOAD</a> — Tumor Origin Assessment via Deep-learning; weakly-supervised multi-task model predicting cancer primary origin from H&amp;E whole-slide images.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/PathologyFoundation/plip">PLIP</a> — Vision-language foundation model for pathology trained with contrastive learning on pathology image–text pairs for image classification and text-to-image retrieval.</p>
-</li>
-<li>
-<p dir="auto"><a href="https://github.com/lilab-stanford/MUSK">MUSK</a> — Vision-language foundation model for precision oncology analyzing multimodal paired text and pathology image data for biomarker prediction and retrieval.</p>
-</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Cancer Genome Foundation Models</h4><a id="user-content-cancer-genome-foundation-models" class="anchor" aria-label="Permalink: Cancer Genome Foundation Models" href="#cancer-genome-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/JW-Sidhom-Lab/tessera">TESSERA</a> — Cancer-genome foundation model jointly pretrained on somatic SNVs and copy-number alterations from TCGA using masked reconstruction and cross-modal contrastive learning.</li>
-<li><a href="https://doi.org/10.1101/2025.09.08.674723" rel="nofollow">MutationProjector</a> — Pan-cancer genotype foundation model trained on mutations and copy-number alterations from &gt;30K tumors for clinical representation learning.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Single-Cell Epigenomics Foundation Models</h4><a id="user-content-single-cell-epigenomics-foundation-models" class="anchor" aria-label="Permalink: Single-Cell Epigenomics Foundation Models" href="#single-cell-epigenomics-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/xy-chen16/EpiAgent">EpiAgent</a> — scATAC-seq foundation model pretrained on ~5M cells and &gt;35B tokens for representation learning, annotation, imputation, perturbation prediction, and in-silico cCRE knockout.</li>
-<li><a href="https://doi.org/10.1101/2025.04.07.647689" rel="nofollow">SCARF</a> — Single-cell RNA+ATAC foundation model pretrained on &gt;2.7M cells for multimodal representation, matching, cross-omics translation, and few-shot annotation.</li>
-<li><a href="https://github.com/ChaoqiLiang/scDNAm-GPM">scDNAm-GPT</a> — Foundation model for single-cell whole-genome bisulfite sequencing with whole-genome context modeling at single-CpG resolution.</li>
-<li><a href="https://doi.org/10.1101/2025.02.05.636688" rel="nofollow">EpiFoundation</a> — Foundation model for scATAC-seq using peak-to-gene aligned pretraining for cell representation, annotation, batch correction, and gene-expression prediction.</li>
-<li><a href="https://github.com/SAIS-LifeScience/ChromFound">ChromFound</a> — Genome-aware scATAC-seq foundation model pretrained on 1.97M cells across tissues and disease contexts for zero-shot cell representations, annotation, and cross-omics prediction.</li>
-<li><a href="https://doi.org/10.1101/2025.11.03.685753" rel="nofollow">Atacformer</a> — Transformer foundation model for scATAC-seq that learns embeddings of cis-regulatory elements for clustering, annotation, and reference mapping.</li>
-<li><a href="https://doi.org/10.64898/2026.02.17.704943" rel="nofollow">CLM-X</a> — Multi-way Transformer foundation model jointly handling RNA-only, ATAC-only, and paired RNA–ATAC single-cell inputs for integration, translation, annotation, and perturbation prediction.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Other Omics Foundation Models</h4><a id="user-content-other-omics-foundation-models" class="anchor" aria-label="Permalink: Other Omics Foundation Models" href="#other-omics-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://doi.org/10.1038/s41467-026-72882-y" rel="nofollow">CAPTAIN</a> — Multimodal foundation model pretrained on co-assayed single-cell RNA and protein for joint representation learning and cross-modal downstream tasks.</li>
-<li><a href="https://doi.org/10.1038/s41592-026-03097-8" rel="nofollow">HiCFoundation</a> — Hi-C foundation model pretrained on large-scale chromatin-contact maps for 3D-genome analysis, epigenomic prediction, and single-cell Hi-C adaptation.</li>
-<li><a href="https://github.com/CompOmics/OmicsFM">OmicsFM</a> — Modality-agnostic molecular-expression foundation model with matched proteomics, bulk-transcriptomics, and single-cell-transcriptomics checkpoints.</li>
-<li><a href="https://github.com/bunnelab/virtues">VirTues</a> — Spatial-proteomics foundation model learning marker-aware representations across proteins, cells, niches, and tissues from multiplexed imaging.</li>
-<li><a href="https://github.com/albert-ying/MethylGPT">MethylGPT</a> — Transformer foundation model for DNA methylation pretrained on &gt;150K human methylomes across thousands of datasets, with 3M/7M/15M parameter variants.</li>
-<li><a href="https://github.com/lucascamillomd/CpGPT">CpGPT</a> — DNA methylation foundation model pretrained on &gt;150K samples for zero-shot imputation, array conversion, reference mapping, and downstream phenotype prediction.</li>
-<li><a href="https://github.com/Noble-Lab/casanovo-tl">Casanovo Foundation</a> — Tandem mass-spectrometry proteomics foundation model that reuses a pretrained Casanovo spectrum encoder for spectrum quality, chimericity, and post-translational-modification prediction.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">RNA Foundation Models</h4><a id="user-content-rna-foundation-models" class="anchor" aria-label="Permalink: RNA Foundation Models" href="#rna-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/ml4bio/RNA-FM">RNA-FM</a> — General-purpose RNA foundation model pretrained on large-scale RNA sequences for structural and functional representation learning.</li>
-<li><a href="https://github.com/lbcb-sci/RiNALMo">RiNALMo</a> — RNA language-model family pretrained on tens of millions of RNA sequences for secondary-structure and functional prediction tasks.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h4 class="heading-element" dir="auto">Genomics Foundation Models</h4><a id="user-content-genomics-foundation-models" class="anchor" aria-label="Permalink: Genomics Foundation Models" href="#genomics-foundation-models"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/instadeepai/nucleotide-transformer">Nucleotide Transformer</a> — Foundation model for genomic sequences across multiple species.</li>
-<li><a href="https://github.com/jerryji1993/DNABERT">DNABERT</a> — Pre-trained bidirectional encoder for DNA sequence analysis.</li>
-<li><a href="https://github.com/Zhihan1996/DNABERT_2">DNABERT-2</a> — Improved genome foundation model with efficient tokenization.</li>
-<li><a href="https://github.com/deepmind/deepmind-research/tree/master/enformer">Enformer</a> — Transformer model predicting gene expression from DNA sequence.</li>
-<li><a href="https://github.com/calico/basenji">Basenji</a> — Sequential regulatory activity prediction from DNA sequences.</li>
-<li><a href="https://github.com/kuleshov-group/caduceus">Caduceus</a> — Bidirectional equivariant long-range DNA sequence model based on Mamba.</li>
-<li><a href="https://github.com/evo-design/evo">Evo</a> — Long-context genomic foundation model (up to 1M tokens).</li>
-<li><a href="https://github.com/arcinstitute/evo2">Evo 2</a> — Genome foundation model trained on 9 trillion DNA base pairs across all domains of life with a 1M-token context window and single-nucleotide resolution.</li>
-<li><a href="https://github.com/google-deepmind/alphagenome">AlphaGenome</a> — Long-context DNA model predicting multimodal regulatory outputs including expression, splicing, chromatin features, and contact maps at near base-pair resolution.</li>
-<li><a href="https://github.com/AIRI-Institute/GENA_LM">modernGENA</a> — ModernBERT-style DNA foundation-model family pretrained on hundreds of vertebrate genome assemblies for efficient long-sequence regulatory modeling.</li>
-<li><a href="https://github.com/HazyResearch/hyena-dna">HyenaDNA</a> — Long-range genomic foundation model handling sequences up to 1M tokens with sub-quadratic attention.</li>
-<li><a href="https://github.com/calico/borzoi">Borzoi</a> — Extended successor to Enformer for predicting RNA-seq coverage from long genomic sequence windows (524 kb) with improved resolution.</li>
-<li><a href="http://deepsea.princeton.edu/" rel="nofollow">DeepSEA</a> — Deep learning framework for predicting chromatin effects of sequence alterations with single-nucleotide sensitivity across thousands of chromatin features.</li>
-<li><a href="https://github.com/FunctionLab/sei-framework">Sei</a> — Sequence-to-function framework learning a genome-wide regulatory activity code from DNA sequences for variant effect prediction.</li>
-<li><a href="https://github.com/songlab-cal/gpn">GPN (Genomic Pre-trained Network)</a> — Masked language model for DNA sequences enabling zero-shot variant effect prediction without requiring functional annotations.</li>
 </ul>
 <hr>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Citation</h2><a id="user-content-citation" class="anchor" aria-label="Permalink: Citation" href="#citation"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
