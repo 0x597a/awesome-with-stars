@@ -75,12 +75,10 @@
 <li><a href="#styling">Styling</a></li>
 </ul>
 </li>
-<li><a href="#security-and-authentication">Security and Authentication</a>
+<li><a href="#authentication-and-authorization">Authentication and Authorization</a>
 <ul dir="auto">
 <li><a href="#authentication">Authentication</a></li>
-<li><a href="#payments">Payments</a></li>
 <li><a href="#role-based-access-control">Role-Based Access Control</a></li>
-<li><a href="#security-best-practices">Security Best Practices</a></li>
 </ul>
 </li>
 <li><a href="#state-management">State Management</a>
@@ -136,6 +134,7 @@
 <li><a href="#modals">Modals</a></li>
 <li><a href="#notifications">Notifications</a></li>
 <li><a href="#onboarding-and-product-tours">Onboarding and Product Tours</a></li>
+<li><a href="#payments">Payments</a></li>
 <li><a href="#pdf">PDF</a></li>
 <li><a href="#pipes">Pipes</a></li>
 <li><a href="#printing">Printing</a></li>
@@ -178,6 +177,7 @@
 <li><a href="https://blog.angular.dev/" rel="nofollow">Blog</a></li>
 <li><a href="https://angular.dev/tutorials/learn-angular" rel="nofollow">Getting Started Tutorial</a></li>
 <li><a href="https://github.com/angular/angular">GitHub Repo</a></li>
+<li><a href="https://angular.dev/best-practices/security" rel="nofollow">Security</a></li>
 <li><a href="https://angular.dev/style-guide" rel="nofollow">Style Guide</a></li>
 </ul>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Builders</h3><a id="user-content-builders" class="anchor" aria-label="Permalink: Builders" href="#builders"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
@@ -204,6 +204,7 @@
 <ul dir="auto">
 <li><a href="https://angular.dev/tools/cli" rel="nofollow">Official Angular CLI docs</a></li>
 <li><a href="https://github.com/angular/angular-cli">Official Angular CLI GitHub repository</a></li>
+<li><a href="https://www.afterpack.dev/" rel="nofollow">AfterPack</a> - Free JavaScript obfuscator for Angular production builds: it encodes the strings and property names that minification leaves readable, and each build produces a different program. <a href="https://www.afterpack.dev/docs/frameworks/angular" rel="nofollow">Angular docs</a>.</li>
 <li><a href="https://github.com/MohamedBouattour/angular-clean-architecture">@MohamedBouattour/angular-clean-architecture</a> - A CLI tool that generates Clean Architecture–based, production‑ready Angular features with clear, maintainable layers.</li>
 <li><a href="https://github.com/cexbrayat/angular-cli-diff">angular-cli-diff</a> - Easily upgrade your Angular CLI applications from one version to another 🚀.</li>
 <li><a href="https://github.com/bibangjoseph/ng-cli-helper">angular-cli-helper</a> - A CLI tool that can initialize a full project structure with a built-in API service, authentication system, and HTTP interceptor.</li>
@@ -368,10 +369,6 @@
 </ul>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Books</h3><a id="user-content-books" class="anchor" aria-label="Permalink: Books" href="#books"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
-<li><a href="https://www.packtpub.com/en-us/search?query=angular&amp;sort=best-selling" rel="nofollow">Packt Publishing</a></li>
-<li><a href="https://gumroad.com/software-development/web-development/javascript?tags=angular" rel="nofollow">GumRoad</a></li>
-<li><a href="https://leanpub.com/bookstore?type=all&amp;search=angular" rel="nofollow">LeanPub</a></li>
-<li><a href="https://www.manning.com/" rel="nofollow">Manning</a></li>
 <li><a href="https://www.codewithahsan.dev/books" rel="nofollow">Code with Ahsan</a></li>
 <li><a href="https://angular-university.io/my-ebooks" rel="nofollow">Angular University Ebooks</a> - Available separately or included with a subscription.</li>
 <li><a href="https://books.ninja-squad.com/angular" rel="nofollow">Become a ninja with Angular</a> - <code>Ninja Squad</code>.</li>
@@ -395,6 +392,7 @@
 <ul dir="auto">
 <li><a href="https://github.com/sudheerj/angular-interview-questions">List of 100 Angular Interview questions and answers</a></li>
 <li><a href="https://roadmap.sh/angular" rel="nofollow">Angular Developer Roadmap</a></li>
+<li><a href="https://hacktricks.wiki/network-services-pentesting/pentesting-web/angular.html" rel="nofollow">HackTricks Angular Security Checklist</a></li>
 <li><a href="https://cookbook.marmicode.io/" rel="nofollow">Marmicode Cookbook</a> - Ingredients &amp; Recipes for Cooking Delicious Apps.</li>
 <li><a href="https://github.com/Devinterview-io/angular-interview-questions">angular-interview-questions</a> - Angular interview questions and answers to help you prepare for your next technical interview.</li>
 <li><a href="https://github.com/shashinvision/dotnet_angular_cli_cheatsheet">dotnet_angular_cli_cheatsheet</a> - A comprehensive guide for full-stack developers working with .NET and Angular.</li>
@@ -905,7 +903,7 @@
 <li><a href="https://github.com/TokiForge/tokiforge">tokiforge</a> - Framework-agnostic design token engine for React, Vue, Angular, Svelte &amp; vanilla JS.</li>
 <li><a href="https://github.com/vcalderondev/ukit-css">ukit-css</a> - JIT utility-first CSS engine — Tailwind-style on-demand class generation for any frontend stack (React, Vue, Angular, Svelte, Next.js, Astro, plain HTML).</li>
 </ul>
-<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Security and Authentication</h2><a id="user-content-security-and-authentication" class="anchor" aria-label="Permalink: Security and Authentication" href="#security-and-authentication"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Authentication and Authorization</h2><a id="user-content-authentication-and-authorization" class="anchor" aria-label="Permalink: Authentication and Authorization" href="#authentication-and-authorization"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Authentication</h3><a id="user-content-authentication" class="anchor" aria-label="Permalink: Authentication" href="#authentication"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><a href="https://github.com/damienbod/angular-auth-oidc-client">angular-auth-oidc-client</a> - NPM package for OpenID Connect, OAuth Code Flow with PKCE, Refresh tokens, and Implicit Flow.</li>
@@ -944,20 +942,6 @@
 <li><a href="https://github.com/satya-jugran/witspry-auth-ng-client">witspry-auth-ng-client</a> - A comprehensive Angular library for OAuth2 authentication with PKCE (Proof Key for Code Exchange) support.</li>
 <li><a href="https://zitadel.com/docs/examples/login/angular" rel="nofollow">zitadel</a> - Secure authentication management for your application. Customize as you grow, with easy APIs and programmable workflows. Focus on growing, your login is in good hands.</li>
 </ul>
-<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Payments</h3><a id="user-content-payments" class="anchor" aria-label="Permalink: Payments" href="#payments"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://github.com/adyen-examples/adyen-angular-online-payments">adyen-angular-online-payments</a> - Accept payments on your Angular/Express-based website with cards, wallets, and key local payment methods.</li>
-<li><a href="https://github.com/plandalf/angular-plandalf">angular-plandalf</a> - Buy button, embedded checkout and deadline timer components for <a href="https://plandalf.com" rel="nofollow">Plandalf</a>, with payments going to your own Stripe account.</li>
-<li><a href="https://github.com/Spotflow-One/angular-spotflow-checkout">angular-spotflow-checkout</a> - The <a href="https://www.spotflow.one/" rel="nofollow">Spotflow</a> Angular SDK enables users to make payments with a streamlined checkout experience.</li>
-<li><a href="https://github.com/google-pay/google-pay-button">google-pay-button</a> - Google Pay button - React, Angular, and custom element.</li>
-<li><a href="https://github.com/MagdyAbouelnasr/ngx-hyperpay">ngx-hyperpay</a> - An Angular library for easy integration of the <a href="https://www.hyperpay.com/" rel="nofollow">HyperPay</a> payment gateway.</li>
-<li><a href="https://github.com/JosemaCeballos/ngx-mp-payments">ngx-mp-payments</a> - Angular library for integration with <a href="https://www.mercadopago.com.ar/" rel="nofollow">Mercado Pago</a>.</li>
-<li><a href="https://github.com/dhyabi2/ngx-nano-pay">ngx-nano-pay</a> - Standalone component that asks for a payment in <a href="https://docs.nano.org/" rel="nofollow">Nano (XNO)</a> with a wallet link and QR code, and can watch a node for the confirmed payment; funds go straight to your own account.</li>
-<li><a href="https://github.com/richnologies/ngx-stripe">ngx-stripe</a> - Angular bindings for StripeJS and <a href="https://stripe.com/docs/stripe-js" rel="nofollow">Stripe Elements</a>.</li>
-<li><a href="https://github.com/dotted-labs/ngx-supabase-stripe">ngx-supabase-stripe</a> - Ready‑made Angular components for Supabase + Stripe payments/subscriptions.</li>
-<li><a href="https://github.com/openreceive/openreceive">openreceive</a> - Accept Bitcoin payments on your website, app, or point of sale, straight into a wallet you control (<a href="https://openreceive.org" rel="nofollow">website</a>).</li>
-<li><a href="https://github.com/solidgate-tech/angular-sdk">solidgate</a> - With its Angular SDK, you can add Solidgate Payment Form.</li>
-</ul>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Role-Based Access Control</h3><a id="user-content-role-based-access-control" class="anchor" aria-label="Permalink: Role-Based Access Control" href="#role-based-access-control"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">
 <li><a href="https://github.com/stalniy/casl/tree/master/packages/casl-angular">casl-angular</a> - Module which integrates isomorphic permissions management library <a href="https://github.com/stalniy/casl">CASL</a> with Angular.</li>
@@ -970,20 +954,6 @@
 <li><a href="https://github.com/fotbiler-lab/rulegate">rulegate</a> - Local-first, provider-independent authorization for <code>.NET</code> and Angular.</li>
 <li><a href="https://github.com/sailpoint-oss/angular-sdk">SailPoint Angular SDK</a> - Use this SDK to interface between <a href="https://developer.sailpoint.com/" rel="nofollow">SailPoint</a> APIs and your Angular applications.</li>
 <li><a href="https://github.com/davidsarkany/ngx-access-rules">ngx-access-rules</a> - Use the same access rule in Angular 22 components, templates and routes.</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Security Best Practices</h3><a id="user-content-security-best-practices" class="anchor" aria-label="Permalink: Security Best Practices" href="#security-best-practices"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<ul dir="auto">
-<li><a href="https://angular.dev/best-practices/security" rel="nofollow">Official Angular Security</a> - Best Practices.</li>
-<li><a href="https://www.afterpack.dev/" rel="nofollow">AfterPack</a> - Free JavaScript obfuscator for Angular production builds: it encodes the strings and property names that minification leaves readable, and each build produces a different program. <a href="https://www.afterpack.dev/docs/frameworks/angular" rel="nofollow">Angular docs</a>.</li>
-<li><a href="https://www.aikido.dev/" rel="nofollow">Aikido</a> - Secure your code, cloud, and runtime in one central system. Find and fix vulnerabilities automatically.</li>
-<li><a href="https://docs.github.com/en/code-security/concepts/code-scanning">GitHub Code Scanning</a> - Learn core concepts for GitHub's code scanning features.</li>
-<li><a href="https://skills.github.com/">GitHub Skills</a> - Guided interactive tutorials for Code Security and analysis are available.</li>
-<li><a href="https://book.hacktricks.xyz/network-services-pentesting/pentesting-web/angular" rel="nofollow">HackTricks</a> - Angular Security  Checklist.</li>
-<li><a href="https://safedep.io/" rel="nofollow">SafeDep</a> - It continuously scans open source code for vulnerabilities and malware, helping security engineering teams proactively mitigate inherited OSS risks.</li>
-<li><a href="https://snyk.io/" rel="nofollow">Snyk</a> - A developer security platform that integrates directly into development tools, workflows, and automation pipelines.</li>
-<li><a href="https://socket.dev/" rel="nofollow">Socket</a> - A developer-first security platform that protects your code from both vulnerable and malicious dependencies.</li>
-<li><a href="https://github.com/DenysVuika/supply-chain-inspector">supply-chain-inspector</a> - A standalone, zero-dependency Node.js script for supply chain security analysis of npm dependencies.</li>
-<li><a href="https://vulert.com" rel="nofollow">Vulert</a> - Secures software by detecting vulnerabilities in open-source dependencies—without accessing your code. It supports JS, PHP, Java, Python, and more.</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">State Management</h2><a id="user-content-state-management" class="anchor" aria-label="Permalink: State Management" href="#state-management"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">NgRx</h3><a id="user-content-ngrx" class="anchor" aria-label="Permalink: NgRx" href="#ngrx"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
@@ -1978,6 +1948,20 @@
 <li><a href="https://github.com/pantarey-io/ngx-guided-tour-lite">ngx-guided-tour-lite</a> - A lightweight, dependency-free guided tour library for Angular.</li>
 <li><a href="https://docs.justonecx.qd.je/" rel="nofollow">JustOneCX</a> - Product tours, announcements, surveys and live chat for any web app.</li>
 <li><a href="https://github.com/hamdiwanis/ngx-app-tour">ngx-app-tour</a> - Spotlight any element, guide users step by step, and wait for them to act.</li>
+</ul>
+<div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">Payments</h3><a id="user-content-payments" class="anchor" aria-label="Permalink: Payments" href="#payments"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul dir="auto">
+<li><a href="https://github.com/adyen-examples/adyen-angular-online-payments">adyen-angular-online-payments</a> - Accept payments on your Angular/Express-based website with cards, wallets, and key local payment methods.</li>
+<li><a href="https://github.com/plandalf/angular-plandalf">angular-plandalf</a> - Buy button, embedded checkout and deadline timer components for <a href="https://plandalf.com" rel="nofollow">Plandalf</a>, with payments going to your own Stripe account.</li>
+<li><a href="https://github.com/Spotflow-One/angular-spotflow-checkout">angular-spotflow-checkout</a> - The <a href="https://www.spotflow.one/" rel="nofollow">Spotflow</a> Angular SDK enables users to make payments with a streamlined checkout experience.</li>
+<li><a href="https://github.com/google-pay/google-pay-button">google-pay-button</a> - Google Pay button - React, Angular, and custom element.</li>
+<li><a href="https://github.com/MagdyAbouelnasr/ngx-hyperpay">ngx-hyperpay</a> - An Angular library for easy integration of the <a href="https://www.hyperpay.com/" rel="nofollow">HyperPay</a> payment gateway.</li>
+<li><a href="https://github.com/JosemaCeballos/ngx-mp-payments">ngx-mp-payments</a> - Angular library for integration with <a href="https://www.mercadopago.com.ar/" rel="nofollow">Mercado Pago</a>.</li>
+<li><a href="https://github.com/dhyabi2/ngx-nano-pay">ngx-nano-pay</a> - Standalone component that asks for a payment in <a href="https://docs.nano.org/" rel="nofollow">Nano (XNO)</a> with a wallet link and QR code, and can watch a node for the confirmed payment; funds go straight to your own account.</li>
+<li><a href="https://github.com/richnologies/ngx-stripe">ngx-stripe</a> - Angular bindings for StripeJS and <a href="https://stripe.com/docs/stripe-js" rel="nofollow">Stripe Elements</a>.</li>
+<li><a href="https://github.com/dotted-labs/ngx-supabase-stripe">ngx-supabase-stripe</a> - Ready‑made Angular components for Supabase + Stripe payments/subscriptions.</li>
+<li><a href="https://github.com/openreceive/openreceive">openreceive</a> - Accept Bitcoin payments on your website, app, or point of sale, straight into a wallet you control (<a href="https://openreceive.org" rel="nofollow">website</a>).</li>
+<li><a href="https://github.com/solidgate-tech/angular-sdk">solidgate</a> - With its Angular SDK, you can add Solidgate Payment Form.</li>
 </ul>
 <div class="markdown-heading" dir="auto"><h3 class="heading-element" dir="auto">PDF</h3><a id="user-content-pdf" class="anchor" aria-label="Permalink: PDF" href="#pdf"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul dir="auto">

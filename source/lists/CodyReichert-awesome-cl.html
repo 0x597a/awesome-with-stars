@@ -1231,10 +1231,22 @@ processes. It has
 </li>
 </ul>
 <div class="markdown-heading" dir="auto"><h2 class="heading-element" dir="auto">Targetting WASM</h2><a id="user-content-targetting-wasm" class="anchor" aria-label="Permalink: Targetting WASM" href="#targetting-wasm"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<p dir="auto">WASM is the main or one of the available platform targets:</p>
+<p dir="auto">WASM is the main or one of the platform targets for:</p>
 <ul dir="auto">
 <li>ECL</li>
 <li>Miser</li>
+<li>Evergreen Common Lisp
+<ul dir="auto">
+<li>a bare-bones REPL: <a href="https://atgreen.github.io/evergreen/repl/" rel="nofollow">https://atgreen.github.io/evergreen/repl/</a> (10MB)</li>
+<li>ICL in the browser: <a href="https://atgreen.github.io/evergreen/icl/" rel="nofollow">https://atgreen.github.io/evergreen/icl/</a> (30MB)
+<ul dir="auto">
+<li>"ICL normally needs a web server, a WebSocket, threads and a second Lisp reached through Slynk. A web page has none of those, so the port loads ICL's source unchanged on small stand-ins and evaluates in the same image. You get the editor, package browser, inspector, class graphs and notebooks, and with Lisp-Stat in the image you can drop a CSV file into a notebook and get a data frame with a table and a chart."</li>
+<li>"The profiler, coverage, ,sql, and a few more features don't work there."</li>
+<li><a href="https://atgreen.github.io/low-water/" rel="nofollow">Low Water First Person Shooter game</a> in the browser.</li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a href="https://github.com/ak-coram/miricl">Miricl</a> - a Common Lisp implementation for browsers, Node.js and Wasmtime, with an interactive interpreter, a self-hosted native Wasm compiler, and a whole-program optimizer. LGPL3.
 <ul dir="auto">
 <li>"supports CLOS, conditions and restarts, cooperative green threads, JavaScript interop, ASDF and Quicklisp. You can use SLIME or SLY with a local or browser REPL, bundle libraries and save self-contained application images."</li>
